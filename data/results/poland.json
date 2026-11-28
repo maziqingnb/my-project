@@ -2,6 +2,17 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "克拉科夫",
+    "away": "莫托路宾",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-11-28",
+    "handicap_line": -0.75,
+    "total_line": 3.25
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "史拉斯科",
     "away": "GKS卡托威斯",
     "home_goals": 0,
