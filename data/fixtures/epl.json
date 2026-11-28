@@ -1,35 +1,5 @@
 [
   {
-    "key": "epl|leedsunited|coventrycity|2026-11-28",
-    "competition": "epl",
-    "home": "Leeds United",
-    "away": "Coventry City",
-    "kickoff": "2026-11-28T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|manchesterunited|brentford|2026-11-28",
-    "competition": "epl",
-    "home": "Manchester United",
-    "away": "Brentford",
-    "kickoff": "2026-11-28T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|ipswichtown|astonvilla|2026-11-28",
-    "competition": "epl",
-    "home": "Ipswich Town",
-    "away": "Aston Villa",
-    "kickoff": "2026-11-28T17:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|everton|liverpool|2026-11-29",
     "competition": "epl",
     "home": "Everton",
@@ -185,6 +155,76 @@
     "home": "Tottenham Hotspur",
     "away": "Fulham",
     "kickoff": "2026-12-03T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|chelsea|liverpool|2026-12-05",
+    "competition": "epl",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "kickoff": "2026-12-05T12:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|bournemouth|hullcity|2026-12-05",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Hull City",
+    "kickoff": "2026-12-05T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|astonvilla|crystalpalace|2026-12-05",
+    "competition": "epl",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-05T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|leedsunited|ipswichtown|2026-12-05",
+    "competition": "epl",
+    "home": "Leeds United",
+    "away": "Ipswich Town",
+    "kickoff": "2026-12-05T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|manchesterunited|coventrycity|2026-12-05",
+    "competition": "epl",
+    "home": "Manchester United",
+    "away": "Coventry City",
+    "kickoff": "2026-12-05T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|nottinghamforest|brighton|2026-12-05",
+    "competition": "epl",
+    "home": "Nottingham Forest",
+    "away": "Brighton",
+    "kickoff": "2026-12-05T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|brentford|manchestercity|2026-12-05",
+    "competition": "epl",
+    "home": "Brentford",
+    "away": "Manchester City",
+    "kickoff": "2026-12-05T20:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

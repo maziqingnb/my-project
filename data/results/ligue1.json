@@ -2,6 +2,17 @@
   {
     "competition": "ligue1",
     "cls": "league",
+    "home": "Angers",
+    "away": "Lens",
+    "home_goals": 2,
+    "away_goals": 5,
+    "date": "2026-11-28",
+    "handicap_line": 0.75,
+    "total_line": 3.0
+  },
+  {
+    "competition": "ligue1",
+    "cls": "league",
     "home": "Brest",
     "away": "Paris FC",
     "home_goals": 1,

@@ -1,55 +1,5 @@
 [
   {
-    "key": "bundesliga|fckoln|elversberg|2026-11-28",
-    "competition": "bundesliga",
-    "home": "FC Koln",
-    "away": "Elversberg",
-    "kickoff": "2026-11-28T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "bundesliga|hamburgersv|bayernmunich|2026-11-28",
-    "competition": "bundesliga",
-    "home": "Hamburger SV",
-    "away": "Bayern Munich",
-    "kickoff": "2026-11-28T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "bundesliga|mainz|unionberlin|2026-11-28",
-    "competition": "bundesliga",
-    "home": "Mainz",
-    "away": "Union Berlin",
-    "kickoff": "2026-11-28T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "bundesliga|paderborn|schalke04|2026-11-28",
-    "competition": "bundesliga",
-    "home": "Paderborn",
-    "away": "Schalke 04",
-    "kickoff": "2026-11-28T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "bundesliga|stuttgart|eintrachtfrankfurt|2026-11-28",
-    "competition": "bundesliga",
-    "home": "Stuttgart",
-    "away": "Eintracht Frankfurt",
-    "kickoff": "2026-11-28T17:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "bundesliga|freiburg|rbleipzig|2026-11-29",
     "competition": "bundesliga",
     "home": "Freiburg",
@@ -85,6 +35,66 @@
     "home": "Bayern Munich",
     "away": "Paderborn",
     "kickoff": "2026-12-04T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|augsburg|fckoln|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Augsburg",
+    "away": "FC Koln",
+    "kickoff": "2026-12-05T14:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|bayerleverkusen|borussiamonchengladbach|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Monchengladbach",
+    "kickoff": "2026-12-05T14:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|freiburg|hoffenheim|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Freiburg",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-05T14:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|rbleipzig|mainz|2026-12-05",
+    "competition": "bundesliga",
+    "home": "RB Leipzig",
+    "away": "Mainz",
+    "kickoff": "2026-12-05T14:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|unionberlin|hamburgersv|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Union Berlin",
+    "away": "Hamburger SV",
+    "kickoff": "2026-12-05T14:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|eintrachtfrankfurt|werderbremen|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "kickoff": "2026-12-05T17:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
