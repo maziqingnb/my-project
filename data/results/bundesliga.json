@@ -46,6 +46,17 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "Stuttgart",
+    "away": "Eintracht Frankfurt",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-11-28",
+    "handicap_line": -0.75,
+    "total_line": 3.75
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Werder Bremen",
     "away": "Borussia Monchengladbach",
     "home_goals": 3,

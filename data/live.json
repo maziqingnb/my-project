@@ -1,46 +1,6 @@
 {
-  "generated_at": "2026-11-28T18:34:15.305774+00:00",
+  "generated_at": "2026-11-28T19:36:41.372021+00:00",
   "matches": [
-    {
-      "fixture_key": "epl|ipswichtown|astonvilla|2026-11-28",
-      "competition": "epl",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "kickoff": "2026-11-28T17:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 2
-    },
-    {
-      "fixture_key": "laliga|elche|atleticomadrid|2026-11-28",
-      "competition": "laliga",
-      "home": "Elche",
-      "away": "Atletico Madrid",
-      "kickoff": "2026-11-28T17:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 3
-    },
-    {
-      "fixture_key": "seriea|torino|lazio|2026-11-28",
-      "competition": "seriea",
-      "home": "Torino",
-      "away": "Lazio",
-      "kickoff": "2026-11-28T17:00:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 2
-    },
-    {
-      "fixture_key": "bundesliga|stuttgart|eintrachtfrankfurt|2026-11-28",
-      "competition": "bundesliga",
-      "home": "Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "kickoff": "2026-11-28T17:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 1
-    },
     {
       "fixture_key": "primeira|acadmicodeviseu|alverca|2026-11-28",
       "competition": "primeira",
@@ -49,7 +9,7 @@
       "kickoff": "2026-11-28T18:00:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
+      "away_goals": 2
     },
     {
       "fixture_key": "mls|夏洛特fc|芝加哥火焰|2026-11-28",
@@ -59,7 +19,7 @@
       "kickoff": "2026-11-28T17:30:00",
       "status": "live",
       "home_goals": 1,
-      "away_goals": 0
+      "away_goals": 1
     },
     {
       "fixture_key": "greeksl|kifisia|kalamata|2026-11-28",
@@ -68,8 +28,18 @@
       "away": "Kalamata",
       "kickoff": "2026-11-28T18:00:00",
       "status": "live",
+      "home_goals": 2,
+      "away_goals": 2
+    },
+    {
+      "fixture_key": "poland|克拉科夫|莫托路宾|2026-11-28",
+      "competition": "poland",
+      "home": "克拉科夫",
+      "away": "莫托路宾",
+      "kickoff": "2026-11-28T19:15:00",
+      "status": "live",
       "home_goals": 0,
-      "away_goals": 1
+      "away_goals": 0
     }
   ]
 }
