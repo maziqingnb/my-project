@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T22:57:50.258542+00:00",
+  "generated_at": "2026-11-28T23:41:18.638857+00:00",
   "matches": [
     {
-      "fixture_key": "mls|费城联合|新英格兰革命|2026-11-28",
-      "competition": "mls",
-      "home": "费城联合",
-      "away": "新英格兰革命",
-      "kickoff": "2026-11-28T21:30:00",
+      "fixture_key": "argentina|vlezsarsfield|阿根廷独立|2026-11-28",
+      "competition": "argentina",
+      "home": "Vélez Sarsfield",
+      "away": "阿根廷独立",
+      "kickoff": "2026-11-28T23:00:00",
       "status": "live",
       "home_goals": 0,
       "away_goals": 0

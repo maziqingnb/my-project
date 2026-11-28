@@ -68,6 +68,17 @@
   {
     "competition": "mls",
     "cls": "league",
+    "home": "费城联合",
+    "away": "新英格兰革命",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-11-28",
+    "handicap_line": -1.0,
+    "total_line": 3.25
+  },
+  {
+    "competition": "mls",
+    "cls": "league",
     "home": "San Jose Earthquakes",
     "away": "休斯敦迪纳摩",
     "home_goals": 2,
