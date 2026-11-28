@@ -1,66 +1,6 @@
 {
-  "generated_at": "2026-11-28T21:20:53.184175+00:00",
+  "generated_at": "2026-11-28T22:11:19.589264+00:00",
   "matches": [
-    {
-      "fixture_key": "laliga|realmadrid|alaves|2026-11-28",
-      "competition": "laliga",
-      "home": "Real Madrid",
-      "away": "Alaves",
-      "kickoff": "2026-11-28T20:00:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 2
-    },
-    {
-      "fixture_key": "seriea|intermilan|genoa|2026-11-28",
-      "competition": "seriea",
-      "home": "Inter Milan",
-      "away": "Genoa",
-      "kickoff": "2026-11-28T19:45:00",
-      "status": "live",
-      "home_goals": 4,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "ligue1|lehavre|strasbourg|2026-11-28",
-      "competition": "ligue1",
-      "home": "Le Havre",
-      "away": "Strasbourg",
-      "kickoff": "2026-11-28T19:45:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 2
-    },
-    {
-      "fixture_key": "ligue1|lemans|lille|2026-11-28",
-      "competition": "ligue1",
-      "home": "Le Mans",
-      "away": "Lille",
-      "kickoff": "2026-11-28T19:45:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 1
-    },
-    {
-      "fixture_key": "ligue1|nice|troyes|2026-11-28",
-      "competition": "ligue1",
-      "home": "Nice",
-      "away": "Troyes",
-      "kickoff": "2026-11-28T19:45:00",
-      "status": "live",
-      "home_goals": 4,
-      "away_goals": 1
-    },
-    {
-      "fixture_key": "ligue1|parissaintgermain|lorient|2026-11-28",
-      "competition": "ligue1",
-      "home": "Paris Saint-Germain",
-      "away": "Lorient",
-      "kickoff": "2026-11-28T19:45:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 0
-    },
     {
       "fixture_key": "primeira|vitriadeguimaraes|estrela|2026-11-28",
       "competition": "primeira",
@@ -72,14 +12,14 @@
       "away_goals": 1
     },
     {
-      "fixture_key": "mls|休斯敦迪纳摩|sanjoseearthquakes|2026-11-28",
+      "fixture_key": "mls|费城联合|新英格兰革命|2026-11-28",
       "competition": "mls",
-      "home": "休斯敦迪纳摩",
-      "away": "San Jose Earthquakes",
-      "kickoff": "2026-11-28T19:30:00",
+      "home": "费城联合",
+      "away": "新英格兰革命",
+      "kickoff": "2026-11-28T21:30:00",
       "status": "live",
-      "home_goals": 2,
-      "away_goals": 2
+      "home_goals": 0,
+      "away_goals": 0
     }
   ]
 }
