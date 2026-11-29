@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-11-29T22:24:14.302593+00:00",
+  "generated_at": "2026-11-29T23:15:55.476691+00:00",
   "matches": [
-    {
-      "fixture_key": "primeira|fcporto|葡萄牙体育|2026-11-29",
-      "competition": "primeira",
-      "home": "FC Porto",
-      "away": "葡萄牙体育",
-      "kickoff": "2026-11-29T20:30:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 0
-    },
     {
       "fixture_key": "brasileirao|科林蒂安|格雷米奥|2026-11-29",
       "competition": "brasileirao",
@@ -38,18 +28,18 @@
       "away": "巴拉纳竞技",
       "kickoff": "2026-11-29T21:30:00",
       "status": "live",
-      "home_goals": 2,
+      "home_goals": 3,
       "away_goals": 0
     },
     {
-      "fixture_key": "argentina|罗萨里奥中央|巴拉卡斯中央队|2026-11-29",
-      "competition": "argentina",
-      "home": "罗萨里奥中央",
-      "away": "巴拉卡斯中央队",
-      "kickoff": "2026-11-29T20:00:00",
+      "fixture_key": "brasileirao|米内罗竞技|瓦斯科达伽马|2026-11-29",
+      "competition": "brasileirao",
+      "home": "米内罗竞技",
+      "away": "瓦斯科达伽马",
+      "kickoff": "2026-11-29T22:30:00",
       "status": "live",
-      "home_goals": 2,
-      "away_goals": 2
+      "home_goals": 0,
+      "away_goals": 1
     }
   ]
 }

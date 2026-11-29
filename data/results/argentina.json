@@ -13,6 +13,17 @@
   {
     "competition": "argentina",
     "cls": "league",
+    "home": "罗萨里奥中央",
+    "away": "巴拉卡斯中央队",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-11-29",
+    "handicap_line": -1.0,
+    "total_line": 2.25
+  },
+  {
+    "competition": "argentina",
+    "cls": "league",
     "home": "萨斯菲尔德",
     "away": "阿根廷独立",
     "home_goals": 0,
