@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "key": "mls|新英格兰革命|费城联合|2026-12-03",
+    "competition": "mls",
+    "home": "新英格兰革命",
+    "away": "费城联合",
+    "kickoff": "2026-12-03T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "mls|圣路易斯城|洛杉矶fc|2026-12-03",
+    "competition": "mls",
+    "home": "圣路易斯城",
+    "away": "洛杉矶FC",
+    "kickoff": "2026-12-03T01:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "mls|圣何塞地震|休斯敦迪纳摩|2026-12-03",
+    "competition": "mls",
+    "home": "圣何塞地震",
+    "away": "休斯敦迪纳摩",
+    "kickoff": "2026-12-03T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

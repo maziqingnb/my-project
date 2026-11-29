@@ -1,15 +1,5 @@
 [
   {
-    "key": "epl|everton|liverpool|2026-11-29",
-    "competition": "epl",
-    "home": "Everton",
-    "away": "Liverpool",
-    "kickoff": "2026-11-29T12:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|brighton|newcastleunited|2026-11-29",
     "competition": "epl",
     "home": "Brighton",
