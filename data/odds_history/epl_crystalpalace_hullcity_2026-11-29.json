@@ -276,6 +276,21 @@
     "away": "Hull City",
     "kickoff": "2026-11-29T14:05:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T14:05:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.94,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "epl|crystalpalace|hullcity|2026-11-29",
+    "competition": "epl",
+    "home": "Crystal Palace",
+    "away": "Hull City",
+    "kickoff": "2026-11-29T14:05:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:41.534363+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.95,
@@ -538,5 +553,20 @@
     "total_line": 2.75,
     "over": 0.93,
     "under": 0.95
+  },
+  {
+    "fixture_key": "epl|crystalpalace|hullcity|2026-11-29",
+    "competition": "epl",
+    "home": "Crystal Palace",
+    "away": "Hull City",
+    "kickoff": "2026-11-29T14:05:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T09:19:26.275546+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 2.75,
+    "over": 0.83,
+    "under": 1.05
   }
 ]
