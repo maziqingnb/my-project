@@ -381,6 +381,21 @@
     "away": "Villarreal",
     "kickoff": "2026-11-29T17:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T17:30:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "laliga|celtavigo|villarreal|2026-11-29",
+    "competition": "laliga",
+    "home": "Celta Vigo",
+    "away": "Villarreal",
+    "kickoff": "2026-11-29T17:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T17:36:58.804442+00:00",
     "handicap_line": 0.0,
     "handicap_home": 1.01,
@@ -718,5 +733,20 @@
     "total_line": 2.75,
     "over": 0.98,
     "under": 0.9
+  },
+  {
+    "fixture_key": "laliga|celtavigo|villarreal|2026-11-29",
+    "competition": "laliga",
+    "home": "Celta Vigo",
+    "away": "Villarreal",
+    "kickoff": "2026-11-29T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T14:40:25.211002+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.86,
+    "handicap_away": 1.03,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.88
   }
 ]
