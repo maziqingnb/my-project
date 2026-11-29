@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-11-29T10:42:04.186931+00:00",
+  "generated_at": "2026-11-29T11:37:40.307293+00:00",
   "matches": [
+    {
+      "fixture_key": "seriea|udinese|fiorentina|2026-11-29",
+      "competition": "seriea",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "kickoff": "2026-11-29T11:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
     {
       "fixture_key": "rpl|gazovikorenburg|rodinamoscow|2026-11-29",
       "competition": "rpl",
@@ -8,7 +18,7 @@
       "away": "Rodina Moscow",
       "kickoff": "2026-11-29T10:00:00",
       "status": "live",
-      "home_goals": 0,
+      "home_goals": 1,
       "away_goals": 0
     },
     {
@@ -19,7 +29,7 @@
       "kickoff": "2026-11-29T10:30:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
+      "away_goals": 1
     }
   ]
 }
