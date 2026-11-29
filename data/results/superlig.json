@@ -2,6 +2,28 @@
   {
     "competition": "superlig",
     "cls": "league",
+    "home": "Çorum FK",
+    "away": "Kocaelispor",
+    "home_goals": 0,
+    "away_goals": 1,
+    "date": "2026-11-29",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
+    "home": "科鲁姆",
+    "away": "科贾埃利体育",
+    "home_goals": 0,
+    "away_goals": 1,
+    "date": "2026-11-29",
+    "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
     "home": "Gaziantep FK",
     "away": "Amed SFK",
     "home_goals": 1,
