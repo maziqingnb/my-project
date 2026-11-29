@@ -351,6 +351,21 @@
     "away": "Tottenham Hotspur",
     "kickoff": "2026-11-29T14:05:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T14:05:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "epl|sunderland|tottenhamhotspur|2026-11-29",
+    "competition": "epl",
+    "home": "Sunderland",
+    "away": "Tottenham Hotspur",
+    "kickoff": "2026-11-29T14:05:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:44.664893+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.9,
@@ -688,5 +703,20 @@
     "total_line": 2.5,
     "over": 1.05,
     "under": 0.84
+  },
+  {
+    "fixture_key": "epl|sunderland|tottenhamhotspur|2026-11-29",
+    "competition": "epl",
+    "home": "Sunderland",
+    "away": "Tottenham Hotspur",
+    "kickoff": "2026-11-29T14:05:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T13:34:29.161528+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.87,
+    "handicap_away": 1.02,
+    "total_line": 2.5,
+    "over": 1.02,
+    "under": 0.87
   }
 ]

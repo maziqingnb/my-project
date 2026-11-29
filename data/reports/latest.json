@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T12:46:10.591124+00:00",
+  "generated_at": "2026-11-29T13:34:54.050903+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 8,
+  "total": 6,
   "stats": {
     "overall": {
       "counts": {
@@ -817,6 +817,12 @@
           "under": 0.96
         },
         {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
           "ts": "2026-11-28T17:37:01.099584+00:00",
           "total_line": 3.5,
           "over": 0.89,
@@ -947,13 +953,19 @@
           "total_line": 3.5,
           "over": 0.85,
           "under": 1.03
+        },
+        {
+          "ts": "2026-11-29T13:34:18.526904+00:00",
+          "total_line": 3.5,
+          "over": 0.85,
+          "under": 1.03
         }
       ],
       "reliability": 1.0,
       "competition_name": "意大利甲级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 4.2367977436111115,
+      "lead_hours": 3.428186971111111,
       "prematch": false,
       "result": {
         "settled": false
@@ -990,6 +1002,12 @@
         "conflict": true
       },
       "history": [
+        {
+          "ts": "2026-11-28T14:00:00+00:00",
+          "total_line": 3.0,
+          "over": 0.95,
+          "under": 0.92
+        },
         {
           "ts": "2026-11-28T14:00:00+00:00",
           "total_line": 3.0,
@@ -1265,967 +1283,349 @@
           "total_line": 3.25,
           "over": 1.04,
           "under": 0.83
+        },
+        {
+          "ts": "2026-11-29T13:34:48.880274+00:00",
+          "total_line": 3.25,
+          "over": 1.04,
+          "under": 0.83
         }
       ],
       "reliability": 0.6,
       "competition_name": "瑞典超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 1.2315650508333333,
+      "lead_hours": 0.4197554794444444,
       "prematch": true,
       "result": {
         "settled": false
       }
     },
     {
-      "fixture_key": "epl|fulham|bournemouth|2026-11-29",
-      "competition": "epl",
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "kickoff": "2026-11-29T14:05:00",
-      "market": "handicap",
-      "pick": "客队（平手盘）",
-      "side": "away",
-      "confidence": "strong",
-      "score": 72.6,
-      "line": 0.0,
-      "reasons": [
-        "亚盘 盘口不变",
-        "主队升水 0.94->1.09",
-        "主队近5场 2胜3平0负，场均进1.0/失0.6",
-        "客队近5场 5胜0平0负，场均进2.2/失0.2",
-        "交手0次：主队0胜0平0负"
-      ],
-      "signals": {
-        "line_desc": "盘口不变",
-        "water_desc": "主队升水 0.94->1.09",
-        "line_first": 0.0,
-        "line_last": 0.0,
-        "home_water_first": 0.94,
-        "home_water_last": 1.09,
-        "away_water_first": 0.94,
-        "away_water_last": 0.8,
-        "conflict": false
-      },
-      "history": [
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T14:05:00+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-11-28T16:39:44.664825+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T17:37:03.935996+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T18:32:07.490604+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T18:37:28.588603+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T19:45:06.690974+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T20:39:26.216224+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T21:37:18.682369+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T22:35:27.476441+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-28T23:33:30.367033+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T00:37:52.495888+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T00:45:37.555769+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T02:03:42.453005+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T03:19:29.168438+00:00",
-          "handicap_line": 0.25,
-          "handicap_home": 0.81,
-          "handicap_away": 1.07
-        },
-        {
-          "ts": "2026-11-29T04:30:26.609003+00:00",
-          "handicap_line": 0.25,
-          "handicap_home": 0.81,
-          "handicap_away": 1.08
-        },
-        {
-          "ts": "2026-11-29T05:50:15.149712+00:00",
-          "handicap_line": 0.25,
-          "handicap_home": 0.81,
-          "handicap_away": 1.08
-        },
-        {
-          "ts": "2026-11-29T06:50:11.625521+00:00",
-          "handicap_line": 0.25,
-          "handicap_home": 0.81,
-          "handicap_away": 1.08
-        },
-        {
-          "ts": "2026-11-29T06:54:54.457311+00:00",
-          "handicap_line": 0.25,
-          "handicap_home": 0.81,
-          "handicap_away": 1.08
-        },
-        {
-          "ts": "2026-11-29T08:10:28.418220+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.09,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T09:19:26.275573+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.09,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T10:20:45.271493+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-11-29T11:17:18.169542+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.08,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-11-29T12:16:19.435891+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.09,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-11-29T12:45:45.449905+00:00",
-          "handicap_line": 0.0,
-          "handicap_home": 1.09,
-          "handicap_away": 0.8
-        }
-      ],
-      "reliability": 1.0,
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 1.320708359722222,
-      "prematch": true,
-      "result": {
-        "settled": false
-      }
-    },
-    {
-      "fixture_key": "ligue1|auxerre|marseille|2026-11-29",
-      "competition": "ligue1",
-      "home": "Auxerre",
-      "away": "Marseille",
-      "kickoff": "2026-11-29T14:00:00",
+      "fixture_key": "bundesliga|hoffenheim|augsburg|2026-11-29",
+      "competition": "bundesliga",
+      "home": "Hoffenheim",
+      "away": "Augsburg",
+      "kickoff": "2026-11-29T16:30:00",
       "market": "totals",
-      "pick": "大球（2.75）",
+      "pick": "大球（3.75）",
       "side": "over",
       "confidence": "strong",
-      "score": 72.5,
-      "line": 2.75,
-      "reasons": [
-        "大小球 降盘 3.0->2.75（看小）",
-        "大球降水 0.97->0.92",
-        "主队近5场场均总进球 3.0",
-        "客队近5场场均总进球 4.8",
-        "大小球盘口与水位方向背离，不好买"
-      ],
-      "signals": {
-        "line_desc": "降盘 3.0->2.75（看小）",
-        "over_desc": "大球降水 0.97->0.92",
-        "line_first": 3.0,
-        "line_last": 2.75,
-        "over_first": 0.97,
-        "over_last": 0.92,
-        "under_first": 0.89,
-        "under_last": 0.96,
-        "conflict": true
-      },
-      "history": [
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.97,
-          "under": 0.89
-        },
-        {
-          "ts": "2026-11-28T16:39:39.613566+00:00",
-          "total_line": 2.75,
-          "over": 0.81,
-          "under": 1.06
-        },
-        {
-          "ts": "2026-11-28T17:36:57.967734+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T18:32:02.542154+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T18:37:23.612293+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T19:45:00.469495+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T20:39:29.933428+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T21:37:11.263853+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T22:35:22.788350+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-28T23:33:32.123576+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-29T00:37:53.814595+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-29T00:45:37.689185+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-29T02:03:45.359392+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-29T03:19:23.525753+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.02
-        },
-        {
-          "ts": "2026-11-29T04:30:29.204690+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.03
-        },
-        {
-          "ts": "2026-11-29T05:50:16.147945+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.03
-        },
-        {
-          "ts": "2026-11-29T06:50:12.499950+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.03
-        },
-        {
-          "ts": "2026-11-29T06:54:44.838043+00:00",
-          "total_line": 2.75,
-          "over": 0.85,
-          "under": 1.03
-        },
-        {
-          "ts": "2026-11-29T08:10:21.768716+00:00",
-          "total_line": 2.75,
-          "over": 0.89,
-          "under": 0.99
-        },
-        {
-          "ts": "2026-11-29T09:19:22.022251+00:00",
-          "total_line": 2.75,
-          "over": 0.89,
-          "under": 0.99
-        },
-        {
-          "ts": "2026-11-29T10:20:38.708215+00:00",
-          "total_line": 2.75,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-11-29T11:17:24.890139+00:00",
-          "total_line": 2.75,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-11-29T12:16:16.605911+00:00",
-          "total_line": 2.75,
-          "over": 0.92,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-29T12:45:49.726634+00:00",
-          "total_line": 2.75,
-          "over": 0.92,
-          "under": 0.96
-        }
-      ],
-      "reliability": 0.6,
-      "competition_name": "法国甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 1.2361870461111113,
-      "prematch": true,
-      "result": {
-        "settled": false
-      }
-    },
-    {
-      "fixture_key": "sweden|哥德堡|天狼星|2026-11-29",
-      "competition": "sweden",
-      "home": "哥德堡",
-      "away": "天狼星",
-      "kickoff": "2026-11-29T14:00:00",
-      "market": "totals",
-      "pick": "小球（3）",
-      "side": "under",
-      "confidence": "strong",
-      "score": 72.0,
-      "line": 3.0,
+      "score": 71.1,
+      "line": 3.75,
       "reasons": [
         "大小球 盘口不变",
-        "大球升水 0.91->1.02",
-        "主队近5场场均总进球 1.8",
-        "客队近5场场均总进球 1.8"
+        "大球降水 0.98->0.82",
+        "主队近5场场均总进球 2.4",
+        "客队近5场场均总进球 4.6"
       ],
       "signals": {
         "line_desc": "盘口不变",
-        "over_desc": "大球升水 0.91->1.02",
-        "line_first": 3.0,
-        "line_last": 3.0,
-        "over_first": 0.91,
-        "over_last": 1.02,
-        "under_first": 0.96,
-        "under_last": 0.85,
+        "over_desc": "大球降水 0.98->0.82",
+        "line_first": 3.75,
+        "line_last": 3.75,
+        "over_first": 0.98,
+        "over_last": 0.82,
+        "under_first": 0.88,
+        "under_last": 1.06,
         "conflict": false
       },
       "history": [
         {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T14:00:00+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T16:40:04.464778+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T17:37:21.493727+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T18:32:18.420219+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T18:37:41.078865+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T19:45:18.060172+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T20:39:42.425736+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T21:37:29.983309+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T22:35:37.908389+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-28T23:33:42.169634+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-29T00:38:05.795796+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-29T00:45:47.117867+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-29T02:03:59.206740+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-29T03:19:43.833905+00:00",
-          "total_line": 3.0,
-          "over": 0.91,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-11-29T04:30:43.507398+00:00",
-          "total_line": 3.0,
-          "over": 0.99,
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
           "under": 0.88
         },
         {
-          "ts": "2026-11-29T05:50:39.548103+00:00",
-          "total_line": 2.75,
-          "over": 0.82,
-          "under": 1.05
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
         },
         {
-          "ts": "2026-11-29T06:50:30.474127+00:00",
-          "total_line": 2.75,
-          "over": 0.82,
-          "under": 1.05
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
         },
         {
-          "ts": "2026-11-29T06:55:13.137793+00:00",
-          "total_line": 2.75,
-          "over": 0.82,
-          "under": 1.05
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
         },
         {
-          "ts": "2026-11-29T08:10:42.693034+00:00",
-          "total_line": 2.75,
-          "over": 0.88,
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:30:00+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-11-28T16:39:36.782501+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T17:37:07.185215+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T18:32:02.141587+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T18:37:27.009639+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T19:45:04.356609+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T20:39:28.981852+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T21:37:12.890199+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T22:35:24.189168+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-28T23:33:31.649570+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-29T00:37:49.255017+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-29T00:45:35.371526+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-29T02:03:47.305749+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-29T03:19:31.148425+00:00",
+          "total_line": 3.75,
+          "over": 0.98,
+          "under": 0.9
+        },
+        {
+          "ts": "2026-11-29T04:30:25.171726+00:00",
+          "total_line": 3.75,
+          "over": 1.03,
+          "under": 0.85
+        },
+        {
+          "ts": "2026-11-29T05:50:22.427521+00:00",
+          "total_line": 3.75,
+          "over": 0.94,
+          "under": 0.94
+        },
+        {
+          "ts": "2026-11-29T06:50:04.798092+00:00",
+          "total_line": 3.75,
+          "over": 0.94,
+          "under": 0.94
+        },
+        {
+          "ts": "2026-11-29T06:54:56.319934+00:00",
+          "total_line": 3.75,
+          "over": 0.94,
+          "under": 0.94
+        },
+        {
+          "ts": "2026-11-29T08:10:29.132144+00:00",
+          "total_line": 3.75,
+          "over": 0.89,
           "under": 0.99
         },
         {
-          "ts": "2026-11-29T09:19:37.574930+00:00",
-          "total_line": 2.75,
-          "over": 0.83,
-          "under": 1.04
+          "ts": "2026-11-29T09:19:24.130643+00:00",
+          "total_line": 3.75,
+          "over": 0.88,
+          "under": 1.0
         },
         {
-          "ts": "2026-11-29T10:21:01.022188+00:00",
-          "total_line": 2.75,
+          "ts": "2026-11-29T10:20:41.020970+00:00",
+          "total_line": 3.75,
+          "over": 0.87,
+          "under": 1.01
+        },
+        {
+          "ts": "2026-11-29T11:17:25.020339+00:00",
+          "total_line": 3.75,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T12:16:17.288117+00:00",
+          "total_line": 3.75,
+          "over": 0.86,
+          "under": 1.02
+        },
+        {
+          "ts": "2026-11-29T12:45:52.166157+00:00",
+          "total_line": 3.75,
+          "over": 0.86,
+          "under": 1.02
+        },
+        {
+          "ts": "2026-11-29T13:34:27.885968+00:00",
+          "total_line": 3.75,
           "over": 0.82,
-          "under": 1.05
-        },
-        {
-          "ts": "2026-11-29T11:17:38.469421+00:00",
-          "total_line": 2.75,
-          "over": 0.82,
-          "under": 1.05
-        },
-        {
-          "ts": "2026-11-29T12:16:31.862564+00:00",
-          "total_line": 2.75,
-          "over": 0.82,
-          "under": 1.05
-        },
-        {
-          "ts": "2026-11-29T12:46:04.955657+00:00",
-          "total_line": 3.0,
-          "over": 1.02,
-          "under": 0.85
+          "under": 1.06
         }
       ],
       "reliability": 1.0,
-      "competition_name": "瑞典超级联赛",
+      "competition_name": "德国甲级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 1.2319567619444443,
-      "prematch": true,
+      "lead_hours": 2.925587231111111,
+      "prematch": false,
       "result": {
         "settled": false
       }
@@ -2548,318 +1948,331 @@
       }
     },
     {
-      "fixture_key": "bundesliga|hoffenheim|augsburg|2026-11-29",
-      "competition": "bundesliga",
-      "home": "Hoffenheim",
-      "away": "Augsburg",
-      "kickoff": "2026-11-29T16:30:00",
-      "market": "totals",
-      "pick": "大球（3.75）",
-      "side": "over",
+      "fixture_key": "epl|fulham|bournemouth|2026-11-29",
+      "competition": "epl",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "kickoff": "2026-11-29T14:05:00",
+      "market": "handicap",
+      "pick": "客队（平手盘）",
+      "side": "away",
       "confidence": "strong",
-      "score": 70.3,
-      "line": 3.75,
+      "score": 70.6,
+      "line": 0.0,
       "reasons": [
-        "大小球 盘口不变",
-        "大球降水 0.98->0.86",
-        "主队近5场场均总进球 2.4",
-        "客队近5场场均总进球 4.6"
+        "亚盘 盘口不变",
+        "主队升水 0.94->1.07",
+        "主队近5场 2胜3平0负，场均进1.0/失0.6",
+        "客队近5场 5胜0平0负，场均进2.2/失0.2",
+        "交手0次：主队0胜0平0负"
       ],
       "signals": {
         "line_desc": "盘口不变",
-        "over_desc": "大球降水 0.98->0.86",
-        "line_first": 3.75,
-        "line_last": 3.75,
-        "over_first": 0.98,
-        "over_last": 0.86,
-        "under_first": 0.88,
-        "under_last": 1.02,
+        "water_desc": "主队升水 0.94->1.07",
+        "line_first": 0.0,
+        "line_last": 0.0,
+        "home_water_first": 0.94,
+        "home_water_last": 1.07,
+        "away_water_first": 0.94,
+        "away_water_last": 0.82,
         "conflict": false
       },
       "history": [
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:30:00+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.88
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T16:39:36.782501+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
         },
         {
-          "ts": "2026-11-28T17:37:07.185215+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T16:39:44.664825+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T18:32:02.141587+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T17:37:03.935996+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T18:37:27.009639+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T18:32:07.490604+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T19:45:04.356609+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T18:37:28.588603+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T20:39:28.981852+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T19:45:06.690974+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T21:37:12.890199+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T20:39:26.216224+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T22:35:24.189168+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T21:37:18.682369+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-28T23:33:31.649570+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T22:35:27.476441+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T00:37:49.255017+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-28T23:33:30.367033+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T00:45:35.371526+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-29T00:37:52.495888+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T02:03:47.305749+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-29T00:45:37.555769+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T03:19:31.148425+00:00",
-          "total_line": 3.75,
-          "over": 0.98,
-          "under": 0.9
+          "ts": "2026-11-29T02:03:42.453005+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T04:30:25.171726+00:00",
-          "total_line": 3.75,
-          "over": 1.03,
-          "under": 0.85
+          "ts": "2026-11-29T03:19:29.168438+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.81,
+          "handicap_away": 1.07
         },
         {
-          "ts": "2026-11-29T05:50:22.427521+00:00",
-          "total_line": 3.75,
-          "over": 0.94,
-          "under": 0.94
+          "ts": "2026-11-29T04:30:26.609003+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.81,
+          "handicap_away": 1.08
         },
         {
-          "ts": "2026-11-29T06:50:04.798092+00:00",
-          "total_line": 3.75,
-          "over": 0.94,
-          "under": 0.94
+          "ts": "2026-11-29T05:50:15.149712+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.81,
+          "handicap_away": 1.08
         },
         {
-          "ts": "2026-11-29T06:54:56.319934+00:00",
-          "total_line": 3.75,
-          "over": 0.94,
-          "under": 0.94
+          "ts": "2026-11-29T06:50:11.625521+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.81,
+          "handicap_away": 1.08
         },
         {
-          "ts": "2026-11-29T08:10:29.132144+00:00",
-          "total_line": 3.75,
-          "over": 0.89,
-          "under": 0.99
+          "ts": "2026-11-29T06:54:54.457311+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.81,
+          "handicap_away": 1.08
         },
         {
-          "ts": "2026-11-29T09:19:24.130643+00:00",
-          "total_line": 3.75,
-          "over": 0.88,
-          "under": 1.0
+          "ts": "2026-11-29T08:10:28.418220+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.09,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T10:20:41.020970+00:00",
-          "total_line": 3.75,
-          "over": 0.87,
-          "under": 1.01
+          "ts": "2026-11-29T09:19:26.275573+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.09,
+          "handicap_away": 0.8
         },
         {
-          "ts": "2026-11-29T11:17:25.020339+00:00",
-          "total_line": 3.75,
-          "over": 0.88,
-          "under": 1.0
+          "ts": "2026-11-29T10:20:45.271493+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.81
         },
         {
-          "ts": "2026-11-29T12:16:17.288117+00:00",
-          "total_line": 3.75,
-          "over": 0.86,
-          "under": 1.02
+          "ts": "2026-11-29T11:17:18.169542+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.81
         },
         {
-          "ts": "2026-11-29T12:45:52.166157+00:00",
-          "total_line": 3.75,
-          "over": 0.86,
-          "under": 1.02
+          "ts": "2026-11-29T12:16:19.435891+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.09,
+          "handicap_away": 0.8
+        },
+        {
+          "ts": "2026-11-29T12:45:45.449905+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.09,
+          "handicap_away": 0.8
+        },
+        {
+          "ts": "2026-11-29T13:34:29.023936+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.07,
+          "handicap_away": 0.82
         }
       ],
       "reliability": 1.0,
-      "competition_name": "德国甲级联赛",
+      "competition_name": "英格兰超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 3.7355094008333336,
-      "prematch": false,
+      "lead_hours": 0.5086044622222222,
+      "prematch": true,
       "result": {
         "settled": false
       }

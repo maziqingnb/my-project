@@ -351,6 +351,21 @@
     "away": "Augsburg",
     "kickoff": "2026-11-29T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T16:30:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.97,
+    "handicap_away": 0.91,
+    "total_line": 3.75,
+    "over": 0.98,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "bundesliga|hoffenheim|augsburg|2026-11-29",
+    "competition": "bundesliga",
+    "home": "Hoffenheim",
+    "away": "Augsburg",
+    "kickoff": "2026-11-29T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:36.782501+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.88,
@@ -688,5 +703,20 @@
     "total_line": 3.75,
     "over": 0.86,
     "under": 1.02
+  },
+  {
+    "fixture_key": "bundesliga|hoffenheim|augsburg|2026-11-29",
+    "competition": "bundesliga",
+    "home": "Hoffenheim",
+    "away": "Augsburg",
+    "kickoff": "2026-11-29T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T13:34:27.885968+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.85,
+    "handicap_away": 1.04,
+    "total_line": 3.75,
+    "over": 0.82,
+    "under": 1.06
   }
 ]
