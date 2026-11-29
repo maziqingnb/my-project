@@ -2,6 +2,17 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Deportivo La Coruna",
+    "away": "Barcelona",
+    "home_goals": 1,
+    "away_goals": 5,
+    "date": "2026-11-29",
+    "handicap_line": 1.5,
+    "total_line": 3.75
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Valencia",
     "away": "Osasuna",
     "home_goals": 1,

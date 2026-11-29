@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:08:03.670148+00:00",
+  "generated_at": "2026-11-29T17:55:18.755631+00:00",
   "matches": [
     {
       "fixture_key": "epl|arsenal|manchestercity|2026-11-29",
@@ -8,18 +8,18 @@
       "away": "Manchester City",
       "kickoff": "2026-11-29T16:30:00",
       "status": "live",
-      "home_goals": 0,
-      "away_goals": 1
+      "home_goals": 1,
+      "away_goals": 2
     },
     {
-      "fixture_key": "laliga|deportivolacoruna|barcelona|2026-11-29",
+      "fixture_key": "laliga|celtavigo|villarreal|2026-11-29",
       "competition": "laliga",
-      "home": "Deportivo La Coruna",
-      "away": "Barcelona",
-      "kickoff": "2026-11-29T15:15:00",
+      "home": "Celta Vigo",
+      "away": "Villarreal",
+      "kickoff": "2026-11-29T17:30:00",
       "status": "live",
-      "home_goals": 1,
-      "away_goals": 4
+      "home_goals": 0,
+      "away_goals": 1
     },
     {
       "fixture_key": "seriea|roma|monza|2026-11-29",
@@ -28,7 +28,7 @@
       "away": "Monza",
       "kickoff": "2026-11-29T17:00:00",
       "status": "live",
-      "home_goals": 0,
+      "home_goals": 3,
       "away_goals": 0
     },
     {
@@ -39,7 +39,7 @@
       "kickoff": "2026-11-29T16:30:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 3
+      "away_goals": 4
     },
     {
       "fixture_key": "ligue1|toulouse|rennes|2026-11-29",
@@ -48,7 +48,7 @@
       "away": "Rennes",
       "kickoff": "2026-11-29T16:15:00",
       "status": "live",
-      "home_goals": 2,
+      "home_goals": 3,
       "away_goals": 0
     },
     {
@@ -58,7 +58,7 @@
       "away": "Dynamo Makhachkala",
       "kickoff": "2026-11-29T16:45:00",
       "status": "live",
-      "home_goals": 0,
+      "home_goals": 1,
       "away_goals": 1
     },
     {
@@ -68,17 +68,7 @@
       "away": "Erzurum BB",
       "kickoff": "2026-11-29T16:00:00",
       "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "greeksl|oficrete|levadiakos|2026-11-29",
-      "competition": "greeksl",
-      "home": "OFI Crete",
-      "away": "Levadiakos",
-      "kickoff": "2026-11-29T15:30:00",
-      "status": "live",
-      "home_goals": 1,
+      "home_goals": 3,
       "away_goals": 0
     },
     {
@@ -99,17 +89,7 @@
       "kickoff": "2026-11-29T17:00:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "poland|华沙莱吉亚|ks莫摩斯|2026-11-29",
-      "competition": "poland",
-      "home": "华沙莱吉亚",
-      "away": "KS莫摩斯",
-      "kickoff": "2026-11-29T16:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
+      "away_goals": 1
     }
   ]
 }
