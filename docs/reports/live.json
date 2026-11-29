@@ -1,12 +1,32 @@
 {
-  "generated_at": "2026-11-28T23:41:18.638857+00:00",
+  "generated_at": "2026-11-29T00:25:45.113553+00:00",
   "matches": [
+    {
+      "fixture_key": "brasileirao|博塔弗戈|巴伊亚|2026-11-29",
+      "competition": "brasileirao",
+      "home": "博塔弗戈",
+      "away": "巴伊亚",
+      "kickoff": "2026-11-29T00:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
     {
       "fixture_key": "argentina|vlezsarsfield|阿根廷独立|2026-11-28",
       "competition": "argentina",
       "home": "Vélez Sarsfield",
       "away": "阿根廷独立",
       "kickoff": "2026-11-28T23:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "mls|fccincinnati|纳什威尔sc|2026-11-28",
+      "competition": "mls",
+      "home": "FC Cincinnati",
+      "away": "纳什威尔SC",
+      "kickoff": "2026-11-28T23:30:00",
       "status": "live",
       "home_goals": 0,
       "away_goals": 0
