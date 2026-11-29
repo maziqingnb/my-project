@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:13:51.086113+00:00",
+  "generated_at": "2026-11-29T16:19:51.988838+00:00",
   "matches": [
     {
       "fixture_key": "laliga|deportivolacoruna|barcelona|2026-11-29",
@@ -20,6 +20,16 @@
       "status": "live",
       "home_goals": 2,
       "away_goals": 1
+    },
+    {
+      "fixture_key": "ligue1|toulouse|rennes|2026-11-29",
+      "competition": "ligue1",
+      "home": "Toulouse",
+      "away": "Rennes",
+      "kickoff": "2026-11-29T16:15:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
     },
     {
       "fixture_key": "rpl|kryliasovetov|dinamomoscow|2026-11-29",
