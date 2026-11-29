@@ -321,6 +321,21 @@
     "away": "Marseille",
     "kickoff": "2026-11-29T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T14:00:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.89,
+    "total_line": 3.0,
+    "over": 0.97,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "ligue1|auxerre|marseille|2026-11-29",
+    "competition": "ligue1",
+    "home": "Auxerre",
+    "away": "Marseille",
+    "kickoff": "2026-11-29T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:39.613566+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.87,
@@ -628,5 +643,20 @@
     "total_line": 2.75,
     "over": 0.91,
     "under": 0.97
+  },
+  {
+    "fixture_key": "ligue1|auxerre|marseille|2026-11-29",
+    "competition": "ligue1",
+    "home": "Auxerre",
+    "away": "Marseille",
+    "kickoff": "2026-11-29T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T12:16:16.605911+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.97,
+    "handicap_away": 0.92,
+    "total_line": 2.75,
+    "over": 0.92,
+    "under": 0.96
   }
 ]
