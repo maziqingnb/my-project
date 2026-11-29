@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:32:08.052552+00:00",
+  "generated_at": "2026-11-29T22:24:14.302593+00:00",
   "matches": [
-    {
-      "fixture_key": "laliga|realsociedad|sevilla|2026-11-29",
-      "competition": "laliga",
-      "home": "Real Sociedad",
-      "away": "Sevilla",
-      "kickoff": "2026-11-29T20:00:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 3
-    },
-    {
-      "fixture_key": "seriea|como|juventus|2026-11-29",
-      "competition": "seriea",
-      "home": "Como",
-      "away": "Juventus",
-      "kickoff": "2026-11-29T19:45:00",
-      "status": "live",
-      "home_goals": 3,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "ligue1|lyon|monaco|2026-11-29",
-      "competition": "ligue1",
-      "home": "Lyon",
-      "away": "Monaco",
-      "kickoff": "2026-11-29T19:45:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 2
-    },
     {
       "fixture_key": "primeira|fcporto|葡萄牙体育|2026-11-29",
       "competition": "primeira",
@@ -42,14 +12,44 @@
       "away_goals": 0
     },
     {
+      "fixture_key": "brasileirao|科林蒂安|格雷米奥|2026-11-29",
+      "competition": "brasileirao",
+      "home": "科林蒂安",
+      "away": "格雷米奥",
+      "kickoff": "2026-11-29T21:30:00",
+      "status": "live",
+      "home_goals": 3,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "brasileirao|巴西国际|布拉干蒂诺rb|2026-11-29",
+      "competition": "brasileirao",
+      "home": "巴西国际",
+      "away": "布拉干蒂诺RB",
+      "kickoff": "2026-11-29T21:30:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "brasileirao|米拉索|巴拉纳竞技|2026-11-29",
+      "competition": "brasileirao",
+      "home": "米拉索",
+      "away": "巴拉纳竞技",
+      "kickoff": "2026-11-29T21:30:00",
+      "status": "live",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
       "fixture_key": "argentina|罗萨里奥中央|巴拉卡斯中央队|2026-11-29",
       "competition": "argentina",
       "home": "罗萨里奥中央",
       "away": "巴拉卡斯中央队",
       "kickoff": "2026-11-29T20:00:00",
       "status": "live",
-      "home_goals": 1,
-      "away_goals": 1
+      "home_goals": 2,
+      "away_goals": 2
     }
   ]
 }

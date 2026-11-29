@@ -24,6 +24,17 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Real Sociedad",
+    "away": "Sevilla",
+    "home_goals": 2,
+    "away_goals": 4,
+    "date": "2026-11-29",
+    "handicap_line": -0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Valencia",
     "away": "Osasuna",
     "home_goals": 1,

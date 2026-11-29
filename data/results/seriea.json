@@ -2,6 +2,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Como",
+    "away": "Juventus",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-11-29",
+    "handicap_line": -0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Roma",
     "away": "Monza",
     "home_goals": 4,
