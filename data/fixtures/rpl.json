@@ -1,25 +1,5 @@
 [
   {
-    "key": "rpl|苏维埃之翼|莫斯科迪纳摩|2026-11-29",
-    "competition": "rpl",
-    "home": "苏维埃之翼",
-    "away": "莫斯科迪纳摩",
-    "kickoff": "2026-11-29T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "rpl|莫斯科火车头|马哈奇卡拉|2026-11-29",
-    "competition": "rpl",
-    "home": "莫斯科火车头",
-    "away": "马哈奇卡拉",
-    "kickoff": "2026-11-29T16:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "rpl|沃罗涅日火炬|莫斯科斯巴达|2026-11-30",
     "competition": "rpl",
     "home": "沃罗涅日火炬",
@@ -75,6 +55,36 @@
     "home": "格罗兹尼特里克",
     "away": "莫斯科火车头",
     "kickoff": "2026-12-05T16:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "rpl|沃罗涅日火炬|罗斯托夫|2026-12-06",
+    "competition": "rpl",
+    "home": "沃罗涅日火炬",
+    "away": "罗斯托夫",
+    "kickoff": "2026-12-06T11:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "rpl|莫斯科斯巴达|莫斯科迪纳摩|2026-12-06",
+    "competition": "rpl",
+    "home": "莫斯科斯巴达",
+    "away": "莫斯科迪纳摩",
+    "kickoff": "2026-12-06T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "rpl|克拉斯诺达尔|喀山红宝石|2026-12-06",
+    "competition": "rpl",
+    "home": "克拉斯诺达尔",
+    "away": "喀山红宝石",
+    "kickoff": "2026-12-06T16:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

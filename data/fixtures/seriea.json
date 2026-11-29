@@ -1,35 +1,5 @@
 [
   {
-    "key": "seriea|sassuolo|napoli|2026-11-29",
-    "competition": "seriea",
-    "home": "Sassuolo",
-    "away": "Napoli",
-    "kickoff": "2026-11-29T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|roma|monza|2026-11-29",
-    "competition": "seriea",
-    "home": "Roma",
-    "away": "Monza",
-    "kickoff": "2026-11-29T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|como|juventus|2026-11-29",
-    "competition": "seriea",
-    "home": "Como",
-    "away": "Juventus",
-    "kickoff": "2026-11-29T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|lecce|atalanta|2026-11-30",
     "competition": "seriea",
     "home": "Lecce",
@@ -85,6 +55,46 @@
     "home": "Napoli",
     "away": "Lecce",
     "kickoff": "2026-12-05T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|genoa|torino|2026-12-06",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Torino",
+    "kickoff": "2026-12-06T11:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|lazio|atalanta|2026-12-06",
+    "competition": "seriea",
+    "home": "Lazio",
+    "away": "Atalanta",
+    "kickoff": "2026-12-06T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|juventus|udinese|2026-12-06",
+    "competition": "seriea",
+    "home": "Juventus",
+    "away": "Udinese",
+    "kickoff": "2026-12-06T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|acmilan|parma|2026-12-06",
+    "competition": "seriea",
+    "home": "AC Milan",
+    "away": "Parma",
+    "kickoff": "2026-12-06T19:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

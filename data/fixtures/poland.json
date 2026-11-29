@@ -1,35 +1,5 @@
 [
   {
-    "key": "poland|波兹南莱赫|什切青|2026-11-29",
-    "competition": "poland",
-    "home": "波兹南莱赫",
-    "away": "什切青",
-    "kickoff": "2026-11-29T13:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "poland|华沙莱吉亚|ks莫摩斯|2026-11-29",
-    "competition": "poland",
-    "home": "华沙莱吉亚",
-    "away": "KS莫摩斯",
-    "kickoff": "2026-11-29T16:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "poland|比亚韦斯托克雅盖隆|拉多麦科|2026-11-29",
-    "competition": "poland",
-    "home": "比亚韦斯托克雅盖隆",
-    "away": "拉多麦科",
-    "kickoff": "2026-11-29T19:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "poland|哥罗纳|克拉科维亚|2026-11-30",
     "competition": "poland",
     "home": "哥罗纳",
@@ -85,6 +55,36 @@
     "home": "GKS卡托威斯",
     "away": "华沙莱吉亚",
     "kickoff": "2026-12-05T19:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "poland|拉多麦科|琴斯托霍瓦|2026-12-06",
+    "competition": "poland",
+    "home": "拉多麦科",
+    "away": "琴斯托霍瓦",
+    "kickoff": "2026-12-06T11:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "poland|什切青|扎布热矿工|2026-12-06",
+    "competition": "poland",
+    "home": "什切青",
+    "away": "扎布热矿工",
+    "kickoff": "2026-12-06T13:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "poland|皮亚斯特|比亚韦斯托克雅盖隆|2026-12-06",
+    "competition": "poland",
+    "home": "皮亚斯特",
+    "away": "比亚韦斯托克雅盖隆",
+    "kickoff": "2026-12-06T16:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

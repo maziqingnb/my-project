@@ -1,35 +1,5 @@
 [
   {
-    "key": "ligue1|auxerre|marseille|2026-11-29",
-    "competition": "ligue1",
-    "home": "Auxerre",
-    "away": "Marseille",
-    "kickoff": "2026-11-29T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "ligue1|toulouse|rennes|2026-11-29",
-    "competition": "ligue1",
-    "home": "Toulouse",
-    "away": "Rennes",
-    "kickoff": "2026-11-29T16:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "ligue1|lyon|monaco|2026-11-29",
-    "competition": "ligue1",
-    "home": "Lyon",
-    "away": "Monaco",
-    "kickoff": "2026-11-29T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "ligue1|toulouse|parissaintgermain|2026-12-04",
     "competition": "ligue1",
     "home": "Toulouse",
@@ -85,6 +55,36 @@
     "home": "Strasbourg",
     "away": "Lorient",
     "kickoff": "2026-12-05T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|troyes|lyon|2026-12-06",
+    "competition": "ligue1",
+    "home": "Troyes",
+    "away": "Lyon",
+    "kickoff": "2026-12-06T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|rennes|brest|2026-12-06",
+    "competition": "ligue1",
+    "home": "Rennes",
+    "away": "Brest",
+    "kickoff": "2026-12-06T16:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|marseille|nice|2026-12-06",
+    "competition": "ligue1",
+    "home": "Marseille",
+    "away": "Nice",
+    "kickoff": "2026-12-06T19:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
