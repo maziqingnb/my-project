@@ -306,6 +306,21 @@
     "away": "巴拉纳竞技",
     "kickoff": "2026-11-29T21:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T21:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 2.75,
+    "over": 1.01,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "brasileirao|米拉索|巴拉纳竞技|2026-11-29",
+    "competition": "brasileirao",
+    "home": "米拉索",
+    "away": "巴拉纳竞技",
+    "kickoff": "2026-11-29T21:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T21:37:23.806201+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.97,
@@ -418,5 +433,20 @@
     "total_line": 2.5,
     "over": 0.91,
     "under": 0.96
+  },
+  {
+    "fixture_key": "brasileirao|米拉索|巴拉纳竞技|2026-11-29",
+    "competition": "brasileirao",
+    "home": "米拉索",
+    "away": "巴拉纳竞技",
+    "kickoff": "2026-11-29T21:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T05:50:34.558291+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.92,
+    "handicap_away": 0.97,
+    "total_line": 2.25,
+    "over": 0.83,
+    "under": 1.04
   }
 ]

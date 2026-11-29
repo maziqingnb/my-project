@@ -216,6 +216,21 @@
     "away": "Liverpool",
     "kickoff": "2026-11-29T12:00:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T12:00:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.92,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "epl|everton|liverpool|2026-11-29",
+    "competition": "epl",
+    "home": "Everton",
+    "away": "Liverpool",
+    "kickoff": "2026-11-29T12:00:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:39.404595+00:00",
     "handicap_line": 0.75,
     "handicap_home": 0.9,
@@ -418,5 +433,20 @@
     "total_line": 3.0,
     "over": 0.9,
     "under": 0.98
+  },
+  {
+    "fixture_key": "epl|everton|liverpool|2026-11-29",
+    "competition": "epl",
+    "home": "Everton",
+    "away": "Liverpool",
+    "kickoff": "2026-11-29T12:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T05:50:13.369656+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 3.0,
+    "over": 1.01,
+    "under": 0.87
   }
 ]
