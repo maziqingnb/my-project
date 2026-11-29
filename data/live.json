@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-11-29T16:19:51.988838+00:00",
+  "generated_at": "2026-11-29T17:08:03.670148+00:00",
   "matches": [
+    {
+      "fixture_key": "epl|arsenal|manchestercity|2026-11-29",
+      "competition": "epl",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "kickoff": "2026-11-29T16:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
     {
       "fixture_key": "laliga|deportivolacoruna|barcelona|2026-11-29",
       "competition": "laliga",
@@ -9,17 +19,27 @@
       "kickoff": "2026-11-29T15:15:00",
       "status": "live",
       "home_goals": 1,
-      "away_goals": 2
+      "away_goals": 4
     },
     {
-      "fixture_key": "bundesliga|freiburg|rbleipzig|2026-11-29",
-      "competition": "bundesliga",
-      "home": "Freiburg",
-      "away": "RB Leipzig",
-      "kickoff": "2026-11-29T14:30:00",
+      "fixture_key": "seriea|roma|monza|2026-11-29",
+      "competition": "seriea",
+      "home": "Roma",
+      "away": "Monza",
+      "kickoff": "2026-11-29T17:00:00",
       "status": "live",
-      "home_goals": 2,
-      "away_goals": 1
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "bundesliga|hoffenheim|augsburg|2026-11-29",
+      "competition": "bundesliga",
+      "home": "Hoffenheim",
+      "away": "Augsburg",
+      "kickoff": "2026-11-29T16:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 3
     },
     {
       "fixture_key": "ligue1|toulouse|rennes|2026-11-29",
@@ -28,18 +48,18 @@
       "away": "Rennes",
       "kickoff": "2026-11-29T16:15:00",
       "status": "live",
-      "home_goals": 1,
+      "home_goals": 2,
       "away_goals": 0
     },
     {
-      "fixture_key": "rpl|kryliasovetov|dinamomoscow|2026-11-29",
+      "fixture_key": "rpl|lokomotivmoscow|dynamomakhachkala|2026-11-29",
       "competition": "rpl",
-      "home": "Krylia Sovetov",
-      "away": "Dinamo Moscow",
-      "kickoff": "2026-11-29T14:30:00",
+      "home": "Lokomotiv Moscow",
+      "away": "Dynamo Makhachkala",
+      "kickoff": "2026-11-29T16:45:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
+      "away_goals": 1
     },
     {
       "fixture_key": "superlig|费内巴切|erzurumbb|2026-11-29",
@@ -52,33 +72,43 @@
       "away_goals": 0
     },
     {
-      "fixture_key": "greeksl|atromitos|panathinaikos|2026-11-29",
-      "competition": "greeksl",
-      "home": "Atromitos",
-      "away": "Panathinaikos",
-      "kickoff": "2026-11-29T15:00:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 2
-    },
-    {
       "fixture_key": "greeksl|oficrete|levadiakos|2026-11-29",
       "competition": "greeksl",
       "home": "OFI Crete",
       "away": "Levadiakos",
       "kickoff": "2026-11-29T15:30:00",
       "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "greeksl|aris|奥林匹亚科斯|2026-11-29",
+      "competition": "greeksl",
+      "home": "Aris",
+      "away": "奥林匹亚科斯",
+      "kickoff": "2026-11-29T17:00:00",
+      "status": "live",
       "home_goals": 0,
       "away_goals": 0
     },
     {
-      "fixture_key": "denmark|fckbenhavn|fcmidtjylland|2026-11-29",
+      "fixture_key": "denmark|silkeborgif|agf|2026-11-29",
       "competition": "denmark",
-      "home": "F.C. København",
-      "away": "FC Midtjylland",
-      "kickoff": "2026-11-29T15:00:00",
+      "home": "Silkeborg IF",
+      "away": "AGF",
+      "kickoff": "2026-11-29T17:00:00",
       "status": "live",
       "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "poland|华沙莱吉亚|ks莫摩斯|2026-11-29",
+      "competition": "poland",
+      "home": "华沙莱吉亚",
+      "away": "KS莫摩斯",
+      "kickoff": "2026-11-29T16:30:00",
+      "status": "live",
+      "home_goals": 1,
       "away_goals": 0
     }
   ]
