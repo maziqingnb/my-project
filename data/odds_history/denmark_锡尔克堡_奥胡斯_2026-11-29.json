@@ -276,6 +276,21 @@
     "away": "奥胡斯",
     "kickoff": "2026-11-29T17:00:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T17:00:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.84,
+    "handicap_away": 1.04,
+    "total_line": 3.0,
+    "over": 1.0,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "denmark|锡尔克堡|奥胡斯|2026-11-29",
+    "competition": "denmark",
+    "home": "锡尔克堡",
+    "away": "奥胡斯",
+    "kickoff": "2026-11-29T17:00:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T17:37:18.870508+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.98,
@@ -508,5 +523,20 @@
     "total_line": 2.75,
     "over": 0.97,
     "under": 0.9
+  },
+  {
+    "fixture_key": "denmark|锡尔克堡|奥胡斯|2026-11-29",
+    "competition": "denmark",
+    "home": "锡尔克堡",
+    "away": "奥胡斯",
+    "kickoff": "2026-11-29T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T08:10:40.409542+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.85,
+    "handicap_away": 1.04,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.87
   }
 ]

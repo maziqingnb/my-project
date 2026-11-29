@@ -261,6 +261,21 @@
     "away": "Fiorentina",
     "kickoff": "2026-11-29T11:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T11:30:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 1.01,
+    "handicap_away": 0.87,
+    "total_line": 2.75,
+    "over": 0.96,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "seriea|udinese|fiorentina|2026-11-29",
+    "competition": "seriea",
+    "home": "Udinese",
+    "away": "Fiorentina",
+    "kickoff": "2026-11-29T11:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:32.172070+00:00",
     "handicap_line": 0.25,
     "handicap_home": 0.91,
@@ -508,5 +523,20 @@
     "total_line": 2.5,
     "over": 0.95,
     "under": 0.93
+  },
+  {
+    "fixture_key": "seriea|udinese|fiorentina|2026-11-29",
+    "competition": "seriea",
+    "home": "Udinese",
+    "away": "Fiorentina",
+    "kickoff": "2026-11-29T11:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T08:10:24.863335+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.99,
+    "handicap_away": 0.9,
+    "total_line": 2.5,
+    "over": 0.92,
+    "under": 0.96
   }
 ]
