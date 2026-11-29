@@ -231,6 +231,21 @@
     "away": "罗迪纳莫斯科",
     "kickoff": "2026-11-29T10:00:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T10:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 2.75,
+    "over": 0.98,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "rpl|奥伦堡加索维克|罗迪纳莫斯科|2026-11-29",
+    "competition": "rpl",
+    "home": "奥伦堡加索维克",
+    "away": "罗迪纳莫斯科",
+    "kickoff": "2026-11-29T10:00:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:44.991357+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.91,
@@ -448,5 +463,20 @@
     "total_line": 2.5,
     "over": 0.88,
     "under": 0.99
+  },
+  {
+    "fixture_key": "rpl|奥伦堡加索维克|罗迪纳莫斯科|2026-11-29",
+    "competition": "rpl",
+    "home": "奥伦堡加索维克",
+    "away": "罗迪纳莫斯科",
+    "kickoff": "2026-11-29T10:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T06:50:15.645658+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.97,
+    "handicap_away": 0.92,
+    "total_line": 2.5,
+    "over": 0.95,
+    "under": 0.92
   }
 ]
