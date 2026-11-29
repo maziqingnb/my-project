@@ -47,6 +47,17 @@
     "competition": "superlig",
     "cls": "league",
     "home": "费内巴切",
+    "away": "Erzurum BB",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-11-29",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
+    "home": "费内巴切",
     "away": "埃尔祖鲁姆体育",
     "home_goals": 3,
     "away_goals": 0,
