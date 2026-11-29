@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:32:13.067958+00:00",
+  "generated_at": "2026-11-29T15:25:09.752171+00:00",
   "matches": [
     {
       "fixture_key": "epl|brighton|newcastleunited|2026-11-29",
@@ -19,7 +19,7 @@
       "kickoff": "2026-11-29T14:05:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
+      "away_goals": 2
     },
     {
       "fixture_key": "epl|fulham|bournemouth|2026-11-29",
@@ -28,7 +28,7 @@
       "away": "Bournemouth",
       "kickoff": "2026-11-29T14:05:00",
       "status": "live",
-      "home_goals": 0,
+      "home_goals": 1,
       "away_goals": 1
     },
     {
@@ -39,16 +39,16 @@
       "kickoff": "2026-11-29T14:05:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
+      "away_goals": 1
     },
     {
-      "fixture_key": "laliga|valencia|osasuna|2026-11-29",
+      "fixture_key": "laliga|deportivolacoruna|barcelona|2026-11-29",
       "competition": "laliga",
-      "home": "Valencia",
-      "away": "Osasuna",
-      "kickoff": "2026-11-29T13:00:00",
+      "home": "Deportivo La Coruna",
+      "away": "Barcelona",
+      "kickoff": "2026-11-29T15:15:00",
       "status": "live",
-      "home_goals": 1,
+      "home_goals": 0,
       "away_goals": 1
     },
     {
@@ -68,7 +68,7 @@
       "away": "RB Leipzig",
       "kickoff": "2026-11-29T14:30:00",
       "status": "live",
-      "home_goals": 0,
+      "home_goals": 2,
       "away_goals": 0
     },
     {
@@ -79,34 +79,34 @@
       "kickoff": "2026-11-29T14:00:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 1
+      "away_goals": 2
     },
     {
-      "fixture_key": "superlig|eyupspor|istanbulbasaksehir|2026-11-29",
-      "competition": "superlig",
-      "home": "Eyupspor",
-      "away": "Istanbul Basaksehir",
-      "kickoff": "2026-11-29T13:00:00",
+      "fixture_key": "rpl|kryliasovetov|dinamomoscow|2026-11-29",
+      "competition": "rpl",
+      "home": "Krylia Sovetov",
+      "away": "Dinamo Moscow",
+      "kickoff": "2026-11-29T14:30:00",
       "status": "live",
-      "home_goals": 1,
-      "away_goals": 4
+      "home_goals": 0,
+      "away_goals": 0
     },
     {
-      "fixture_key": "denmark|lyngbyboldklub|viborgff|2026-11-29",
-      "competition": "denmark",
-      "home": "Lyngby Boldklub",
-      "away": "Viborg FF",
-      "kickoff": "2026-11-29T13:00:00",
+      "fixture_key": "greeksl|atromitos|panathinaikos|2026-11-29",
+      "competition": "greeksl",
+      "home": "Atromitos",
+      "away": "Panathinaikos",
+      "kickoff": "2026-11-29T15:00:00",
       "status": "live",
-      "home_goals": 1,
-      "away_goals": 3
+      "home_goals": 0,
+      "away_goals": 0
     },
     {
-      "fixture_key": "denmark|randersfc|achorsens|2026-11-29",
+      "fixture_key": "denmark|fckbenhavn|fcmidtjylland|2026-11-29",
       "competition": "denmark",
-      "home": "Randers FC",
-      "away": "AC Horsens",
-      "kickoff": "2026-11-29T13:00:00",
+      "home": "F.C. København",
+      "away": "FC Midtjylland",
+      "kickoff": "2026-11-29T15:00:00",
       "status": "live",
       "home_goals": 0,
       "away_goals": 0
@@ -128,7 +128,7 @@
       "away": "BK Häcken",
       "kickoff": "2026-11-29T14:00:00",
       "status": "live",
-      "home_goals": 0,
+      "home_goals": 1,
       "away_goals": 0
     },
     {
@@ -149,7 +149,7 @@
       "kickoff": "2026-11-29T14:00:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
+      "away_goals": 1
     },
     {
       "fixture_key": "sweden|ifkgteborg|iksirius|2026-11-29",
@@ -168,7 +168,7 @@
       "away": "AIK",
       "kickoff": "2026-11-29T14:00:00",
       "status": "live",
-      "home_goals": 1,
+      "home_goals": 3,
       "away_goals": 0
     },
     {
@@ -178,8 +178,8 @@
       "away": "IF Brommapojkarna",
       "kickoff": "2026-11-29T14:00:00",
       "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
+      "home_goals": 1,
+      "away_goals": 1
     },
     {
       "fixture_key": "sweden|vsterssk|hammarbyif|2026-11-29",
@@ -190,16 +190,6 @@
       "status": "live",
       "home_goals": 1,
       "away_goals": 0
-    },
-    {
-      "fixture_key": "poland|波兹南莱赫|什切青|2026-11-29",
-      "competition": "poland",
-      "home": "波兹南莱赫",
-      "away": "什切青",
-      "kickoff": "2026-11-29T13:45:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 2
     }
   ]
 }
