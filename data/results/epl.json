@@ -2,6 +2,28 @@
   {
     "competition": "epl",
     "cls": "league",
+    "home": "Brighton",
+    "away": "Newcastle United",
+    "home_goals": 0,
+    "away_goals": 1,
+    "date": "2026-11-29",
+    "handicap_line": -1.0,
+    "total_line": 3.0
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
+    "home": "Crystal Palace",
+    "away": "Hull City",
+    "home_goals": 2,
+    "away_goals": 3,
+    "date": "2026-11-29",
+    "handicap_line": -0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
     "home": "Everton",
     "away": "Liverpool",
     "home_goals": 1,
@@ -9,6 +31,28 @@
     "date": "2026-11-29",
     "handicap_line": 0.25,
     "total_line": 2.75
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
+    "home": "Fulham",
+    "away": "Bournemouth",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-11-29",
+    "handicap_line": 0.0,
+    "total_line": 2.75
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
+    "home": "Sunderland",
+    "away": "Tottenham Hotspur",
+    "home_goals": 0,
+    "away_goals": 2,
+    "date": "2026-11-29",
+    "handicap_line": 0.25,
+    "total_line": 2.5
   },
   {
     "competition": "epl",
