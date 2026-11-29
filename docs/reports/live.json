@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-11-29T03:43:25.636730+00:00",
+  "generated_at": "2026-11-29T04:51:00.646344+00:00",
   "matches": [
+    {
+      "fixture_key": "mls|波特兰伐木者|fcdallas|2026-11-29",
+      "competition": "mls",
+      "home": "波特兰伐木者",
+      "away": "FC Dallas",
+      "kickoff": "2026-11-29T04:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
     {
       "fixture_key": "nba|chicagobulls|indianapacers|2026-11-29",
       "competition": "nba",
