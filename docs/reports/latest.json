@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T10:42:07.466362+00:00",
+  "generated_at": "2026-11-29T11:17:44.289853+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 5,
+  "total": 6,
   "stats": {
     "overall": {
       "counts": {
@@ -325,6 +325,299 @@
   },
   "recommendations": [
     {
+      "fixture_key": "seriea|roma|monza|2026-11-29",
+      "competition": "seriea",
+      "home": "Roma",
+      "away": "Monza",
+      "kickoff": "2026-11-29T17:00:00",
+      "market": "totals",
+      "pick": "大球（3.5）",
+      "side": "over",
+      "confidence": "strong",
+      "score": 74.5,
+      "line": 3.5,
+      "reasons": [
+        "大小球 盘口不变",
+        "大球降水 0.89->0.85",
+        "主队近5场场均总进球 5.6",
+        "客队近5场场均总进球 3.4"
+      ],
+      "signals": {
+        "line_desc": "盘口不变",
+        "over_desc": "大球降水 0.89->0.85",
+        "line_first": 3.5,
+        "line_last": 3.5,
+        "over_first": 0.89,
+        "over_last": 0.85,
+        "under_first": 0.99,
+        "under_last": 1.03,
+        "conflict": false
+      },
+      "history": [
+        {
+          "ts": "2026-11-28T16:39:33.703263+00:00",
+          "total_line": 3.5,
+          "over": 0.89,
+          "under": 0.99
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:00:00+00:00",
+          "total_line": 3.25,
+          "over": 0.9,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-11-28T17:37:01.099584+00:00",
+          "total_line": 3.5,
+          "over": 0.89,
+          "under": 0.99
+        },
+        {
+          "ts": "2026-11-28T18:32:04.524493+00:00",
+          "total_line": 3.5,
+          "over": 0.89,
+          "under": 0.99
+        },
+        {
+          "ts": "2026-11-28T18:37:30.071694+00:00",
+          "total_line": 3.5,
+          "over": 0.89,
+          "under": 0.99
+        },
+        {
+          "ts": "2026-11-28T19:45:01.368639+00:00",
+          "total_line": 3.5,
+          "over": 0.89,
+          "under": 0.99
+        },
+        {
+          "ts": "2026-11-28T20:39:31.422022+00:00",
+          "total_line": 3.5,
+          "over": 0.89,
+          "under": 0.99
+        },
+        {
+          "ts": "2026-11-28T21:37:14.460923+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-28T22:35:22.111082+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-28T23:33:27.187205+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T00:37:50.737641+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T00:45:35.816645+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T02:03:44.434648+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T03:19:25.411167+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T04:30:24.134997+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T05:50:22.609210+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T06:50:03.380273+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T06:54:48.277225+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T08:10:26.432915+00:00",
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-11-29T09:19:19.156627+00:00",
+          "total_line": 3.75,
+          "over": 1.02,
+          "under": 0.86
+        },
+        {
+          "ts": "2026-11-29T10:20:42.290192+00:00",
+          "total_line": 3.75,
+          "over": 1.02,
+          "under": 0.86
+        },
+        {
+          "ts": "2026-11-29T11:17:21.466349+00:00",
+          "total_line": 3.5,
+          "over": 0.85,
+          "under": 1.03
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 5.710703791944445,
+      "prematch": false,
+      "result": {
+        "settled": false
+      }
+    },
+    {
       "fixture_key": "sweden|马尔默|布洛马波卡纳|2026-11-29",
       "competition": "sweden",
       "home": "马尔默",
@@ -355,6 +648,12 @@
         "conflict": true
       },
       "history": [
+        {
+          "ts": "2026-11-28T14:00:00+00:00",
+          "total_line": 3.0,
+          "over": 0.95,
+          "under": 0.92
+        },
         {
           "ts": "2026-11-28T14:00:00+00:00",
           "total_line": 3.0,
@@ -594,13 +893,19 @@
           "total_line": 3.25,
           "over": 1.04,
           "under": 0.83
+        },
+        {
+          "ts": "2026-11-29T11:17:40.432529+00:00",
+          "total_line": 3.25,
+          "over": 1.04,
+          "under": 0.83
         }
       ],
       "reliability": 0.6,
       "competition_name": "瑞典超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 3.6489568772222225,
+      "lead_hours": 2.705435408611111,
       "prematch": false,
       "result": {
         "settled": false
@@ -637,6 +942,12 @@
         "conflict": false
       },
       "history": [
+        {
+          "ts": "2026-11-28T13:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.89,
+          "handicap_away": 0.99
+        },
         {
           "ts": "2026-11-28T13:00:00+00:00",
           "handicap_line": -0.25,
@@ -876,14 +1187,20 @@
           "handicap_line": -0.25,
           "handicap_home": 1.09,
           "handicap_away": 0.8
+        },
+        {
+          "ts": "2026-11-29T11:17:35.091443+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.09,
+          "handicap_away": 0.8
         }
       ],
       "reliability": 1.0,
       "competition_name": "丹麦超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 2.6503785058333333,
-      "prematch": false,
+      "lead_hours": 1.706919043611111,
+      "prematch": true,
       "result": {
         "settled": false
       }
@@ -919,6 +1236,12 @@
         "conflict": true
       },
       "history": [
+        {
+          "ts": "2026-11-28T14:00:00+00:00",
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.89
+        },
         {
           "ts": "2026-11-28T14:00:00+00:00",
           "total_line": 3.0,
@@ -1158,13 +1481,19 @@
           "total_line": 2.75,
           "over": 0.91,
           "under": 0.97
+        },
+        {
+          "ts": "2026-11-29T11:17:24.890139+00:00",
+          "total_line": 2.75,
+          "over": 0.91,
+          "under": 0.97
         }
       ],
       "reliability": 0.6,
       "competition_name": "法国甲级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 3.655914384722222,
+      "lead_hours": 2.709752739166667,
       "prematch": false,
       "result": {
         "settled": false
@@ -1201,6 +1530,12 @@
         "conflict": false
       },
       "history": [
+        {
+          "ts": "2026-11-28T14:05:00+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 0.94,
+          "handicap_away": 0.94
+        },
         {
           "ts": "2026-11-28T14:05:00+00:00",
           "handicap_line": 0.0,
@@ -1440,13 +1775,19 @@
           "handicap_line": 0.0,
           "handicap_home": 1.08,
           "handicap_away": 0.81
+        },
+        {
+          "ts": "2026-11-29T11:17:18.169542+00:00",
+          "handicap_line": 0.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.81
         }
       ],
       "reliability": 1.0,
       "competition_name": "英格兰超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 3.7374245852777777,
+      "lead_hours": 2.794952905,
       "prematch": false,
       "result": {
         "settled": false
@@ -1482,6 +1823,12 @@
         "conflict": false
       },
       "history": [
+        {
+          "ts": "2026-11-28T13:00:00+00:00",
+          "total_line": 2.25,
+          "over": 0.85,
+          "under": 1.01
+        },
         {
           "ts": "2026-11-28T13:00:00+00:00",
           "total_line": 2.25,
@@ -1721,14 +2068,20 @@
           "total_line": 2.25,
           "over": 1.06,
           "under": 0.82
+        },
+        {
+          "ts": "2026-11-29T11:17:19.483125+00:00",
+          "total_line": 2.25,
+          "over": 1.06,
+          "under": 0.82
         }
       ],
       "reliability": 1.0,
       "competition_name": "西班牙甲级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 2.6537531344444445,
-      "prematch": false,
+      "lead_hours": 1.7112546875,
+      "prematch": true,
       "result": {
         "settled": false
       }

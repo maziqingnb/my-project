@@ -306,6 +306,21 @@
     "away": "莱瓦贾科斯",
     "kickoff": "2026-11-29T15:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T15:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.03,
+    "handicap_away": 0.79,
+    "total_line": 2.25,
+    "over": 0.9,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "greeksl|ofi克里特|莱瓦贾科斯|2026-11-29",
+    "competition": "greeksl",
+    "home": "OFI克里特",
+    "away": "莱瓦贾科斯",
+    "kickoff": "2026-11-29T15:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:54.269706+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.99,
@@ -598,5 +613,20 @@
     "total_line": 2.25,
     "over": 0.95,
     "under": 0.91
+  },
+  {
+    "fixture_key": "greeksl|ofi克里特|莱瓦贾科斯|2026-11-29",
+    "competition": "greeksl",
+    "home": "OFI克里特",
+    "away": "莱瓦贾科斯",
+    "kickoff": "2026-11-29T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T11:17:34.524281+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.0,
+    "over": 0.81,
+    "under": 1.05
   }
 ]
