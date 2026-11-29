@@ -2,6 +2,17 @@
   {
     "competition": "epl",
     "cls": "league",
+    "home": "Everton",
+    "away": "Liverpool",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-11-29",
+    "handicap_line": 0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
     "home": "Ipswich Town",
     "away": "Aston Villa",
     "home_goals": 2,

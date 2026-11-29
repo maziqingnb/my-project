@@ -1,15 +1,45 @@
 {
-  "generated_at": "2026-11-29T13:46:35.886808+00:00",
+  "generated_at": "2026-11-29T14:32:13.067958+00:00",
   "matches": [
     {
-      "fixture_key": "epl|everton|liverpool|2026-11-29",
+      "fixture_key": "epl|brighton|newcastleunited|2026-11-29",
       "competition": "epl",
-      "home": "Everton",
-      "away": "Liverpool",
-      "kickoff": "2026-11-29T12:00:00",
+      "home": "Brighton",
+      "away": "Newcastle United",
+      "kickoff": "2026-11-29T14:05:00",
       "status": "live",
-      "home_goals": 1,
+      "home_goals": 0,
       "away_goals": 1
+    },
+    {
+      "fixture_key": "epl|crystalpalace|hullcity|2026-11-29",
+      "competition": "epl",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "kickoff": "2026-11-29T14:05:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "epl|fulham|bournemouth|2026-11-29",
+      "competition": "epl",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "kickoff": "2026-11-29T14:05:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "epl|sunderland|tottenhamhotspur|2026-11-29",
+      "competition": "epl",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2026-11-29T14:05:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
     },
     {
       "fixture_key": "laliga|valencia|osasuna|2026-11-29",
@@ -18,18 +48,38 @@
       "away": "Osasuna",
       "kickoff": "2026-11-29T13:00:00",
       "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "seriea|sassuolo|napoli|2026-11-29",
+      "competition": "seriea",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
       "home_goals": 0,
       "away_goals": 0
     },
     {
-      "fixture_key": "rpl|rostov|krasnodar|2026-11-29",
-      "competition": "rpl",
-      "home": "Rostov",
-      "away": "Krasnodar",
-      "kickoff": "2026-11-29T12:15:00",
+      "fixture_key": "bundesliga|freiburg|rbleipzig|2026-11-29",
+      "competition": "bundesliga",
+      "home": "Freiburg",
+      "away": "RB Leipzig",
+      "kickoff": "2026-11-29T14:30:00",
       "status": "live",
-      "home_goals": 1,
+      "home_goals": 0,
       "away_goals": 0
+    },
+    {
+      "fixture_key": "ligue1|auxerre|marseille|2026-11-29",
+      "competition": "ligue1",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
     },
     {
       "fixture_key": "superlig|eyupspor|istanbulbasaksehir|2026-11-29",
@@ -39,7 +89,7 @@
       "kickoff": "2026-11-29T13:00:00",
       "status": "live",
       "home_goals": 1,
-      "away_goals": 3
+      "away_goals": 4
     },
     {
       "fixture_key": "denmark|lyngbyboldklub|viborgff|2026-11-29",
@@ -49,7 +99,7 @@
       "kickoff": "2026-11-29T13:00:00",
       "status": "live",
       "home_goals": 1,
-      "away_goals": 1
+      "away_goals": 3
     },
     {
       "fixture_key": "denmark|randersfc|achorsens|2026-11-29",
@@ -60,6 +110,96 @@
       "status": "live",
       "home_goals": 0,
       "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|degerforsif|rgryteis|2026-11-29",
+      "competition": "sweden",
+      "home": "Degerfors IF",
+      "away": "Örgryte IS",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|djurgrden|bkhcken|2026-11-29",
+      "competition": "sweden",
+      "home": "Djurgården",
+      "away": "BK Häcken",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|halmstadsbk|mjllbyaif|2026-11-29",
+      "competition": "sweden",
+      "home": "Halmstads BK",
+      "away": "Mjällby AIF",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "sweden|ifelfsborg|gais|2026-11-29",
+      "competition": "sweden",
+      "home": "IF Elfsborg",
+      "away": "GAIS",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|ifkgteborg|iksirius|2026-11-29",
+      "competition": "sweden",
+      "home": "IFK Göteborg",
+      "away": "IK Sirius",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|kalmarff|aik|2026-11-29",
+      "competition": "sweden",
+      "home": "Kalmar FF",
+      "away": "AIK",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|malmff|ifbrommapojkarna|2026-11-29",
+      "competition": "sweden",
+      "home": "Malmö FF",
+      "away": "IF Brommapojkarna",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "sweden|vsterssk|hammarbyif|2026-11-29",
+      "competition": "sweden",
+      "home": "Västerås SK",
+      "away": "Hammarby IF",
+      "kickoff": "2026-11-29T14:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "poland|波兹南莱赫|什切青|2026-11-29",
+      "competition": "poland",
+      "home": "波兹南莱赫",
+      "away": "什切青",
+      "kickoff": "2026-11-29T13:45:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 2
     }
   ]
 }
