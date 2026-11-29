@@ -13,6 +13,28 @@
   {
     "competition": "brasileirao",
     "cls": "league",
+    "home": "科里蒂巴",
+    "away": "弗拉门戈",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-11-29",
+    "handicap_line": 0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "brasileirao",
+    "cls": "league",
+    "home": "维多利亚",
+    "away": "桑托斯",
+    "home_goals": 2,
+    "away_goals": 3,
+    "date": "2026-11-29",
+    "handicap_line": 0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "brasileirao",
+    "cls": "league",
     "home": "弗鲁米嫩塞",
     "away": "克鲁塞罗",
     "home_goals": 0,
