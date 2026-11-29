@@ -13,6 +13,17 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Charlotte Hornets",
+    "away": "Brooklyn Nets",
+    "home_goals": 116,
+    "away_goals": 118,
+    "date": "2026-11-28",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Detroit Pistons",
     "away": "Milwaukee Bucks",
     "home_goals": 113,
@@ -116,6 +127,17 @@
     "away": "Denver Nuggets",
     "home_goals": 107,
     "away_goals": 120,
+    "date": "2026-11-28",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Washington Wizards",
+    "away": "Orlando Magic",
+    "home_goals": 91,
+    "away_goals": 116,
     "date": "2026-11-28",
     "handicap_line": null,
     "total_line": null
