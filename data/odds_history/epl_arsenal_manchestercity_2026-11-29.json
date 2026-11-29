@@ -381,6 +381,21 @@
     "away": "Manchester City",
     "kickoff": "2026-11-29T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T16:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 2.75,
+    "over": 0.94,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "epl|arsenal|manchestercity|2026-11-29",
+    "competition": "epl",
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "kickoff": "2026-11-29T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T16:39:44.664940+00:00",
     "handicap_line": -0.5,
     "handicap_home": 1.02,
@@ -748,5 +763,20 @@
     "total_line": 2.75,
     "over": 0.86,
     "under": 1.03
+  },
+  {
+    "fixture_key": "epl|arsenal|manchestercity|2026-11-29",
+    "competition": "epl",
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "kickoff": "2026-11-29T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T15:36:46.001760+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.84,
+    "handicap_away": 1.05,
+    "total_line": 3.0,
+    "over": 1.08,
+    "under": 0.81
   }
 ]

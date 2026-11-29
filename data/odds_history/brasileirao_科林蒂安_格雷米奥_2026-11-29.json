@@ -471,6 +471,21 @@
     "away": "格雷米奥",
     "kickoff": "2026-11-29T21:30:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T21:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.88,
+    "handicap_away": 1.0,
+    "total_line": 2.5,
+    "over": 0.97,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "brasileirao|科林蒂安|格雷米奥|2026-11-29",
+    "competition": "brasileirao",
+    "home": "科林蒂安",
+    "away": "格雷米奥",
+    "kickoff": "2026-11-29T21:30:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T21:37:23.353914+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.82,
@@ -748,5 +763,20 @@
     "total_line": 2.5,
     "over": 0.89,
     "under": 0.98
+  },
+  {
+    "fixture_key": "brasileirao|科林蒂安|格雷米奥|2026-11-29",
+    "competition": "brasileirao",
+    "home": "科林蒂安",
+    "away": "格雷米奥",
+    "kickoff": "2026-11-29T21:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T15:36:50.499568+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.86,
+    "handicap_away": 1.03,
+    "total_line": 2.25,
+    "over": 0.88,
+    "under": 0.99
   }
 ]

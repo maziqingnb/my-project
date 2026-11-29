@@ -441,6 +441,21 @@
     "away": "Monaco",
     "kickoff": "2026-11-29T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-11-28T19:45:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 2.75,
+    "over": 1.01,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "ligue1|lyon|monaco|2026-11-29",
+    "competition": "ligue1",
+    "home": "Lyon",
+    "away": "Monaco",
+    "kickoff": "2026-11-29T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-11-28T19:45:06.526512+00:00",
     "handicap_line": -0.25,
     "handicap_home": 1.08,
@@ -748,5 +763,20 @@
     "total_line": 2.75,
     "over": 0.99,
     "under": 0.89
+  },
+  {
+    "fixture_key": "ligue1|lyon|monaco|2026-11-29",
+    "competition": "ligue1",
+    "home": "Lyon",
+    "away": "Monaco",
+    "kickoff": "2026-11-29T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-29T15:36:43.676165+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.88
   }
 ]
