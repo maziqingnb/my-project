@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-11-28T18:31:37.044353+00:00",
+  "generated_at": "2026-11-29T00:37:21.082750+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|washingtonwizards|orlandomagic|2026-11-28",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Washington Wizards",
-      "away": "Orlando Magic",
-      "kickoff": "2026-11-28T22:00:00"
-    },
-    {
-      "fixture_key": "nba|charlottehornets|brooklynnets|2026-11-28",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Charlotte Hornets",
-      "away": "Brooklyn Nets",
-      "kickoff": "2026-11-28T23:00:00"
-    },
     {
       "fixture_key": "nba|chicagobulls|indianapacers|2026-11-29",
       "competition": "nba",
