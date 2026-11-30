@@ -332,6 +332,17 @@
   {
     "competition": "europa_league",
     "cls": "cup",
+    "home": "贝西克塔斯",
+    "away": "贝尔谢巴工人",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-11-26",
+    "handicap_line": -1.75,
+    "total_line": 3.5
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
     "home": "费伦茨瓦罗斯",
     "away": "采列",
     "home_goals": 0,
