@@ -13,12 +13,45 @@
   {
     "competition": "brasileirao",
     "cls": "league",
+    "home": "巴西国际",
+    "away": "布拉干蒂诺RB",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-11-29",
+    "handicap_line": -0.5,
+    "total_line": 2.75
+  },
+  {
+    "competition": "brasileirao",
+    "cls": "league",
+    "home": "科林蒂安",
+    "away": "格雷米奥",
+    "home_goals": 3,
+    "away_goals": 1,
+    "date": "2026-11-29",
+    "handicap_line": -0.75,
+    "total_line": 2.5
+  },
+  {
+    "competition": "brasileirao",
+    "cls": "league",
     "home": "科里蒂巴",
     "away": "弗拉门戈",
     "home_goals": 2,
     "away_goals": 2,
     "date": "2026-11-29",
     "handicap_line": 0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "brasileirao",
+    "cls": "league",
+    "home": "米拉索",
+    "away": "巴拉纳竞技",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-11-29",
+    "handicap_line": -0.25,
     "total_line": 2.75
   },
   {

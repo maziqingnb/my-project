@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-11-29T23:15:55.476691+00:00",
+  "generated_at": "2026-11-30T00:06:16.628194+00:00",
   "matches": [
-    {
-      "fixture_key": "brasileirao|科林蒂安|格雷米奥|2026-11-29",
-      "competition": "brasileirao",
-      "home": "科林蒂安",
-      "away": "格雷米奥",
-      "kickoff": "2026-11-29T21:30:00",
-      "status": "live",
-      "home_goals": 3,
-      "away_goals": 1
-    },
-    {
-      "fixture_key": "brasileirao|巴西国际|布拉干蒂诺rb|2026-11-29",
-      "competition": "brasileirao",
-      "home": "巴西国际",
-      "away": "布拉干蒂诺RB",
-      "kickoff": "2026-11-29T21:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "brasileirao|米拉索|巴拉纳竞技|2026-11-29",
-      "competition": "brasileirao",
-      "home": "米拉索",
-      "away": "巴拉纳竞技",
-      "kickoff": "2026-11-29T21:30:00",
-      "status": "live",
-      "home_goals": 3,
-      "away_goals": 0
-    },
     {
       "fixture_key": "brasileirao|米内罗竞技|瓦斯科达伽马|2026-11-29",
       "competition": "brasileirao",
@@ -40,6 +10,16 @@
       "status": "live",
       "home_goals": 0,
       "away_goals": 1
+    },
+    {
+      "fixture_key": "argentina|博卡青年|拉普拉塔体操|2026-11-29",
+      "competition": "argentina",
+      "home": "博卡青年",
+      "away": "拉普拉塔体操",
+      "kickoff": "2026-11-29T23:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
     }
   ]
 }
