@@ -28,5 +28,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "mls|夏洛特fc|辛辛那提|2026-12-06",
+    "competition": "mls",
+    "home": "夏洛特FC",
+    "away": "辛辛那提",
+    "kickoff": "2026-12-06T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

@@ -167,6 +167,17 @@
   {
     "competition": "sweden",
     "cls": "league",
+    "home": "韦斯特罗斯",
+    "away": "哈马比",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-11-29",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "sweden",
+    "cls": "league",
     "home": "马尔默",
     "away": "布洛马波卡纳",
     "home_goals": 1,
