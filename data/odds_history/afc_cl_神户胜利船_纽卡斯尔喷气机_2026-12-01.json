@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl|神户胜利船|纽卡斯尔喷气机|2026-12-01",
+    "competition": "afc_cl",
+    "home": "神户胜利船",
+    "away": "纽卡斯尔喷气机",
+    "kickoff": "2026-12-01T10:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T10:00:00+00:00",
+    "handicap_line": -2.25,
+    "handicap_home": 0.86,
+    "handicap_away": 0.9,
+    "total_line": 3.5,
+    "over": 0.9,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "afc_cl|神户胜利船|纽卡斯尔喷气机|2026-12-01",
+    "competition": "afc_cl",
+    "home": "神户胜利船",
+    "away": "纽卡斯尔喷气机",
+    "kickoff": "2026-12-01T10:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T23:31:47.138820+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.94,
+    "handicap_away": 0.88,
+    "total_line": 3.75,
+    "over": 0.84,
+    "under": 0.96
+  }
+]

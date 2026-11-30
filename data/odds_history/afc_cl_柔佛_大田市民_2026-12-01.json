@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl|柔佛|大田市民|2026-12-01",
+    "competition": "afc_cl",
+    "home": "柔佛",
+    "away": "大田市民",
+    "kickoff": "2026-12-01T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T12:15:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.9,
+    "handicap_away": 0.86,
+    "total_line": 3.0,
+    "over": 0.82,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "afc_cl|柔佛|大田市民|2026-12-01",
+    "competition": "afc_cl",
+    "home": "柔佛",
+    "away": "大田市民",
+    "kickoff": "2026-12-01T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T23:31:47.813943+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.97,
+    "handicap_away": 0.79,
+    "total_line": 3.0,
+    "over": 0.82,
+    "under": 0.94
+  }
+]

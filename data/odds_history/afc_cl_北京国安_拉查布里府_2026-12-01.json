@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl|北京国安|拉查布里府|2026-12-01",
+    "competition": "afc_cl",
+    "home": "北京国安",
+    "away": "拉查布里府",
+    "kickoff": "2026-12-01T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T12:15:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.99,
+    "handicap_away": 0.77,
+    "total_line": 3.25,
+    "over": 0.96,
+    "under": 0.8
+  },
+  {
+    "fixture_key": "afc_cl|北京国安|拉查布里府|2026-12-01",
+    "competition": "afc_cl",
+    "home": "北京国安",
+    "away": "拉查布里府",
+    "kickoff": "2026-12-01T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T23:31:47.991154+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.04,
+    "handicap_away": 0.78,
+    "total_line": 3.25,
+    "over": 0.9,
+    "under": 0.9
+  }
+]
