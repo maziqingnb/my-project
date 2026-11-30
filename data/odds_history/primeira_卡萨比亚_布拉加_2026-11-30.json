@@ -336,6 +336,21 @@
     "away": "布拉加",
     "kickoff": "2026-11-30T20:15:00",
     "bookmaker": "crown",
+    "ts": "2026-11-29T20:15:00+00:00",
+    "handicap_line": 1.25,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 2.5,
+    "over": 0.88,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "primeira|卡萨比亚|布拉加|2026-11-30",
+    "competition": "primeira",
+    "home": "卡萨比亚",
+    "away": "布拉加",
+    "kickoff": "2026-11-30T20:15:00",
+    "bookmaker": "crown",
     "ts": "2026-11-29T20:41:11.310894+00:00",
     "handicap_line": 1.0,
     "handicap_home": 1.03,
@@ -508,5 +523,20 @@
     "total_line": 2.5,
     "over": 0.99,
     "under": 0.87
+  },
+  {
+    "fixture_key": "primeira|卡萨比亚|布拉加|2026-11-30",
+    "competition": "primeira",
+    "home": "卡萨比亚",
+    "away": "布拉加",
+    "kickoff": "2026-11-30T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T10:11:11.149289+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.07,
+    "handicap_away": 0.82,
+    "total_line": 2.5,
+    "over": 1.03,
+    "under": 0.83
   }
 ]

@@ -336,6 +336,21 @@
     "away": "法马利康",
     "kickoff": "2026-11-30T20:15:00",
     "bookmaker": "crown",
+    "ts": "2026-11-29T20:15:00+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.88,
+    "handicap_away": 1.0,
+    "total_line": 3.25,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "primeira|本菲卡|法马利康|2026-11-30",
+    "competition": "primeira",
+    "home": "本菲卡",
+    "away": "法马利康",
+    "kickoff": "2026-11-30T20:15:00",
+    "bookmaker": "crown",
     "ts": "2026-11-29T20:41:10.670283+00:00",
     "handicap_line": -2.0,
     "handicap_home": 0.91,
@@ -508,5 +523,20 @@
     "total_line": 3.25,
     "over": 0.93,
     "under": 0.93
+  },
+  {
+    "fixture_key": "primeira|本菲卡|法马利康|2026-11-30",
+    "competition": "primeira",
+    "home": "本菲卡",
+    "away": "法马利康",
+    "kickoff": "2026-11-30T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T10:11:10.679022+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.89,
+    "handicap_away": 1.0,
+    "total_line": 3.25,
+    "over": 0.91,
+    "under": 0.95
   }
 ]
