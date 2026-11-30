@@ -246,6 +246,21 @@
     "away": "北西兰",
     "kickoff": "2026-11-30T18:00:00",
     "bookmaker": "crown",
+    "ts": "2026-11-29T18:00:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.96,
+    "handicap_away": 0.92,
+    "total_line": 3.25,
+    "over": 0.95,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "denmark|欧登塞|北西兰|2026-11-30",
+    "competition": "denmark",
+    "home": "欧登塞",
+    "away": "北西兰",
+    "kickoff": "2026-11-30T18:00:00",
+    "bookmaker": "crown",
     "ts": "2026-11-29T18:38:46.157101+00:00",
     "handicap_line": 0.5,
     "handicap_home": 1.01,
@@ -418,5 +433,20 @@
     "total_line": 3.25,
     "over": 1.02,
     "under": 0.85
+  },
+  {
+    "fixture_key": "denmark|欧登塞|北西兰|2026-11-30",
+    "competition": "denmark",
+    "home": "欧登塞",
+    "away": "北西兰",
+    "kickoff": "2026-11-30T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-11-30T06:46:35.795913+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.03,
+    "handicap_away": 0.86,
+    "total_line": 3.25,
+    "over": 1.0,
+    "under": 0.87
   }
 ]
