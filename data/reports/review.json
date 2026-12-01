@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-01T14:13:04.113149+00:00",
-  "total_missed": 57,
+  "generated_at": "2026-12-01T22:00:06.354452+00:00",
+  "total_missed": 58,
   "days": [
+    {
+      "date": "2026-12-01",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "afc_cl",
+          "home": "神户胜利船",
+          "away": "纽卡斯尔喷气机",
+          "kickoff": "2026-12-01T10:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.75）",
+          "side": "over",
+          "line": 3.75,
+          "score": 72.8,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 0,
+          "book": "盘口 3.5 → 3.75，水位 大0.90/小0.86 → 大0.78/小1.02",
+          "diagnosis": [
+            "盘口 3.5 → 3.75，水位 大0.90/小0.86 → 大0.78/小1.02",
+            "最终总进球 1，相对盘口 3.75 偏小"
+          ],
+          "note": "大球（3.75） · 最终 1-0（总进球 1），未打出",
+          "signals": {
+            "line_desc": "升盘 3.5->3.75（看大）",
+            "over_desc": "大球降水 0.9->0.78",
+            "line_first": 3.5,
+            "line_last": 3.75,
+            "over_first": 0.9,
+            "over_last": 0.78,
+            "under_first": 0.86,
+            "under_last": 1.02,
+            "conflict": false
+          },
+          "reasons": [
+            "大小球 升盘 3.5->3.75（看大）",
+            "大球降水 0.9->0.78",
+            "主队近5场场均总进球 3.0",
+            "客队近5场场均总进球 4.6"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "missed": 1,
