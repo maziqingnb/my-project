@@ -1,70 +1,10 @@
 [
   {
-    "key": "nba|charlottehornets|washingtonwizards|2026-12-01",
+    "key": "nba|clevelandcavaliers|indianapacers|2026-12-02",
     "competition": "nba",
-    "home": "Charlotte Hornets",
-    "away": "Washington Wizards",
-    "kickoff": "2026-12-01T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|detroitpistons|denvernuggets|2026-12-01",
-    "competition": "nba",
-    "home": "Detroit Pistons",
-    "away": "Denver Nuggets",
-    "kickoff": "2026-12-01T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|brooklynnets|oklahomacitythunder|2026-12-01",
-    "competition": "nba",
-    "home": "Brooklyn Nets",
-    "away": "Oklahoma City Thunder",
-    "kickoff": "2026-12-01T00:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|houstonrockets|losangeleslakers|2026-12-01",
-    "competition": "nba",
-    "home": "Houston Rockets",
-    "away": "Los Angeles Lakers",
-    "kickoff": "2026-12-01T00:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|dallasmavericks|bostonceltics|2026-12-01",
-    "competition": "nba",
-    "home": "Dallas Mavericks",
-    "away": "Boston Celtics",
-    "kickoff": "2026-12-01T01:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|milwaukeebucks|sanantoniospurs|2026-12-01",
-    "competition": "nba",
-    "home": "Milwaukee Bucks",
-    "away": "San Antonio Spurs",
-    "kickoff": "2026-12-01T01:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|sacramentokings|neworleanspelicans|2026-12-01",
-    "competition": "nba",
-    "home": "Sacramento Kings",
-    "away": "New Orleans Pelicans",
-    "kickoff": "2026-12-01T03:00:00",
+    "home": "Cleveland Cavaliers",
+    "away": "Indiana Pacers",
+    "kickoff": "2026-12-02T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
@@ -74,16 +14,6 @@
     "competition": "nba",
     "home": "Philadelphia 76ers",
     "away": "Memphis Grizzlies",
-    "kickoff": "2026-12-02T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|clevelandcavaliers|indianapacers|2026-12-02",
-    "competition": "nba",
-    "home": "Cleveland Cavaliers",
-    "away": "Indiana Pacers",
     "kickoff": "2026-12-02T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -210,10 +140,10 @@
     "away_goals": null
   },
   {
-    "key": "nba|neworleanspelicans|losangeleslakers|2026-12-03",
+    "key": "nba|sanantoniospurs|torontoraptors|2026-12-03",
     "competition": "nba",
-    "home": "New Orleans Pelicans",
-    "away": "Los Angeles Lakers",
+    "home": "San Antonio Spurs",
+    "away": "Toronto Raptors",
     "kickoff": "2026-12-03T01:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -230,10 +160,10 @@
     "away_goals": null
   },
   {
-    "key": "nba|sanantoniospurs|torontoraptors|2026-12-03",
+    "key": "nba|neworleanspelicans|losangeleslakers|2026-12-03",
     "competition": "nba",
-    "home": "San Antonio Spurs",
-    "away": "Toronto Raptors",
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers",
     "kickoff": "2026-12-03T01:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -370,20 +300,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|oklahomacitythunder|losangeleslakers|2026-12-07",
+    "key": "nba|minnesotatimberwolves|losangelesclippers|2026-12-07",
     "competition": "nba",
-    "home": "Oklahoma City Thunder",
-    "away": "Los Angeles Lakers",
+    "home": "Minnesota Timberwolves",
+    "away": "Los Angeles Clippers",
     "kickoff": "2026-12-07T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|minnesotatimberwolves|losangelesclippers|2026-12-07",
+    "key": "nba|oklahomacitythunder|losangeleslakers|2026-12-07",
     "competition": "nba",
-    "home": "Minnesota Timberwolves",
-    "away": "Los Angeles Clippers",
+    "home": "Oklahoma City Thunder",
+    "away": "Los Angeles Lakers",
     "kickoff": "2026-12-07T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -395,6 +325,46 @@
     "home": "Denver Nuggets",
     "away": "Sacramento Kings",
     "kickoff": "2026-12-07T02:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|indianapacers|miamiheat|2026-12-08",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Miami Heat",
+    "kickoff": "2026-12-08T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|torontoraptors|charlottehornets|2026-12-08",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Charlotte Hornets",
+    "kickoff": "2026-12-08T00:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|chicagobulls|brooklynnets|2026-12-08",
+    "competition": "nba",
+    "home": "Chicago Bulls",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-08T01:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-08T01:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

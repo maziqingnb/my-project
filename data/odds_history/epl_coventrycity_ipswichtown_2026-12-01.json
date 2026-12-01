@@ -21,6 +21,21 @@
     "away": "Ipswich Town",
     "kickoff": "2026-12-01T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-11-30T20:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 2.75,
+    "over": 0.88,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "epl|coventrycity|ipswichtown|2026-12-01",
+    "competition": "epl",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "kickoff": "2026-12-01T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-11-30T23:31:46.296271+00:00",
     "handicap_line": -0.25,
     "handicap_home": 1.03,
@@ -28,5 +43,20 @@
     "total_line": 2.75,
     "over": 0.86,
     "under": 1.02
+  },
+  {
+    "fixture_key": "epl|coventrycity|ipswichtown|2026-12-01",
+    "competition": "epl",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "kickoff": "2026-12-01T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-01T08:14:16.182810+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.09,
+    "handicap_away": 0.8,
+    "total_line": 2.75,
+    "over": 0.9,
+    "under": 0.98
   }
 ]

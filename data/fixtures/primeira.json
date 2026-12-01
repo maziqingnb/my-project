@@ -1,25 +1,5 @@
 [
   {
-    "key": "primeira|本菲卡|法马利康|2026-11-30",
-    "competition": "primeira",
-    "home": "本菲卡",
-    "away": "法马利康",
-    "kickoff": "2026-11-30T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|卡萨比亚|布拉加|2026-11-30",
-    "competition": "primeira",
-    "home": "卡萨比亚",
-    "away": "布拉加",
-    "kickoff": "2026-11-30T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|葡萄牙体育|马里迪莫|2026-12-04",
     "competition": "primeira",
     "home": "葡萄牙体育",
@@ -95,6 +75,16 @@
     "home": "法马利康",
     "away": "维塞乌",
     "kickoff": "2026-12-06T20:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|艾华卡|摩里伦斯|2026-12-07",
+    "competition": "primeira",
+    "home": "艾华卡",
+    "away": "摩里伦斯",
+    "kickoff": "2026-12-07T20:15:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

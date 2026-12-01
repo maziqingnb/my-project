@@ -1,20 +1,20 @@
 [
   {
-    "key": "argentina|罗萨里奥中央|博卡青年|2026-12-06",
+    "key": "argentina|河床|阿根廷独立|2026-12-06",
     "competition": "argentina",
-    "home": "罗萨里奥中央",
-    "away": "博卡青年",
+    "home": "河床",
+    "away": "阿根廷独立",
     "kickoff": "2026-12-06T15:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "argentina|河床|阿根廷独立|2026-12-06",
+    "key": "argentina|罗萨里奥中央|博卡青年|2026-12-06",
     "competition": "argentina",
-    "home": "河床",
-    "away": "阿根廷独立",
-    "kickoff": "2026-12-06T21:00:00",
+    "home": "罗萨里奥中央",
+    "away": "博卡青年",
+    "kickoff": "2026-12-06T15:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

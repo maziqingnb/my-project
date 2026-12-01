@@ -78,5 +78,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "afc_cl2|赖扬|布赖代合作|2026-12-07",
+    "competition": "afc_cl2",
+    "home": "赖扬",
+    "away": "布赖代合作",
+    "kickoff": "2026-12-07T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
