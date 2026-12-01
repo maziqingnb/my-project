@@ -2,6 +2,28 @@
   {
     "competition": "denmark",
     "cls": "league",
+    "home": "Odense Boldklub",
+    "away": "FC Nordsjælland",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-11-30",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "denmark",
+    "cls": "league",
+    "home": "欧登塞",
+    "away": "北西兰",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-11-30",
+    "handicap_line": 0.5,
+    "total_line": 3.25
+  },
+  {
+    "competition": "denmark",
+    "cls": "league",
     "home": "F.C. København",
     "away": "FC Midtjylland",
     "home_goals": 0,
