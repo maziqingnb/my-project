@@ -1,4 +1,15 @@
 {
-  "generated_at": "2026-12-01T22:00:00.532082+00:00",
-  "matches": []
+  "generated_at": "2026-12-02T13:14:08.519322+00:00",
+  "matches": [
+    {
+      "fixture_key": "afc_cl|狮子港|鹿岛鹿角|2026-12-02",
+      "competition": "afc_cl",
+      "home": "狮子港",
+      "away": "鹿岛鹿角",
+      "kickoff": "2026-12-02T12:15:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    }
+  ]
 }
