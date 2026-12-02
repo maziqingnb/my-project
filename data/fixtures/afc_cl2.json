@@ -88,5 +88,25 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "afc_cl2|侯塞因|锡卜|2026-12-08",
+    "competition": "afc_cl2",
+    "home": "侯塞因",
+    "away": "锡卜",
+    "kickoff": "2026-12-08T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|巴格达警察|东孟加拉|2026-12-08",
+    "competition": "afc_cl2",
+    "home": "巴格达警察",
+    "away": "东孟加拉",
+    "kickoff": "2026-12-08T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl|狮子港|鹿岛鹿角|2026-12-02",
+    "competition": "afc_cl",
+    "home": "狮子港",
+    "away": "鹿岛鹿角",
+    "kickoff": "2026-12-02T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-01T12:15:00+00:00",
+    "handicap_line": 1.25,
+    "handicap_home": 0.91,
+    "handicap_away": 0.85,
+    "total_line": 3.25,
+    "over": 0.88,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "afc_cl|狮子港|鹿岛鹿角|2026-12-02",
+    "competition": "afc_cl",
+    "home": "狮子港",
+    "away": "鹿岛鹿角",
+    "kickoff": "2026-12-02T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:49.284838+00:00",
+    "handicap_line": 1.25,
+    "handicap_home": 0.84,
+    "handicap_away": 0.98,
+    "total_line": 3.25,
+    "over": 1.02,
+    "under": 0.78
+  }
+]

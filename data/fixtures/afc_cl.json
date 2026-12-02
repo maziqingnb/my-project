@@ -1,65 +1,5 @@
 [
   {
-    "key": "afc_cl|浦项制铁|上海海港|2026-12-01",
-    "competition": "afc_cl",
-    "home": "浦项制铁",
-    "away": "上海海港",
-    "kickoff": "2026-12-01T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl|柏太阳神|河内公安|2026-12-01",
-    "competition": "afc_cl",
-    "home": "柏太阳神",
-    "away": "河内公安",
-    "kickoff": "2026-12-01T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl|神户胜利船|纽卡斯尔喷气机|2026-12-01",
-    "competition": "afc_cl",
-    "home": "神户胜利船",
-    "away": "纽卡斯尔喷气机",
-    "kickoff": "2026-12-01T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl|柔佛|大田市民|2026-12-01",
-    "competition": "afc_cl",
-    "home": "柔佛",
-    "away": "大田市民",
-    "kickoff": "2026-12-01T12:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl|北京国安|拉查布里府|2026-12-01",
-    "competition": "afc_cl",
-    "home": "北京国安",
-    "away": "拉查布里府",
-    "kickoff": "2026-12-01T12:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl|武里南联|京都不死鸟|2026-12-01",
-    "competition": "afc_cl",
-    "home": "武里南联",
-    "away": "京都不死鸟",
-    "kickoff": "2026-12-01T12:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "afc_cl|全北现代|大阪钢巴|2026-12-02",
     "competition": "afc_cl",
     "home": "全北现代",
@@ -135,6 +75,26 @@
     "home": "萨德",
     "away": "巴格达空军",
     "kickoff": "2026-12-07T18:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl|加拉法|利雅得胜利|2026-12-08",
+    "competition": "afc_cl",
+    "home": "加拉法",
+    "away": "利雅得胜利",
+    "kickoff": "2026-12-08T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl|吉达国民|迪拜青年国民|2026-12-08",
+    "competition": "afc_cl",
+    "home": "吉达国民",
+    "away": "迪拜青年国民",
+    "kickoff": "2026-12-08T18:15:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl2|fc首尔|墨尔本胜利|2026-12-02",
+    "competition": "afc_cl2",
+    "home": "FC首尔",
+    "away": "墨尔本胜利",
+    "kickoff": "2026-12-02T10:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-01T10:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.83,
+    "handicap_away": 0.99,
+    "total_line": 3.0,
+    "over": 1.01,
+    "under": 0.79
+  },
+  {
+    "fixture_key": "afc_cl2|fc首尔|墨尔本胜利|2026-12-02",
+    "competition": "afc_cl2",
+    "home": "FC首尔",
+    "away": "墨尔本胜利",
+    "kickoff": "2026-12-02T10:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:48.356007+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.77,
+    "handicap_away": 1.05,
+    "total_line": 2.5,
+    "over": 0.83,
+    "under": 0.97
+  }
+]

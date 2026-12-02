@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "brasileirao|帕尔梅拉斯|科里蒂巴|2026-12-03",
+    "competition": "brasileirao",
+    "home": "帕尔梅拉斯",
+    "away": "科里蒂巴",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T00:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 2.75,
+    "over": 0.94,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "brasileirao|帕尔梅拉斯|科里蒂巴|2026-12-03",
+    "competition": "brasileirao",
+    "home": "帕尔梅拉斯",
+    "away": "科里蒂巴",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:50.252784+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.87,
+    "handicap_away": 1.02,
+    "total_line": 2.75,
+    "over": 0.86,
+    "under": 1.01
+  }
+]

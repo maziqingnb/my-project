@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "mls|新英格兰革命|费城联合|2026-12-03",
+    "competition": "mls",
+    "home": "新英格兰革命",
+    "away": "费城联合",
+    "kickoff": "2026-12-03T00:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T00:00:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 3.0,
+    "over": 0.96,
+    "under": 0.91
+  },
+  {
+    "fixture_key": "mls|新英格兰革命|费城联合|2026-12-03",
+    "competition": "mls",
+    "home": "新英格兰革命",
+    "away": "费城联合",
+    "kickoff": "2026-12-03T00:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:44.732454+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.8,
+    "handicap_away": 1.09,
+    "total_line": 2.75,
+    "over": 0.87,
+    "under": 1.0
+  }
+]

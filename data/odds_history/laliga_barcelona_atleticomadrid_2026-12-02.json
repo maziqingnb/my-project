@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "laliga|barcelona|atleticomadrid|2026-12-02",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Atletico Madrid",
+    "kickoff": "2026-12-02T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-01T20:30:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 4.0,
+    "over": 1.03,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "laliga|barcelona|atleticomadrid|2026-12-02",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Atletico Madrid",
+    "kickoff": "2026-12-02T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:46.329406+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.9,
+    "total_line": 3.75,
+    "over": 1.03,
+    "under": 0.85
+  }
+]

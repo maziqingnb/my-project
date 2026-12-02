@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "epl|newcastleunited|manchesterunited|2026-12-02",
+    "competition": "epl",
+    "home": "Newcastle United",
+    "away": "Manchester United",
+    "kickoff": "2026-12-02T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-01T20:15:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.99,
+    "handicap_away": 0.89,
+    "total_line": 3.25,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "epl|newcastleunited|manchesterunited|2026-12-02",
+    "competition": "epl",
+    "home": "Newcastle United",
+    "away": "Manchester United",
+    "kickoff": "2026-12-02T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:50.896696+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.82,
+    "handicap_away": 1.07,
+    "total_line": 3.0,
+    "over": 0.94,
+    "under": 0.94
+  }
+]

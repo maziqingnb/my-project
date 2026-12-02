@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "key": "ucl|villarreal|萨巴赫|2026-12-08",
+    "competition": "ucl",
+    "home": "Villarreal",
+    "away": "萨巴赫",
+    "kickoff": "2026-12-08T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|维京|费耶诺德|2026-12-08",
+    "competition": "ucl",
+    "home": "维京",
+    "away": "费耶诺德",
+    "kickoff": "2026-12-08T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|barcelona|manchestercity|2026-12-08",
+    "competition": "ucl",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|astonvilla|parissaintgermain|2026-12-08",
+    "competition": "ucl",
+    "home": "Aston Villa",
+    "away": "Paris Saint-Germain",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|bayernmunich|布拉格斯拉维亚|2026-12-08",
+    "competition": "ucl",
+    "home": "Bayern Munich",
+    "away": "布拉格斯拉维亚",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|roma|葡萄牙体育|2026-12-08",
+    "competition": "ucl",
+    "home": "Roma",
+    "away": "葡萄牙体育",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|napoli|布鲁日|2026-12-08",
+    "competition": "ucl",
+    "home": "Napoli",
+    "away": "布鲁日",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|manchesterunited|rbleipzig|2026-12-08",
+    "competition": "ucl",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ucl|aek雅典|加拉塔萨雷|2026-12-08",
+    "competition": "ucl",
+    "home": "AEK雅典",
+    "away": "加拉塔萨雷",
+    "kickoff": "2026-12-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

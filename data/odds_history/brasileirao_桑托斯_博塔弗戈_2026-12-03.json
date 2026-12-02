@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "brasileirao|桑托斯|博塔弗戈|2026-12-03",
+    "competition": "brasileirao",
+    "home": "桑托斯",
+    "away": "博塔弗戈",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T00:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 3.0,
+    "over": 0.91,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "brasileirao|桑托斯|博塔弗戈|2026-12-03",
+    "competition": "brasileirao",
+    "home": "桑托斯",
+    "away": "博塔弗戈",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T09:55:53.340603+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.01,
+    "handicap_away": 0.88,
+    "total_line": 3.0,
+    "over": 0.86,
+    "under": 1.01
+  }
+]
