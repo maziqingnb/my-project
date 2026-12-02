@@ -24,6 +24,17 @@
   {
     "competition": "afc_cl",
     "cls": "cup",
+    "home": "狮子港",
+    "away": "鹿岛鹿角",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-02",
+    "handicap_line": 1.25,
+    "total_line": 3.25
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
     "home": "Johor Darul Ta'zim",
     "away": "Daejeon Hana Citizen FC",
     "home_goals": 3,
