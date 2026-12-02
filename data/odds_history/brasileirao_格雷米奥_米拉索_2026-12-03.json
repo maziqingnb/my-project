@@ -21,6 +21,21 @@
     "away": "米拉索",
     "kickoff": "2026-12-03T00:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-02T00:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.82,
+    "handicap_away": 1.06,
+    "total_line": 2.5,
+    "over": 0.91,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "brasileirao|格雷米奥|米拉索|2026-12-03",
+    "competition": "brasileirao",
+    "home": "格雷米奥",
+    "away": "米拉索",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-02T09:55:47.189843+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.85,
@@ -28,5 +43,20 @@
     "total_line": 2.25,
     "over": 0.82,
     "under": 1.05
+  },
+  {
+    "fixture_key": "brasileirao|格雷米奥|米拉索|2026-12-03",
+    "competition": "brasileirao",
+    "home": "格雷米奥",
+    "away": "米拉索",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T12:35:21.947609+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.99,
+    "total_line": 2.25,
+    "over": 0.83,
+    "under": 1.04
   }
 ]

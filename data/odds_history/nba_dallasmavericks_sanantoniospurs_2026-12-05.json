@@ -43,5 +43,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|dallasmavericks|sanantoniospurs|2026-12-05",
+    "competition": "nba",
+    "home": "Dallas Mavericks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-05T02:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": 8.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

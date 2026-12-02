@@ -13,5 +13,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|sacramentokings|2026-12-03",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-03T02:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.84,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|sacramentokings|2026-12-03",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-03T02:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": -10.0,
+    "handicap_home": 1.96,
+    "handicap_away": 1.93,
+    "total_line": 223.0,
+    "over": 1.91,
+    "under": 1.96
   }
 ]

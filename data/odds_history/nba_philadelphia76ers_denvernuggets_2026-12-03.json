@@ -13,5 +13,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|philadelphia76ers|denvernuggets|2026-12-03",
+    "competition": "nba",
+    "home": "Philadelphia 76ers",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-03T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|philadelphia76ers|denvernuggets|2026-12-03",
+    "competition": "nba",
+    "home": "Philadelphia 76ers",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-03T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": 6.0,
+    "handicap_home": 1.99,
+    "handicap_away": 1.89,
+    "total_line": 226.5,
+    "over": 1.97,
+    "under": 1.9
   }
 ]

@@ -13,5 +13,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|minnesotatimberwolves|2026-12-03",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-03T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|minnesotatimberwolves|2026-12-03",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-03T03:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": 5.0,
+    "handicap_home": 1.97,
+    "handicap_away": 1.92,
+    "total_line": 216.5,
+    "over": 1.93,
+    "under": 1.93
   }
 ]

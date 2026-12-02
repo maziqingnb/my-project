@@ -28,5 +28,35 @@
     "total_line": 206.5,
     "over": 1.88,
     "under": 2.0
+  },
+  {
+    "fixture_key": "nba|bostonceltics|charlottehornets|2026-12-03",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Charlotte Hornets",
+    "kickoff": "2026-12-03T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": -12.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|charlottehornets|2026-12-03",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Charlotte Hornets",
+    "kickoff": "2026-12-03T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-02T12:35:16.983775+00:00",
+    "handicap_line": -12.0,
+    "handicap_home": 1.96,
+    "handicap_away": 1.93,
+    "total_line": 206.5,
+    "over": 1.88,
+    "under": 2.0
   }
 ]

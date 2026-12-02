@@ -21,6 +21,21 @@
     "away": "维多利亚",
     "kickoff": "2026-12-03T00:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-02T00:30:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.89,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "brasileirao|瓦斯科达伽马|维多利亚|2026-12-03",
+    "competition": "brasileirao",
+    "home": "瓦斯科达伽马",
+    "away": "维多利亚",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-02T09:55:53.340680+00:00",
     "handicap_line": -1.25,
     "handicap_home": 1.04,
@@ -28,5 +43,20 @@
     "total_line": 2.75,
     "over": 0.85,
     "under": 1.02
+  },
+  {
+    "fixture_key": "brasileirao|瓦斯科达伽马|维多利亚|2026-12-03",
+    "competition": "brasileirao",
+    "home": "瓦斯科达伽马",
+    "away": "维多利亚",
+    "kickoff": "2026-12-03T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T12:35:31.528056+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.01,
+    "handicap_away": 0.88,
+    "total_line": 2.75,
+    "over": 0.81,
+    "under": 1.06
   }
 ]
