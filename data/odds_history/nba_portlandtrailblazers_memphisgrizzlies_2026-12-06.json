@@ -58,5 +58,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|memphisgrizzlies|2026-12-06",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-06T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-03T14:14:24.911017+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

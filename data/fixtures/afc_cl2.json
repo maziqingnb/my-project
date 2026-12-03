@@ -1,95 +1,5 @@
 [
   {
-    "key": "afc_cl2|fc首尔|墨尔本胜利|2026-12-02",
-    "competition": "afc_cl2",
-    "home": "FC首尔",
-    "away": "墨尔本胜利",
-    "kickoff": "2026-12-02T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|越电信|万隆|2026-12-02",
-    "competition": "afc_cl2",
-    "home": "越电信",
-    "away": "万隆",
-    "kickoff": "2026-12-02T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|阿德莱德联|巴吞联|2026-12-03",
-    "competition": "afc_cl2",
-    "home": "阿德莱德联",
-    "away": "巴吞联",
-    "kickoff": "2026-12-03T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|狮城水手|和富大埔|2026-12-03",
-    "competition": "afc_cl2",
-    "home": "狮城水手",
-    "away": "和富大埔",
-    "kickoff": "2026-12-03T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|町田泽维亚|淡滨尼流浪者|2026-12-03",
-    "competition": "afc_cl2",
-    "home": "町田泽维亚",
-    "away": "淡滨尼流浪者",
-    "kickoff": "2026-12-03T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|上海申花|柴桢|2026-12-03",
-    "competition": "afc_cl2",
-    "home": "上海申花",
-    "away": "柴桢",
-    "kickoff": "2026-12-03T10:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|杰志|古晋足协|2026-12-03",
-    "competition": "afc_cl2",
-    "home": "杰志",
-    "away": "古晋足协",
-    "kickoff": "2026-12-03T12:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|金边皇冠|江原fc|2026-12-03",
-    "competition": "afc_cl2",
-    "home": "金边皇冠",
-    "away": "江原FC",
-    "kickoff": "2026-12-03T12:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "afc_cl2|赖扬|布赖代合作|2026-12-07",
-    "competition": "afc_cl2",
-    "home": "赖扬",
-    "away": "布赖代合作",
-    "kickoff": "2026-12-07T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "afc_cl2|侯塞因|锡卜|2026-12-08",
     "competition": "afc_cl2",
     "home": "侯塞因",
@@ -105,6 +15,66 @@
     "home": "巴格达警察",
     "away": "东孟加拉",
     "kickoff": "2026-12-08T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|阿卡达格|阿布扎比半岛|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "阿卡达格",
+    "away": "阿布扎比半岛",
+    "kickoff": "2026-12-09T13:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|高尔高赫|慕哈瑞克|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "高尔高赫",
+    "away": "慕哈瑞克",
+    "kickoff": "2026-12-09T13:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|哈尔迪亚|科威特竞技|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "哈尔迪亚",
+    "away": "科威特竞技",
+    "kickoff": "2026-12-09T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|阿布扎比统一|纳萨夫|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "阿布扎比统一",
+    "away": "纳萨夫",
+    "kickoff": "2026-12-09T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|赖扬|布赖代合作|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "赖扬",
+    "away": "布赖代合作",
+    "kickoff": "2026-12-09T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "afc_cl2|拿达|阿尔费萨里安曼|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "拿达",
+    "away": "阿尔费萨里安曼",
+    "kickoff": "2026-12-09T16:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

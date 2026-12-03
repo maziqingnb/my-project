@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "epl|tottenhamhotspur|fulham|2026-12-03",
+    "competition": "epl",
+    "home": "Tottenham Hotspur",
+    "away": "Fulham",
+    "kickoff": "2026-12-03T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-02T20:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.86,
+    "handicap_away": 1.02,
+    "total_line": 2.75,
+    "over": 0.93,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "epl|tottenhamhotspur|fulham|2026-12-03",
+    "competition": "epl",
+    "home": "Tottenham Hotspur",
+    "away": "Fulham",
+    "kickoff": "2026-12-03T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-03T14:14:26.281127+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.05,
+    "handicap_away": 0.84,
+    "total_line": 2.5,
+    "over": 0.97,
+    "under": 0.92
+  }
+]

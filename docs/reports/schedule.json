@@ -1,336 +1,6 @@
 {
-  "generated_at": "2026-12-02T09:55:17.412971+00:00",
+  "generated_at": "2026-12-03T14:13:53.284665+00:00",
   "matches": [
-    {
-      "fixture_key": "afc_cl|全北现代|大阪钢巴|2026-12-02",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "全北现代",
-      "away": "大阪钢巴",
-      "kickoff": "2026-12-02T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|fc首尔|墨尔本胜利|2026-12-02",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "FC首尔",
-      "away": "墨尔本胜利",
-      "kickoff": "2026-12-02T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|越电信|万隆|2026-12-02",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "越电信",
-      "away": "万隆",
-      "kickoff": "2026-12-02T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl|狮子港|鹿岛鹿角|2026-12-02",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "狮子港",
-      "away": "鹿岛鹿角",
-      "kickoff": "2026-12-02T12:15:00"
-    },
-    {
-      "fixture_key": "laliga|realsociedad|realmadrid|2026-12-02",
-      "competition": "laliga",
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "kickoff": "2026-12-02T18:00:00"
-    },
-    {
-      "fixture_key": "epl|chelsea|crystalpalace|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "kickoff": "2026-12-02T19:30:00"
-    },
-    {
-      "fixture_key": "epl|hullcity|nottinghamforest|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "kickoff": "2026-12-02T19:30:00"
-    },
-    {
-      "fixture_key": "epl|liverpool|sunderland|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "kickoff": "2026-12-02T19:30:00"
-    },
-    {
-      "fixture_key": "epl|manchestercity|leedsunited|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "kickoff": "2026-12-02T19:30:00"
-    },
-    {
-      "fixture_key": "epl|bournemouth|brighton|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Bournemouth",
-      "away": "Brighton",
-      "kickoff": "2026-12-02T20:15:00"
-    },
-    {
-      "fixture_key": "epl|astonvilla|everton|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "kickoff": "2026-12-02T20:15:00"
-    },
-    {
-      "fixture_key": "epl|brentford|arsenal|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "kickoff": "2026-12-02T20:15:00"
-    },
-    {
-      "fixture_key": "epl|newcastleunited|manchesterunited|2026-12-02",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "kickoff": "2026-12-02T20:15:00"
-    },
-    {
-      "fixture_key": "laliga|barcelona|atleticomadrid|2026-12-02",
-      "competition": "laliga",
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Barcelona",
-      "away": "Atletico Madrid",
-      "kickoff": "2026-12-02T20:30:00"
-    },
-    {
-      "fixture_key": "mls|新英格兰革命|费城联合|2026-12-03",
-      "competition": "mls",
-      "competition_name": "美国职业大联盟",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "新英格兰革命",
-      "away": "费城联合",
-      "kickoff": "2026-12-03T00:00:00"
-    },
-    {
-      "fixture_key": "brasileirao|巴拉纳竞技|圣保罗|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "巴拉纳竞技",
-      "away": "圣保罗",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|巴伊亚|米内罗竞技|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "巴伊亚",
-      "away": "米内罗竞技",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|布拉干蒂诺rb|弗鲁米嫩塞|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "布拉干蒂诺RB",
-      "away": "弗鲁米嫩塞",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|克鲁塞罗|巴西国际|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "克鲁塞罗",
-      "away": "巴西国际",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|弗拉门戈|沙佩科恩斯|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "弗拉门戈",
-      "away": "沙佩科恩斯",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|格雷米奥|米拉索|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "格雷米奥",
-      "away": "米拉索",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|帕尔梅拉斯|科里蒂巴|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "帕尔梅拉斯",
-      "away": "科里蒂巴",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|瑞模贝雷|科林蒂安|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "瑞模贝雷",
-      "away": "科林蒂安",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|桑托斯|博塔弗戈|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "桑托斯",
-      "away": "博塔弗戈",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "brasileirao|瓦斯科达伽马|维多利亚|2026-12-03",
-      "competition": "brasileirao",
-      "competition_name": "巴西甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "瓦斯科达伽马",
-      "away": "维多利亚",
-      "kickoff": "2026-12-03T00:30:00"
-    },
-    {
-      "fixture_key": "mls|圣路易斯城|洛杉矶fc|2026-12-03",
-      "competition": "mls",
-      "competition_name": "美国职业大联盟",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "圣路易斯城",
-      "away": "洛杉矶FC",
-      "kickoff": "2026-12-03T01:30:00"
-    },
-    {
-      "fixture_key": "mls|圣何塞地震|休斯敦迪纳摩|2026-12-03",
-      "competition": "mls",
-      "competition_name": "美国职业大联盟",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "圣何塞地震",
-      "away": "休斯敦迪纳摩",
-      "kickoff": "2026-12-03T03:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|阿德莱德联|巴吞联|2026-12-03",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "阿德莱德联",
-      "away": "巴吞联",
-      "kickoff": "2026-12-03T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|狮城水手|和富大埔|2026-12-03",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "狮城水手",
-      "away": "和富大埔",
-      "kickoff": "2026-12-03T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|町田泽维亚|淡滨尼流浪者|2026-12-03",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "町田泽维亚",
-      "away": "淡滨尼流浪者",
-      "kickoff": "2026-12-03T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|上海申花|柴桢|2026-12-03",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "上海申花",
-      "away": "柴桢",
-      "kickoff": "2026-12-03T10:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|杰志|古晋足协|2026-12-03",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "杰志",
-      "away": "古晋足协",
-      "kickoff": "2026-12-03T12:15:00"
-    },
-    {
-      "fixture_key": "afc_cl2|金边皇冠|江原fc|2026-12-03",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "金边皇冠",
-      "away": "江原FC",
-      "kickoff": "2026-12-03T12:15:00"
-    },
     {
       "fixture_key": "epl|tottenhamhotspur|fulham|2026-12-03",
       "competition": "epl",
@@ -340,6 +10,36 @@
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "kickoff": "2026-12-03T20:00:00"
+    },
+    {
+      "fixture_key": "nba|miamiheat|washingtonwizards|2026-12-04",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Miami Heat",
+      "away": "Washington Wizards",
+      "kickoff": "2026-12-04T00:30:00"
+    },
+    {
+      "fixture_key": "nba|chicagobulls|clevelandcavaliers|2026-12-04",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Chicago Bulls",
+      "away": "Cleveland Cavaliers",
+      "kickoff": "2026-12-04T01:00:00"
+    },
+    {
+      "fixture_key": "nba|portlandtrailblazers|utahjazz|2026-12-04",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz",
+      "kickoff": "2026-12-04T03:00:00"
     },
     {
       "fixture_key": "rpl|马哈奇卡拉|苏维埃之翼|2026-12-04",
@@ -430,6 +130,26 @@
       "home": "葡萄牙体育",
       "away": "马里迪莫",
       "kickoff": "2026-12-04T20:15:00"
+    },
+    {
+      "fixture_key": "nba|atlantahawks|philadelphia76ers|2026-12-05",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Atlanta Hawks",
+      "away": "Philadelphia 76ers",
+      "kickoff": "2026-12-05T00:00:00"
+    },
+    {
+      "fixture_key": "nba|dallasmavericks|sanantoniospurs|2026-12-05",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "kickoff": "2026-12-05T02:30:00"
     },
     {
       "fixture_key": "rpl|阿克伦陶里亚蒂|奥伦堡加索维克|2026-12-05",
@@ -832,6 +552,36 @@
       "kickoff": "2026-12-05T20:30:00"
     },
     {
+      "fixture_key": "mls|新英格兰革命|哥伦布机员|2026-12-06",
+      "competition": "mls",
+      "competition_name": "美国职业大联盟",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "新英格兰革命",
+      "away": "哥伦布机员",
+      "kickoff": "2026-12-06T00:30:00"
+    },
+    {
+      "fixture_key": "nba|detroitpistons|bostonceltics|2026-12-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "kickoff": "2026-12-06T00:30:00"
+    },
+    {
+      "fixture_key": "nba|portlandtrailblazers|memphisgrizzlies|2026-12-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "kickoff": "2026-12-06T03:00:00"
+    },
+    {
       "fixture_key": "superlig|埃尔祖鲁姆体育|科贾埃利体育|2026-12-06",
       "competition": "superlig",
       "competition_name": "土耳其超级联赛",
@@ -1232,6 +982,26 @@
       "kickoff": "2026-12-06T20:30:00"
     },
     {
+      "fixture_key": "mls|达拉斯fc|圣路易斯城|2026-12-06",
+      "competition": "mls",
+      "competition_name": "美国职业大联盟",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "达拉斯FC",
+      "away": "圣路易斯城",
+      "kickoff": "2026-12-06T20:30:00"
+    },
+    {
+      "fixture_key": "nba|houstonrockets|phoenixsuns|2026-12-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Houston Rockets",
+      "away": "Phoenix Suns",
+      "kickoff": "2026-12-06T20:30:00"
+    },
+    {
       "fixture_key": "argentina|河床|阿根廷独立|2026-12-06",
       "competition": "argentina",
       "competition_name": "阿根廷甲级联赛",
@@ -1242,6 +1012,66 @@
       "kickoff": "2026-12-06T22:00:00"
     },
     {
+      "fixture_key": "nba|utahjazz|milwaukeebucks|2026-12-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "kickoff": "2026-12-06T22:00:00"
+    },
+    {
+      "fixture_key": "nba|clevelandcavaliers|orlandomagic|2026-12-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Cleveland Cavaliers",
+      "away": "Orlando Magic",
+      "kickoff": "2026-12-06T23:00:00"
+    },
+    {
+      "fixture_key": "nba|newyorkknicks|washingtonwizards|2026-12-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "kickoff": "2026-12-06T23:00:00"
+    },
+    {
+      "fixture_key": "mls|温哥华白浪|圣何塞地震|2026-12-06",
+      "competition": "mls",
+      "competition_name": "美国职业大联盟",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "温哥华白浪",
+      "away": "圣何塞地震",
+      "kickoff": "2026-12-06T23:30:00"
+    },
+    {
+      "fixture_key": "nba|oklahomacitythunder|losangeleslakers|2026-12-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Oklahoma City Thunder",
+      "away": "Los Angeles Lakers",
+      "kickoff": "2026-12-07T00:00:00"
+    },
+    {
+      "fixture_key": "nba|minnesotatimberwolves|losangelesclippers|2026-12-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Clippers",
+      "kickoff": "2026-12-07T00:00:00"
+    },
+    {
       "fixture_key": "argentina|罗萨里奥中央|博卡青年|2026-12-07",
       "competition": "argentina",
       "competition_name": "阿根廷甲级联赛",
@@ -1250,6 +1080,16 @@
       "home": "罗萨里奥中央",
       "away": "博卡青年",
       "kickoff": "2026-12-07T01:00:00"
+    },
+    {
+      "fixture_key": "nba|denvernuggets|sacramentokings|2026-12-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Denver Nuggets",
+      "away": "Sacramento Kings",
+      "kickoff": "2026-12-07T02:00:00"
     },
     {
       "fixture_key": "afc_cl|塔什干棉农|大不里士拖拉机|2026-12-07",
@@ -1299,16 +1139,6 @@
       "sport": "football",
       "home": "帕纳多里高斯",
       "away": "阿特罗米托斯",
-      "kickoff": "2026-12-07T17:00:00"
-    },
-    {
-      "fixture_key": "afc_cl2|赖扬|布赖代合作|2026-12-07",
-      "competition": "afc_cl2",
-      "competition_name": "亚冠二级",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "赖扬",
-      "away": "布赖代合作",
       "kickoff": "2026-12-07T17:00:00"
     },
     {
@@ -1400,6 +1230,46 @@
       "home": "艾华卡",
       "away": "摩里伦斯",
       "kickoff": "2026-12-07T20:15:00"
+    },
+    {
+      "fixture_key": "nba|indianapacers|miamiheat|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
+      "kickoff": "2026-12-08T00:00:00"
+    },
+    {
+      "fixture_key": "nba|torontoraptors|charlottehornets|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
+      "kickoff": "2026-12-08T00:30:00"
+    },
+    {
+      "fixture_key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "New Orleans Pelicans",
+      "away": "Golden State Warriors",
+      "kickoff": "2026-12-08T01:00:00"
+    },
+    {
+      "fixture_key": "nba|chicagobulls|brooklynnets|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Chicago Bulls",
+      "away": "Brooklyn Nets",
+      "kickoff": "2026-12-08T01:00:00"
     },
     {
       "fixture_key": "afc_cl|加拉法|利雅得胜利|2026-12-08",
@@ -1530,6 +1400,156 @@
       "home": "AEK雅典",
       "away": "加拉塔萨雷",
       "kickoff": "2026-12-08T20:00:00"
+    },
+    {
+      "fixture_key": "afc_cl2|阿卡达格|阿布扎比半岛|2026-12-09",
+      "competition": "afc_cl2",
+      "competition_name": "亚冠二级",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "阿卡达格",
+      "away": "阿布扎比半岛",
+      "kickoff": "2026-12-09T13:45:00"
+    },
+    {
+      "fixture_key": "afc_cl2|高尔高赫|慕哈瑞克|2026-12-09",
+      "competition": "afc_cl2",
+      "competition_name": "亚冠二级",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "高尔高赫",
+      "away": "慕哈瑞克",
+      "kickoff": "2026-12-09T13:45:00"
+    },
+    {
+      "fixture_key": "afc_cl2|哈尔迪亚|科威特竞技|2026-12-09",
+      "competition": "afc_cl2",
+      "competition_name": "亚冠二级",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "哈尔迪亚",
+      "away": "科威特竞技",
+      "kickoff": "2026-12-09T16:00:00"
+    },
+    {
+      "fixture_key": "afc_cl2|阿布扎比统一|纳萨夫|2026-12-09",
+      "competition": "afc_cl2",
+      "competition_name": "亚冠二级",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "阿布扎比统一",
+      "away": "纳萨夫",
+      "kickoff": "2026-12-09T16:00:00"
+    },
+    {
+      "fixture_key": "afc_cl2|赖扬|布赖代合作|2026-12-09",
+      "competition": "afc_cl2",
+      "competition_name": "亚冠二级",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "赖扬",
+      "away": "布赖代合作",
+      "kickoff": "2026-12-09T16:00:00"
+    },
+    {
+      "fixture_key": "afc_cl2|拿达|阿尔费萨里安曼|2026-12-09",
+      "competition": "afc_cl2",
+      "competition_name": "亚冠二级",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "拿达",
+      "away": "阿尔费萨里安曼",
+      "kickoff": "2026-12-09T16:00:00"
+    },
+    {
+      "fixture_key": "ucl|realbetis|como|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "Real Betis",
+      "away": "Como",
+      "kickoff": "2026-12-09T17:45:00"
+    },
+    {
+      "fixture_key": "ucl|布拉迪斯拉发|顿涅茨克矿工|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "布拉迪斯拉发",
+      "away": "顿涅茨克矿工",
+      "kickoff": "2026-12-09T17:45:00"
+    },
+    {
+      "fixture_key": "ucl|arsenal|realmadrid|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "ucl|borussiadortmund|intermilan|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "Borussia Dortmund",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "ucl|埃因霍温|atleticomadrid|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "埃因霍温",
+      "away": "Atletico Madrid",
+      "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "ucl|liverpool|波尔图|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "Liverpool",
+      "away": "波尔图",
+      "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "ucl|lens|博德闪耀|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "Lens",
+      "away": "博德闪耀",
+      "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "ucl|lask林茨|费内巴切|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "LASK林茨",
+      "away": "费内巴切",
+      "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "ucl|stuttgart|lille|2026-12-09",
+      "competition": "ucl",
+      "competition_name": "欧洲冠军联赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "Stuttgart",
+      "away": "Lille",
+      "kickoff": "2026-12-09T20:00:00"
     }
   ]
 }

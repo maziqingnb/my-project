@@ -2,6 +2,28 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Barcelona",
+    "away": "Atletico Madrid",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-12-02",
+    "handicap_line": -1.5,
+    "total_line": 4.0
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "home_goals": 0,
+    "away_goals": 4,
+    "date": "2026-12-02",
+    "handicap_line": 1.25,
+    "total_line": 3.5
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Espanyol",
     "away": "Getafe",
     "home_goals": 0,
