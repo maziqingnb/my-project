@@ -13,6 +13,17 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "卢宾扎格勒比",
+    "away": "克拉科夫",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-04",
+    "handicap_line": 0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "哥罗纳",
     "away": "克拉科维亚",
     "home_goals": 0,

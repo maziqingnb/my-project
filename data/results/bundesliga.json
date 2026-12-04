@@ -2,6 +2,17 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "Bayern Munich",
+    "away": "Paderborn",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-04",
+    "handicap_line": -3.0,
+    "total_line": 4.25
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Borussia Dortmund",
     "away": "Bayer Leverkusen",
     "home_goals": 1,
