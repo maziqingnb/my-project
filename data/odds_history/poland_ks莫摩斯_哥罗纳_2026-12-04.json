@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "poland|ks莫摩斯|哥罗纳|2026-12-04",
+    "competition": "poland",
+    "home": "KS莫摩斯",
+    "away": "哥罗纳",
+    "kickoff": "2026-12-04T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-03T17:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.85,
+    "handicap_away": 0.97,
+    "total_line": 2.75,
+    "over": 0.8,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "poland|ks莫摩斯|哥罗纳|2026-12-04",
+    "competition": "poland",
+    "home": "KS莫摩斯",
+    "away": "哥罗纳",
+    "kickoff": "2026-12-04T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T08:51:30.938845+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 2.75,
+    "over": 0.7,
+    "under": 1.11
+  }
+]

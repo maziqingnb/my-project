@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "superlig|加拉塔萨雷|里泽体育|2026-12-04",
+    "competition": "superlig",
+    "home": "加拉塔萨雷",
+    "away": "里泽体育",
+    "kickoff": "2026-12-04T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-03T17:00:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.96,
+    "handicap_away": 0.92,
+    "total_line": 3.5,
+    "over": 0.91,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "superlig|加拉塔萨雷|里泽体育|2026-12-04",
+    "competition": "superlig",
+    "home": "加拉塔萨雷",
+    "away": "里泽体育",
+    "kickoff": "2026-12-04T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T08:51:31.060369+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.91,
+    "total_line": 3.25,
+    "over": 0.88,
+    "under": 0.99
+  }
+]

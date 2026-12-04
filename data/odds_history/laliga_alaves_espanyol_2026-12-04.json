@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "laliga|alaves|espanyol|2026-12-04",
+    "competition": "laliga",
+    "home": "Alaves",
+    "away": "Espanyol",
+    "kickoff": "2026-12-04T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-03T20:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.84,
+    "handicap_away": 1.04,
+    "total_line": 2.25,
+    "over": 0.82,
+    "under": 1.04
+  },
+  {
+    "fixture_key": "laliga|alaves|espanyol|2026-12-04",
+    "competition": "laliga",
+    "home": "Alaves",
+    "away": "Espanyol",
+    "kickoff": "2026-12-04T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T08:51:29.524317+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.97,
+    "handicap_away": 0.92,
+    "total_line": 2.25,
+    "over": 0.96,
+    "under": 0.92
+  }
+]
