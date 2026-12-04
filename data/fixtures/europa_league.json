@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "key": "europa_league|贝尔谢巴工人|juventus|2026-12-10",
+    "competition": "europa_league",
+    "home": "贝尔谢巴工人",
+    "away": "Juventus",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|rennes|萨格勒布迪纳摩|2026-12-10",
+    "competition": "europa_league",
+    "home": "Rennes",
+    "away": "萨格勒布迪纳摩",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|比亚韦斯托克雅盖隆|crystalpalace|2026-12-10",
+    "competition": "europa_league",
+    "home": "比亚韦斯托克雅盖隆",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|阿尔克马尔|格拉茨风暴|2026-12-10",
+    "competition": "europa_league",
+    "home": "阿尔克马尔",
+    "away": "格拉茨风暴",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|采列|奥林匹亚科斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "采列",
+    "away": "奥林匹亚科斯",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|阿拉特亚美尼亚|奈梅亨|2026-12-10",
+    "competition": "europa_league",
+    "home": "阿拉特亚美尼亚",
+    "away": "奈梅亨",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|marseille|celtavigo|2026-12-10",
+    "competition": "europa_league",
+    "home": "Marseille",
+    "away": "Celta Vigo",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|奥莫尼亚|凯尔特人|2026-12-10",
+    "competition": "europa_league",
+    "home": "奥莫尼亚",
+    "away": "凯尔特人",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|安德莱赫特|hoffenheim|2026-12-10",
+    "competition": "europa_league",
+    "home": "安德莱赫特",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-10T17:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|本菲卡|ofi克里特|2026-12-10",
+    "competition": "europa_league",
+    "home": "本菲卡",
+    "away": "OFI克里特",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|bayerleverkusen|贝西克塔斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Bayer Leverkusen",
+    "away": "贝西克塔斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|萨尔茨堡红牛|布拉格斯巴达|2026-12-10",
+    "competition": "europa_league",
+    "home": "萨尔茨堡红牛",
+    "away": "布拉格斯巴达",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|acmilan|sunderland|2026-12-10",
+    "competition": "europa_league",
+    "home": "AC Milan",
+    "away": "Sunderland",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|lyon|圣吉罗斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Lyon",
+    "away": "圣吉罗斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|索非亚列夫斯基|利勒斯特罗姆|2026-12-10",
+    "competition": "europa_league",
+    "home": "索非亚列夫斯基",
+    "away": "利勒斯特罗姆",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|realsociedad|杜连斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Real Sociedad",
+    "away": "杜连斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|波兹南莱赫|费伦茨瓦罗斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "波兹南莱赫",
+    "away": "费伦茨瓦罗斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "europa_league|bournemouth|比尔森胜利|2026-12-10",
+    "competition": "europa_league",
+    "home": "Bournemouth",
+    "away": "比尔森胜利",
+    "kickoff": "2026-12-10T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

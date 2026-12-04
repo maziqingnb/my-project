@@ -118,5 +118,35 @@
     "total_line": 227.5,
     "over": 1.96,
     "under": 1.91
+  },
+  {
+    "fixture_key": "nba|atlantahawks|philadelphia76ers|2026-12-05",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-05T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-04T09:26:03.581894+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.94,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|atlantahawks|philadelphia76ers|2026-12-05",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-05T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-04T09:26:03.581894+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.92,
+    "total_line": 227.5,
+    "over": 1.96,
+    "under": 1.91
   }
 ]

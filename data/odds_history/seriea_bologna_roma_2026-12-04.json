@@ -21,6 +21,21 @@
     "away": "Roma",
     "kickoff": "2026-12-04T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-03T19:45:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.89,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "seriea|bologna|roma|2026-12-04",
+    "competition": "seriea",
+    "home": "Bologna",
+    "away": "Roma",
+    "kickoff": "2026-12-04T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T08:51:28.437881+00:00",
     "handicap_line": 0.75,
     "handicap_home": 0.85,
@@ -28,5 +43,20 @@
     "total_line": 2.5,
     "over": 0.9,
     "under": 0.98
+  },
+  {
+    "fixture_key": "seriea|bologna|roma|2026-12-04",
+    "competition": "seriea",
+    "home": "Bologna",
+    "away": "Roma",
+    "kickoff": "2026-12-04T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T09:26:02.608037+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.86,
+    "handicap_away": 1.03,
+    "total_line": 2.5,
+    "over": 0.88,
+    "under": 1.0
   }
 ]

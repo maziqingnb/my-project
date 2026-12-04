@@ -2,6 +2,39 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Chicago Bulls",
+    "away": "Cleveland Cavaliers",
+    "home_goals": 104,
+    "away_goals": 116,
+    "date": "2026-12-04",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Miami Heat",
+    "away": "Washington Wizards",
+    "home_goals": 125,
+    "away_goals": 121,
+    "date": "2026-12-04",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Portland Trail Blazers",
+    "away": "Utah Jazz",
+    "home_goals": 118,
+    "away_goals": 109,
+    "date": "2026-12-04",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Atlanta Hawks",
     "away": "Indiana Pacers",
     "home_goals": 119,

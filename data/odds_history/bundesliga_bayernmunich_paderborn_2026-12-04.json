@@ -21,6 +21,21 @@
     "away": "Paderborn",
     "kickoff": "2026-12-04T19:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-03T19:30:00+00:00",
+    "handicap_line": -3.0,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 4.25,
+    "over": 0.98,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "bundesliga|bayernmunich|paderborn|2026-12-04",
+    "competition": "bundesliga",
+    "home": "Bayern Munich",
+    "away": "Paderborn",
+    "kickoff": "2026-12-04T19:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T08:51:29.096183+00:00",
     "handicap_line": -2.5,
     "handicap_home": 0.98,
@@ -28,5 +43,20 @@
     "total_line": 4.25,
     "over": 0.95,
     "under": 0.93
+  },
+  {
+    "fixture_key": "bundesliga|bayernmunich|paderborn|2026-12-04",
+    "competition": "bundesliga",
+    "home": "Bayern Munich",
+    "away": "Paderborn",
+    "kickoff": "2026-12-04T19:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T09:26:03.922081+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.98,
+    "handicap_away": 0.91,
+    "total_line": 4.25,
+    "over": 0.86,
+    "under": 1.02
   }
 ]
