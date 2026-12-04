@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "mls|新英格兰革命|哥伦布机员|2026-12-06",
+    "competition": "mls",
+    "home": "新英格兰革命",
+    "away": "哥伦布机员",
+    "kickoff": "2026-12-06T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T17:43:14.355116+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.81,
+    "handicap_away": 1.07,
+    "total_line": 3.0,
+    "over": 1.04,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "mls|新英格兰革命|哥伦布机员|2026-12-06",
+    "competition": "mls",
+    "home": "新英格兰革命",
+    "away": "哥伦布机员",
+    "kickoff": "2026-12-06T00:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T00:30:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.78,
+    "handicap_away": 1.04,
+    "total_line": 3.0,
+    "over": 0.97,
+    "under": 0.83
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "denmark|奥胡斯|兰讷斯|2026-12-05",
+    "competition": "denmark",
+    "home": "奥胡斯",
+    "away": "兰讷斯",
+    "kickoff": "2026-12-05T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T16:00:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 3.0,
+    "over": 0.95,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "denmark|奥胡斯|兰讷斯|2026-12-05",
+    "competition": "denmark",
+    "home": "奥胡斯",
+    "away": "兰讷斯",
+    "kickoff": "2026-12-05T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T17:43:15.293356+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 3.0,
+    "over": 0.99,
+    "under": 0.88
+  }
+]
