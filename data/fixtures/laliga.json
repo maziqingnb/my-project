@@ -1,15 +1,5 @@
 [
   {
-    "key": "laliga|alaves|espanyol|2026-12-04",
-    "competition": "laliga",
-    "home": "Alaves",
-    "away": "Espanyol",
-    "kickoff": "2026-12-04T20:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|racingsantander|deportivolacoruna|2026-12-05",
     "competition": "laliga",
     "home": "Racing Santander",
@@ -95,6 +85,16 @@
     "home": "Sevilla",
     "away": "Malaga",
     "kickoff": "2026-12-07T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|elche|sevilla|2026-12-11",
+    "competition": "laliga",
+    "home": "Elche",
+    "away": "Sevilla",
+    "kickoff": "2026-12-11T20:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

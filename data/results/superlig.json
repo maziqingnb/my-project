@@ -2,6 +2,17 @@
   {
     "competition": "superlig",
     "cls": "league",
+    "home": "加拉塔萨雷",
+    "away": "里泽体育",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-04",
+    "handicap_line": -1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
     "home": "Besiktas",
     "away": "加拉塔萨雷",
     "home_goals": 1,

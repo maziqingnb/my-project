@@ -1,15 +1,5 @@
 [
   {
-    "key": "bundesliga|bayernmunich|paderborn|2026-12-04",
-    "competition": "bundesliga",
-    "home": "Bayern Munich",
-    "away": "Paderborn",
-    "kickoff": "2026-12-04T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "bundesliga|augsburg|fckoln|2026-12-05",
     "competition": "bundesliga",
     "home": "Augsburg",
@@ -85,6 +75,16 @@
     "home": "Elversberg",
     "away": "Stuttgart",
     "kickoff": "2026-12-06T16:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|hamburgersv|schalke04|2026-12-11",
+    "competition": "bundesliga",
+    "home": "Hamburger SV",
+    "away": "Schalke 04",
+    "kickoff": "2026-12-11T19:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

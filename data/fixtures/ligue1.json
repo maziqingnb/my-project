@@ -1,15 +1,5 @@
 [
   {
-    "key": "ligue1|toulouse|parissaintgermain|2026-12-04",
-    "competition": "ligue1",
-    "home": "Toulouse",
-    "away": "Paris Saint-Germain",
-    "kickoff": "2026-12-04T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "ligue1|lille|auxerre|2026-12-05",
     "competition": "ligue1",
     "home": "Lille",
@@ -85,6 +75,16 @@
     "home": "Marseille",
     "away": "Nice",
     "kickoff": "2026-12-06T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|auxerre|toulouse|2026-12-11",
+    "competition": "ligue1",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "kickoff": "2026-12-11T19:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

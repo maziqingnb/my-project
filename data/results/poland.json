@@ -2,6 +2,17 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "KS莫摩斯",
+    "away": "哥罗纳",
+    "home_goals": 2,
+    "away_goals": 3,
+    "date": "2026-12-04",
+    "handicap_line": 0.0,
+    "total_line": 2.75
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "哥罗纳",
     "away": "克拉科维亚",
     "home_goals": 0,

@@ -1,15 +1,5 @@
 [
   {
-    "key": "primeira|葡萄牙体育|马里迪莫|2026-12-04",
-    "competition": "primeira",
-    "home": "葡萄牙体育",
-    "away": "马里迪莫",
-    "kickoff": "2026-12-04T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|葡萄牙国民|本菲卡|2026-12-05",
     "competition": "primeira",
     "home": "葡萄牙国民",
@@ -85,6 +75,16 @@
     "home": "艾华卡",
     "away": "摩里伦斯",
     "kickoff": "2026-12-07T20:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|维塞乌|阿罗卡|2026-12-11",
+    "competition": "primeira",
+    "home": "维塞乌",
+    "away": "阿罗卡",
+    "kickoff": "2026-12-11T20:15:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

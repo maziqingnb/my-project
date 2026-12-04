@@ -178,5 +178,35 @@
     "total_line": 224.0,
     "over": 1.91,
     "under": 1.97
+  },
+  {
+    "fixture_key": "nba|dallasmavericks|sanantoniospurs|2026-12-05",
+    "competition": "nba",
+    "home": "Dallas Mavericks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-05T02:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-04T20:08:57.637093+00:00",
+    "handicap_line": 8.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|dallasmavericks|sanantoniospurs|2026-12-05",
+    "competition": "nba",
+    "home": "Dallas Mavericks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-05T02:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-04T20:08:57.637093+00:00",
+    "handicap_line": 8.5,
+    "handicap_home": 2.01,
+    "handicap_away": 1.9,
+    "total_line": 224.0,
+    "over": 1.9,
+    "under": 1.99
   }
 ]
