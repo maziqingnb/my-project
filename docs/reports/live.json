@@ -1,4 +1,15 @@
 {
-  "generated_at": "2026-12-04T09:55:45.694563+00:00",
-  "matches": []
+  "generated_at": "2026-12-04T18:52:35.970940+00:00",
+  "matches": [
+    {
+      "fixture_key": "superlig|加拉塔萨雷|caykurrizespor|2026-12-04",
+      "competition": "superlig",
+      "home": "加拉塔萨雷",
+      "away": "Caykur Rizespor",
+      "kickoff": "2026-12-04T17:00:00",
+      "status": "live",
+      "home_goals": 3,
+      "away_goals": 2
+    }
+  ]
 }
