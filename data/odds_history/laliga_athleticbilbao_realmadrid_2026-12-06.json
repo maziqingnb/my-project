@@ -21,6 +21,21 @@
     "away": "Real Madrid",
     "kickoff": "2026-12-06T15:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-05T15:15:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 3.0,
+    "over": 0.89,
+    "under": 0.97
+  },
+  {
+    "fixture_key": "laliga|athleticbilbao|realmadrid|2026-12-06",
+    "competition": "laliga",
+    "home": "Athletic Bilbao",
+    "away": "Real Madrid",
+    "kickoff": "2026-12-06T15:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-05T17:44:30.807822+00:00",
     "handicap_line": 1.0,
     "handicap_home": 1.03,
@@ -28,5 +43,20 @@
     "total_line": 3.25,
     "over": 0.98,
     "under": 0.9
+  },
+  {
+    "fixture_key": "laliga|athleticbilbao|realmadrid|2026-12-06",
+    "competition": "laliga",
+    "home": "Athletic Bilbao",
+    "away": "Real Madrid",
+    "kickoff": "2026-12-06T15:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T23:39:42.867239+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 3.25,
+    "over": 1.01,
+    "under": 0.87
   }
 ]

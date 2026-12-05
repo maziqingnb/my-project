@@ -58,5 +58,35 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "greeksl|卡拉玛达|帕纳多里高斯|2026-12-12",
+    "competition": "greeksl",
+    "home": "卡拉玛达",
+    "away": "帕纳多里高斯",
+    "kickoff": "2026-12-12T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "greeksl|伊拉克里斯|阿里斯|2026-12-12",
+    "competition": "greeksl",
+    "home": "伊拉克里斯",
+    "away": "阿里斯",
+    "kickoff": "2026-12-12T15:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
+    "competition": "greeksl",
+    "home": "莱瓦贾科斯",
+    "away": "特里波利斯",
+    "kickoff": "2026-12-12T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

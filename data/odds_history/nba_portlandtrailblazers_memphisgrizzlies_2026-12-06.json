@@ -313,5 +313,35 @@
     "total_line": 223.0,
     "over": 1.88,
     "under": 2.0
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|memphisgrizzlies|2026-12-06",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-06T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-05T23:39:48.017826+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.96,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|memphisgrizzlies|2026-12-06",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-06T03:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-05T23:39:48.017826+00:00",
+    "handicap_line": -4.0,
+    "handicap_home": 1.98,
+    "handicap_away": 1.93,
+    "total_line": 223.0,
+    "over": 1.91,
+    "under": 1.98
   }
 ]

@@ -1,25 +1,5 @@
 [
   {
-    "key": "seriea|frosinone|intermilan|2026-12-05",
-    "competition": "seriea",
-    "home": "Frosinone",
-    "away": "Inter Milan",
-    "kickoff": "2026-12-05T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|napoli|lecce|2026-12-05",
-    "competition": "seriea",
-    "home": "Napoli",
-    "away": "Lecce",
-    "kickoff": "2026-12-05T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|genoa|torino|2026-12-06",
     "competition": "seriea",
     "home": "Genoa",
@@ -85,6 +65,36 @@
     "home": "Udinese",
     "away": "Frosinone",
     "kickoff": "2026-12-11T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|cagliari|venezia|2026-12-12",
+    "competition": "seriea",
+    "home": "Cagliari",
+    "away": "Venezia",
+    "kickoff": "2026-12-12T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|lecce|sassuolo|2026-12-12",
+    "competition": "seriea",
+    "home": "Lecce",
+    "away": "Sassuolo",
+    "kickoff": "2026-12-12T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|como|bologna|2026-12-12",
+    "competition": "seriea",
+    "home": "Como",
+    "away": "Bologna",
+    "kickoff": "2026-12-12T19:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

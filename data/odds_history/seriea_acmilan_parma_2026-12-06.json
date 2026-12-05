@@ -28,5 +28,35 @@
     "total_line": 2.75,
     "over": 0.82,
     "under": 1.04
+  },
+  {
+    "fixture_key": "seriea|acmilan|parma|2026-12-06",
+    "competition": "seriea",
+    "home": "AC Milan",
+    "away": "Parma",
+    "kickoff": "2026-12-06T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T19:45:00+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 2.75,
+    "over": 0.82,
+    "under": 1.04
+  },
+  {
+    "fixture_key": "seriea|acmilan|parma|2026-12-06",
+    "competition": "seriea",
+    "home": "AC Milan",
+    "away": "Parma",
+    "kickoff": "2026-12-06T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T23:39:41.298342+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 3.0,
+    "over": 0.9,
+    "under": 0.98
   }
 ]
