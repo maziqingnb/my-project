@@ -58,5 +58,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|utahjazz|milwaukeebucks|2026-12-06",
+    "competition": "nba",
+    "home": "Utah Jazz",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-06T22:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-05T23:49:50.126553+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.77,
+    "handicap_away": 2.06,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
