@@ -58,5 +58,35 @@
     "total_line": 2.5,
     "over": 0.93,
     "under": 0.93
+  },
+  {
+    "fixture_key": "primeira|布拉加|阿罗卡|2026-12-05",
+    "competition": "primeira",
+    "home": "布拉加",
+    "away": "阿罗卡",
+    "kickoff": "2026-12-05T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-04T20:30:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.5,
+    "over": 0.93,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "primeira|布拉加|阿罗卡|2026-12-05",
+    "competition": "primeira",
+    "home": "布拉加",
+    "away": "阿罗卡",
+    "kickoff": "2026-12-05T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T00:37:43.453310+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.08,
+    "handicap_away": 0.8,
+    "total_line": 2.5,
+    "over": 0.95,
+    "under": 0.91
   }
 ]

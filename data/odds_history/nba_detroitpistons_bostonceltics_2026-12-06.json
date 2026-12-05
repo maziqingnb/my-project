@@ -163,5 +163,20 @@
     "total_line": 207.5,
     "over": 1.93,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|detroitpistons|bostonceltics|2026-12-06",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Boston Celtics",
+    "kickoff": "2026-12-06T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-05T00:37:49.074920+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
