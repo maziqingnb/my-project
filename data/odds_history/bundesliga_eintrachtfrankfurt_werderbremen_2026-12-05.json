@@ -81,6 +81,21 @@
     "away": "Werder Bremen",
     "kickoff": "2026-12-05T17:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T17:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 3.25,
+    "over": 0.85,
+    "under": 1.01
+  },
+  {
+    "fixture_key": "bundesliga|eintrachtfrankfurt|werderbremen|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "kickoff": "2026-12-05T17:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:03.535885+00:00",
     "handicap_line": -0.25,
     "handicap_home": 0.82,
@@ -148,5 +163,20 @@
     "total_line": 3.25,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "bundesliga|eintrachtfrankfurt|werderbremen|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "kickoff": "2026-12-05T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T14:57:48.104401+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.87,
+    "handicap_away": 1.02,
+    "total_line": 3.25,
+    "over": 0.94,
+    "under": 0.94
   }
 ]

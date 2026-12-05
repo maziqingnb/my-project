@@ -1,15 +1,5 @@
 [
   {
-    "key": "epl|chelsea|liverpool|2026-12-05",
-    "competition": "epl",
-    "home": "Chelsea",
-    "away": "Liverpool",
-    "kickoff": "2026-12-05T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|bournemouth|hullcity|2026-12-05",
     "competition": "epl",
     "home": "Bournemouth",

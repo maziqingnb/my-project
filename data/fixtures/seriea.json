@@ -1,15 +1,5 @@
 [
   {
-    "key": "seriea|monza|como|2026-12-05",
-    "competition": "seriea",
-    "home": "Monza",
-    "away": "Como",
-    "kickoff": "2026-12-05T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|frosinone|intermilan|2026-12-05",
     "competition": "seriea",
     "home": "Frosinone",

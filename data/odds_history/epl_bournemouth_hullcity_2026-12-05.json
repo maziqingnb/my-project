@@ -81,6 +81,21 @@
     "away": "Hull City",
     "kickoff": "2026-12-05T15:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T15:00:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 3.0,
+    "over": 1.04,
+    "under": 0.82
+  },
+  {
+    "fixture_key": "epl|bournemouth|hullcity|2026-12-05",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Hull City",
+    "kickoff": "2026-12-05T15:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:09.768329+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.85,
@@ -148,5 +163,20 @@
     "total_line": 2.75,
     "over": 0.9,
     "under": 0.98
+  },
+  {
+    "fixture_key": "epl|bournemouth|hullcity|2026-12-05",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Hull City",
+    "kickoff": "2026-12-05T15:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T14:58:01.520444+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.08,
+    "handicap_away": 0.81,
+    "total_line": 2.75,
+    "over": 1.02,
+    "under": 0.87
   }
 ]

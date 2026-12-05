@@ -2,6 +2,17 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Racing Santander",
+    "away": "Deportivo La Coruna",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-12-05",
+    "handicap_line": -0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Alaves",
     "away": "Espanyol",
     "home_goals": 2,

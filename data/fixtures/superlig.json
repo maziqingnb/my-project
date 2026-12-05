@@ -1,25 +1,5 @@
 [
   {
-    "key": "superlig|科尼亚体育|加济安泰普大都会|2026-12-05",
-    "competition": "superlig",
-    "home": "科尼亚体育",
-    "away": "加济安泰普大都会",
-    "kickoff": "2026-12-05T10:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "superlig|阿美德|阿拉尼亚体育|2026-12-05",
-    "competition": "superlig",
-    "home": "阿美德",
-    "away": "阿拉尼亚体育",
-    "kickoff": "2026-12-05T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "superlig|伊斯坦布尔巴萨克塞尔|费内巴切|2026-12-05",
     "competition": "superlig",
     "home": "伊斯坦布尔巴萨克塞尔",

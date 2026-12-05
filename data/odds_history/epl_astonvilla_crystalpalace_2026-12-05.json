@@ -81,6 +81,21 @@
     "away": "Crystal Palace",
     "kickoff": "2026-12-05T15:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T15:00:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.07,
+    "handicap_away": 0.81,
+    "total_line": 3.0,
+    "over": 0.94,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "epl|astonvilla|crystalpalace|2026-12-05",
+    "competition": "epl",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-05T15:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:09.969558+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.85,
@@ -148,5 +163,20 @@
     "total_line": 3.0,
     "over": 1.04,
     "under": 0.84
+  },
+  {
+    "fixture_key": "epl|astonvilla|crystalpalace|2026-12-05",
+    "competition": "epl",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-05T15:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T14:58:01.520518+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.99,
+    "handicap_away": 0.9,
+    "total_line": 3.0,
+    "over": 0.95,
+    "under": 0.94
   }
 ]

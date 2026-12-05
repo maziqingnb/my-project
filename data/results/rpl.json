@@ -2,6 +2,28 @@
   {
     "competition": "rpl",
     "cls": "league",
+    "home": "罗迪纳莫斯科",
+    "away": "莫斯科中央陆军",
+    "home_goals": 7,
+    "away_goals": 3,
+    "date": "2026-12-05",
+    "handicap_line": 0.75,
+    "total_line": 3.0
+  },
+  {
+    "competition": "rpl",
+    "cls": "league",
+    "home": "阿克伦陶里亚蒂",
+    "away": "奥伦堡加索维克",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-05",
+    "handicap_line": 0.0,
+    "total_line": 2.5
+  },
+  {
+    "competition": "rpl",
+    "cls": "league",
     "home": "Dynamo Makhachkala",
     "away": "Krylia Sovetov",
     "home_goals": 1,

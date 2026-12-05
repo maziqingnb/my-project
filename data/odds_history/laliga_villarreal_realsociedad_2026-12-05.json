@@ -81,6 +81,21 @@
     "away": "Real Sociedad",
     "kickoff": "2026-12-05T17:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T17:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.25,
+    "over": 0.9,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "laliga|villarreal|realsociedad|2026-12-05",
+    "competition": "laliga",
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "kickoff": "2026-12-05T17:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:04.483891+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.86,
@@ -148,5 +163,20 @@
     "total_line": 3.25,
     "over": 0.84,
     "under": 1.04
+  },
+  {
+    "fixture_key": "laliga|villarreal|realsociedad|2026-12-05",
+    "competition": "laliga",
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "kickoff": "2026-12-05T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T14:57:48.356768+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.83,
+    "handicap_away": 1.06,
+    "total_line": 3.25,
+    "over": 0.82,
+    "under": 1.06
   }
 ]

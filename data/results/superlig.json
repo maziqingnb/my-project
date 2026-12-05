@@ -2,6 +2,28 @@
   {
     "competition": "superlig",
     "cls": "league",
+    "home": "科尼亚体育",
+    "away": "加济安泰普大都会",
+    "home_goals": 2,
+    "away_goals": 0,
+    "date": "2026-12-05",
+    "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
+    "home": "阿美德",
+    "away": "阿拉尼亚体育",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-05",
+    "handicap_line": -1.0,
+    "total_line": 2.75
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
     "home": "加拉塔萨雷",
     "away": "Caykur Rizespor",
     "home_goals": 3,

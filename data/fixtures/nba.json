@@ -110,20 +110,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
+    "key": "nba|chicagobulls|brooklynnets|2026-12-08",
     "competition": "nba",
-    "home": "New Orleans Pelicans",
-    "away": "Golden State Warriors",
+    "home": "Chicago Bulls",
+    "away": "Brooklyn Nets",
     "kickoff": "2026-12-08T01:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|chicagobulls|brooklynnets|2026-12-08",
+    "key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
     "competition": "nba",
-    "home": "Chicago Bulls",
-    "away": "Brooklyn Nets",
+    "home": "New Orleans Pelicans",
+    "away": "Golden State Warriors",
     "kickoff": "2026-12-08T01:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -210,20 +210,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|goldenstatewarriors|denvernuggets|2026-12-11",
+    "key": "nba|losangeleslakers|utahjazz|2026-12-11",
     "competition": "nba",
-    "home": "Golden State Warriors",
-    "away": "Denver Nuggets",
+    "home": "Los Angeles Lakers",
+    "away": "Utah Jazz",
     "kickoff": "2026-12-11T03:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|losangeleslakers|utahjazz|2026-12-11",
+    "key": "nba|goldenstatewarriors|denvernuggets|2026-12-11",
     "competition": "nba",
-    "home": "Los Angeles Lakers",
-    "away": "Utah Jazz",
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
     "kickoff": "2026-12-11T03:00:00",
     "status": "upcoming",
     "home_goals": null,

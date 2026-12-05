@@ -96,6 +96,21 @@
     "away": "波尔图",
     "kickoff": "2026-12-05T18:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T18:00:00+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.07,
+    "handicap_away": 0.81,
+    "total_line": 2.5,
+    "over": 0.99,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "primeira|圣克拉拉|波尔图|2026-12-05",
+    "competition": "primeira",
+    "home": "圣克拉拉",
+    "away": "波尔图",
+    "kickoff": "2026-12-05T18:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T20:08:50.471911+00:00",
     "handicap_line": 1.25,
     "handicap_home": 0.84,
@@ -148,5 +163,20 @@
     "total_line": 2.5,
     "over": 0.93,
     "under": 0.93
+  },
+  {
+    "fixture_key": "primeira|圣克拉拉|波尔图|2026-12-05",
+    "competition": "primeira",
+    "home": "圣克拉拉",
+    "away": "波尔图",
+    "kickoff": "2026-12-05T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T14:58:01.601689+00:00",
+    "handicap_line": 1.25,
+    "handicap_home": 0.8,
+    "handicap_away": 1.09,
+    "total_line": 2.5,
+    "over": 0.98,
+    "under": 0.88
   }
 ]
