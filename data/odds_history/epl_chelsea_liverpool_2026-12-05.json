@@ -51,6 +51,21 @@
     "away": "Liverpool",
     "kickoff": "2026-12-05T12:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T12:30:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 3.25,
+    "over": 1.04,
+    "under": 0.82
+  },
+  {
+    "fixture_key": "epl|chelsea|liverpool|2026-12-05",
+    "competition": "epl",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "kickoff": "2026-12-05T12:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:08.668489+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.83,
@@ -88,5 +103,20 @@
     "total_line": 3.25,
     "over": 1.05,
     "under": 0.83
+  },
+  {
+    "fixture_key": "epl|chelsea|liverpool|2026-12-05",
+    "competition": "epl",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "kickoff": "2026-12-05T12:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T05:24:59.625238+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.82,
+    "handicap_away": 1.07,
+    "total_line": 3.0,
+    "over": 0.87,
+    "under": 1.01
   }
 ]

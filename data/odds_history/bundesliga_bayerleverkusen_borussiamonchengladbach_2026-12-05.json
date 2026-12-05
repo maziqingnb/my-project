@@ -51,6 +51,21 @@
     "away": "Borussia Monchengladbach",
     "kickoff": "2026-12-05T14:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T14:30:00+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 3.75,
+    "over": 0.98,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "bundesliga|bayerleverkusen|borussiamonchengladbach|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Monchengladbach",
+    "kickoff": "2026-12-05T14:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:02.749912+00:00",
     "handicap_line": -1.75,
     "handicap_home": 0.95,
@@ -88,5 +103,20 @@
     "total_line": 3.75,
     "over": 0.99,
     "under": 0.89
+  },
+  {
+    "fixture_key": "bundesliga|bayerleverkusen|borussiamonchengladbach|2026-12-05",
+    "competition": "bundesliga",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Monchengladbach",
+    "kickoff": "2026-12-05T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T05:25:06.172198+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.89,
+    "total_line": 3.75,
+    "over": 0.92,
+    "under": 0.96
   }
 ]

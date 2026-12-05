@@ -51,6 +51,21 @@
     "away": "Auxerre",
     "kickoff": "2026-12-05T16:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T16:15:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 2.5,
+    "over": 0.84,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "ligue1|lille|auxerre|2026-12-05",
+    "competition": "ligue1",
+    "home": "Lille",
+    "away": "Auxerre",
+    "kickoff": "2026-12-05T16:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:08.462845+00:00",
     "handicap_line": -1.25,
     "handicap_home": 1.04,
@@ -88,5 +103,20 @@
     "total_line": 2.5,
     "over": 0.87,
     "under": 1.0
+  },
+  {
+    "fixture_key": "ligue1|lille|auxerre|2026-12-05",
+    "competition": "ligue1",
+    "home": "Lille",
+    "away": "Auxerre",
+    "kickoff": "2026-12-05T16:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T05:25:01.279514+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 2.5,
+    "over": 0.83,
+    "under": 1.05
   }
 ]

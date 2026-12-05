@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:08:18.042468+00:00",
+  "generated_at": "2026-12-05T05:24:27.712071+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|atlantahawks|philadelphia76ers|2026-12-05",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Atlanta Hawks",
-      "away": "Philadelphia 76ers",
-      "kickoff": "2026-12-05T00:00:00"
-    },
-    {
-      "fixture_key": "nba|dallasmavericks|sanantoniospurs|2026-12-05",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Dallas Mavericks",
-      "away": "San Antonio Spurs",
-      "kickoff": "2026-12-05T02:30:00"
-    },
     {
       "fixture_key": "rpl|阿克伦陶里亚蒂|奥伦堡加索维克|2026-12-05",
       "competition": "rpl",
@@ -1342,6 +1322,16 @@
       "kickoff": "2026-12-09T17:45:00"
     },
     {
+      "fixture_key": "laliga|rayovallecano|athleticbilbao|2026-12-09",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Bilbao",
+      "kickoff": "2026-12-09T19:00:00"
+    },
+    {
       "fixture_key": "ucl|arsenal|realmadrid|2026-12-09",
       "competition": "ucl",
       "competition_name": "欧洲冠军联赛",
@@ -1410,6 +1400,16 @@
       "home": "Stuttgart",
       "away": "Lille",
       "kickoff": "2026-12-09T20:00:00"
+    },
+    {
+      "fixture_key": "intl_friendly|秘鲁|巴拿马|2026-12-09",
+      "competition": "intl_friendly",
+      "competition_name": "国家队友谊赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "秘鲁",
+      "away": "巴拿马",
+      "kickoff": "2026-12-09T23:00:00"
     },
     {
       "fixture_key": "europa_league|贝尔谢巴工人|juventus|2026-12-10",
