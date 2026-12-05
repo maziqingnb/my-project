@@ -1,4 +1,75 @@
 {
-  "generated_at": "2026-12-05T09:42:54.707358+00:00",
-  "matches": []
+  "generated_at": "2026-12-05T18:27:34.161600+00:00",
+  "matches": [
+    {
+      "fixture_key": "epl|manchesterunited|coventrycity|2026-12-05",
+      "competition": "epl",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "kickoff": "2026-12-05T16:35:00",
+      "status": "live",
+      "home_goals": 3,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "epl|nottinghamforest|brighton|2026-12-05",
+      "competition": "epl",
+      "home": "Nottingham Forest",
+      "away": "Brighton",
+      "kickoff": "2026-12-05T17:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "laliga|villarreal|realsociedad|2026-12-05",
+      "competition": "laliga",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "kickoff": "2026-12-05T17:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "seriea|frosinone|intermilan|2026-12-05",
+      "competition": "seriea",
+      "home": "Frosinone",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-05T17:00:00",
+      "status": "live",
+      "home_goals": 4,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "bundesliga|eintrachtfrankfurt|werderbremen|2026-12-05",
+      "competition": "bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-05T17:30:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "primeira|santaclara|fcporto|2026-12-05",
+      "competition": "primeira",
+      "home": "Santa Clara",
+      "away": "FC Porto",
+      "kickoff": "2026-12-05T18:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "rpl|akhmatgrozny|lokomotivmoscow|2026-12-05",
+      "competition": "rpl",
+      "home": "Akhmat Grozny",
+      "away": "Lokomotiv Moscow",
+      "kickoff": "2026-12-05T16:45:00",
+      "status": "live",
+      "home_goals": 2,
+      "away_goals": 2
+    }
+  ]
 }

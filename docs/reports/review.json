@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-05T17:44:54.748280+00:00",
-  "total_missed": 58,
+  "generated_at": "2026-12-05T18:27:39.202999+00:00",
+  "total_missed": 59,
   "days": [
+    {
+      "date": "2026-12-05",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "rpl",
+          "home": "圣彼得堡泽尼特",
+          "away": "加里宁格勒波罗的海",
+          "kickoff": "2026-12-05T14:30:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "主队（让 1）",
+          "side": "home",
+          "line": -1.0,
+          "score": 70.2,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 1,
+          "book": "盘口 主让1 → 主让1，水位 主1.03/0.85 → 主0.92/0.97",
+          "diagnosis": [
+            "盘口 主让1 → 主让1，水位 主1.03/0.85 → 主0.92/0.97",
+            "最终 1-1，推荐侧相对盘口 -1.00 球（未打穿）"
+          ],
+          "note": "主队（让 1） · 最终 1-1（主队净胜 0），未打穿",
+          "signals": {
+            "line_desc": "盘口不变",
+            "water_desc": "主队降水 1.03->0.92",
+            "line_first": -1.0,
+            "line_last": -1.0,
+            "home_water_first": 1.03,
+            "home_water_last": 0.92,
+            "away_water_first": 0.85,
+            "away_water_last": 0.97,
+            "conflict": false
+          },
+          "reasons": [
+            "亚盘 盘口不变",
+            "主队降水 1.03->0.92",
+            "主队近5场 3胜1平1负，场均进2.4/失1.2",
+            "客队近5场 3胜1平1负，场均进1.2/失0.6",
+            "交手1次：主队1胜0平0负"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "missed": 1,
