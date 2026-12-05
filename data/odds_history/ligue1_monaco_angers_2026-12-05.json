@@ -81,6 +81,21 @@
     "away": "Angers",
     "kickoff": "2026-12-05T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T19:45:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.88,
+    "handicap_away": 1.0,
+    "total_line": 3.0,
+    "over": 0.85,
+    "under": 1.01
+  },
+  {
+    "fixture_key": "ligue1|monaco|angers|2026-12-05",
+    "competition": "ligue1",
+    "home": "Monaco",
+    "away": "Angers",
+    "kickoff": "2026-12-05T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T20:08:48.817956+00:00",
     "handicap_line": -1.75,
     "handicap_home": 0.93,
@@ -118,5 +133,20 @@
     "total_line": 3.0,
     "over": 0.84,
     "under": 1.04
+  },
+  {
+    "fixture_key": "ligue1|monaco|angers|2026-12-05",
+    "competition": "ligue1",
+    "home": "Monaco",
+    "away": "Angers",
+    "kickoff": "2026-12-05T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T08:46:34.147563+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 3.0,
+    "over": 0.85,
+    "under": 1.03
   }
 ]

@@ -81,6 +81,21 @@
     "away": "Celta Vigo",
     "kickoff": "2026-12-05T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T20:00:00+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.89,
+    "total_line": 4.0,
+    "over": 0.9,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "laliga|barcelona|celtavigo|2026-12-05",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "kickoff": "2026-12-05T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T20:08:47.443004+00:00",
     "handicap_line": -2.25,
     "handicap_home": 0.95,
@@ -118,5 +133,20 @@
     "total_line": 3.75,
     "over": 1.08,
     "under": 0.8
+  },
+  {
+    "fixture_key": "laliga|barcelona|celtavigo|2026-12-05",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "kickoff": "2026-12-05T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T08:46:25.949872+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.85,
+    "handicap_away": 1.04,
+    "total_line": 3.5,
+    "over": 0.92,
+    "under": 0.96
   }
 ]

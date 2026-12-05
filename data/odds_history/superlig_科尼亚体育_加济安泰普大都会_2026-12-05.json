@@ -66,6 +66,21 @@
     "away": "加济安泰普大都会",
     "kickoff": "2026-12-05T10:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T10:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.5,
+    "over": 0.87,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "superlig|科尼亚体育|加济安泰普大都会|2026-12-05",
+    "competition": "superlig",
+    "home": "科尼亚体育",
+    "away": "加济安泰普大都会",
+    "kickoff": "2026-12-05T10:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:12.895756+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.93,
@@ -118,5 +133,20 @@
     "total_line": 2.5,
     "over": 0.94,
     "under": 0.93
+  },
+  {
+    "fixture_key": "superlig|科尼亚体育|加济安泰普大都会|2026-12-05",
+    "competition": "superlig",
+    "home": "科尼亚体育",
+    "away": "加济安泰普大都会",
+    "kickoff": "2026-12-05T10:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T08:46:39.859632+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.04,
+    "handicap_away": 0.85,
+    "total_line": 2.5,
+    "over": 0.97,
+    "under": 0.9
   }
 ]

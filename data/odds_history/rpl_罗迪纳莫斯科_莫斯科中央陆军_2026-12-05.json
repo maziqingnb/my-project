@@ -66,6 +66,21 @@
     "away": "莫斯科中央陆军",
     "kickoff": "2026-12-05T12:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T12:15:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.83,
+    "handicap_away": 1.05,
+    "total_line": 3.0,
+    "over": 0.89,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "rpl|罗迪纳莫斯科|莫斯科中央陆军|2026-12-05",
+    "competition": "rpl",
+    "home": "罗迪纳莫斯科",
+    "away": "莫斯科中央陆军",
+    "kickoff": "2026-12-05T12:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:11.480703+00:00",
     "handicap_line": 0.75,
     "handicap_home": 0.94,
@@ -118,5 +133,20 @@
     "total_line": 3.0,
     "over": 0.93,
     "under": 0.94
+  },
+  {
+    "fixture_key": "rpl|罗迪纳莫斯科|莫斯科中央陆军|2026-12-05",
+    "competition": "rpl",
+    "home": "罗迪纳莫斯科",
+    "away": "莫斯科中央陆军",
+    "kickoff": "2026-12-05T12:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T08:46:36.134050+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.9,
+    "handicap_away": 0.99,
+    "total_line": 3.0,
+    "over": 0.89,
+    "under": 0.98
   }
 ]

@@ -66,6 +66,21 @@
     "away": "加里宁格勒波罗的海",
     "kickoff": "2026-12-05T14:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T14:30:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 2.25,
+    "over": 0.85,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "rpl|圣彼得堡泽尼特|加里宁格勒波罗的海|2026-12-05",
+    "competition": "rpl",
+    "home": "圣彼得堡泽尼特",
+    "away": "加里宁格勒波罗的海",
+    "kickoff": "2026-12-05T14:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:13.971616+00:00",
     "handicap_line": -1.0,
     "handicap_home": 1.03,
@@ -118,5 +133,20 @@
     "total_line": 2.5,
     "over": 1.03,
     "under": 0.84
+  },
+  {
+    "fixture_key": "rpl|圣彼得堡泽尼特|加里宁格勒波罗的海|2026-12-05",
+    "competition": "rpl",
+    "home": "圣彼得堡泽尼特",
+    "away": "加里宁格勒波罗的海",
+    "kickoff": "2026-12-05T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T08:46:36.360690+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.92,
+    "handicap_away": 0.97,
+    "total_line": 2.5,
+    "over": 0.99,
+    "under": 0.88
   }
 ]

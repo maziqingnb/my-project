@@ -66,6 +66,21 @@
     "away": "Mainz",
     "kickoff": "2026-12-05T14:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-04T14:30:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 3.5,
+    "over": 0.88,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "bundesliga|rbleipzig|mainz|2026-12-05",
+    "competition": "bundesliga",
+    "home": "RB Leipzig",
+    "away": "Mainz",
+    "kickoff": "2026-12-05T14:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-04T17:43:03.109145+00:00",
     "handicap_line": -1.25,
     "handicap_home": 1.03,
@@ -118,5 +133,20 @@
     "total_line": 3.5,
     "over": 0.89,
     "under": 0.99
+  },
+  {
+    "fixture_key": "bundesliga|rbleipzig|mainz|2026-12-05",
+    "competition": "bundesliga",
+    "home": "RB Leipzig",
+    "away": "Mainz",
+    "kickoff": "2026-12-05T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T08:46:29.509493+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.86,
+    "handicap_away": 1.03,
+    "total_line": 3.5,
+    "over": 0.96,
+    "under": 0.92
   }
 ]
