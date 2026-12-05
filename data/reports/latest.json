@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T18:27:39.093024+00:00",
+  "generated_at": "2026-12-05T22:26:42.619298+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
   "total": 0,
   "stats": {
     "overall": {
       "counts": {
-        "win": 98,
+        "win": 99,
         "half_win": 8,
         "push": 9,
         "half_loss": 6,
         "loss": 42
       },
-      "settled": 154,
-      "hit": 106,
-      "rate": 68.8
+      "settled": 155,
+      "hit": 107,
+      "rate": 69.0
     },
     "by_market": {
       "handicap": {
@@ -31,15 +31,15 @@
       },
       "totals": {
         "counts": {
-          "win": 57,
+          "win": 58,
           "half_win": 5,
           "push": 5,
           "half_loss": 4,
           "loss": 26
         },
-        "settled": 92,
-        "hit": 62,
-        "rate": 67.4
+        "settled": 93,
+        "hit": 63,
+        "rate": 67.7
       }
     },
     "by_competition": {
@@ -249,15 +249,15 @@
       },
       "seriea": {
         "counts": {
-          "win": 8,
+          "win": 9,
           "half_win": 2,
           "push": 0,
           "half_loss": 1,
           "loss": 1
         },
-        "settled": 12,
-        "hit": 10,
-        "rate": 83.3
+        "settled": 13,
+        "hit": 11,
+        "rate": 84.6
       },
       "superlig": {
         "counts": {
@@ -311,15 +311,15 @@
       },
       "football": {
         "counts": {
-          "win": 97,
+          "win": 98,
           "half_win": 8,
           "push": 9,
           "half_loss": 6,
           "loss": 41
         },
-        "settled": 152,
-        "hit": 105,
-        "rate": 69.1
+        "settled": 153,
+        "hit": 106,
+        "rate": 69.3
       }
     }
   },

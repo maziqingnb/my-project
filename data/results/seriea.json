@@ -2,12 +2,34 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Frosinone",
+    "away": "Inter Milan",
+    "home_goals": 4,
+    "away_goals": 4,
+    "date": "2026-12-05",
+    "handicap_line": 1.25,
+    "total_line": 4.0
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Monza",
     "away": "Como",
     "home_goals": 2,
     "away_goals": 0,
     "date": "2026-12-05",
     "handicap_line": 1.0,
+    "total_line": 3.0
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
+    "home": "Napoli",
+    "away": "Lecce",
+    "home_goals": 0,
+    "away_goals": 1,
+    "date": "2026-12-05",
+    "handicap_line": -1.5,
     "total_line": 3.0
   },
   {
