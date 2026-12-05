@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "primeira|埃斯托里尔|吉马良斯|2026-12-06",
+    "competition": "primeira",
+    "home": "埃斯托里尔",
+    "away": "吉马良斯",
+    "kickoff": "2026-12-06T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T17:44:29.398575+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 2.75,
+    "over": 0.98,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "primeira|埃斯托里尔|吉马良斯|2026-12-06",
+    "competition": "primeira",
+    "home": "埃斯托里尔",
+    "away": "吉马良斯",
+    "kickoff": "2026-12-06T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T18:00:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.83,
+    "handicap_away": 1.05,
+    "total_line": 2.75,
+    "over": 0.86,
+    "under": 1.0
+  }
+]

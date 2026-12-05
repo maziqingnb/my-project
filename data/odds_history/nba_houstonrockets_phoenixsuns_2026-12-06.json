@@ -43,5 +43,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|houstonrockets|phoenixsuns|2026-12-06",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-06T20:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-05T17:44:38.104442+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

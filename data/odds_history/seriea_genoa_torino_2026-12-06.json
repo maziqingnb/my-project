@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "seriea|genoa|torino|2026-12-06",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Torino",
+    "kickoff": "2026-12-06T11:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T11:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.92,
+    "total_line": 2.25,
+    "over": 0.97,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "seriea|genoa|torino|2026-12-06",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Torino",
+    "kickoff": "2026-12-06T11:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T17:44:34.251216+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.25,
+    "over": 1.02,
+    "under": 0.86
+  }
+]

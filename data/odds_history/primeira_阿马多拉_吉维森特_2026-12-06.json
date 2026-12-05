@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "primeira|阿马多拉|吉维森特|2026-12-06",
+    "competition": "primeira",
+    "home": "阿马多拉",
+    "away": "吉维森特",
+    "kickoff": "2026-12-06T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T15:30:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 2.25,
+    "over": 0.84,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "primeira|阿马多拉|吉维森特|2026-12-06",
+    "competition": "primeira",
+    "home": "阿马多拉",
+    "away": "吉维森特",
+    "kickoff": "2026-12-06T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T17:44:29.398490+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.07,
+    "handicap_away": 0.81,
+    "total_line": 2.25,
+    "over": 0.82,
+    "under": 1.04
+  }
+]

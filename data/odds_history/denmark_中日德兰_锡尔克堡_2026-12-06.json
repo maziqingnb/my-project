@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "denmark|中日德兰|锡尔克堡|2026-12-06",
+    "competition": "denmark",
+    "home": "中日德兰",
+    "away": "锡尔克堡",
+    "kickoff": "2026-12-06T13:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T13:00:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.01,
+    "handicap_away": 0.87,
+    "total_line": 3.5,
+    "over": 1.03,
+    "under": 0.84
+  },
+  {
+    "fixture_key": "denmark|中日德兰|锡尔克堡|2026-12-06",
+    "competition": "denmark",
+    "home": "中日德兰",
+    "away": "锡尔克堡",
+    "kickoff": "2026-12-06T13:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T17:44:43.482244+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.25,
+    "over": 0.88,
+    "under": 0.99
+  }
+]

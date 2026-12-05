@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "ligue1|marseille|nice|2026-12-06",
+    "competition": "ligue1",
+    "home": "Marseille",
+    "away": "Nice",
+    "kickoff": "2026-12-06T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T17:44:27.811398+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.0,
+    "over": 0.84,
+    "under": 1.03
+  },
+  {
+    "fixture_key": "ligue1|marseille|nice|2026-12-06",
+    "competition": "ligue1",
+    "home": "Marseille",
+    "away": "Nice",
+    "kickoff": "2026-12-06T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-05T19:45:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.0,
+    "over": 0.93,
+    "under": 0.93
+  }
+]
