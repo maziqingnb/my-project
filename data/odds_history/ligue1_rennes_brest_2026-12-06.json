@@ -51,6 +51,21 @@
     "away": "Brest",
     "kickoff": "2026-12-06T16:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-05T16:15:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 2.75,
+    "over": 0.8,
+    "under": 1.06
+  },
+  {
+    "fixture_key": "ligue1|rennes|brest|2026-12-06",
+    "competition": "ligue1",
+    "home": "Rennes",
+    "away": "Brest",
+    "kickoff": "2026-12-06T16:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-05T17:44:27.811322+00:00",
     "handicap_line": -0.5,
     "handicap_home": 1.02,
@@ -88,5 +103,20 @@
     "total_line": 2.75,
     "over": 0.82,
     "under": 1.05
+  },
+  {
+    "fixture_key": "ligue1|rennes|brest|2026-12-06",
+    "competition": "ligue1",
+    "home": "Rennes",
+    "away": "Brest",
+    "kickoff": "2026-12-06T16:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T05:04:20.448117+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.06,
+    "handicap_away": 0.83,
+    "total_line": 2.75,
+    "over": 0.82,
+    "under": 1.06
   }
 ]
