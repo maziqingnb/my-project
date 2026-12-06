@@ -96,6 +96,21 @@
     "away": "哥本哈根",
     "kickoff": "2026-12-06T17:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-05T17:00:00+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 0.92,
+    "handicap_away": 0.96,
+    "total_line": 2.75,
+    "over": 1.04,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "denmark|霍森斯|哥本哈根|2026-12-06",
+    "competition": "denmark",
+    "home": "霍森斯",
+    "away": "哥本哈根",
+    "kickoff": "2026-12-06T17:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-05T17:44:46.095899+00:00",
     "handicap_line": 1.0,
     "handicap_home": 0.96,
@@ -178,5 +193,20 @@
     "total_line": 2.5,
     "over": 0.97,
     "under": 0.9
+  },
+  {
+    "fixture_key": "denmark|霍森斯|哥本哈根|2026-12-06",
+    "competition": "denmark",
+    "home": "霍森斯",
+    "away": "哥本哈根",
+    "kickoff": "2026-12-06T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T15:13:33.561039+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 0.87,
+    "handicap_away": 1.02,
+    "total_line": 2.5,
+    "over": 0.99,
+    "under": 0.88
   }
 ]

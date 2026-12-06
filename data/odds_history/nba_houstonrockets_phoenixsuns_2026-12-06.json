@@ -178,5 +178,35 @@
     "total_line": 221.5,
     "over": 1.94,
     "under": 1.94
+  },
+  {
+    "fixture_key": "nba|houstonrockets|phoenixsuns|2026-12-06",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-06T20:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-06T15:13:27.425070+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.93,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|houstonrockets|phoenixsuns|2026-12-06",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-06T20:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-06T15:13:27.425070+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.91,
+    "handicap_away": 2.0,
+    "total_line": 221.5,
+    "over": 1.93,
+    "under": 1.95
   }
 ]
