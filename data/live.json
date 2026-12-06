@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:27:31.625219+00:00",
+  "generated_at": "2026-12-06T23:17:37.115485+00:00",
   "matches": [
     {
       "fixture_key": "argentina|河床|阿根廷独立|2026-12-06",
@@ -8,17 +8,7 @@
       "away": "阿根廷独立",
       "kickoff": "2026-12-06T22:00:00",
       "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "mls|fcdallas|stlouiscitysc|2026-12-06",
-      "competition": "mls",
-      "home": "FC Dallas",
-      "away": "St. Louis CITY SC",
-      "kickoff": "2026-12-06T20:30:00",
-      "status": "live",
-      "home_goals": 0,
+      "home_goals": 3,
       "away_goals": 1
     }
   ]
