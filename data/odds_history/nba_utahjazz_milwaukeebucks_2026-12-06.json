@@ -223,5 +223,35 @@
     "total_line": 231.0,
     "over": 1.92,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|utahjazz|milwaukeebucks|2026-12-06",
+    "competition": "nba",
+    "home": "Utah Jazz",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-06T22:12:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-06T23:49:03.374127+00:00",
+    "handicap_line": -7.5,
+    "handicap_home": 1.8,
+    "handicap_away": 1.94,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|utahjazz|milwaukeebucks|2026-12-06",
+    "competition": "nba",
+    "home": "Utah Jazz",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-06T22:12:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-06T23:49:03.374127+00:00",
+    "handicap_line": -5.0,
+    "handicap_home": 1.86,
+    "handicap_away": 1.93,
+    "total_line": 236.5,
+    "over": 1.9,
+    "under": 1.88
   }
 ]

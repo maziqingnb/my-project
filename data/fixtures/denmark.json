@@ -1,25 +1,5 @@
 [
   {
-    "key": "denmark|布隆德比|欧登塞|2026-12-06",
-    "competition": "denmark",
-    "home": "布隆德比",
-    "away": "欧登塞",
-    "kickoff": "2026-12-06T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "denmark|霍森斯|哥本哈根|2026-12-06",
-    "competition": "denmark",
-    "home": "霍森斯",
-    "away": "哥本哈根",
-    "kickoff": "2026-12-06T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "denmark|维堡|桑德捷斯基|2026-12-07",
     "competition": "denmark",
     "home": "维堡",

@@ -1,35 +1,5 @@
 [
   {
-    "key": "laliga|athleticbilbao|realmadrid|2026-12-06",
-    "competition": "laliga",
-    "home": "Athletic Bilbao",
-    "away": "Real Madrid",
-    "kickoff": "2026-12-06T15:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "laliga|getafe|valencia|2026-12-06",
-    "competition": "laliga",
-    "home": "Getafe",
-    "away": "Valencia",
-    "kickoff": "2026-12-06T17:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "laliga|atleticomadrid|realbetis|2026-12-06",
-    "competition": "laliga",
-    "home": "Atletico Madrid",
-    "away": "Real Betis",
-    "kickoff": "2026-12-06T20:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|sevilla|malaga|2026-12-07",
     "competition": "laliga",
     "home": "Sevilla",
@@ -95,6 +65,46 @@
     "home": "Real Betis",
     "away": "Racing Santander",
     "kickoff": "2026-12-12T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|atleticomadrid|valencia|2026-12-13",
+    "competition": "laliga",
+    "home": "Atletico Madrid",
+    "away": "Valencia",
+    "kickoff": "2026-12-13T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|deportivolacoruna|athleticbilbao|2026-12-13",
+    "competition": "laliga",
+    "home": "Deportivo La Coruna",
+    "away": "Athletic Bilbao",
+    "kickoff": "2026-12-13T15:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|realsociedad|getafe|2026-12-13",
+    "competition": "laliga",
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "kickoff": "2026-12-13T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|realmadrid|osasuna|2026-12-13",
+    "competition": "laliga",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "kickoff": "2026-12-13T20:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

@@ -238,5 +238,35 @@
     "total_line": 221.5,
     "over": 1.93,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|orlandomagic|2026-12-06",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-06T23:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-06T23:49:03.374127+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.82,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|orlandomagic|2026-12-06",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-06T23:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-06T23:49:03.374127+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.9,
+    "handicap_away": 1.88,
+    "total_line": 199.5,
+    "over": 1.88,
+    "under": 1.91
   }
 ]

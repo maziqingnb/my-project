@@ -1,15 +1,5 @@
 [
   {
-    "key": "superlig|特拉布宗体育|科鲁姆|2026-12-06",
-    "competition": "superlig",
-    "home": "特拉布宗体育",
-    "away": "科鲁姆",
-    "kickoff": "2026-12-06T16:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "superlig|卡斯帕萨|哥兹塔比|2026-12-07",
     "competition": "superlig",
     "home": "卡斯帕萨",
@@ -55,6 +45,46 @@
     "home": "埃于普体育",
     "away": "加拉塔萨雷",
     "kickoff": "2026-12-12T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "superlig|科贾埃利体育|根克勒比利吉|2026-12-13",
+    "competition": "superlig",
+    "home": "科贾埃利体育",
+    "away": "根克勒比利吉",
+    "kickoff": "2026-12-13T10:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "superlig|哥兹塔比|科尼亚体育|2026-12-13",
+    "competition": "superlig",
+    "home": "哥兹塔比",
+    "away": "科尼亚体育",
+    "kickoff": "2026-12-13T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "superlig|里泽体育|伊斯坦布尔巴萨克塞尔|2026-12-13",
+    "competition": "superlig",
+    "home": "里泽体育",
+    "away": "伊斯坦布尔巴萨克塞尔",
+    "kickoff": "2026-12-13T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "superlig|费内巴切|特拉布宗体育|2026-12-13",
+    "competition": "superlig",
+    "home": "费内巴切",
+    "away": "特拉布宗体育",
+    "kickoff": "2026-12-13T16:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

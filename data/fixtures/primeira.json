@@ -1,45 +1,5 @@
 [
   {
-    "key": "primeira|阿马多拉|吉维森特|2026-12-06",
-    "competition": "primeira",
-    "home": "阿马多拉",
-    "away": "吉维森特",
-    "kickoff": "2026-12-06T15:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|里奥阿维|卡萨比亚|2026-12-06",
-    "competition": "primeira",
-    "home": "里奥阿维",
-    "away": "卡萨比亚",
-    "kickoff": "2026-12-06T15:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|埃斯托里尔|吉马良斯|2026-12-06",
-    "competition": "primeira",
-    "home": "埃斯托里尔",
-    "away": "吉马良斯",
-    "kickoff": "2026-12-06T18:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|法马利康|维塞乌|2026-12-06",
-    "competition": "primeira",
-    "home": "法马利康",
-    "away": "维塞乌",
-    "kickoff": "2026-12-06T20:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|艾华卡|摩里伦斯|2026-12-07",
     "competition": "primeira",
     "home": "艾华卡",
@@ -85,6 +45,46 @@
     "home": "吉维森特",
     "away": "葡萄牙体育",
     "kickoff": "2026-12-12T20:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|卡萨比亚|葡萄牙国民|2026-12-13",
+    "competition": "primeira",
+    "home": "卡萨比亚",
+    "away": "葡萄牙国民",
+    "kickoff": "2026-12-13T15:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|摩里伦斯|法马利康|2026-12-13",
+    "competition": "primeira",
+    "home": "摩里伦斯",
+    "away": "法马利康",
+    "kickoff": "2026-12-13T15:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|吉马良斯|艾华卡|2026-12-13",
+    "competition": "primeira",
+    "home": "吉马良斯",
+    "away": "艾华卡",
+    "kickoff": "2026-12-13T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|波尔图|阿马多拉|2026-12-13",
+    "competition": "primeira",
+    "home": "波尔图",
+    "away": "阿马多拉",
+    "kickoff": "2026-12-13T20:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
