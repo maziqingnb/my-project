@@ -2,6 +2,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "AC Milan",
+    "away": "Parma",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-06",
+    "handicap_line": -1.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Genoa",
     "away": "Torino",
     "home_goals": 2,
@@ -9,6 +20,17 @@
     "date": "2026-12-06",
     "handicap_line": -0.25,
     "total_line": 2.25
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
+    "home": "Juventus",
+    "away": "Udinese",
+    "home_goals": 4,
+    "away_goals": 0,
+    "date": "2026-12-06",
+    "handicap_line": -1.25,
+    "total_line": 2.75
   },
   {
     "competition": "seriea",

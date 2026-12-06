@@ -1,125 +1,25 @@
 {
-  "generated_at": "2026-12-06T17:03:19.941671+00:00",
+  "generated_at": "2026-12-06T22:27:31.625219+00:00",
   "matches": [
     {
-      "fixture_key": "epl|tottenhamhotspur|arsenal|2026-12-06",
-      "competition": "epl",
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "kickoff": "2026-12-06T16:30:00",
+      "fixture_key": "argentina|河床|阿根廷独立|2026-12-06",
+      "competition": "argentina",
+      "home": "河床",
+      "away": "阿根廷独立",
+      "kickoff": "2026-12-06T22:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "mls|fcdallas|stlouiscitysc|2026-12-06",
+      "competition": "mls",
+      "home": "FC Dallas",
+      "away": "St. Louis CITY SC",
+      "kickoff": "2026-12-06T20:30:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "laliga|athleticbilbao|realmadrid|2026-12-06",
-      "competition": "laliga",
-      "home": "Athletic Bilbao",
-      "away": "Real Madrid",
-      "kickoff": "2026-12-06T15:15:00",
-      "status": "live",
-      "home_goals": 1,
       "away_goals": 1
-    },
-    {
-      "fixture_key": "seriea|juventus|udinese|2026-12-06",
-      "competition": "seriea",
-      "home": "Juventus",
-      "away": "Udinese",
-      "kickoff": "2026-12-06T17:00:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "bundesliga|elversberg|stuttgart|2026-12-06",
-      "competition": "bundesliga",
-      "home": "Elversberg",
-      "away": "Stuttgart",
-      "kickoff": "2026-12-06T16:30:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "ligue1|rennes|brest|2026-12-06",
-      "competition": "ligue1",
-      "home": "Rennes",
-      "away": "Brest",
-      "kickoff": "2026-12-06T16:15:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 1
-    },
-    {
-      "fixture_key": "primeira|estrela|gilvicente|2026-12-06",
-      "competition": "primeira",
-      "home": "Estrela",
-      "away": "Gil Vicente",
-      "kickoff": "2026-12-06T15:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "primeira|rioave|casapia|2026-12-06",
-      "competition": "primeira",
-      "home": "Rio Ave",
-      "away": "Casa Pia",
-      "kickoff": "2026-12-06T15:30:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 1
-    },
-    {
-      "fixture_key": "rpl|krasnodar|rubinkazan|2026-12-06",
-      "competition": "rpl",
-      "home": "Krasnodar",
-      "away": "Rubin Kazan",
-      "kickoff": "2026-12-06T16:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "superlig|trabzonspor|orumfk|2026-12-06",
-      "competition": "superlig",
-      "home": "Trabzonspor",
-      "away": "Çorum FK",
-      "kickoff": "2026-12-06T16:00:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "greeksl|panathinaikos|aris|2026-12-06",
-      "competition": "greeksl",
-      "home": "Panathinaikos",
-      "away": "Aris",
-      "kickoff": "2026-12-06T15:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "greeksl|oficrete|iraklis|2026-12-06",
-      "competition": "greeksl",
-      "home": "OFI Crete",
-      "away": "Iraklis",
-      "kickoff": "2026-12-06T16:00:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "poland|皮亚斯特|比亚韦斯托克雅盖隆|2026-12-06",
-      "competition": "poland",
-      "home": "皮亚斯特",
-      "away": "比亚韦斯托克雅盖隆",
-      "kickoff": "2026-12-06T16:30:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
     }
   ]
 }
