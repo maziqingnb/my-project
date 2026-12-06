@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|atlantahawks|bostonceltics|2026-12-09",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Boston Celtics",
+    "kickoff": "2026-12-09T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-06T05:46:31.375939+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
