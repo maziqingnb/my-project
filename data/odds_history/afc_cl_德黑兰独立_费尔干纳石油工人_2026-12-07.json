@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl|德黑兰独立|费尔干纳石油工人|2026-12-07",
+    "competition": "afc_cl",
+    "home": "德黑兰独立",
+    "away": "费尔干纳石油工人",
+    "kickoff": "2026-12-07T18:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T18:15:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.89,
+    "handicap_away": 0.93,
+    "total_line": 2.25,
+    "over": 0.96,
+    "under": 0.84
+  },
+  {
+    "fixture_key": "afc_cl|德黑兰独立|费尔干纳石油工人|2026-12-07",
+    "competition": "afc_cl",
+    "home": "德黑兰独立",
+    "away": "费尔干纳石油工人",
+    "kickoff": "2026-12-07T18:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T22:26:38.212061+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.89,
+    "handicap_away": 0.93,
+    "total_line": 2.25,
+    "over": 0.96,
+    "under": 0.84
+  }
+]

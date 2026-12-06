@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "denmark|维堡|桑德捷斯基|2026-12-07",
+    "competition": "denmark",
+    "home": "维堡",
+    "away": "桑德捷斯基",
+    "kickoff": "2026-12-07T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T18:00:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 3.25,
+    "over": 1.0,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "denmark|维堡|桑德捷斯基|2026-12-07",
+    "competition": "denmark",
+    "home": "维堡",
+    "away": "桑德捷斯基",
+    "kickoff": "2026-12-07T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T22:26:35.718209+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.95,
+    "handicap_away": 0.93,
+    "total_line": 3.25,
+    "over": 1.0,
+    "under": 0.87
+  }
+]

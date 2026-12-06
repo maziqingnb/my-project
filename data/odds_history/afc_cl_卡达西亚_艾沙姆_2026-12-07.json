@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl|卡达西亚|艾沙姆|2026-12-07",
+    "competition": "afc_cl",
+    "home": "卡达西亚",
+    "away": "艾沙姆",
+    "kickoff": "2026-12-07T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T16:00:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.81,
+    "handicap_away": 1.01,
+    "total_line": 3.5,
+    "over": 0.97,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "afc_cl|卡达西亚|艾沙姆|2026-12-07",
+    "competition": "afc_cl",
+    "home": "卡达西亚",
+    "away": "艾沙姆",
+    "kickoff": "2026-12-07T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T22:26:37.458029+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.81,
+    "handicap_away": 1.01,
+    "total_line": 3.5,
+    "over": 0.97,
+    "under": 0.83
+  }
+]
