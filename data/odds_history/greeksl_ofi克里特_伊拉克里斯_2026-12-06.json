@@ -81,6 +81,21 @@
     "away": "伊拉克里斯",
     "kickoff": "2026-12-06T16:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-05T16:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.91,
+    "handicap_away": 0.91,
+    "total_line": 2.5,
+    "over": 1.01,
+    "under": 0.79
+  },
+  {
+    "fixture_key": "greeksl|ofi克里特|伊拉克里斯|2026-12-06",
+    "competition": "greeksl",
+    "home": "OFI克里特",
+    "away": "伊拉克里斯",
+    "kickoff": "2026-12-06T16:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-05T17:44:43.473878+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.91,
@@ -148,5 +163,20 @@
     "total_line": 2.5,
     "over": 1.02,
     "under": 0.78
+  },
+  {
+    "fixture_key": "greeksl|ofi克里特|伊拉克里斯|2026-12-06",
+    "competition": "greeksl",
+    "home": "OFI克里特",
+    "away": "伊拉克里斯",
+    "kickoff": "2026-12-06T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T15:01:39.552510+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 2.25,
+    "over": 0.87,
+    "under": 0.99
   }
 ]

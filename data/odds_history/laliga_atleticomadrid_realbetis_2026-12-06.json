@@ -96,6 +96,21 @@
     "away": "Real Betis",
     "kickoff": "2026-12-06T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-05T20:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.83,
+    "handicap_away": 1.05,
+    "total_line": 3.0,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "laliga|atleticomadrid|realbetis|2026-12-06",
+    "competition": "laliga",
+    "home": "Atletico Madrid",
+    "away": "Real Betis",
+    "kickoff": "2026-12-06T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-05T23:39:43.356905+00:00",
     "handicap_line": -1.0,
     "handicap_home": 0.97,
@@ -148,5 +163,20 @@
     "total_line": 3.0,
     "over": 1.06,
     "under": 0.82
+  },
+  {
+    "fixture_key": "laliga|atleticomadrid|realbetis|2026-12-06",
+    "competition": "laliga",
+    "home": "Atletico Madrid",
+    "away": "Real Betis",
+    "kickoff": "2026-12-06T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T15:01:31.561614+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.84,
+    "handicap_away": 1.05,
+    "total_line": 3.0,
+    "over": 1.05,
+    "under": 0.83
   }
 ]

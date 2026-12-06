@@ -2,6 +2,17 @@
   {
     "competition": "rpl",
     "cls": "league",
+    "home": "沃罗涅日火炬",
+    "away": "罗斯托夫",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-12-06",
+    "handicap_line": 0.25,
+    "total_line": 2.0
+  },
+  {
+    "competition": "rpl",
+    "cls": "league",
     "home": "Akhmat Grozny",
     "away": "Lokomotiv Moscow",
     "home_goals": 2,

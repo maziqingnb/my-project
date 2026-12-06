@@ -1,25 +1,5 @@
 [
   {
-    "key": "greeksl|卡拉玛达|莱瓦贾科斯|2026-12-06",
-    "competition": "greeksl",
-    "home": "卡拉玛达",
-    "away": "莱瓦贾科斯",
-    "kickoff": "2026-12-06T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "greeksl|特里波利斯|基菲萨|2026-12-06",
-    "competition": "greeksl",
-    "home": "特里波利斯",
-    "away": "基菲萨",
-    "kickoff": "2026-12-06T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "greeksl|帕纳辛纳科斯|阿里斯|2026-12-06",
     "competition": "greeksl",
     "home": "帕纳辛纳科斯",

@@ -2,6 +2,28 @@
   {
     "competition": "denmark",
     "cls": "league",
+    "home": "中日德兰",
+    "away": "锡尔克堡",
+    "home_goals": 3,
+    "away_goals": 1,
+    "date": "2026-12-06",
+    "handicap_line": -1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "denmark",
+    "cls": "league",
+    "home": "北西兰",
+    "away": "利恩比",
+    "home_goals": 0,
+    "away_goals": 0,
+    "date": "2026-12-06",
+    "handicap_line": -1.25,
+    "total_line": 3.5
+  },
+  {
+    "competition": "denmark",
+    "cls": "league",
     "home": "AGF",
     "away": "Randers FC",
     "home_goals": 2,

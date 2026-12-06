@@ -1,25 +1,5 @@
 [
   {
-    "key": "rpl|沃罗涅日火炬|罗斯托夫|2026-12-06",
-    "competition": "rpl",
-    "home": "沃罗涅日火炬",
-    "away": "罗斯托夫",
-    "kickoff": "2026-12-06T11:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "rpl|莫斯科斯巴达|莫斯科迪纳摩|2026-12-06",
-    "competition": "rpl",
-    "home": "莫斯科斯巴达",
-    "away": "莫斯科迪纳摩",
-    "kickoff": "2026-12-06T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "rpl|克拉斯诺达尔|喀山红宝石|2026-12-06",
     "competition": "rpl",
     "home": "克拉斯诺达尔",

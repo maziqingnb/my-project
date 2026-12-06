@@ -1,15 +1,5 @@
 [
   {
-    "key": "bundesliga|schalke04|borussiadortmund|2026-12-06",
-    "competition": "bundesliga",
-    "home": "Schalke 04",
-    "away": "Borussia Dortmund",
-    "kickoff": "2026-12-06T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "bundesliga|elversberg|stuttgart|2026-12-06",
     "competition": "bundesliga",
     "home": "Elversberg",

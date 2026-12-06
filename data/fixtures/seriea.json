@@ -1,25 +1,5 @@
 [
   {
-    "key": "seriea|genoa|torino|2026-12-06",
-    "competition": "seriea",
-    "home": "Genoa",
-    "away": "Torino",
-    "kickoff": "2026-12-06T11:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|lazio|atalanta|2026-12-06",
-    "competition": "seriea",
-    "home": "Lazio",
-    "away": "Atalanta",
-    "kickoff": "2026-12-06T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|juventus|udinese|2026-12-06",
     "competition": "seriea",
     "home": "Juventus",

@@ -1,25 +1,5 @@
 [
   {
-    "key": "epl|everton|fulham|2026-12-06",
-    "competition": "epl",
-    "home": "Everton",
-    "away": "Fulham",
-    "kickoff": "2026-12-06T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|newcastleunited|sunderland|2026-12-06",
-    "competition": "epl",
-    "home": "Newcastle United",
-    "away": "Sunderland",
-    "kickoff": "2026-12-06T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|tottenhamhotspur|arsenal|2026-12-06",
     "competition": "epl",
     "home": "Tottenham Hotspur",

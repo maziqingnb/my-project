@@ -1,25 +1,5 @@
 [
   {
-    "key": "denmark|中日德兰|锡尔克堡|2026-12-06",
-    "competition": "denmark",
-    "home": "中日德兰",
-    "away": "锡尔克堡",
-    "kickoff": "2026-12-06T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "denmark|北西兰|利恩比|2026-12-06",
-    "competition": "denmark",
-    "home": "北西兰",
-    "away": "利恩比",
-    "kickoff": "2026-12-06T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "denmark|布隆德比|欧登塞|2026-12-06",
     "competition": "denmark",
     "home": "布隆德比",

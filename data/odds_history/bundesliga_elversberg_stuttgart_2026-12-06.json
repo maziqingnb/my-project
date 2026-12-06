@@ -81,6 +81,21 @@
     "away": "Stuttgart",
     "kickoff": "2026-12-06T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-05T16:30:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 3.5,
+    "over": 0.92,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "bundesliga|elversberg|stuttgart|2026-12-06",
+    "competition": "bundesliga",
+    "home": "Elversberg",
+    "away": "Stuttgart",
+    "kickoff": "2026-12-06T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-05T17:44:28.077293+00:00",
     "handicap_line": 0.5,
     "handicap_home": 1.03,
@@ -148,5 +163,20 @@
     "total_line": 3.5,
     "over": 0.94,
     "under": 0.94
+  },
+  {
+    "fixture_key": "bundesliga|elversberg|stuttgart|2026-12-06",
+    "competition": "bundesliga",
+    "home": "Elversberg",
+    "away": "Stuttgart",
+    "kickoff": "2026-12-06T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-06T15:01:28.807198+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.88,
+    "handicap_away": 1.01,
+    "total_line": 3.5,
+    "over": 0.97,
+    "under": 0.91
   }
 ]

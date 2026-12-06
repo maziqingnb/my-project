@@ -1,35 +1,5 @@
 [
   {
-    "key": "superlig|埃尔祖鲁姆体育|科贾埃利体育|2026-12-06",
-    "competition": "superlig",
-    "home": "埃尔祖鲁姆体育",
-    "away": "科贾埃利体育",
-    "kickoff": "2026-12-06T10:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "superlig|贝西克塔斯|萨姆松体育|2026-12-06",
-    "competition": "superlig",
-    "home": "贝西克塔斯",
-    "away": "萨姆松体育",
-    "kickoff": "2026-12-06T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "superlig|根克勒比利吉|埃于普体育|2026-12-06",
-    "competition": "superlig",
-    "home": "根克勒比利吉",
-    "away": "埃于普体育",
-    "kickoff": "2026-12-06T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "superlig|特拉布宗体育|科鲁姆|2026-12-06",
     "competition": "superlig",
     "home": "特拉布宗体育",

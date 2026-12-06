@@ -1,15 +1,5 @@
 [
   {
-    "key": "laliga|osasuna|elche|2026-12-06",
-    "competition": "laliga",
-    "home": "Osasuna",
-    "away": "Elche",
-    "kickoff": "2026-12-06T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|athleticbilbao|realmadrid|2026-12-06",
     "competition": "laliga",
     "home": "Athletic Bilbao",
