@@ -66,6 +66,21 @@
     "away": "吉达联合",
     "kickoff": "2026-12-07T16:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-06T16:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.79,
+    "handicap_away": 1.03,
+    "total_line": 3.25,
+    "over": 0.91,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "afc_cl|迪拜青年国民|吉达联合|2026-12-07",
+    "competition": "afc_cl",
+    "home": "迪拜青年国民",
+    "away": "吉达联合",
+    "kickoff": "2026-12-07T16:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-06T22:26:37.343518+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.79,
@@ -118,5 +133,20 @@
     "total_line": 3.25,
     "over": 0.91,
     "under": 0.89
+  },
+  {
+    "fixture_key": "afc_cl|迪拜青年国民|吉达联合|2026-12-07",
+    "competition": "afc_cl",
+    "home": "迪拜青年国民",
+    "away": "吉达联合",
+    "kickoff": "2026-12-07T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T14:39:58.837798+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 3.25,
+    "over": 0.9,
+    "under": 0.9
   }
 ]

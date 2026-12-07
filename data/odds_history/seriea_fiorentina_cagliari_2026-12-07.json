@@ -66,6 +66,21 @@
     "away": "Cagliari",
     "kickoff": "2026-12-07T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-06T19:45:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.8,
+    "handicap_away": 1.08,
+    "total_line": 2.75,
+    "over": 0.89,
+    "under": 0.97
+  },
+  {
+    "fixture_key": "seriea|fiorentina|cagliari|2026-12-07",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "kickoff": "2026-12-07T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-06T22:26:35.644318+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.9,
@@ -118,5 +133,20 @@
     "total_line": 2.75,
     "over": 0.98,
     "under": 0.9
+  },
+  {
+    "fixture_key": "seriea|fiorentina|cagliari|2026-12-07",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "kickoff": "2026-12-07T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T14:39:54.633833+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.99,
+    "handicap_away": 0.9,
+    "total_line": 2.75,
+    "over": 1.04,
+    "under": 0.84
   }
 ]
