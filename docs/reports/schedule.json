@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:48:39.736177+00:00",
+  "generated_at": "2026-12-07T05:25:13.351849+00:00",
   "matches": [
     {
       "fixture_key": "afc_cl|塔什干棉农|大不里士拖拉机|2026-12-07",
@@ -142,6 +142,46 @@
       "kickoff": "2026-12-07T20:15:00"
     },
     {
+      "fixture_key": "nba|indianapacers|miamiheat|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
+      "kickoff": "2026-12-08T00:00:00"
+    },
+    {
+      "fixture_key": "nba|torontoraptors|charlottehornets|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
+      "kickoff": "2026-12-08T00:30:00"
+    },
+    {
+      "fixture_key": "nba|chicagobulls|brooklynnets|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Chicago Bulls",
+      "away": "Brooklyn Nets",
+      "kickoff": "2026-12-08T01:00:00"
+    },
+    {
+      "fixture_key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "New Orleans Pelicans",
+      "away": "Golden State Warriors",
+      "kickoff": "2026-12-08T01:00:00"
+    },
+    {
       "fixture_key": "afc_cl|加拉法|利雅得胜利|2026-12-08",
       "competition": "afc_cl",
       "competition_name": "亚冠精英",
@@ -270,6 +310,26 @@
       "home": "AEK雅典",
       "away": "加拉塔萨雷",
       "kickoff": "2026-12-08T20:00:00"
+    },
+    {
+      "fixture_key": "nba|atlantahawks|bostonceltics|2026-12-09",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "kickoff": "2026-12-09T00:00:00"
+    },
+    {
+      "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-09",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "kickoff": "2026-12-09T02:30:00"
     },
     {
       "fixture_key": "afc_cl2|阿卡达格|阿布扎比半岛|2026-12-09",
@@ -622,6 +682,136 @@
       "kickoff": "2026-12-10T20:00:00"
     },
     {
+      "fixture_key": "nba|philadelphia76ers|detroitpistons|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Philadelphia 76ers",
+      "away": "Detroit Pistons",
+      "kickoff": "2026-12-11T00:00:00"
+    },
+    {
+      "fixture_key": "nba|orlandomagic|chicagobulls|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Orlando Magic",
+      "away": "Chicago Bulls",
+      "kickoff": "2026-12-11T00:00:00"
+    },
+    {
+      "fixture_key": "nba|charlottehornets|newyorkknicks|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Charlotte Hornets",
+      "away": "New York Knicks",
+      "kickoff": "2026-12-11T00:00:00"
+    },
+    {
+      "fixture_key": "nba|washingtonwizards|indianapacers|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Washington Wizards",
+      "away": "Indiana Pacers",
+      "kickoff": "2026-12-11T00:00:00"
+    },
+    {
+      "fixture_key": "nba|miamiheat|clevelandcavaliers|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Miami Heat",
+      "away": "Cleveland Cavaliers",
+      "kickoff": "2026-12-11T00:30:00"
+    },
+    {
+      "fixture_key": "nba|brooklynnets|neworleanspelicans|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "kickoff": "2026-12-11T00:30:00"
+    },
+    {
+      "fixture_key": "nba|milwaukeebucks|torontoraptors|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Milwaukee Bucks",
+      "away": "Toronto Raptors",
+      "kickoff": "2026-12-11T01:00:00"
+    },
+    {
+      "fixture_key": "nba|dallasmavericks|portlandtrailblazers|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Dallas Mavericks",
+      "away": "Portland Trail Blazers",
+      "kickoff": "2026-12-11T01:00:00"
+    },
+    {
+      "fixture_key": "nba|phoenixsuns|oklahomacitythunder|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Phoenix Suns",
+      "away": "Oklahoma City Thunder",
+      "kickoff": "2026-12-11T02:00:00"
+    },
+    {
+      "fixture_key": "nba|sacramentokings|minnesotatimberwolves|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "kickoff": "2026-12-11T03:00:00"
+    },
+    {
+      "fixture_key": "nba|losangeleslakers|utahjazz|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Los Angeles Lakers",
+      "away": "Utah Jazz",
+      "kickoff": "2026-12-11T03:00:00"
+    },
+    {
+      "fixture_key": "nba|goldenstatewarriors|denvernuggets|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "kickoff": "2026-12-11T03:00:00"
+    },
+    {
+      "fixture_key": "nba|losangelesclippers|houstonrockets|2026-12-11",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Los Angeles Clippers",
+      "away": "Houston Rockets",
+      "kickoff": "2026-12-11T03:30:00"
+    },
+    {
       "fixture_key": "superlig|科鲁姆|阿美德|2026-12-11",
       "competition": "superlig",
       "competition_name": "土耳其超级联赛",
@@ -852,16 +1042,6 @@
       "kickoff": "2026-12-12T15:30:00"
     },
     {
-      "fixture_key": "greeksl|伊拉克里斯|阿里斯|2026-12-12",
-      "competition": "greeksl",
-      "competition_name": "希腊超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "伊拉克里斯",
-      "away": "阿里斯",
-      "kickoff": "2026-12-12T15:30:00"
-    },
-    {
       "fixture_key": "superlig|埃于普体育|加拉塔萨雷|2026-12-12",
       "competition": "superlig",
       "competition_name": "土耳其超级联赛",
@@ -880,16 +1060,6 @@
       "home": "Paris Saint-Germain",
       "away": "Paris FC",
       "kickoff": "2026-12-12T16:15:00"
-    },
-    {
-      "fixture_key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
-      "competition": "greeksl",
-      "competition_name": "希腊超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "莱瓦贾科斯",
-      "away": "特里波利斯",
-      "kickoff": "2026-12-12T16:30:00"
     },
     {
       "fixture_key": "poland|莫托路宾|维德祖罗兹|2026-12-12",
@@ -942,6 +1112,16 @@
       "kickoff": "2026-12-12T17:30:00"
     },
     {
+      "fixture_key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
+      "competition": "greeksl",
+      "competition_name": "希腊超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "莱瓦贾科斯",
+      "away": "特里波利斯",
+      "kickoff": "2026-12-12T17:30:00"
+    },
+    {
       "fixture_key": "primeira|马里迪莫|里奥阿维|2026-12-12",
       "competition": "primeira",
       "competition_name": "葡萄牙超级联赛",
@@ -950,6 +1130,16 @@
       "home": "马里迪莫",
       "away": "里奥阿维",
       "kickoff": "2026-12-12T18:00:00"
+    },
+    {
+      "fixture_key": "greeksl|伊拉克里斯|阿里斯|2026-12-12",
+      "competition": "greeksl",
+      "competition_name": "希腊超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "伊拉克里斯",
+      "away": "阿里斯",
+      "kickoff": "2026-12-12T19:00:00"
     },
     {
       "fixture_key": "poland|史拉斯科|扎布热矿工|2026-12-12",
@@ -1030,6 +1220,106 @@
       "home": "吉维森特",
       "away": "葡萄牙体育",
       "kickoff": "2026-12-12T20:30:00"
+    },
+    {
+      "fixture_key": "nba|memphisgrizzlies|milwaukeebucks|2026-12-12",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Memphis Grizzlies",
+      "away": "Milwaukee Bucks",
+      "kickoff": "2026-12-12T22:00:00"
+    },
+    {
+      "fixture_key": "mls|新英格兰革命|夏洛特fc|2026-12-12",
+      "competition": "mls",
+      "competition_name": "美国职业大联盟",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "新英格兰革命",
+      "away": "夏洛特FC",
+      "kickoff": "2026-12-12T23:30:00"
+    },
+    {
+      "fixture_key": "nba|washingtonwizards|charlottehornets|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Washington Wizards",
+      "away": "Charlotte Hornets",
+      "kickoff": "2026-12-13T00:00:00"
+    },
+    {
+      "fixture_key": "nba|philadelphia76ers|orlandomagic|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Philadelphia 76ers",
+      "away": "Orlando Magic",
+      "kickoff": "2026-12-13T00:30:00"
+    },
+    {
+      "fixture_key": "nba|clevelandcavaliers|goldenstatewarriors|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Cleveland Cavaliers",
+      "away": "Golden State Warriors",
+      "kickoff": "2026-12-13T01:00:00"
+    },
+    {
+      "fixture_key": "nba|miamiheat|newyorkknicks|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Miami Heat",
+      "away": "New York Knicks",
+      "kickoff": "2026-12-13T01:30:00"
+    },
+    {
+      "fixture_key": "mls|温哥华白浪|圣路易斯城|2026-12-13",
+      "competition": "mls",
+      "competition_name": "美国职业大联盟",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "温哥华白浪",
+      "away": "圣路易斯城",
+      "kickoff": "2026-12-13T02:00:00"
+    },
+    {
+      "fixture_key": "nba|phoenixsuns|minnesotatimberwolves|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Phoenix Suns",
+      "away": "Minnesota Timberwolves",
+      "kickoff": "2026-12-13T02:00:00"
+    },
+    {
+      "fixture_key": "nba|utahjazz|denvernuggets|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Utah Jazz",
+      "away": "Denver Nuggets",
+      "kickoff": "2026-12-13T02:30:00"
+    },
+    {
+      "fixture_key": "nba|portlandtrailblazers|atlantahawks|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Portland Trail Blazers",
+      "away": "Atlanta Hawks",
+      "kickoff": "2026-12-13T03:00:00"
     },
     {
       "fixture_key": "superlig|科贾埃利体育|根克勒比利吉|2026-12-13",
@@ -1352,6 +1642,16 @@
       "kickoff": "2026-12-13T20:00:00"
     },
     {
+      "fixture_key": "nba|brooklynnets|bostonceltics|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Brooklyn Nets",
+      "away": "Boston Celtics",
+      "kickoff": "2026-12-13T20:00:00"
+    },
+    {
       "fixture_key": "primeira|波尔图|阿马多拉|2026-12-13",
       "competition": "primeira",
       "competition_name": "葡萄牙超级联赛",
@@ -1360,6 +1660,66 @@
       "home": "波尔图",
       "away": "阿马多拉",
       "kickoff": "2026-12-13T20:30:00"
+    },
+    {
+      "fixture_key": "intl_friendly|美国|牙买加|2026-12-13",
+      "competition": "intl_friendly",
+      "competition_name": "国家队友谊赛",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "美国",
+      "away": "牙买加",
+      "kickoff": "2026-12-13T20:30:00"
+    },
+    {
+      "fixture_key": "nba|oklahomacitythunder|torontoraptors|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Oklahoma City Thunder",
+      "away": "Toronto Raptors",
+      "kickoff": "2026-12-13T20:30:00"
+    },
+    {
+      "fixture_key": "nba|indianapacers|detroitpistons|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Indiana Pacers",
+      "away": "Detroit Pistons",
+      "kickoff": "2026-12-13T22:00:00"
+    },
+    {
+      "fixture_key": "nba|chicagobulls|houstonrockets|2026-12-13",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Chicago Bulls",
+      "away": "Houston Rockets",
+      "kickoff": "2026-12-13T23:00:00"
+    },
+    {
+      "fixture_key": "nba|sanantoniospurs|losangelesclippers|2026-12-14",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "San Antonio Spurs",
+      "away": "Los Angeles Clippers",
+      "kickoff": "2026-12-14T00:00:00"
+    },
+    {
+      "fixture_key": "nba|sacramentokings|neworleanspelicans|2026-12-14",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Sacramento Kings",
+      "away": "New Orleans Pelicans",
+      "kickoff": "2026-12-14T02:00:00"
     }
   ]
 }

@@ -51,6 +51,21 @@
     "away": "史拉斯科",
     "kickoff": "2026-12-07T18:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-06T18:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 3.0,
+    "over": 1.0,
+    "under": 0.8
+  },
+  {
+    "fixture_key": "poland|普沃茨克维斯瓦|史拉斯科|2026-12-07",
+    "competition": "poland",
+    "home": "普沃茨克维斯瓦",
+    "away": "史拉斯科",
+    "kickoff": "2026-12-07T18:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-06T22:26:36.309018+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.87,
@@ -88,5 +103,20 @@
     "total_line": 3.0,
     "over": 1.06,
     "under": 0.7
+  },
+  {
+    "fixture_key": "poland|普沃茨克维斯瓦|史拉斯科|2026-12-07",
+    "competition": "poland",
+    "home": "普沃茨克维斯瓦",
+    "away": "史拉斯科",
+    "kickoff": "2026-12-07T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T05:25:42.828678+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.97,
+    "handicap_away": 0.91,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.89
   }
 ]

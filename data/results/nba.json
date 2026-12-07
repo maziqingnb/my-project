@@ -2,6 +2,50 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Denver Nuggets",
+    "away": "Sacramento Kings",
+    "home_goals": 115,
+    "away_goals": 102,
+    "date": "2026-12-07",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Minnesota Timberwolves",
+    "away": "Los Angeles Clippers",
+    "home_goals": 105,
+    "away_goals": 104,
+    "date": "2026-12-07",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Oklahoma City Thunder",
+    "away": "Los Angeles Lakers",
+    "home_goals": 113,
+    "away_goals": 117,
+    "date": "2026-12-07",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Cleveland Cavaliers",
+    "away": "Orlando Magic",
+    "home_goals": 105,
+    "away_goals": 118,
+    "date": "2026-12-06",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Detroit Pistons",
     "away": "Boston Celtics",
     "home_goals": 103,
@@ -13,10 +57,43 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Houston Rockets",
+    "away": "Phoenix Suns",
+    "home_goals": 121,
+    "away_goals": 110,
+    "date": "2026-12-06",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "New York Knicks",
+    "away": "Washington Wizards",
+    "home_goals": 112,
+    "away_goals": 115,
+    "date": "2026-12-06",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Portland Trail Blazers",
     "away": "Memphis Grizzlies",
     "home_goals": 88,
     "away_goals": 102,
+    "date": "2026-12-06",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Utah Jazz",
+    "away": "Milwaukee Bucks",
+    "home_goals": 136,
+    "away_goals": 109,
     "date": "2026-12-06",
     "handicap_line": null,
     "total_line": null

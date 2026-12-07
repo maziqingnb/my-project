@@ -8,5 +8,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "intl_friendly|美国|牙买加|2026-12-13",
+    "competition": "intl_friendly",
+    "home": "美国",
+    "away": "牙买加",
+    "kickoff": "2026-12-13T20:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

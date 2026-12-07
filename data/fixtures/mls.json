@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "key": "mls|新英格兰革命|夏洛特fc|2026-12-12",
+    "competition": "mls",
+    "home": "新英格兰革命",
+    "away": "夏洛特FC",
+    "kickoff": "2026-12-12T23:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "mls|温哥华白浪|圣路易斯城|2026-12-13",
+    "competition": "mls",
+    "home": "温哥华白浪",
+    "away": "圣路易斯城",
+    "kickoff": "2026-12-13T02:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

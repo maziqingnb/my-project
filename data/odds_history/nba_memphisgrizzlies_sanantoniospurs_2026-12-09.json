@@ -88,5 +88,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-09",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-09T02:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-07T05:25:40.957454+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
