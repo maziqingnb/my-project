@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "ucl|barcelona|manchestercity|2026-12-08",
+    "competition": "ucl",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T17:58:51.613116+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.75,
+    "over": 0.94,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "ucl|barcelona|manchestercity|2026-12-08",
+    "competition": "ucl",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T20:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.99,
+    "handicap_away": 0.83,
+    "total_line": 4.0,
+    "over": 0.93,
+    "under": 0.87
+  }
+]

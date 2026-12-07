@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl2|巴格达警察|东孟加拉|2026-12-08",
+    "competition": "afc_cl2",
+    "home": "巴格达警察",
+    "away": "东孟加拉",
+    "kickoff": "2026-12-08T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T16:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.91,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "afc_cl2|巴格达警察|东孟加拉|2026-12-08",
+    "competition": "afc_cl2",
+    "home": "巴格达警察",
+    "away": "东孟加拉",
+    "kickoff": "2026-12-08T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T17:58:54.220191+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.8,
+    "handicap_away": 0.96,
+    "total_line": 2.75,
+    "over": 0.83,
+    "under": 0.93
+  }
+]

@@ -1,146 +1,6 @@
 {
-  "generated_at": "2026-12-07T05:25:13.351849+00:00",
+  "generated_at": "2026-12-07T17:58:28.098682+00:00",
   "matches": [
-    {
-      "fixture_key": "afc_cl|塔什干棉农|大不里士拖拉机|2026-12-07",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "塔什干棉农",
-      "away": "大不里士拖拉机",
-      "kickoff": "2026-12-07T13:45:00"
-    },
-    {
-      "fixture_key": "afc_cl|迪拜青年国民|吉达联合|2026-12-07",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "迪拜青年国民",
-      "away": "吉达联合",
-      "kickoff": "2026-12-07T16:00:00"
-    },
-    {
-      "fixture_key": "afc_cl|卡达西亚|艾沙姆|2026-12-07",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "卡达西亚",
-      "away": "艾沙姆",
-      "kickoff": "2026-12-07T16:00:00"
-    },
-    {
-      "fixture_key": "superlig|卡斯帕萨|哥兹塔比|2026-12-07",
-      "competition": "superlig",
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "卡斯帕萨",
-      "away": "哥兹塔比",
-      "kickoff": "2026-12-07T17:00:00"
-    },
-    {
-      "fixture_key": "greeksl|帕纳多里高斯|阿特罗米托斯|2026-12-07",
-      "competition": "greeksl",
-      "competition_name": "希腊超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "帕纳多里高斯",
-      "away": "阿特罗米托斯",
-      "kickoff": "2026-12-07T17:00:00"
-    },
-    {
-      "fixture_key": "seriea|venezia|sassuolo|2026-12-07",
-      "competition": "seriea",
-      "competition_name": "意大利甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "kickoff": "2026-12-07T17:30:00"
-    },
-    {
-      "fixture_key": "denmark|维堡|桑德捷斯基|2026-12-07",
-      "competition": "denmark",
-      "competition_name": "丹麦超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "维堡",
-      "away": "桑德捷斯基",
-      "kickoff": "2026-12-07T18:00:00"
-    },
-    {
-      "fixture_key": "poland|普沃茨克维斯瓦|史拉斯科|2026-12-07",
-      "competition": "poland",
-      "competition_name": "波兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "普沃茨克维斯瓦",
-      "away": "史拉斯科",
-      "kickoff": "2026-12-07T18:00:00"
-    },
-    {
-      "fixture_key": "afc_cl|德黑兰独立|费尔干纳石油工人|2026-12-07",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "德黑兰独立",
-      "away": "费尔干纳石油工人",
-      "kickoff": "2026-12-07T18:15:00"
-    },
-    {
-      "fixture_key": "afc_cl|利雅得新月|艾因|2026-12-07",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "利雅得新月",
-      "away": "艾因",
-      "kickoff": "2026-12-07T18:15:00"
-    },
-    {
-      "fixture_key": "afc_cl|萨德|巴格达空军|2026-12-07",
-      "competition": "afc_cl",
-      "competition_name": "亚冠精英",
-      "competition_class": "cup",
-      "sport": "football",
-      "home": "萨德",
-      "away": "巴格达空军",
-      "kickoff": "2026-12-07T18:15:00"
-    },
-    {
-      "fixture_key": "seriea|fiorentina|cagliari|2026-12-07",
-      "competition": "seriea",
-      "competition_name": "意大利甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "kickoff": "2026-12-07T19:45:00"
-    },
-    {
-      "fixture_key": "laliga|sevilla|malaga|2026-12-07",
-      "competition": "laliga",
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Sevilla",
-      "away": "Malaga",
-      "kickoff": "2026-12-07T20:00:00"
-    },
-    {
-      "fixture_key": "primeira|艾华卡|摩里伦斯|2026-12-07",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "艾华卡",
-      "away": "摩里伦斯",
-      "kickoff": "2026-12-07T20:15:00"
-    },
     {
       "fixture_key": "nba|indianapacers|miamiheat|2026-12-08",
       "competition": "nba",
@@ -1720,6 +1580,86 @@
       "home": "Sacramento Kings",
       "away": "New Orleans Pelicans",
       "kickoff": "2026-12-14T02:00:00"
+    },
+    {
+      "fixture_key": "superlig|加济安泰普大都会|贝西克塔斯|2026-12-14",
+      "competition": "superlig",
+      "competition_name": "土耳其超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "加济安泰普大都会",
+      "away": "贝西克塔斯",
+      "kickoff": "2026-12-14T17:00:00"
+    },
+    {
+      "fixture_key": "greeksl|基菲萨|ofi克里特|2026-12-14",
+      "competition": "greeksl",
+      "competition_name": "希腊超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "基菲萨",
+      "away": "OFI克里特",
+      "kickoff": "2026-12-14T17:00:00"
+    },
+    {
+      "fixture_key": "seriea|atalanta|genoa|2026-12-14",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "kickoff": "2026-12-14T17:30:00"
+    },
+    {
+      "fixture_key": "poland|皮亚斯特|卢宾扎格勒比|2026-12-14",
+      "competition": "poland",
+      "competition_name": "波兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "皮亚斯特",
+      "away": "卢宾扎格勒比",
+      "kickoff": "2026-12-14T18:00:00"
+    },
+    {
+      "fixture_key": "seriea|juventus|monza|2026-12-14",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Juventus",
+      "away": "Monza",
+      "kickoff": "2026-12-14T19:45:00"
+    },
+    {
+      "fixture_key": "epl|hullcity|tottenhamhotspur|2026-12-14",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2026-12-14T20:00:00"
+    },
+    {
+      "fixture_key": "laliga|espanyol|celtavigo|2026-12-14",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "kickoff": "2026-12-14T20:00:00"
+    },
+    {
+      "fixture_key": "primeira|本菲卡|布拉加|2026-12-14",
+      "competition": "primeira",
+      "competition_name": "葡萄牙超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "本菲卡",
+      "away": "布拉加",
+      "kickoff": "2026-12-14T20:15:00"
     }
   ]
 }

@@ -1,15 +1,5 @@
 [
   {
-    "key": "primeira|艾华卡|摩里伦斯|2026-12-07",
-    "competition": "primeira",
-    "home": "艾华卡",
-    "away": "摩里伦斯",
-    "kickoff": "2026-12-07T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|维塞乌|阿罗卡|2026-12-11",
     "competition": "primeira",
     "home": "维塞乌",
@@ -85,6 +75,16 @@
     "home": "波尔图",
     "away": "阿马多拉",
     "kickoff": "2026-12-13T20:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|本菲卡|布拉加|2026-12-14",
+    "competition": "primeira",
+    "home": "本菲卡",
+    "away": "布拉加",
+    "kickoff": "2026-12-14T20:15:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

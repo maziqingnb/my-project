@@ -1,15 +1,5 @@
 [
   {
-    "key": "superlig|卡斯帕萨|哥兹塔比|2026-12-07",
-    "competition": "superlig",
-    "home": "卡斯帕萨",
-    "away": "哥兹塔比",
-    "kickoff": "2026-12-07T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "superlig|科鲁姆|阿美德|2026-12-11",
     "competition": "superlig",
     "home": "科鲁姆",
@@ -85,6 +75,16 @@
     "home": "费内巴切",
     "away": "特拉布宗体育",
     "kickoff": "2026-12-13T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "superlig|加济安泰普大都会|贝西克塔斯|2026-12-14",
+    "competition": "superlig",
+    "home": "加济安泰普大都会",
+    "away": "贝西克塔斯",
+    "kickoff": "2026-12-14T17:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

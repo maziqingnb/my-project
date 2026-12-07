@@ -88,5 +88,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "epl|hullcity|tottenhamhotspur|2026-12-14",
+    "competition": "epl",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "kickoff": "2026-12-14T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

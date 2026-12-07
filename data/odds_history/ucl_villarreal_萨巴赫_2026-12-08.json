@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "ucl|villarreal|萨巴赫|2026-12-08",
+    "competition": "ucl",
+    "home": "Villarreal",
+    "away": "萨巴赫",
+    "kickoff": "2026-12-08T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T17:45:00+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.81,
+    "handicap_away": 1.01,
+    "total_line": 3.75,
+    "over": 0.8,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "ucl|villarreal|萨巴赫|2026-12-08",
+    "competition": "ucl",
+    "home": "Villarreal",
+    "away": "萨巴赫",
+    "kickoff": "2026-12-08T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T17:58:51.320677+00:00",
+    "handicap_line": -2.25,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 4.0,
+    "over": 0.9,
+    "under": 0.98
+  }
+]

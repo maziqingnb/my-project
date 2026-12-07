@@ -1,15 +1,5 @@
 [
   {
-    "key": "laliga|sevilla|malaga|2026-12-07",
-    "competition": "laliga",
-    "home": "Sevilla",
-    "away": "Malaga",
-    "kickoff": "2026-12-07T20:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|rayovallecano|athleticbilbao|2026-12-09",
     "competition": "laliga",
     "home": "Rayo Vallecano",
@@ -105,6 +95,16 @@
     "home": "Real Madrid",
     "away": "Osasuna",
     "kickoff": "2026-12-13T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|espanyol|celtavigo|2026-12-14",
+    "competition": "laliga",
+    "home": "Espanyol",
+    "away": "Celta Vigo",
+    "kickoff": "2026-12-14T20:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

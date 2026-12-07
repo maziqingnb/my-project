@@ -1,15 +1,5 @@
 [
   {
-    "key": "poland|普沃茨克维斯瓦|史拉斯科|2026-12-07",
-    "competition": "poland",
-    "home": "普沃茨克维斯瓦",
-    "away": "史拉斯科",
-    "kickoff": "2026-12-07T18:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "poland|普沃茨克维斯瓦|琴斯托霍瓦|2026-12-11",
     "competition": "poland",
     "home": "普沃茨克维斯瓦",
@@ -85,6 +75,16 @@
     "home": "GKS卡托威斯",
     "away": "克拉科夫",
     "kickoff": "2026-12-13T16:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "poland|皮亚斯特|卢宾扎格勒比|2026-12-14",
+    "competition": "poland",
+    "home": "皮亚斯特",
+    "away": "卢宾扎格勒比",
+    "kickoff": "2026-12-14T18:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
