@@ -2,6 +2,17 @@
   {
     "competition": "afc_cl",
     "cls": "cup",
+    "home": "塔什干棉农",
+    "away": "大不里士拖拉机",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-07",
+    "handicap_line": -0.25,
+    "total_line": 2.25
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
     "home": "Jeonbuk Hyundai Motors",
     "away": "大阪钢巴",
     "home_goals": 1,
