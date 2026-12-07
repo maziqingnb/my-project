@@ -208,5 +208,35 @@
     "total_line": 231.0,
     "over": 1.96,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|denvernuggets|sacramentokings|2026-12-07",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-07T02:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-07T03:43:51.331398+00:00",
+    "handicap_line": -14.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.8,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|denvernuggets|sacramentokings|2026-12-07",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-07T02:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-07T03:43:51.331398+00:00",
+    "handicap_line": -15.0,
+    "handicap_home": 1.85,
+    "handicap_away": 1.93,
+    "total_line": 214.5,
+    "over": 1.86,
+    "under": 1.92
   }
 ]

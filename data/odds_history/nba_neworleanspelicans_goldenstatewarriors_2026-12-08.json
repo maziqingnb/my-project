@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-08T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-07T03:43:51.331398+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.97,
+    "total_line": 231.0,
+    "over": 1.93,
+    "under": 1.93
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|goldenstatewarriors|2026-12-08",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-08T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-07T03:43:51.331398+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]

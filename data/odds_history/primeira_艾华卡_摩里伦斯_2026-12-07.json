@@ -36,6 +36,21 @@
     "away": "摩里伦斯",
     "kickoff": "2026-12-07T20:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-06T20:15:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 2.5,
+    "over": 1.02,
+    "under": 0.84
+  },
+  {
+    "fixture_key": "primeira|艾华卡|摩里伦斯|2026-12-07",
+    "competition": "primeira",
+    "home": "艾华卡",
+    "away": "摩里伦斯",
+    "kickoff": "2026-12-07T20:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-06T22:26:34.311807+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.87,
@@ -58,5 +73,20 @@
     "total_line": 2.25,
     "over": 0.84,
     "under": 1.02
+  },
+  {
+    "fixture_key": "primeira|艾华卡|摩里伦斯|2026-12-07",
+    "competition": "primeira",
+    "home": "艾华卡",
+    "away": "摩里伦斯",
+    "kickoff": "2026-12-07T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T03:43:51.104056+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 2.25,
+    "over": 0.91,
+    "under": 0.95
   }
 ]
