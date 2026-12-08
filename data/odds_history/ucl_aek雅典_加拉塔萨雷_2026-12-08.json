@@ -28,5 +28,35 @@
     "total_line": 3.25,
     "over": 1.01,
     "under": 0.79
+  },
+  {
+    "fixture_key": "ucl|aek雅典|加拉塔萨雷|2026-12-08",
+    "competition": "ucl",
+    "home": "AEK雅典",
+    "away": "加拉塔萨雷",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-07T20:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.87,
+    "handicap_away": 0.95,
+    "total_line": 3.25,
+    "over": 1.01,
+    "under": 0.79
+  },
+  {
+    "fixture_key": "ucl|aek雅典|加拉塔萨雷|2026-12-08",
+    "competition": "ucl",
+    "home": "AEK雅典",
+    "away": "加拉塔萨雷",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T03:58:42.654742+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 3.0,
+    "over": 0.98,
+    "under": 0.9
   }
 ]

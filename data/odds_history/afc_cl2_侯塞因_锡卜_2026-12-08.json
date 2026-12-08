@@ -21,6 +21,21 @@
     "away": "锡卜",
     "kickoff": "2026-12-08T16:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-07T16:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.83,
+    "total_line": 2.75,
+    "over": 0.91,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "afc_cl2|侯塞因|锡卜|2026-12-08",
+    "competition": "afc_cl2",
+    "home": "侯塞因",
+    "away": "锡卜",
+    "kickoff": "2026-12-08T16:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-07T17:58:53.940391+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.75,
@@ -28,5 +43,20 @@
     "total_line": 2.75,
     "over": 1.08,
     "under": 0.68
+  },
+  {
+    "fixture_key": "afc_cl2|侯塞因|锡卜|2026-12-08",
+    "competition": "afc_cl2",
+    "home": "侯塞因",
+    "away": "锡卜",
+    "kickoff": "2026-12-08T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T03:58:38.182141+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.01,
+    "handicap_away": 0.81,
+    "total_line": 2.5,
+    "over": 0.94,
+    "under": 0.86
   }
 ]

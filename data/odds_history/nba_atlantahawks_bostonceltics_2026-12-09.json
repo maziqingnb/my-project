@@ -163,5 +163,35 @@
     "total_line": 214.5,
     "over": 1.93,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|atlantahawks|bostonceltics|2026-12-09",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Boston Celtics",
+    "kickoff": "2026-12-09T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-08T03:58:37.176700+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|atlantahawks|bostonceltics|2026-12-09",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Boston Celtics",
+    "kickoff": "2026-12-09T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-08T03:58:37.176700+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 2.03,
+    "handicap_away": 1.87,
+    "total_line": 216.0,
+    "over": 1.93,
+    "under": 1.94
   }
 ]
