@@ -51,6 +51,21 @@
     "away": "布鲁日",
     "kickoff": "2026-12-08T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-07T20:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.94,
+    "handicap_away": 0.88,
+    "total_line": 3.25,
+    "over": 0.83,
+    "under": 0.97
+  },
+  {
+    "fixture_key": "ucl|napoli|布鲁日|2026-12-08",
+    "competition": "ucl",
+    "home": "Napoli",
+    "away": "布鲁日",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-08T03:58:41.874540+00:00",
     "handicap_line": -0.75,
     "handicap_home": 1.02,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 0.87,
     "under": 1.01
+  },
+  {
+    "fixture_key": "ucl|napoli|布鲁日|2026-12-08",
+    "competition": "ucl",
+    "home": "Napoli",
+    "away": "布鲁日",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T05:59:18.867090+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.04,
+    "handicap_away": 0.85,
+    "total_line": 3.75,
+    "over": 1.02,
+    "under": 0.86
   }
 ]

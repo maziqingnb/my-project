@@ -36,6 +36,21 @@
     "away": "利雅得胜利",
     "kickoff": "2026-12-08T16:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-07T16:00:00+00:00",
+    "handicap_line": 1.75,
+    "handicap_home": 0.94,
+    "handicap_away": 0.88,
+    "total_line": 3.75,
+    "over": 0.88,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "afc_cl|加拉法|利雅得胜利|2026-12-08",
+    "competition": "afc_cl",
+    "home": "加拉法",
+    "away": "利雅得胜利",
+    "kickoff": "2026-12-08T16:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-07T17:58:52.993636+00:00",
     "handicap_line": 1.75,
     "handicap_home": 0.94,
@@ -58,5 +73,20 @@
     "total_line": 3.75,
     "over": 0.88,
     "under": 0.92
+  },
+  {
+    "fixture_key": "afc_cl|加拉法|利雅得胜利|2026-12-08",
+    "competition": "afc_cl",
+    "home": "加拉法",
+    "away": "利雅得胜利",
+    "kickoff": "2026-12-08T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T05:59:18.514114+00:00",
+    "handicap_line": 2.0,
+    "handicap_home": 0.85,
+    "handicap_away": 0.97,
+    "total_line": 3.75,
+    "over": 0.82,
+    "under": 0.98
   }
 ]

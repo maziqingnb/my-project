@@ -36,6 +36,21 @@
     "away": "费耶诺德",
     "kickoff": "2026-12-08T17:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-07T17:45:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.01,
+    "handicap_away": 0.81,
+    "total_line": 3.5,
+    "over": 0.89,
+    "under": 0.91
+  },
+  {
+    "fixture_key": "ucl|维京|费耶诺德|2026-12-08",
+    "competition": "ucl",
+    "home": "维京",
+    "away": "费耶诺德",
+    "kickoff": "2026-12-08T17:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-07T17:58:51.320735+00:00",
     "handicap_line": -0.25,
     "handicap_home": 1.06,
@@ -58,5 +73,20 @@
     "total_line": 3.5,
     "over": 0.9,
     "under": 0.98
+  },
+  {
+    "fixture_key": "ucl|维京|费耶诺德|2026-12-08",
+    "competition": "ucl",
+    "home": "维京",
+    "away": "费耶诺德",
+    "kickoff": "2026-12-08T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T05:59:15.540475+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.92,
+    "handicap_away": 0.97,
+    "total_line": 3.5,
+    "over": 0.83,
+    "under": 1.05
   }
 ]
