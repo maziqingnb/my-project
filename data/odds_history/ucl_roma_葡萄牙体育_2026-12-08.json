@@ -66,6 +66,21 @@
     "away": "葡萄牙体育",
     "kickoff": "2026-12-08T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-07T20:00:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.98,
+    "handicap_away": 0.84,
+    "total_line": 3.25,
+    "over": 0.92,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "ucl|roma|葡萄牙体育|2026-12-08",
+    "competition": "ucl",
+    "home": "Roma",
+    "away": "葡萄牙体育",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-08T03:58:41.581076+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.99,
@@ -88,5 +103,20 @@
     "total_line": 3.5,
     "over": 1.04,
     "under": 0.84
+  },
+  {
+    "fixture_key": "ucl|roma|葡萄牙体育|2026-12-08",
+    "competition": "ucl",
+    "home": "Roma",
+    "away": "葡萄牙体育",
+    "kickoff": "2026-12-08T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T15:21:10.178676+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.87,
+    "handicap_away": 1.02,
+    "total_line": 3.25,
+    "over": 0.83,
+    "under": 1.05
   }
 ]
