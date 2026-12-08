@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "afc_cl2|拿达|阿尔费萨里安曼|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "拿达",
+    "away": "阿尔费萨里安曼",
+    "kickoff": "2026-12-09T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T16:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.83,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "afc_cl2|拿达|阿尔费萨里安曼|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "拿达",
+    "away": "阿尔费萨里安曼",
+    "kickoff": "2026-12-09T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-08T17:47:34.284824+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.77,
+    "handicap_away": 1.05,
+    "total_line": 2.5,
+    "over": 1.01,
+    "under": 0.79
+  }
+]
