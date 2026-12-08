@@ -2,6 +2,28 @@
   {
     "competition": "afc_cl",
     "cls": "cup",
+    "home": "Al Hilal",
+    "away": "艾因",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-07",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
+    "home": "利雅得新月",
+    "away": "艾因",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-07",
+    "handicap_line": -1.5,
+    "total_line": 3.25
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
     "home": "卡达西亚",
     "away": "艾沙姆",
     "home_goals": 3,
@@ -20,6 +42,28 @@
     "date": "2026-12-07",
     "handicap_line": -0.25,
     "total_line": 2.25
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
+    "home": "德黑兰独立",
+    "away": "费尔干纳石油工人",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-07",
+    "handicap_line": -0.25,
+    "total_line": 2.25
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
+    "home": "萨德",
+    "away": "巴格达空军",
+    "home_goals": 6,
+    "away_goals": 1,
+    "date": "2026-12-07",
+    "handicap_line": -1.5,
+    "total_line": 3.25
   },
   {
     "competition": "afc_cl",
