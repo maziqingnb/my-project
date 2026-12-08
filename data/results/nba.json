@@ -2,6 +2,50 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Chicago Bulls",
+    "away": "Brooklyn Nets",
+    "home_goals": 91,
+    "away_goals": 118,
+    "date": "2026-12-08",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Indiana Pacers",
+    "away": "Miami Heat",
+    "home_goals": 138,
+    "away_goals": 110,
+    "date": "2026-12-08",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "New Orleans Pelicans",
+    "away": "Golden State Warriors",
+    "home_goals": 119,
+    "away_goals": 120,
+    "date": "2026-12-08",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Toronto Raptors",
+    "away": "Charlotte Hornets",
+    "home_goals": 117,
+    "away_goals": 111,
+    "date": "2026-12-08",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Denver Nuggets",
     "away": "Sacramento Kings",
     "home_goals": 115,
