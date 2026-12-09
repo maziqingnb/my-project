@@ -1,7 +1,135 @@
 {
-  "generated_at": "2026-12-09T01:24:31.732775+00:00",
-  "total_missed": 60,
+  "generated_at": "2026-12-09T01:25:54.601704+00:00",
+  "total_missed": 63,
   "days": [
+    {
+      "date": "2026-12-09",
+      "missed": 3,
+      "items": [
+        {
+          "competition": "ucl",
+          "home": "Roma",
+          "away": "葡萄牙体育",
+          "kickoff": "2026-12-08T20:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.25）",
+          "side": "over",
+          "line": 3.25,
+          "score": 73.2,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 0,
+          "away_goals": 0,
+          "book": "盘口 3.25 → 3.25，水位 大0.91/小0.97 → 大0.83/小1.05",
+          "diagnosis": [
+            "盘口 3.25 → 3.25，水位 大0.91/小0.97 → 大0.83/小1.05",
+            "最终总进球 0，相对盘口 3.25 偏小"
+          ],
+          "note": "大球（3.25） · 最终 0-0（总进球 0），未打出",
+          "signals": {
+            "line_desc": "盘口不变",
+            "over_desc": "大球降水 0.91->0.83",
+            "line_first": 3.25,
+            "line_last": 3.25,
+            "over_first": 0.91,
+            "over_last": 0.83,
+            "under_first": 0.97,
+            "under_last": 1.05,
+            "conflict": false
+          },
+          "reasons": [
+            "大小球 盘口不变",
+            "大球降水 0.91->0.83",
+            "主队近5场场均总进球 4.4",
+            "客队近5场场均总进球 3.2"
+          ]
+        },
+        {
+          "competition": "ucl",
+          "home": "Manchester United",
+          "away": "RB Leipzig",
+          "kickoff": "2026-12-08T20:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.75）",
+          "side": "over",
+          "line": 3.75,
+          "score": 71.9,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 1,
+          "book": "盘口 3.75 → 3.75，水位 大1.00/小0.88 → 大0.98/小0.90",
+          "diagnosis": [
+            "盘口 3.75 → 3.75，水位 大1.00/小0.88 → 大0.98/小0.90",
+            "最终总进球 2，相对盘口 3.75 偏小"
+          ],
+          "note": "大球（3.75） · 最终 1-1（总进球 2），未打出",
+          "signals": {
+            "line_desc": "盘口不变",
+            "over_desc": "大球降水 1.0->0.98",
+            "line_first": 3.75,
+            "line_last": 3.75,
+            "over_first": 1.0,
+            "over_last": 0.98,
+            "under_first": 0.88,
+            "under_last": 0.9,
+            "conflict": false
+          },
+          "reasons": [
+            "大小球 盘口不变",
+            "大球降水 1.0->0.98",
+            "主队近5场场均总进球 4.0",
+            "客队近5场场均总进球 4.0"
+          ]
+        },
+        {
+          "competition": "ucl",
+          "home": "Barcelona",
+          "away": "Manchester City",
+          "kickoff": "2026-12-08T20:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.5）",
+          "side": "over",
+          "line": 3.5,
+          "score": 70.5,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 2,
+          "away_goals": 1,
+          "book": "盘口 3.75 → 3.5，水位 大0.94/小0.94 → 大0.85/小1.03",
+          "diagnosis": [
+            "盘口 3.75 → 3.5，水位 大0.94/小0.94 → 大0.85/小1.03",
+            "最终总进球 3，相对盘口 3.5 偏小",
+            "大小球盘口与水位方向背离，不好买，应改走方向（亚盘）"
+          ],
+          "note": "大球（3.5） · 最终 2-1（总进球 3），未打出",
+          "signals": {
+            "line_desc": "降盘 3.75->3.5（看小）",
+            "over_desc": "大球降水 0.94->0.85",
+            "line_first": 3.75,
+            "line_last": 3.5,
+            "over_first": 0.94,
+            "over_last": 0.85,
+            "under_first": 0.94,
+            "under_last": 1.03,
+            "conflict": true
+          },
+          "reasons": [
+            "大小球 降盘 3.75->3.5（看小）",
+            "大球降水 0.94->0.85",
+            "主队近5场场均总进球 4.8",
+            "客队近5场场均总进球 4.6",
+            "大小球盘口与水位方向背离，不好买"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "missed": 1,
