@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|houstonrockets|2026-12-11",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-11T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-09T19:46:11.032918+00:00",
+    "handicap_line": 9.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

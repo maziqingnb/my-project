@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "europa_league|贝尔谢巴工人|juventus|2026-12-10",
+    "competition": "europa_league",
+    "home": "贝尔谢巴工人",
+    "away": "Juventus",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 0.96,
+    "handicap_away": 0.86,
+    "total_line": 3.25,
+    "over": 0.9,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "europa_league|贝尔谢巴工人|juventus|2026-12-10",
+    "competition": "europa_league",
+    "home": "贝尔谢巴工人",
+    "away": "Juventus",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T19:46:12.194838+00:00",
+    "handicap_line": 1.75,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.25,
+    "over": 0.93,
+    "under": 0.94
+  }
+]

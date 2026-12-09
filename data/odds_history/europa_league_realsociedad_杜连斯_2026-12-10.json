@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "europa_league|realsociedad|杜连斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Real Sociedad",
+    "away": "杜连斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T19:46:17.145985+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.05,
+    "handicap_away": 0.83,
+    "total_line": 3.75,
+    "over": 0.99,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "europa_league|realsociedad|杜连斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Real Sociedad",
+    "away": "杜连斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T20:00:00+00:00",
+    "handicap_line": -2.25,
+    "handicap_home": 1.02,
+    "handicap_away": 0.8,
+    "total_line": 3.75,
+    "over": 0.98,
+    "under": 0.82
+  }
+]

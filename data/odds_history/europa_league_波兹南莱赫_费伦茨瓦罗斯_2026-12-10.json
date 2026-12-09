@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "europa_league|波兹南莱赫|费伦茨瓦罗斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "波兹南莱赫",
+    "away": "费伦茨瓦罗斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T19:46:18.116743+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.05,
+    "handicap_away": 0.83,
+    "total_line": 2.75,
+    "over": 0.94,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "europa_league|波兹南莱赫|费伦茨瓦罗斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "波兹南莱赫",
+    "away": "费伦茨瓦罗斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T20:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 2.75,
+    "over": 0.95,
+    "under": 0.85
+  }
+]

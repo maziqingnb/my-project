@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "europa_league|比亚韦斯托克雅盖隆|crystalpalace|2026-12-10",
+    "competition": "europa_league",
+    "home": "比亚韦斯托克雅盖隆",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.88,
+    "total_line": 3.25,
+    "over": 1.0,
+    "under": 0.8
+  },
+  {
+    "fixture_key": "europa_league|比亚韦斯托克雅盖隆|crystalpalace|2026-12-10",
+    "competition": "europa_league",
+    "home": "比亚韦斯托克雅盖隆",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T19:46:12.636300+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.97,
+    "handicap_away": 0.91,
+    "total_line": 3.0,
+    "over": 0.93,
+    "under": 0.94
+  }
+]

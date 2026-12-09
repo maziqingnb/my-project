@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|indianapacers|2026-12-11",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "Indiana Pacers",
+    "kickoff": "2026-12-11T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-09T19:46:11.032918+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

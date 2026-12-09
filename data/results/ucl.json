@@ -2,6 +2,28 @@
   {
     "competition": "ucl",
     "cls": "cup",
+    "home": "Real Betis",
+    "away": "Como",
+    "home_goals": 0,
+    "away_goals": 0,
+    "date": "2026-12-09",
+    "handicap_line": 0.0,
+    "total_line": 3.0
+  },
+  {
+    "competition": "ucl",
+    "cls": "cup",
+    "home": "布拉迪斯拉发",
+    "away": "顿涅茨克矿工",
+    "home_goals": 0,
+    "away_goals": 3,
+    "date": "2026-12-09",
+    "handicap_line": 0.75,
+    "total_line": 3.0
+  },
+  {
+    "competition": "ucl",
+    "cls": "cup",
     "home": "AEK Athens",
     "away": "加拉塔萨雷",
     "home_goals": 3,
