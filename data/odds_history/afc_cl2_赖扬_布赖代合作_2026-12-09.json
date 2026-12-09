@@ -51,6 +51,21 @@
     "away": "布赖代合作",
     "kickoff": "2026-12-09T16:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-08T16:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 3.0,
+    "over": 1.01,
+    "under": 0.79
+  },
+  {
+    "fixture_key": "afc_cl2|赖扬|布赖代合作|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "赖扬",
+    "away": "布赖代合作",
+    "kickoff": "2026-12-09T16:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-08T17:47:32.409327+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.95,
@@ -88,5 +103,20 @@
     "total_line": 2.75,
     "over": 0.81,
     "under": 0.99
+  },
+  {
+    "fixture_key": "afc_cl2|赖扬|布赖代合作|2026-12-09",
+    "competition": "afc_cl2",
+    "home": "赖扬",
+    "away": "布赖代合作",
+    "kickoff": "2026-12-09T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T13:15:41.280156+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.83,
+    "handicap_away": 0.99,
+    "total_line": 2.75,
+    "over": 0.83,
+    "under": 0.97
   }
 ]

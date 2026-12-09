@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|charlottehornets|newyorkknicks|2026-12-11",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-11T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-09T13:15:37.568877+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]

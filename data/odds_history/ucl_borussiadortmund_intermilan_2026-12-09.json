@@ -66,6 +66,21 @@
     "away": "Inter Milan",
     "kickoff": "2026-12-09T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-08T20:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.99,
+    "handicap_away": 0.83,
+    "total_line": 3.25,
+    "over": 1.01,
+    "under": 0.79
+  },
+  {
+    "fixture_key": "ucl|borussiadortmund|intermilan|2026-12-09",
+    "competition": "ucl",
+    "home": "Borussia Dortmund",
+    "away": "Inter Milan",
+    "kickoff": "2026-12-09T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T01:24:22.957547+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.88,
@@ -88,5 +103,20 @@
     "total_line": 3.25,
     "over": 0.91,
     "under": 0.97
+  },
+  {
+    "fixture_key": "ucl|borussiadortmund|intermilan|2026-12-09",
+    "competition": "ucl",
+    "home": "Borussia Dortmund",
+    "away": "Inter Milan",
+    "kickoff": "2026-12-09T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T13:15:45.065016+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.8,
+    "handicap_away": 1.09,
+    "total_line": 3.25,
+    "over": 1.01,
+    "under": 0.87
   }
 ]

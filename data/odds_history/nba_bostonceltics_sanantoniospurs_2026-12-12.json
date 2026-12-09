@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|bostonceltics|sanantoniospurs|2026-12-12",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-12T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-09T13:15:37.568877+00:00",
+    "handicap_line": 2.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]
