@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:46:57.151085+00:00",
+  "generated_at": "2026-12-09T03:06:33.164990+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|atlantahawks|bostonceltics|2026-12-09",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Atlanta Hawks",
-      "away": "Boston Celtics",
-      "kickoff": "2026-12-09T00:00:00"
-    },
-    {
-      "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-09",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Memphis Grizzlies",
-      "away": "San Antonio Spurs",
-      "kickoff": "2026-12-09T02:30:00"
-    },
     {
       "fixture_key": "afc_cl2|阿卡达格|阿布扎比半岛|2026-12-09",
       "competition": "afc_cl2",
@@ -1610,6 +1590,16 @@
       "home": "Los Angeles Lakers",
       "away": "New Orleans Pelicans",
       "kickoff": "2026-12-15T03:00:00"
+    },
+    {
+      "fixture_key": "nba|clevelandcavaliers|sanantoniospurs|2026-12-16",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "kickoff": "2026-12-16T01:00:00"
     }
   ]
 }

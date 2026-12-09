@@ -51,6 +51,21 @@
     "away": "Atletico Madrid",
     "kickoff": "2026-12-09T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-08T20:00:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.91,
+    "handicap_away": 0.91,
+    "total_line": 3.5,
+    "over": 0.93,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "ucl|埃因霍温|atleticomadrid|2026-12-09",
+    "competition": "ucl",
+    "home": "埃因霍温",
+    "away": "Atletico Madrid",
+    "kickoff": "2026-12-09T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T01:24:24.209920+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.96,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 1.0,
     "under": 0.88
+  },
+  {
+    "fixture_key": "ucl|埃因霍温|atleticomadrid|2026-12-09",
+    "competition": "ucl",
+    "home": "埃因霍温",
+    "away": "Atletico Madrid",
+    "kickoff": "2026-12-09T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T03:07:02.101637+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 3.25,
+    "over": 0.99,
+    "under": 0.89
   }
 ]

@@ -51,6 +51,21 @@
     "away": "博德闪耀",
     "kickoff": "2026-12-09T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-08T20:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.99,
+    "handicap_away": 0.83,
+    "total_line": 3.5,
+    "over": 0.97,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "ucl|lens|博德闪耀|2026-12-09",
+    "competition": "ucl",
+    "home": "Lens",
+    "away": "博德闪耀",
+    "kickoff": "2026-12-09T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T01:24:24.295609+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.87,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "ucl|lens|博德闪耀|2026-12-09",
+    "competition": "ucl",
+    "home": "Lens",
+    "away": "博德闪耀",
+    "kickoff": "2026-12-09T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T03:07:04.720324+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.87,
+    "handicap_away": 1.01,
+    "total_line": 3.25,
+    "over": 0.9,
+    "under": 0.98
   }
 ]

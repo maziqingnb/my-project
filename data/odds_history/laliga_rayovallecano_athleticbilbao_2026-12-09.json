@@ -43,5 +43,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "laliga|rayovallecano|athleticbilbao|2026-12-09",
+    "competition": "laliga",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Bilbao",
+    "kickoff": "2026-12-09T19:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T03:06:59.580202+00:00",
+    "handicap_line": null,
+    "handicap_home": null,
+    "handicap_away": null,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
