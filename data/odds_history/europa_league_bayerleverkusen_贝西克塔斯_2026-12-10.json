@@ -28,5 +28,35 @@
     "total_line": 3.25,
     "over": 0.85,
     "under": 0.95
+  },
+  {
+    "fixture_key": "europa_league|bayerleverkusen|贝西克塔斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Bayer Leverkusen",
+    "away": "贝西克塔斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-09T20:00:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 3.25,
+    "over": 0.85,
+    "under": 0.95
+  },
+  {
+    "fixture_key": "europa_league|bayerleverkusen|贝西克塔斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Bayer Leverkusen",
+    "away": "贝西克塔斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T04:25:27.013887+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 3.5,
+    "over": 1.01,
+    "under": 0.86
   }
 ]
