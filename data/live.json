@@ -1,4 +1,95 @@
 {
-  "generated_at": "2026-12-10T05:54:40.984347+00:00",
-  "matches": []
+  "generated_at": "2026-12-10T21:00:00.369204+00:00",
+  "matches": [
+    {
+      "fixture_key": "europa_league|acmilan|sunderland|2026-12-10",
+      "competition": "europa_league",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "europa_league|bournemouth|viktoriaplzen|2026-12-10",
+      "competition": "europa_league",
+      "home": "Bournemouth",
+      "away": "Viktoria Plzen",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "europa_league|bayerleverkusen|besiktas|2026-12-10",
+      "competition": "europa_league",
+      "home": "Bayer Leverkusen",
+      "away": "Besiktas",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "europa_league|benfica|oficrete|2026-12-10",
+      "competition": "europa_league",
+      "home": "Benfica",
+      "away": "OFI Crete",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "europa_league|lechpoznan|ferencvaros|2026-12-10",
+      "competition": "europa_league",
+      "home": "Lech Poznan",
+      "away": "Ferencvaros",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "europa_league|索非亚列夫斯基|lillestrom|2026-12-10",
+      "competition": "europa_league",
+      "home": "索非亚列夫斯基",
+      "away": "Lillestrom",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "europa_league|lyon|unionstgilloise|2026-12-10",
+      "competition": "europa_league",
+      "home": "Lyon",
+      "away": "Union St.-Gilloise",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "europa_league|萨尔茨堡|布拉格斯巴达|2026-12-10",
+      "competition": "europa_league",
+      "home": "萨尔茨堡",
+      "away": "布拉格斯巴达",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "europa_league|realsociedad|torreense|2026-12-10",
+      "competition": "europa_league",
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "kickoff": "2026-12-10T20:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    }
+  ]
 }
