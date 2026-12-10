@@ -2,6 +2,17 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Bilbao",
+    "home_goals": 0,
+    "away_goals": 5,
+    "date": "2026-12-09",
+    "handicap_line": 0.0,
+    "total_line": 1.75
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Sevilla",
     "away": "Malaga",
     "home_goals": 6,
