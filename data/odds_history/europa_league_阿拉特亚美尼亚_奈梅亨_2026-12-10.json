@@ -36,6 +36,21 @@
     "away": "奈梅亨",
     "kickoff": "2026-12-10T17:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 0.84,
+    "handicap_away": 0.98,
+    "total_line": 3.5,
+    "over": 0.95,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "europa_league|阿拉特亚美尼亚|奈梅亨|2026-12-10",
+    "competition": "europa_league",
+    "home": "阿拉特亚美尼亚",
+    "away": "奈梅亨",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T19:46:13.693793+00:00",
     "handicap_line": 1.25,
     "handicap_home": 0.97,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 0.92,
     "under": 0.95
+  },
+  {
+    "fixture_key": "europa_league|阿拉特亚美尼亚|奈梅亨|2026-12-10",
+    "competition": "europa_league",
+    "home": "阿拉特亚美尼亚",
+    "away": "奈梅亨",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T12:15:38.401874+00:00",
+    "handicap_line": 1.25,
+    "handicap_home": 0.88,
+    "handicap_away": 1.01,
+    "total_line": 3.25,
+    "over": 0.99,
+    "under": 0.88
   }
 ]

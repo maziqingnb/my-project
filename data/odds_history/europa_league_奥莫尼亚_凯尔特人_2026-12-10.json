@@ -36,6 +36,21 @@
     "away": "凯尔特人",
     "kickoff": "2026-12-10T17:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.84,
+    "total_line": 3.0,
+    "over": 0.9,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "europa_league|奥莫尼亚|凯尔特人|2026-12-10",
+    "competition": "europa_league",
+    "home": "奥莫尼亚",
+    "away": "凯尔特人",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T19:46:14.390043+00:00",
     "handicap_line": 0.25,
     "handicap_home": 0.97,
@@ -58,5 +73,20 @@
     "total_line": 3.0,
     "over": 0.97,
     "under": 0.9
+  },
+  {
+    "fixture_key": "europa_league|奥莫尼亚|凯尔特人|2026-12-10",
+    "competition": "europa_league",
+    "home": "奥莫尼亚",
+    "away": "凯尔特人",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T12:15:39.477357+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.95,
+    "handicap_away": 0.94,
+    "total_line": 3.0,
+    "over": 0.95,
+    "under": 0.92
   }
 ]

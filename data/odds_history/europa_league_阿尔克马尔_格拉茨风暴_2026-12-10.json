@@ -36,6 +36,21 @@
     "away": "格拉茨风暴",
     "kickoff": "2026-12-10T17:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.86,
+    "total_line": 3.25,
+    "over": 1.02,
+    "under": 0.78
+  },
+  {
+    "fixture_key": "europa_league|阿尔克马尔|格拉茨风暴|2026-12-10",
+    "competition": "europa_league",
+    "home": "阿尔克马尔",
+    "away": "格拉茨风暴",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T19:46:12.902377+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.83,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 1.01,
     "under": 0.86
+  },
+  {
+    "fixture_key": "europa_league|阿尔克马尔|格拉茨风暴|2026-12-10",
+    "competition": "europa_league",
+    "home": "阿尔克马尔",
+    "away": "格拉茨风暴",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T12:15:37.808443+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.9,
+    "handicap_away": 0.99,
+    "total_line": 3.25,
+    "over": 0.93,
+    "under": 0.94
   }
 ]

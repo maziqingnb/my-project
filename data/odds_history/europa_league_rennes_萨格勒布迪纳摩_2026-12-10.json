@@ -36,6 +36,21 @@
     "away": "萨格勒布迪纳摩",
     "kickoff": "2026-12-10T17:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.86,
+    "handicap_away": 0.96,
+    "total_line": 2.75,
+    "over": 0.92,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "europa_league|rennes|萨格勒布迪纳摩|2026-12-10",
+    "competition": "europa_league",
+    "home": "Rennes",
+    "away": "萨格勒布迪纳摩",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T19:46:12.328991+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.96,
@@ -58,5 +73,20 @@
     "total_line": 3.0,
     "over": 0.99,
     "under": 0.88
+  },
+  {
+    "fixture_key": "europa_league|rennes|萨格勒布迪纳摩|2026-12-10",
+    "competition": "europa_league",
+    "home": "Rennes",
+    "away": "萨格勒布迪纳摩",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T12:15:37.808331+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.98,
+    "handicap_away": 0.91,
+    "total_line": 3.25,
+    "over": 0.97,
+    "under": 0.9
   }
 ]

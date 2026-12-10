@@ -36,6 +36,21 @@
     "away": "Hoffenheim",
     "kickoff": "2026-12-10T17:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-09T17:45:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.82,
+    "handicap_away": 1.0,
+    "total_line": 3.0,
+    "over": 0.86,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "europa_league|安德莱赫特|hoffenheim|2026-12-10",
+    "competition": "europa_league",
+    "home": "安德莱赫特",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-09T19:46:15.158840+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.98,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 1.02,
     "under": 0.85
+  },
+  {
+    "fixture_key": "europa_league|安德莱赫特|hoffenheim|2026-12-10",
+    "competition": "europa_league",
+    "home": "安德莱赫特",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-10T17:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T12:15:40.231706+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 3.25,
+    "over": 1.09,
+    "under": 0.78
   }
 ]

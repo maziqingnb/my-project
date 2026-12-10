@@ -51,6 +51,21 @@
     "away": "圣吉罗斯",
     "kickoff": "2026-12-10T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-09T20:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.88,
+    "handicap_away": 0.94,
+    "total_line": 2.75,
+    "over": 0.98,
+    "under": 0.82
+  },
+  {
+    "fixture_key": "europa_league|lyon|圣吉罗斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Lyon",
+    "away": "圣吉罗斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-10T04:25:27.865990+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.82,
@@ -58,5 +73,20 @@
     "total_line": 2.5,
     "over": 0.87,
     "under": 1.0
+  },
+  {
+    "fixture_key": "europa_league|lyon|圣吉罗斯|2026-12-10",
+    "competition": "europa_league",
+    "home": "Lyon",
+    "away": "圣吉罗斯",
+    "kickoff": "2026-12-10T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T12:15:42.708640+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.8,
+    "handicap_away": 1.09,
+    "total_line": 2.5,
+    "over": 0.83,
+    "under": 1.04
   }
 ]
