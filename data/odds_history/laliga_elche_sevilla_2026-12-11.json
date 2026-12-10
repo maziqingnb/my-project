@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "laliga|elche|sevilla|2026-12-11",
+    "competition": "laliga",
+    "home": "Elche",
+    "away": "Sevilla",
+    "kickoff": "2026-12-11T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T19:59:49.119479+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.95,
+    "handicap_away": 0.93,
+    "total_line": 2.5,
+    "over": 0.93,
+    "under": 0.95
+  },
+  {
+    "fixture_key": "laliga|elche|sevilla|2026-12-11",
+    "competition": "laliga",
+    "home": "Elche",
+    "away": "Sevilla",
+    "kickoff": "2026-12-11T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T20:00:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.92,
+    "total_line": 2.5,
+    "over": 1.04,
+    "under": 0.82
+  }
+]

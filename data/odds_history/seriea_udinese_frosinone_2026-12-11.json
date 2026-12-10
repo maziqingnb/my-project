@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "seriea|udinese|frosinone|2026-12-11",
+    "competition": "seriea",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "kickoff": "2026-12-11T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T19:45:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.81,
+    "handicap_away": 1.07,
+    "total_line": 3.25,
+    "over": 1.02,
+    "under": 0.84
+  },
+  {
+    "fixture_key": "seriea|udinese|frosinone|2026-12-11",
+    "competition": "seriea",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "kickoff": "2026-12-11T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-10T19:59:48.760658+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 3.25,
+    "over": 1.06,
+    "under": 0.82
+  }
+]
