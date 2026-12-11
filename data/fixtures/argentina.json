@@ -1,9 +1,9 @@
 [
   {
-    "key": "argentina|河床|罗萨里奥中央|2026-12-12",
+    "key": "argentina|罗萨里奥中央|河床|2026-12-12",
     "competition": "argentina",
-    "home": "河床",
-    "away": "罗萨里奥中央",
+    "home": "罗萨里奥中央",
+    "away": "河床",
     "kickoff": "2026-12-12T22:00:00",
     "status": "upcoming",
     "home_goals": null,

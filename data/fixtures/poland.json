@@ -98,5 +98,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "poland|普沃茨克维斯瓦|波兹南莱赫|2026-12-17",
+    "competition": "poland",
+    "home": "普沃茨克维斯瓦",
+    "away": "波兹南莱赫",
+    "kickoff": "2026-12-17T19:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

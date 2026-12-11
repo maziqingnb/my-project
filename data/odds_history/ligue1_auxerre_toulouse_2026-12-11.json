@@ -21,12 +21,42 @@
     "away": "Toulouse",
     "kickoff": "2026-12-11T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-10T19:45:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 2.5,
+    "over": 0.83,
+    "under": 1.03
+  },
+  {
+    "fixture_key": "ligue1|auxerre|toulouse|2026-12-11",
+    "competition": "ligue1",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "kickoff": "2026-12-11T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-10T19:59:49.239882+00:00",
     "handicap_line": 0.5,
     "handicap_home": 1.02,
     "handicap_away": 0.86,
     "total_line": 2.75,
     "over": 0.98,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "ligue1|auxerre|toulouse|2026-12-11",
+    "competition": "ligue1",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "kickoff": "2026-12-11T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T08:47:29.446850+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.03,
+    "handicap_away": 0.86,
+    "total_line": 2.75,
+    "over": 0.99,
     "under": 0.89
   }
 ]

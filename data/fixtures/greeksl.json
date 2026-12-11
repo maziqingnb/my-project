@@ -10,21 +10,21 @@
     "away_goals": null
   },
   {
-    "key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
+    "key": "greeksl|伊拉克里斯|阿里斯|2026-12-12",
     "competition": "greeksl",
-    "home": "莱瓦贾科斯",
-    "away": "特里波利斯",
-    "kickoff": "2026-12-12T17:30:00",
+    "home": "伊拉克里斯",
+    "away": "阿里斯",
+    "kickoff": "2026-12-12T15:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "greeksl|伊拉克里斯|阿里斯|2026-12-12",
+    "key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
     "competition": "greeksl",
-    "home": "伊拉克里斯",
-    "away": "阿里斯",
-    "kickoff": "2026-12-12T19:00:00",
+    "home": "莱瓦贾科斯",
+    "away": "特里波利斯",
+    "kickoff": "2026-12-12T16:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
