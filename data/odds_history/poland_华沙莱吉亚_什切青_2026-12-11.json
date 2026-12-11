@@ -36,6 +36,21 @@
     "away": "什切青",
     "kickoff": "2026-12-11T19:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-10T19:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.84,
+    "handicap_away": 0.98,
+    "total_line": 2.5,
+    "over": 0.82,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "poland|华沙莱吉亚|什切青|2026-12-11",
+    "competition": "poland",
+    "home": "华沙莱吉亚",
+    "away": "什切青",
+    "kickoff": "2026-12-11T19:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-10T19:59:50.902302+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.81,
@@ -58,5 +73,20 @@
     "total_line": 2.5,
     "over": 1.01,
     "under": 0.85
+  },
+  {
+    "fixture_key": "poland|华沙莱吉亚|什切青|2026-12-11",
+    "competition": "poland",
+    "home": "华沙莱吉亚",
+    "away": "什切青",
+    "kickoff": "2026-12-11T19:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T10:07:06.639476+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.5,
+    "over": 1.05,
+    "under": 0.81
   }
 ]

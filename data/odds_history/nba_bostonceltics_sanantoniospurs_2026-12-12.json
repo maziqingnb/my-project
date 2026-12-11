@@ -118,5 +118,35 @@
     "total_line": 213.0,
     "over": 1.89,
     "under": 1.99
+  },
+  {
+    "fixture_key": "nba|bostonceltics|sanantoniospurs|2026-12-12",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-12T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-11T10:07:04.169892+00:00",
+    "handicap_line": 2.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|sanantoniospurs|2026-12-12",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-12T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-11T10:07:04.169892+00:00",
+    "handicap_line": 2.0,
+    "handicap_home": 1.95,
+    "handicap_away": 1.95,
+    "total_line": 213.0,
+    "over": 1.9,
+    "under": 1.99
   }
 ]
