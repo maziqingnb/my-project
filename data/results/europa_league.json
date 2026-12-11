@@ -2,6 +2,17 @@
   {
     "competition": "europa_league",
     "cls": "cup",
+    "home": "AC Milan",
+    "away": "Sunderland",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-12-10",
+    "handicap_line": -0.5,
+    "total_line": 2.75
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
     "home": "Ararat-Armenia",
     "away": "NEC Nijmegen",
     "home_goals": 2,
@@ -24,6 +35,61 @@
   {
     "competition": "europa_league",
     "cls": "cup",
+    "home": "Bayer Leverkusen",
+    "away": "Besiktas",
+    "home_goals": 4,
+    "away_goals": 0,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Bayer Leverkusen",
+    "away": "贝西克塔斯",
+    "home_goals": 4,
+    "away_goals": 0,
+    "date": "2026-12-10",
+    "handicap_line": -1.0,
+    "total_line": 3.25
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Benfica",
+    "away": "OFI Crete",
+    "home_goals": 6,
+    "away_goals": 1,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Bournemouth",
+    "away": "Viktoria Plzen",
+    "home_goals": 2,
+    "away_goals": 3,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Bournemouth",
+    "away": "比尔森胜利",
+    "home_goals": 2,
+    "away_goals": 3,
+    "date": "2026-12-10",
+    "handicap_line": -2.0,
+    "total_line": 3.5
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
     "home": "Hapoel Be'er",
     "away": "Juventus",
     "home_goals": 1,
@@ -31,6 +97,39 @@
     "date": "2026-12-10",
     "handicap_line": null,
     "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Lech Poznan",
+    "away": "Ferencvaros",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Lyon",
+    "away": "Union St.-Gilloise",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Lyon",
+    "away": "圣吉罗斯",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-12-10",
+    "handicap_line": -0.25,
+    "total_line": 2.75
   },
   {
     "competition": "europa_league",
@@ -53,6 +152,28 @@
     "date": "2026-12-10",
     "handicap_line": null,
     "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Real Sociedad",
+    "away": "Torreense",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "Real Sociedad",
+    "away": "杜连斯",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-10",
+    "handicap_line": -2.25,
+    "total_line": 3.75
   },
   {
     "competition": "europa_league",
@@ -101,6 +222,17 @@
   {
     "competition": "europa_league",
     "cls": "cup",
+    "home": "本菲卡",
+    "away": "OFI克里特",
+    "home_goals": 6,
+    "away_goals": 1,
+    "date": "2026-12-10",
+    "handicap_line": -2.25,
+    "total_line": 3.75
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
     "home": "比亚韦斯托克雅盖隆",
     "away": "Crystal Palace",
     "home_goals": 2,
@@ -108,6 +240,61 @@
     "date": "2026-12-10",
     "handicap_line": 1.0,
     "total_line": 3.25
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "波兹南莱赫",
+    "away": "费伦茨瓦罗斯",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-12-10",
+    "handicap_line": 0.0,
+    "total_line": 2.75
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "索非亚列夫斯基",
+    "away": "Lillestrom",
+    "home_goals": 3,
+    "away_goals": 3,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "索非亚列夫斯基",
+    "away": "利勒斯特罗姆",
+    "home_goals": 3,
+    "away_goals": 3,
+    "date": "2026-12-10",
+    "handicap_line": -0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "萨尔茨堡",
+    "away": "布拉格斯巴达",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-10",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "europa_league",
+    "cls": "cup",
+    "home": "萨尔茨堡红牛",
+    "away": "布拉格斯巴达",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-10",
+    "handicap_line": -0.5,
+    "total_line": 3.0
   },
   {
     "competition": "europa_league",
