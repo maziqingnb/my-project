@@ -2,6 +2,17 @@
   {
     "competition": "ligue1",
     "cls": "league",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-11",
+    "handicap_line": 0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "ligue1",
+    "cls": "league",
     "home": "Marseille",
     "away": "Nice",
     "home_goals": 1,

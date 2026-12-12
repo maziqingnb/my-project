@@ -2,6 +2,17 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "Hamburger SV",
+    "away": "Schalke 04",
+    "home_goals": 1,
+    "away_goals": 3,
+    "date": "2026-12-11",
+    "handicap_line": -0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Elversberg",
     "away": "Stuttgart",
     "home_goals": 5,
