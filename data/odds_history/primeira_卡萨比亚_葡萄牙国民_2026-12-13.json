@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "primeira|卡萨比亚|葡萄牙国民|2026-12-13",
+    "competition": "primeira",
+    "home": "卡萨比亚",
+    "away": "葡萄牙国民",
+    "kickoff": "2026-12-13T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T15:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 2.25,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "primeira|卡萨比亚|葡萄牙国民|2026-12-13",
+    "competition": "primeira",
+    "home": "卡萨比亚",
+    "away": "葡萄牙国民",
+    "kickoff": "2026-12-13T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T19:16:42.439370+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.92,
+    "total_line": 2.25,
+    "over": 0.95,
+    "under": 0.91
+  }
+]

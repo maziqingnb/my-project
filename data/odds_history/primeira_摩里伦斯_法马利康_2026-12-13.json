@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "primeira|摩里伦斯|法马利康|2026-12-13",
+    "competition": "primeira",
+    "home": "摩里伦斯",
+    "away": "法马利康",
+    "kickoff": "2026-12-13T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T15:30:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.25,
+    "over": 0.99,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "primeira|摩里伦斯|法马利康|2026-12-13",
+    "competition": "primeira",
+    "home": "摩里伦斯",
+    "away": "法马利康",
+    "kickoff": "2026-12-13T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T19:16:42.611909+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.84,
+    "handicap_away": 1.04,
+    "total_line": 2.25,
+    "over": 1.05,
+    "under": 0.81
+  }
+]
