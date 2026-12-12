@@ -2,6 +2,28 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "KS莫摩斯",
+    "away": "拉多麦科",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-12-12",
+    "handicap_line": -0.5,
+    "total_line": 3.25
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
+    "home": "莫托路宾",
+    "away": "维德祖罗兹",
+    "home_goals": 1,
+    "away_goals": 3,
+    "date": "2026-12-12",
+    "handicap_line": -0.5,
+    "total_line": 3.0
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "华沙莱吉亚",
     "away": "什切青",
     "home_goals": 1,
