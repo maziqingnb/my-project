@@ -21,6 +21,21 @@
     "away": "Paris FC",
     "kickoff": "2026-12-12T16:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T16:15:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 3.25,
+    "over": 0.92,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "ligue1|parissaintgermain|parisfc|2026-12-12",
+    "competition": "ligue1",
+    "home": "Paris Saint-Germain",
+    "away": "Paris FC",
+    "kickoff": "2026-12-12T16:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:26.044416+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.94,
@@ -28,5 +43,20 @@
     "total_line": 3.25,
     "over": 1.02,
     "under": 0.85
+  },
+  {
+    "fixture_key": "ligue1|parissaintgermain|parisfc|2026-12-12",
+    "competition": "ligue1",
+    "home": "Paris Saint-Germain",
+    "away": "Paris FC",
+    "kickoff": "2026-12-12T16:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:38.531578+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 3.25,
+    "over": 0.96,
+    "under": 0.92
   }
 ]

@@ -28,5 +28,35 @@
     "total_line": 227.5,
     "over": 1.93,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|memphisgrizzlies|milwaukeebucks|2026-12-12",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-12T22:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-12T04:52:49.528809+00:00",
+    "handicap_line": -8.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|memphisgrizzlies|milwaukeebucks|2026-12-12",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-12T22:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-12T04:52:49.528809+00:00",
+    "handicap_line": -8.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.98,
+    "total_line": 227.5,
+    "over": 1.98,
+    "under": 1.87
   }
 ]

@@ -21,6 +21,21 @@
     "away": "Lens",
     "kickoff": "2026-12-12T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T19:45:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.8,
+    "handicap_away": 1.08,
+    "total_line": 2.75,
+    "over": 0.84,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "ligue1|nice|lens|2026-12-12",
+    "competition": "ligue1",
+    "home": "Nice",
+    "away": "Lens",
+    "kickoff": "2026-12-12T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:28.700762+00:00",
     "handicap_line": -0.25,
     "handicap_home": 1.02,
@@ -28,5 +43,20 @@
     "total_line": 3.0,
     "over": 1.0,
     "under": 0.87
+  },
+  {
+    "fixture_key": "ligue1|nice|lens|2026-12-12",
+    "competition": "ligue1",
+    "home": "Nice",
+    "away": "Lens",
+    "kickoff": "2026-12-12T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:42.480586+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.05,
+    "handicap_away": 0.84,
+    "total_line": 3.0,
+    "over": 1.04,
+    "under": 0.84
   }
 ]

@@ -21,6 +21,21 @@
     "away": "维德祖罗兹",
     "kickoff": "2026-12-12T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T16:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.82,
+    "total_line": 3.0,
+    "over": 0.94,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "poland|莫托路宾|维德祖罗兹|2026-12-12",
+    "competition": "poland",
+    "home": "莫托路宾",
+    "away": "维德祖罗兹",
+    "kickoff": "2026-12-12T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:36.376271+00:00",
     "handicap_line": -0.5,
     "handicap_home": 1.0,
@@ -28,5 +43,20 @@
     "total_line": 3.0,
     "over": 0.98,
     "under": 0.78
+  },
+  {
+    "fixture_key": "poland|莫托路宾|维德祖罗兹|2026-12-12",
+    "competition": "poland",
+    "home": "莫托路宾",
+    "away": "维德祖罗兹",
+    "kickoff": "2026-12-12T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:56.158448+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.02,
+    "handicap_away": 0.8,
+    "total_line": 3.0,
+    "over": 1.08,
+    "under": 0.72
   }
 ]

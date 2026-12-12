@@ -21,6 +21,21 @@
     "away": "特里波利斯",
     "kickoff": "2026-12-12T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T16:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.9,
+    "handicap_away": 0.92,
+    "total_line": 2.0,
+    "over": 0.91,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
+    "competition": "greeksl",
+    "home": "莱瓦贾科斯",
+    "away": "特里波利斯",
+    "kickoff": "2026-12-12T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:37.188727+00:00",
     "handicap_line": -0.25,
     "handicap_home": 0.9,
@@ -28,5 +43,20 @@
     "total_line": 2.0,
     "over": 0.9,
     "under": 0.9
+  },
+  {
+    "fixture_key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
+    "competition": "greeksl",
+    "home": "莱瓦贾科斯",
+    "away": "特里波利斯",
+    "kickoff": "2026-12-12T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:54.330758+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.0,
+    "over": 0.93,
+    "under": 0.93
   }
 ]

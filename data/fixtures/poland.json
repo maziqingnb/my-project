@@ -1,25 +1,5 @@
 [
   {
-    "key": "poland|普沃茨克维斯瓦|琴斯托霍瓦|2026-12-11",
-    "competition": "poland",
-    "home": "普沃茨克维斯瓦",
-    "away": "琴斯托霍瓦",
-    "kickoff": "2026-12-11T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "poland|华沙莱吉亚|什切青|2026-12-11",
-    "competition": "poland",
-    "home": "华沙莱吉亚",
-    "away": "什切青",
-    "kickoff": "2026-12-11T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "poland|ks莫摩斯|拉多麦科|2026-12-12",
     "competition": "poland",
     "home": "KS莫摩斯",

@@ -28,5 +28,35 @@
     "total_line": 234.0,
     "over": 1.96,
     "under": 1.89
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|goldenstatewarriors|2026-12-13",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-13T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-12T04:52:49.528809+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.86,
+    "handicap_away": 1.95,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|goldenstatewarriors|2026-12-13",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-13T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-12T04:52:49.528809+00:00",
+    "handicap_line": -3.0,
+    "handicap_home": 1.88,
+    "handicap_away": 2.01,
+    "total_line": 234.0,
+    "over": 1.98,
+    "under": 1.88
   }
 ]

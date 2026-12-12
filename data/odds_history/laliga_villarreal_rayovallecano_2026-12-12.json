@@ -21,6 +21,21 @@
     "away": "Rayo Vallecano",
     "kickoff": "2026-12-12T15:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T15:15:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.05,
+    "handicap_away": 0.83,
+    "total_line": 3.0,
+    "over": 0.93,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "laliga|villarreal|rayovallecano|2026-12-12",
+    "competition": "laliga",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "kickoff": "2026-12-12T15:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:23.293659+00:00",
     "handicap_line": -1.0,
     "handicap_home": 1.03,
@@ -28,5 +43,20 @@
     "total_line": 3.0,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "laliga|villarreal|rayovallecano|2026-12-12",
+    "competition": "laliga",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "kickoff": "2026-12-12T15:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:42.683647+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.01,
+    "handicap_away": 0.88,
+    "total_line": 3.25,
+    "over": 0.94,
+    "under": 0.94
   }
 ]

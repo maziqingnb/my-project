@@ -21,6 +21,21 @@
     "away": "Barcelona",
     "kickoff": "2026-12-12T17:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T17:30:00+00:00",
+    "handicap_line": 2.25,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 4.0,
+    "over": 0.85,
+    "under": 1.01
+  },
+  {
+    "fixture_key": "laliga|malaga|barcelona|2026-12-12",
+    "competition": "laliga",
+    "home": "Malaga",
+    "away": "Barcelona",
+    "kickoff": "2026-12-12T17:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:23.293710+00:00",
     "handicap_line": 2.5,
     "handicap_home": 0.99,
@@ -28,5 +43,20 @@
     "total_line": 4.0,
     "over": 0.87,
     "under": 1.01
+  },
+  {
+    "fixture_key": "laliga|malaga|barcelona|2026-12-12",
+    "competition": "laliga",
+    "home": "Malaga",
+    "away": "Barcelona",
+    "kickoff": "2026-12-12T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:43.782800+00:00",
+    "handicap_line": 2.5,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 4.0,
+    "over": 0.9,
+    "under": 0.98
   }
 ]

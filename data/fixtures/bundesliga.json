@@ -1,15 +1,5 @@
 [
   {
-    "key": "bundesliga|hamburgersv|schalke04|2026-12-11",
-    "competition": "bundesliga",
-    "home": "Hamburger SV",
-    "away": "Schalke 04",
-    "kickoff": "2026-12-11T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "bundesliga|borussiadortmund|augsburg|2026-12-12",
     "competition": "bundesliga",
     "home": "Borussia Dortmund",
@@ -85,6 +75,16 @@
     "home": "Werder Bremen",
     "away": "Bayer Leverkusen",
     "kickoff": "2026-12-13T18:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|bayernmunich|werderbremen|2026-12-18",
+    "competition": "bundesliga",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "kickoff": "2026-12-18T19:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

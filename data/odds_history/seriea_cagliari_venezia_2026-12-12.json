@@ -21,6 +21,21 @@
     "away": "Venezia",
     "kickoff": "2026-12-12T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-11T14:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.8,
+    "handicap_away": 1.08,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "seriea|cagliari|venezia|2026-12-12",
+    "competition": "seriea",
+    "home": "Cagliari",
+    "away": "Venezia",
+    "kickoff": "2026-12-12T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T03:36:23.138726+00:00",
     "handicap_line": 0.0,
     "handicap_home": 1.03,
@@ -28,5 +43,20 @@
     "total_line": 2.25,
     "over": 0.86,
     "under": 1.02
+  },
+  {
+    "fixture_key": "seriea|cagliari|venezia|2026-12-12",
+    "competition": "seriea",
+    "home": "Cagliari",
+    "away": "Venezia",
+    "kickoff": "2026-12-12T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T04:52:45.765845+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.05,
+    "handicap_away": 0.84,
+    "total_line": 2.25,
+    "over": 0.91,
+    "under": 0.97
   }
 ]

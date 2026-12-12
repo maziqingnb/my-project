@@ -1,15 +1,5 @@
 [
   {
-    "key": "ligue1|auxerre|toulouse|2026-12-11",
-    "competition": "ligue1",
-    "home": "Auxerre",
-    "away": "Toulouse",
-    "kickoff": "2026-12-11T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "ligue1|parissaintgermain|parisfc|2026-12-12",
     "competition": "ligue1",
     "home": "Paris Saint-Germain",
