@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "ligue1|brest|troyes|2026-12-12",
+    "competition": "ligue1",
+    "home": "Brest",
+    "away": "Troyes",
+    "kickoff": "2026-12-12T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T19:45:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 2.5,
+    "over": 0.83,
+    "under": 1.03
+  },
+  {
+    "fixture_key": "ligue1|brest|troyes|2026-12-12",
+    "competition": "ligue1",
+    "home": "Brest",
+    "away": "Troyes",
+    "kickoff": "2026-12-12T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:28.395817+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.97,
+    "handicap_away": 0.91,
+    "total_line": 2.5,
+    "over": 0.84,
+    "under": 1.03
+  }
+]

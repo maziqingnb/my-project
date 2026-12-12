@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "poland|史拉斯科|扎布热矿工|2026-12-12",
+    "competition": "poland",
+    "home": "史拉斯科",
+    "away": "扎布热矿工",
+    "kickoff": "2026-12-12T19:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T19:15:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.96,
+    "handicap_away": 0.86,
+    "total_line": 2.75,
+    "over": 0.96,
+    "under": 0.84
+  },
+  {
+    "fixture_key": "poland|史拉斯科|扎布热矿工|2026-12-12",
+    "competition": "poland",
+    "home": "史拉斯科",
+    "away": "扎布热矿工",
+    "kickoff": "2026-12-12T19:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:37.058678+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.86,
+    "handicap_away": 0.9,
+    "total_line": 2.75,
+    "over": 1.02,
+    "under": 0.74
+  }
+]

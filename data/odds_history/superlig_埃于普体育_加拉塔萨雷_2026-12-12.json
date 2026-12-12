@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "superlig|埃于普体育|加拉塔萨雷|2026-12-12",
+    "competition": "superlig",
+    "home": "埃于普体育",
+    "away": "加拉塔萨雷",
+    "kickoff": "2026-12-12T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T16:00:00+00:00",
+    "handicap_line": 2.25,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.5,
+    "over": 0.89,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "superlig|埃于普体育|加拉塔萨雷|2026-12-12",
+    "competition": "superlig",
+    "home": "埃于普体育",
+    "away": "加拉塔萨雷",
+    "kickoff": "2026-12-12T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:33.816013+00:00",
+    "handicap_line": 2.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 3.5,
+    "over": 0.94,
+    "under": 0.93
+  }
+]

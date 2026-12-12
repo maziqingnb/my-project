@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "primeira|埃斯托里尔|圣克拉拉|2026-12-12",
+    "competition": "primeira",
+    "home": "埃斯托里尔",
+    "away": "圣克拉拉",
+    "kickoff": "2026-12-12T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T15:30:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 2.25,
+    "over": 0.84,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "primeira|埃斯托里尔|圣克拉拉|2026-12-12",
+    "competition": "primeira",
+    "home": "埃斯托里尔",
+    "away": "圣克拉拉",
+    "kickoff": "2026-12-12T15:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:25.896056+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.09,
+    "handicap_away": 0.79,
+    "total_line": 2.25,
+    "over": 0.84,
+    "under": 1.02
+  }
+]

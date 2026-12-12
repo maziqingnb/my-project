@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "seriea|como|bologna|2026-12-12",
+    "competition": "seriea",
+    "home": "Como",
+    "away": "Bologna",
+    "kickoff": "2026-12-12T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T19:45:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 2.75,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "seriea|como|bologna|2026-12-12",
+    "competition": "seriea",
+    "home": "Como",
+    "away": "Bologna",
+    "kickoff": "2026-12-12T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:24.439189+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.8,
+    "handicap_away": 1.08,
+    "total_line": 2.75,
+    "over": 1.01,
+    "under": 0.87
+  }
+]

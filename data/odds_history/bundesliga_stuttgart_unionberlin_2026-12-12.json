@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "bundesliga|stuttgart|unionberlin|2026-12-12",
+    "competition": "bundesliga",
+    "home": "Stuttgart",
+    "away": "Union Berlin",
+    "kickoff": "2026-12-12T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T14:30:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 3.5,
+    "over": 0.88,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "bundesliga|stuttgart|unionberlin|2026-12-12",
+    "competition": "bundesliga",
+    "home": "Stuttgart",
+    "away": "Union Berlin",
+    "kickoff": "2026-12-12T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:31.009238+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 3.5,
+    "over": 1.01,
+    "under": 0.87
+  }
+]

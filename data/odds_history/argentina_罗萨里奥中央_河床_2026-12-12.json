@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "argentina|罗萨里奥中央|河床|2026-12-12",
+    "competition": "argentina",
+    "home": "罗萨里奥中央",
+    "away": "河床",
+    "kickoff": "2026-12-12T22:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-11T22:00:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.8,
+    "handicap_away": 1.02,
+    "total_line": 2.0,
+    "over": 0.81,
+    "under": 0.99
+  },
+  {
+    "fixture_key": "argentina|罗萨里奥中央|河床|2026-12-12",
+    "competition": "argentina",
+    "home": "罗萨里奥中央",
+    "away": "河床",
+    "kickoff": "2026-12-12T22:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T03:36:32.768244+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 2.0,
+    "over": 0.82,
+    "under": 1.05
+  }
+]
