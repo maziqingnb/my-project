@@ -24,6 +24,17 @@
   {
     "competition": "primeira",
     "cls": "league",
+    "home": "马里迪莫",
+    "away": "里奥阿维",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-12-12",
+    "handicap_line": -0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "primeira",
+    "cls": "league",
     "home": "Académico de Viseu",
     "away": "Arouca",
     "home_goals": 1,

@@ -13,6 +13,17 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "史拉斯科",
+    "away": "扎布热矿工",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-12",
+    "handicap_line": 0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "莫托路宾",
     "away": "维德祖罗兹",
     "home_goals": 1,

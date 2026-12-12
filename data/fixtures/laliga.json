@@ -1,45 +1,5 @@
 [
   {
-    "key": "laliga|levante|alaves|2026-12-12",
-    "competition": "laliga",
-    "home": "Levante",
-    "away": "Alaves",
-    "kickoff": "2026-12-12T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "laliga|villarreal|rayovallecano|2026-12-12",
-    "competition": "laliga",
-    "home": "Villarreal",
-    "away": "Rayo Vallecano",
-    "kickoff": "2026-12-12T15:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "laliga|malaga|barcelona|2026-12-12",
-    "competition": "laliga",
-    "home": "Malaga",
-    "away": "Barcelona",
-    "kickoff": "2026-12-12T17:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "laliga|realbetis|racingsantander|2026-12-12",
-    "competition": "laliga",
-    "home": "Real Betis",
-    "away": "Racing Santander",
-    "kickoff": "2026-12-12T20:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|atleticomadrid|valencia|2026-12-13",
     "competition": "laliga",
     "home": "Atletico Madrid",
@@ -85,6 +45,46 @@
     "home": "Espanyol",
     "away": "Celta Vigo",
     "kickoff": "2026-12-14T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|sevilla|racingsantander|2026-12-19",
+    "competition": "laliga",
+    "home": "Sevilla",
+    "away": "Racing Santander",
+    "kickoff": "2026-12-19T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|valencia|espanyol|2026-12-19",
+    "competition": "laliga",
+    "home": "Valencia",
+    "away": "Espanyol",
+    "kickoff": "2026-12-19T15:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|osasuna|villarreal|2026-12-19",
+    "competition": "laliga",
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "kickoff": "2026-12-19T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|barcelona|realsociedad|2026-12-19",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "kickoff": "2026-12-19T20:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

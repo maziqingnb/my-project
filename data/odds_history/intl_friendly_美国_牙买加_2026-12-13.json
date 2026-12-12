@@ -28,5 +28,35 @@
     "total_line": 3.25,
     "over": 0.81,
     "under": 0.99
+  },
+  {
+    "fixture_key": "intl_friendly|美国|牙买加|2026-12-13",
+    "competition": "intl_friendly",
+    "home": "美国",
+    "away": "牙买加",
+    "kickoff": "2026-12-13T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T20:30:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.81,
+    "handicap_away": 1.01,
+    "total_line": 3.25,
+    "over": 0.81,
+    "under": 0.99
+  },
+  {
+    "fixture_key": "intl_friendly|美国|牙买加|2026-12-13",
+    "competition": "intl_friendly",
+    "home": "美国",
+    "away": "牙买加",
+    "kickoff": "2026-12-13T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-12T21:21:20.574694+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.81,
+    "handicap_away": 1.01,
+    "total_line": 3.25,
+    "over": 0.81,
+    "under": 0.99
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "key": "seriea|cagliari|venezia|2026-12-12",
-    "competition": "seriea",
-    "home": "Cagliari",
-    "away": "Venezia",
-    "kickoff": "2026-12-12T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|lecce|sassuolo|2026-12-12",
-    "competition": "seriea",
-    "home": "Lecce",
-    "away": "Sassuolo",
-    "kickoff": "2026-12-12T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|como|bologna|2026-12-12",
-    "competition": "seriea",
-    "home": "Como",
-    "away": "Bologna",
-    "kickoff": "2026-12-12T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|lazio|roma|2026-12-13",
     "competition": "seriea",
     "home": "Lazio",
@@ -105,6 +75,36 @@
     "home": "Lecce",
     "away": "Inter Milan",
     "kickoff": "2026-12-18T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|sassuolo|parma|2026-12-19",
+    "competition": "seriea",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "kickoff": "2026-12-19T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|acmilan|como|2026-12-19",
+    "competition": "seriea",
+    "home": "AC Milan",
+    "away": "Como",
+    "kickoff": "2026-12-19T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|roma|juventus|2026-12-19",
+    "competition": "seriea",
+    "home": "Roma",
+    "away": "Juventus",
+    "kickoff": "2026-12-19T19:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

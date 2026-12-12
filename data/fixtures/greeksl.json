@@ -1,35 +1,5 @@
 [
   {
-    "key": "greeksl|卡拉玛达|帕纳多里高斯|2026-12-12",
-    "competition": "greeksl",
-    "home": "卡拉玛达",
-    "away": "帕纳多里高斯",
-    "kickoff": "2026-12-12T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "greeksl|伊拉克里斯|阿里斯|2026-12-12",
-    "competition": "greeksl",
-    "home": "伊拉克里斯",
-    "away": "阿里斯",
-    "kickoff": "2026-12-12T15:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "greeksl|莱瓦贾科斯|特里波利斯|2026-12-12",
-    "competition": "greeksl",
-    "home": "莱瓦贾科斯",
-    "away": "特里波利斯",
-    "kickoff": "2026-12-12T16:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "greeksl|阿特罗米托斯|奥林匹亚科斯|2026-12-13",
     "competition": "greeksl",
     "home": "阿特罗米托斯",
@@ -75,6 +45,36 @@
     "home": "阿特罗米托斯",
     "away": "AEK雅典",
     "kickoff": "2026-12-16T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "greeksl|维洛斯nfc|莱瓦贾科斯|2026-12-19",
+    "competition": "greeksl",
+    "home": "维洛斯NFC",
+    "away": "莱瓦贾科斯",
+    "kickoff": "2026-12-19T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "greeksl|特里波利斯|塞萨洛尼基|2026-12-19",
+    "competition": "greeksl",
+    "home": "特里波利斯",
+    "away": "塞萨洛尼基",
+    "kickoff": "2026-12-19T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "greeksl|基菲萨|阿特罗米托斯|2026-12-19",
+    "competition": "greeksl",
+    "home": "基菲萨",
+    "away": "阿特罗米托斯",
+    "kickoff": "2026-12-19T18:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

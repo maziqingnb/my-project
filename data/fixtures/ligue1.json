@@ -1,55 +1,5 @@
 [
   {
-    "key": "ligue1|parissaintgermain|parisfc|2026-12-12",
-    "competition": "ligue1",
-    "home": "Paris Saint-Germain",
-    "away": "Paris FC",
-    "kickoff": "2026-12-12T16:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "ligue1|angers|strasbourg|2026-12-12",
-    "competition": "ligue1",
-    "home": "Angers",
-    "away": "Strasbourg",
-    "kickoff": "2026-12-12T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "ligue1|brest|troyes|2026-12-12",
-    "competition": "ligue1",
-    "home": "Brest",
-    "away": "Troyes",
-    "kickoff": "2026-12-12T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "ligue1|lehavre|lemans|2026-12-12",
-    "competition": "ligue1",
-    "home": "Le Havre",
-    "away": "Le Mans",
-    "kickoff": "2026-12-12T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "ligue1|nice|lens|2026-12-12",
-    "competition": "ligue1",
-    "home": "Nice",
-    "away": "Lens",
-    "kickoff": "2026-12-12T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "ligue1|lorient|lille|2026-12-13",
     "competition": "ligue1",
     "home": "Lorient",

@@ -1,35 +1,5 @@
 [
   {
-    "key": "poland|ks莫摩斯|拉多麦科|2026-12-12",
-    "competition": "poland",
-    "home": "KS莫摩斯",
-    "away": "拉多麦科",
-    "kickoff": "2026-12-12T13:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "poland|莫托路宾|维德祖罗兹|2026-12-12",
-    "competition": "poland",
-    "home": "莫托路宾",
-    "away": "维德祖罗兹",
-    "kickoff": "2026-12-12T16:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "poland|史拉斯科|扎布热矿工|2026-12-12",
-    "competition": "poland",
-    "home": "史拉斯科",
-    "away": "扎布热矿工",
-    "kickoff": "2026-12-12T19:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "poland|哥罗纳|比亚韦斯托克雅盖隆|2026-12-13",
     "competition": "poland",
     "home": "哥罗纳",
