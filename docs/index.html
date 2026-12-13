@@ -6,38 +6,49 @@
 <title>足球水位分析看板</title>
 <style>
   :root {
-    --bg: #f6f7f9; --card: #ffffff; --ink: #1a1d23; --muted: #6b7280;
-    --border: #e5e7eb; --strong: #d92d20; --watch: #d97706;
-    --league: #2563eb; --cup: #7c3aed; --accent: #2563eb;
-    --win: #16a34a; --half-win: #4ade80; --push: #9ca3af; --half-loss: #fbbf24; --loss: #dc2626;
+    --bg: #f5f6f8; --card: #ffffff; --ink: #191919; --muted: #666666;
+    --border: #e7e7e7; --hairline: rgba(17, 24, 39, .08);
+    --accent: #257de0; --league: #257de0; --cup: #6a4ce2; --bball: #f47230;
+    --strong: #dc3c3d; --watch: #f18a59;
+    --win: #0aac23; --half-win: #53c556; --push: #9aa0a6; --half-loss: #fbb315; --loss: #dc3c3d;
+    --shadow-sm: 0 1px 2px rgba(17, 24, 39, .04), 0 1px 3px rgba(17, 24, 39, .06);
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #111318; --card: #1a1d23; --ink: #e5e7eb; --muted: #9ca3af;
-            --border: #2a2e37; --accent: #60a5fa; }
+    :root { --bg: #0b0b0b; --card: #191919; --ink: #efefef; --muted: #9c9c9c;
+            --border: #303030; --hairline: rgba(255, 255, 255, .10);
+            --accent: #338ced; --league: #338ced; --cup: #9887ef; --bball: #e76624;
+            --half-win: #53c556; --push: #6b7280; --half-loss: #fbb315; --loss: #eb6263;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4); }
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-         background: var(--bg); color: var(--ink); line-height: 1.5; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
-  h1 { font-size: 22px; margin: 0 0 4px; }
-  .meta { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
-  section { margin-bottom: 32px; }
-  h2 { font-size: 16px; display: flex; align-items: center; gap: 8px; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: var(--bg); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 28px 18px 80px; }
+  .hero { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  h1 { font-size: 24px; margin: 0; letter-spacing: -.01em; }
+  .live-pill { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600;
+    color: var(--win); background: color-mix(in srgb, var(--win) 14%, transparent); padding: 5px 12px; border-radius: 999px; }
+  .live-pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--win); animation: pulse 1.4s infinite; }
+  .meta { color: var(--muted); font-size: 13px; margin: 6px 0 18px; }
+  section { margin-bottom: 34px; }
+  h2 { font-size: 17px; display: flex; align-items: center; gap: 8px; margin: 0 0 12px; letter-spacing: -.01em; }
   .tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; color: #fff; }
   .tag.league { background: var(--league); }
   .tag.cup { background: var(--cup); }
   .tag.basketball { background: #ea580c; }
 
   /* 顶部标签页 */
-  .tabs { display: flex; gap: 4px; margin: 12px 0 16px; border-bottom: 1px solid var(--border); }
-  .tab { padding: 9px 18px; font-size: 14px; cursor: pointer; border: none; background: none;
-         color: var(--muted); border-bottom: 2px solid transparent; font-family: inherit; }
+  .tabs { display: flex; gap: 4px; margin: 14px 0 4px; border-bottom: 1px solid var(--border); }
+  .tab { padding: 10px 18px; font-size: 14px; cursor: pointer; border: none; background: none;
+         color: var(--muted); border-bottom: 2px solid transparent; font-family: inherit;
+         transition: color .15s, border-color .15s; }
+  .tab:hover { color: var(--ink); }
   .tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
 
   /* 命中率统计 */
   .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
-  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
-  .stat .num { font-size: 26px; font-weight: 700; line-height: 1.1; }
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; box-shadow: var(--shadow-sm); }
+  .stat .num { font-size: 27px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
   .stat .num.big-rate { color: var(--win); }
   .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
   .stat .sub { font-size: 11px; color: var(--muted); margin-top: 6px; }
@@ -45,15 +56,16 @@
   .chip { font-size: 11px; padding: 1px 8px; border-radius: 6px; background: var(--bg); border: 1px solid var(--border); }
 
   table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border);
-          border-radius: 10px; overflow: hidden; font-size: 14px; }
-  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th { background: var(--card); color: var(--muted); font-weight: 600; font-size: 12px; }
+          border-radius: 12px; overflow: hidden; font-size: 14px; box-shadow: var(--shadow-sm); }
+  th, td { padding: 11px 13px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--bg); color: var(--muted); font-weight: 600; font-size: 12px; }
+  tbody tr:hover { background: color-mix(in srgb, var(--accent) 5%, var(--card)); }
   tr:last-child td { border-bottom: none; }
   .badge { display: inline-block; font-size: 12px; padding: 2px 10px; border-radius: 6px; font-weight: 600; color: #fff; }
   .badge.strong { background: var(--strong); }
   .badge.watch { background: var(--watch); }
   .badge.pass { background: var(--push); }
-  .badge.prematch { background: #0891b2; }
+  .badge.prematch { background: #00b894; }
   .score { display: flex; align-items: center; gap: 8px; }
   .bar { width: 80px; height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
   .bar i { display: block; height: 100%; background: var(--accent); }
@@ -77,7 +89,7 @@
 
   /* 进行中比赛 */
   .live-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
-  .live-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+  .live-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; box-shadow: var(--shadow-sm); }
   .live-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--strong); animation: pulse 1.2s infinite; }
   .live-score { font-size: 18px; font-weight: 700; color: var(--accent); padding: 0 2px; }
@@ -110,7 +122,10 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>⚽ 足球水位分析看板</h1>
+  <div class="hero">
+    <h1>⚽ 足球水位分析看板</h1>
+    <span class="live-pill"><i></i>实时更新</span>
+  </div>
   <div class="tabs">
     <button class="tab active" id="tab-rec" onclick="switchTab('rec')">⚽ 推荐</button>
     <button class="tab" id="tab-bball" onclick="switchTab('bball')">🏀 篮球</button>
