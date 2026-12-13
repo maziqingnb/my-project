@@ -337,11 +337,13 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
         market, side = best_key
         n_agree = len(best_votes)
 
-        # 共识 → 全部 strong 才算 strong；单模型（未获确认）→ 降级可关注
-        all_strong = all(p.get("confidence") == "strong" for _, p in best_votes)
-        if require_consensus and n_agree < 2:
-            confidence = "watch"
+        # 共识优先：两个模型同方向即「强推」——两个独立模型指向同一方向本身是最强信号
+        #（模型各自偏保守、很少喊 strong，若要求双方都 strong 会几乎永远 0 强推）；
+        # 单模型（另一模型未覆盖/pass）→ 降级「可关注」。仅 1 个模型可用时信任其自身判断。
+        if require_consensus:
+            confidence = "strong" if n_agree >= 2 else "watch"
         else:
+            all_strong = all(p.get("confidence") == "strong" for _, p in best_votes)
             confidence = "strong" if all_strong else "watch"
 
         # 分数取均值、line 取最高分那一票的值（共识时各票 line 应一致）
