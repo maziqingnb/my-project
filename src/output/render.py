@@ -62,6 +62,15 @@ def _lead_hours(kickoff, history):
     return (ko - last).total_seconds() / 3600.0
 
 
+def _hours_since_kickoff(kickoff, now: datetime | None = None) -> float | None:
+    """距开赛已过去多少小时（未开赛为负），无法解析开赛时间返回 None。"""
+    ko = _parse_ts(kickoff)
+    if not ko:
+        return None
+    now = now or datetime.now(timezone.utc)
+    return (now - ko).total_seconds() / 3600.0
+
+
 def _is_prematch(kickoff, history, hours: float) -> bool:
     """最新一条水位快照是否落在开赛前 hours 小时内（临场）。"""
     lead = _lead_hours(kickoff, history)
@@ -174,6 +183,7 @@ def render_report(cfg: dict, recs, results_by_comp: dict | None = None,
     analysis_cfg = cfg.get("analysis", {}) or {}
     prematch_hours = float(analysis_cfg.get("prematch_hours", 2))
     publish_hours = float(analysis_cfg.get("publish_hours", 6))
+    settle_grace_hours = float(analysis_cfg.get("settle_grace_hours", 24))
     frozen_by_id = {} if demo else _frozen_map()
     now = datetime.now(timezone.utc)
 
@@ -220,7 +230,15 @@ def render_report(cfg: dict, recs, results_by_comp: dict | None = None,
 
     # 看板「推荐」标签只展示待进行/进行中的强推；已完场（已结算）的场次归历史账本，
     # 否则已完场旧比赛的 lead_hours 恒 <= publish_hours，会一直赖在推荐页。
-    panel_items = [i for i in strong_items if not i["result"].get("settled")]
+    # 另加开赛后宽限：开赛超过 settle_grace_hours 仍未结算的场次属于赛果长期缺失
+    # （数据源没拉到），继续挂着会霸屏「待赛果」，一并移出推荐页（历史账本仍保留，
+    # 赛果一旦补到照常在历史里结算）。
+    panel_items = [
+        i for i in strong_items
+        if not i["result"].get("settled")
+        and (_hours_since_kickoff(i.get("kickoff"), now) is None
+             or _hours_since_kickoff(i.get("kickoff"), now) <= settle_grace_hours)
+    ]
     n_league = sum(1 for c in cfg["competitions"] if c.cls == "league")
     n_cup = sum(1 for c in cfg["competitions"] if c.cls == "cup")
     report = {

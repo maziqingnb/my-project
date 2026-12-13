@@ -1,11 +1,60 @@
 {
-  "generated_at": "2026-12-13T15:50:57.300049+00:00",
-  "total_missed": 64,
+  "generated_at": "2026-12-13T16:42:56.744224+00:00",
+  "total_missed": 65,
   "days": [
     {
       "date": "2026-12-13",
-      "missed": 1,
+      "missed": 2,
       "items": [
+        {
+          "competition": "epl",
+          "home": "Arsenal",
+          "away": "Bournemouth",
+          "kickoff": "2026-12-13T14:00:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "客队（受让 1）",
+          "side": "away",
+          "line": -1.0,
+          "score": 60.5,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 4,
+          "away_goals": 1,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终 4-1，推荐侧相对盘口 -2.00 球（未打穿）"
+          ],
+          "note": "客队（受让 1） · 最终 4-1（客队净胜 -3），未打穿",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "handicap",
+                "side": "away",
+                "line": -1.0,
+                "score": 48,
+                "confidence": "watch",
+                "reason": "阿森纳主让一球水位从0.93升到1.03，赔付意愿减弱；伯恩茅斯近5场不败且防守尚可，+1稍有价值。"
+              },
+              "kimi": {
+                "market": "handicap",
+                "side": "away",
+                "line": -1.0,
+                "score": 73,
+                "confidence": "watch",
+                "reason": "阿森纳近5场仅1胜且让1球持续升水，伯恩茅斯近5场3胜，受让1球还有一球小负走盘保护"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 阿森纳主让一球水位从0.93升到1.03，赔付意愿减弱；伯恩茅斯近5场不败且防守尚可，+1稍有价值。",
+            "[kimi] 阿森纳近5场仅1胜且让1球持续升水，伯恩茅斯近5场3胜，受让1球还有一球小负走盘保护",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        },
         {
           "competition": "superlig",
           "home": "里泽体育",
