@@ -51,6 +51,21 @@
     "away": "Bayer Leverkusen",
     "kickoff": "2026-12-13T18:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T18:30:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.25,
+    "over": 0.84,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "bundesliga|werderbremen|bayerleverkusen|2026-12-13",
+    "competition": "bundesliga",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "kickoff": "2026-12-13T18:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:39.008169+00:00",
     "handicap_line": 0.5,
     "handicap_home": 1.04,
@@ -88,5 +103,20 @@
     "total_line": 3.5,
     "over": 0.98,
     "under": 0.9
+  },
+  {
+    "fixture_key": "bundesliga|werderbremen|bayerleverkusen|2026-12-13",
+    "competition": "bundesliga",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "kickoff": "2026-12-13T18:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T10:58:05.990779+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.97,
+    "handicap_away": 0.92,
+    "total_line": 3.5,
+    "over": 0.94,
+    "under": 0.94
   }
 ]

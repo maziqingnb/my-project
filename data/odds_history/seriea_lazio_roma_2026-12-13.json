@@ -51,6 +51,21 @@
     "away": "Roma",
     "kickoff": "2026-12-13T11:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T11:30:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 3.0,
+    "over": 0.96,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "seriea|lazio|roma|2026-12-13",
+    "competition": "seriea",
+    "home": "Lazio",
+    "away": "Roma",
+    "kickoff": "2026-12-13T11:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:40.620408+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.82,
@@ -88,5 +103,20 @@
     "total_line": 3.0,
     "over": 1.0,
     "under": 0.88
+  },
+  {
+    "fixture_key": "seriea|lazio|roma|2026-12-13",
+    "competition": "seriea",
+    "home": "Lazio",
+    "away": "Roma",
+    "kickoff": "2026-12-13T11:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T10:58:05.685804+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.95,
+    "handicap_away": 0.94,
+    "total_line": 3.0,
+    "over": 0.94,
+    "under": 0.95
   }
 ]

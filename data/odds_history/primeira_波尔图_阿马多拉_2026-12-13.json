@@ -66,6 +66,21 @@
     "away": "阿马多拉",
     "kickoff": "2026-12-13T20:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T20:30:00+00:00",
+    "handicap_line": -1.75,
+    "handicap_home": 0.82,
+    "handicap_away": 1.06,
+    "total_line": 3.0,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "primeira|波尔图|阿马多拉|2026-12-13",
+    "competition": "primeira",
+    "home": "波尔图",
+    "away": "阿马多拉",
+    "kickoff": "2026-12-13T20:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T21:21:16.872819+00:00",
     "handicap_line": -2.25,
     "handicap_home": 1.05,
@@ -88,5 +103,20 @@
     "total_line": 3.25,
     "over": 1.03,
     "under": 0.83
+  },
+  {
+    "fixture_key": "primeira|波尔图|阿马多拉|2026-12-13",
+    "competition": "primeira",
+    "home": "波尔图",
+    "away": "阿马多拉",
+    "kickoff": "2026-12-13T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T10:58:14.591572+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.83,
+    "handicap_away": 1.06,
+    "total_line": 3.25,
+    "over": 1.04,
+    "under": 0.82
   }
 ]
