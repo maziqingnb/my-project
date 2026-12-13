@@ -31,23 +31,44 @@ from . import features as F
 # ---------------------------------------------------------------- 模型客户端
 
 class LLMClient:
-    """Anthropic 兼容的 /v1/messages 客户端（Anthropic 与 DeepSeek 端点通用）。"""
+    """统一 LLM 客户端：支持 Anthropic 兼容（/v1/messages）与 OpenAI 兼容（/chat/completions）。
+
+    Claude / DeepSeek 走 anthropic 格式，国内模型（Qwen/Kimi/GLM）走 openai 格式，
+    由 config 里每个模型的 `client: anthropic|openai` 决定（默认 anthropic）。
+    """
 
     def __init__(self, name: str, model: str, base_url: str, api_key: str,
-                 timeout: int = 300):
+                 timeout: int = 300, client: str = "anthropic"):
         self.name = name
         self.model = model
         self.base_url = (base_url or "").rstrip("/")
         self.api_key = api_key
         self.timeout = timeout
+        self.client = client
 
     def complete(self, system: str, user: str, max_tokens: int = 16000) -> str:
-        url = f"{self.base_url}/v1/messages"
         headers = {
             "content-type": "application/json",
             "authorization": f"Bearer {self.api_key}",
-            "anthropic-version": "2023-06-01",
         }
+        if self.client == "openai":
+            url = f"{self.base_url}/chat/completions"
+            body = {
+                "model": self.model,
+                "max_tokens": max_tokens,
+                "messages": [
+                    {"role": "system", "content": system},
+                    {"role": "user", "content": user},
+                ],
+            }
+            r = requests.post(url, headers=headers, json=body, timeout=self.timeout)
+            r.raise_for_status()
+            data = r.json()
+            msg = (data.get("choices") or [{}])[0].get("message") or {}
+            return msg.get("content") or msg.get("reasoning_content") or ""
+
+        url = f"{self.base_url}/v1/messages"
+        headers["anthropic-version"] = "2023-06-01"
         body = {
             "model": self.model,
             "max_tokens": max_tokens,
@@ -81,6 +102,7 @@ def _clients(llm_cfg: dict) -> list[LLMClient]:
             base_url=m.get("base_url", "https://api.anthropic.com"),
             api_key=key,
             timeout=int(llm_cfg.get("timeout", 300)),
+            client=m.get("client", "anthropic"),
         ))
     return clients
 
