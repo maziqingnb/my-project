@@ -186,7 +186,7 @@ llm:
       base_url: "https://api.deepseek.com/anthropic"
       api_key_env: DEEPSEEK_API_KEY   # 本机无此变量时回退到会话的 ANTHROPIC_AUTH_TOKEN
     - name: kimi
-      model: kimi-k2-0711-preview    # 月之暗面 Kimi K2（模型名以你 Moonshot 控制台为准，可改）
+      model: kimi-k3.1-pro            # 月之暗面 Kimi K3.1 Pro（该账户可用：kimi-k3 / kimi-k3.1-pro）
       base_url: "https://api.moonshot.cn/v1"
       api_key_env: MOONSHOT_API_KEY
       client: openai
