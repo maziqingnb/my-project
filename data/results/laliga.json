@@ -24,6 +24,17 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Real Betis",
+    "away": "Racing Santander",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-12",
+    "handicap_line": -1.5,
+    "total_line": 3.75
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Villarreal",
     "away": "Rayo Vallecano",
     "home_goals": 2,
