@@ -354,7 +354,7 @@ function renderLive(live, d) {
     </div>`;
   }).join("");
   box.innerHTML = `<section><h2>🔴 进行中 <span class="tag league">实时</span></h2>
-    <div class="market">${upd} · 每 15 秒自动刷新</div>
+    <div class="market">${upd} · 每 2 秒自动刷新</div>
     <div class="live-list">${rows}</div></section>`;
 }
 
@@ -642,7 +642,7 @@ let teamData = null;     // 缓存 team_analysis.json，供「主动分析」页
 const bust = (p, sec = 60) => p + "?_=" + Math.floor(Date.now() / (sec * 1000));
 
 function loadLive() {
-  return fetch(bust("./reports/live.json", 15))
+  return fetch(bust("./reports/live.json", 2))
     .then(r => r.ok ? r.json() : null)
     .catch(() => null)
     .then(live => renderLive(live, latestData));
@@ -652,7 +652,7 @@ function loadAll() {
   return Promise.all([
     fetch(bust("./reports/latest.json", 30)).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
     fetch(bust("./reports/history.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null),
-    fetch(bust("./reports/live.json", 15)).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch(bust("./reports/live.json", 2)).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch(bust("./reports/review.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch(bust("./reports/schedule.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch(bust("./reports/team_analysis.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null)
@@ -682,9 +682,11 @@ loadAll().catch(() => {
   document.getElementById("content").innerHTML =
     `<div class="empty">未找到数据。请先运行同步与分析，或开启 GitHub Pages 并确认 docs/reports/latest.json 已提交。</div>`;
 });
-// 进行中比分每 15 秒刷新；全量数据（含赛果命中结算）每 60 秒刷新
-setInterval(() => loadLive().catch(() => {}), 15000);
-setInterval(() => loadAll().catch(() => {}), 60000);
+// 进行中比分每 2 秒刷新；全量数据（含赛果命中结算）每 10 秒刷新。
+// 配合本地常驻守护进程（src/live_daemon.py 每秒写盘 live.json + 快速重算推荐），
+// 用 python -m http.server 或守护进程自带服务看本地看板时即可做到真·每秒。
+setInterval(() => loadLive().catch(() => {}), 2000);
+setInterval(() => loadAll().catch(() => {}), 10000);
 </script>
 </body>
 </html>

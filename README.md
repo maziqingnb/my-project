@@ -120,8 +120,35 @@ export API_FOOTBALL_KEY="你的key"
 4. 在「自定义域」填入你的域名，Cloudflare 自动配 DNS + HTTPS。
 
 > 域名需自行购买（约 ¥50/年）。前端用「版本化缓存键」（秒级窗口）+ `_headers` 控制缓存：
-> `live.json` 15s / `latest.json` 30s / 其余 300s，既让 CDN 共享缓存、又不失新鲜。
+> `live.json` 5s / `latest.json` 15s / 其余 300s，既让 CDN 共享缓存、又不失新鲜。
 > GitHub Pages 会忽略 `_headers`（由 GitHub 自己的 10 分钟缓存兜底），换到 Cloudflare Pages 才生效。
+
+## 每秒更新（真·实时）
+
+**先说清边界**：GitHub Actions 的定时任务最细只能 **5 分钟**，GitHub Pages 又是「每次提交才
+重建一次」的静态站——所以无论怎么调工作流，**线上托管站点都做不到每秒更新**（物理上限）。
+
+真正的「每秒更新」只能靠一台常开的机器跑常驻进程。本项目提供 `src/live_daemon.py`：
+
+```bash
+# 在你自己的 Windows 电脑上（装了 Python + 本项目即可）常开：
+python src/live_daemon.py                     # 实时比分每 2 秒轮询、看板起在 http://127.0.0.1:8080
+python src/live_daemon.py --interval 1        # 真·每秒轮询
+python src/live_daemon.py --analyze-interval 5  # 推荐/结算每 5 秒重算
+python src/live_daemon.py --push              # 数据有变化时自动 git commit+push（同步线上 Pages）
+```
+
+原理：
+- **实时比分**：用 ESPN 免费公开接口（免 key、秒级更新）并发轮询全部足球联赛，改动即写
+  `live.json`；NBA 走球探网篮球（30s 慢节奏）。看板自动每 2 秒拉一次 `live.json`，配合本地
+  服务就是真·每秒。
+- **推荐 + 结算**：比分一变立即重跑 `analyze`（快速路径，跳过复盘/主动分析，秒级完成），
+  让进行中比赛的推荐与命中结算跟着最新比分实时更新。
+- **`--push`**：把本地最新数据推到线上，让 GitHub Pages 也尽快跟上（受 Pages 部署延迟，
+  最快约 1 分钟，仍做不到每秒，但比 5 分钟快得多）。
+
+盘口/水位（初盘→临场）本身来自球探网，赛前不会每秒变动，仍由 GitHub Actions 每 6 小时
+同步一次；守护进程负责把「进行中比分」和「推荐/结算」推到每秒级。
 
 ## 推荐逻辑（透明、可调）
 

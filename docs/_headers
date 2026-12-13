@@ -5,10 +5,10 @@
   Cache-Control: public, max-age=60
 
 /reports/latest.json
-  Cache-Control: public, max-age=30
+  Cache-Control: public, max-age=15
 
 /reports/live.json
-  Cache-Control: public, max-age=15
+  Cache-Control: public, max-age=5
 
 /reports/history.json
   Cache-Control: public, max-age=300

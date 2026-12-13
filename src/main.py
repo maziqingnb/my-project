@@ -155,7 +155,7 @@ def load_odds_history() -> dict[str, list[OddsSnapshot]]:
         conn.close()
 
 
-def do_analyze(cfg: dict, demo: bool = False) -> dict:
+def do_analyze(cfg: dict, demo: bool = False, fast: bool = False) -> dict:
     from src.analysis.recommender import recommend_competition
     from src.output.render import render_report
 
@@ -171,16 +171,19 @@ def do_analyze(cfg: dict, demo: bool = False) -> dict:
 
         recs = recommend_competition(comp, cfg, results_by_comp.get(comp.key, []), by_fixture)
         all_recs.extend(recs)
-        cls_cn = "杯赛" if comp.cls == "cup" else "联赛"
-        print(f"[分析] {comp.name}（{cls_cn}口径）: {len(recs)} 条推荐")
+        if not fast:
+            cls_cn = "杯赛" if comp.cls == "cup" else "联赛"
+            print(f"[分析] {comp.name}（{cls_cn}口径）: {len(recs)} 条推荐")
 
     report = render_report(cfg, all_recs, results_by_comp, demo=demo)
-    if not demo:
+    # 每日复盘与主动分析较重（按球队/按日分组），不适合每秒/每 20 秒的实时刷新；
+    # fast 模式只重算推荐+结算，复盘/主动分析由整轮 analyze 或常驻守护进程定期补。
+    if not demo and not fast:
         from src.output.review import build_daily_review
         build_daily_review()
-    # 主动分析：按球队汇总当天/近期比赛（亚盘+大小球双视角），供看板「主动分析」页读取
-    from src.analysis.team import build_team_analysis
-    build_team_analysis(cfg, results_by_comp, odds_by_comp)
+    if not fast:
+        from src.analysis.team import build_team_analysis
+        build_team_analysis(cfg, results_by_comp, odds_by_comp)
     return report
 
 
