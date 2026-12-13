@@ -190,6 +190,7 @@ llm:
       base_url: "https://api.moonshot.cn/v1"
       api_key_env: MOONSHOT_API_KEY
       client: openai
+      extra: {"thinking": {"type": "disabled"}}   # 关掉思考直接出结果（否则推理模型 22 场要 4~5 分钟超时）
 
 # ------------------------------------------------------------
 # 数据源选择

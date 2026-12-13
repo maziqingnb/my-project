@@ -38,13 +38,14 @@ class LLMClient:
     """
 
     def __init__(self, name: str, model: str, base_url: str, api_key: str,
-                 timeout: int = 300, client: str = "anthropic"):
+                 timeout: int = 300, client: str = "anthropic", extra: dict = None):
         self.name = name
         self.model = model
         self.base_url = (base_url or "").rstrip("/")
         self.api_key = api_key
         self.timeout = timeout
         self.client = client
+        self.extra = extra or {}
 
     def complete(self, system: str, user: str, max_tokens: int = 16000) -> str:
         headers = {
@@ -61,6 +62,7 @@ class LLMClient:
                     {"role": "user", "content": user},
                 ],
             }
+            body.update(self.extra)
             r = requests.post(url, headers=headers, json=body, timeout=self.timeout)
             r.raise_for_status()
             data = r.json()
@@ -75,6 +77,7 @@ class LLMClient:
             "system": system,
             "messages": [{"role": "user", "content": user}],
         }
+        body.update(self.extra)
         r = requests.post(url, headers=headers, json=body, timeout=self.timeout)
         r.raise_for_status()
         data = r.json()
@@ -103,6 +106,7 @@ def _clients(llm_cfg: dict) -> list[LLMClient]:
             api_key=key,
             timeout=int(llm_cfg.get("timeout", 300)),
             client=m.get("client", "anthropic"),
+            extra=m.get("extra") or {},
         ))
     return clients
 
