@@ -2,6 +2,17 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "GKS卡托威斯",
+    "away": "克拉科夫",
+    "home_goals": 5,
+    "away_goals": 3,
+    "date": "2026-12-13",
+    "handicap_line": 0.0,
+    "total_line": 3.0
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "克拉科维亚",
     "away": "波兹南莱赫",
     "home_goals": 1,

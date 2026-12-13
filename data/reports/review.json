@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-13T17:06:28.994458+00:00",
-  "total_missed": 65,
+  "generated_at": "2026-12-13T23:46:31.307688+00:00",
+  "total_missed": 66,
   "days": [
+    {
+      "date": "2026-12-14",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "epl",
+          "home": "Crystal Palace",
+          "away": "Manchester United",
+          "kickoff": "2026-12-13T19:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.25）",
+          "side": "over",
+          "line": 3.25,
+          "score": 63.5,
+          "confidence": "strong",
+          "outcome": "half_loss",
+          "outcome_cn": "半输",
+          "home_goals": 2,
+          "away_goals": 1,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终总进球 3，相对盘口 3.25 偏小",
+            "当时无大小球水位，只靠盘口/近况猜方向，可靠性低，应改走方向"
+          ],
+          "note": "大球（3.25） · 最终 2-1（总进球 3），未打出",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "totals",
+                "side": "over",
+                "line": 3.25,
+                "score": 60,
+                "confidence": "watch",
+                "reason": "两队近况均差但场均失球高，总进球盘从3.0升至3.25明显看大，大球水位虽升但仍有参考价值。"
+              },
+              "kimi": {
+                "market": "totals",
+                "side": "over",
+                "line": 3.25,
+                "score": 67,
+                "confidence": "watch",
+                "reason": "两队近五场场均总进球均为4.6且防守漏洞明显，总进球线由3升至3.25，仍略倾向大球但高线降低信心。"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 两队近况均差但场均失球高，总进球盘从3.0升至3.25明显看大，大球水位虽升但仍有参考价值。",
+            "[kimi] 两队近五场场均总进球均为4.6且防守漏洞明显，总进球线由3升至3.25，仍略倾向大球但高线降低信心。",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "missed": 2,
