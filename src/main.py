@@ -155,7 +155,8 @@ def load_odds_history() -> dict[str, list[OddsSnapshot]]:
         conn.close()
 
 
-def do_analyze(cfg: dict, demo: bool = False, fast: bool = False) -> dict:
+def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
+               with_llm: bool = False) -> dict:
     from src.analysis.recommender import recommend_competition
     from src.output.render import render_report
 
@@ -174,6 +175,17 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False) -> dict:
         if not fast:
             cls_cn = "杯赛" if comp.cls == "cup" else "联赛"
             print(f"[分析] {comp.name}（{cls_cn}口径）: {len(recs)} 条推荐")
+
+    # LLM 推荐（常驻集成）：用最强模型出推荐，并覆盖同场规则推荐。
+    # 只在整轮 analyze（非 fast 实时路径、非 demo）时跑，控制 API 费用。
+    if with_llm and not fast and not demo:
+        from src.analysis.llm import recommend_llm
+        llm_recs = recommend_llm(cfg, results_by_comp, odds_by_comp)
+        if llm_recs:
+            by_fk = {r.fixture_key: r for r in all_recs}
+            for r in llm_recs:
+                by_fk[r.fixture_key] = r          # LLM 覆盖同场规则推荐
+            all_recs = list(by_fk.values())
 
     report = render_report(cfg, all_recs, results_by_comp, demo=demo)
     # 每日复盘与主动分析较重（按球队/按日分组），不适合每秒/每 20 秒的实时刷新；
@@ -202,6 +214,8 @@ def main() -> None:
 
     ap = sub.add_parser("analyze")
     ap.add_argument("--demo", action="store_true")
+    ap.add_argument("--no-llm", action="store_true",
+                    help="本次不调用 LLM 模型，只用规则引擎出推荐")
 
     lp = sub.add_parser("live", help="同步进行中比分 + 今日结果并重新结算（实时命中）")
 
@@ -229,7 +243,7 @@ def main() -> None:
             _enter_demo_dirs()               # 先隔离数据目录，再灌样例数据
             clients = make_clients(cfg, True)
             do_sync(cfg, clients, "all", demo=True)
-        report = do_analyze(cfg, demo=args.demo)
+        report = do_analyze(cfg, demo=args.demo, with_llm=not args.no_llm)
         if args.demo:
             print(f"\n完成（演示数据，未写真实 data/ 与 docs/reports/）：共 {report['total']} 条推荐")
         else:

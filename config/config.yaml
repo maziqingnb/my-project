@@ -167,6 +167,26 @@ analysis:
     watch: 55                  # 分数 >= 55 -> 可关注，否则观望
 
 # ------------------------------------------------------------
+# LLM 推荐（常驻集成）：用最强模型在规则引擎之外出推荐，双模型共识优先。
+# 只有 `python src/main.py analyze`（不带 --no-llm）会跑；live / 常驻守护进程不跑。
+llm:
+  enabled: true
+  require_consensus: true      # >=2 个模型可用时，只有两模型同方向才「强推」；单模型判断降级「可关注」
+  max_matches: 30              # 每次最多让模型分析多少场（按开赛时间最近优先），控 API 费用
+  publish_hours: 6             # 只分析开赛前 N 小时内的场次（与 analysis.publish_hours 对齐）
+  include_basketball: false    # 篮球(NBA)市场近硬币、历史结果无盘口线，默认不送 LLM（规则引擎仍覆盖 NBA）
+  timeout: 300                 # 单次请求超时（秒）
+  models:
+    - name: claude
+      model: claude-opus-5-5          # 当前最强 Opus（$4/$20）。要绝对最强可改 claude-fable-5-2（$8/$40，且思考始终开启、费用更高）
+      base_url: "https://api.anthropic.com"
+      api_key_env: ANTHROPIC_API_KEY
+    - name: deepseek
+      model: deepseek-v4-pro[1M]      # DeepSeek 最强（anthropic 兼容端点，模型名按你账户实际填写）
+      base_url: "https://api.deepseek.com/anthropic"
+      api_key_env: DEEPSEEK_API_KEY   # 本机无此变量时回退到会话的 ANTHROPIC_AUTH_TOKEN
+
+# ------------------------------------------------------------
 # 数据源选择
 sources:
   odds: win007                 # the-odds-api | crown | win007
