@@ -1,35 +1,5 @@
 [
   {
-    "key": "bundesliga|mainz|freiburg|2026-12-13",
-    "competition": "bundesliga",
-    "home": "Mainz",
-    "away": "Freiburg",
-    "kickoff": "2026-12-13T14:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "bundesliga|hoffenheim|bayernmunich|2026-12-13",
-    "competition": "bundesliga",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich",
-    "kickoff": "2026-12-13T16:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "bundesliga|werderbremen|bayerleverkusen|2026-12-13",
-    "competition": "bundesliga",
-    "home": "Werder Bremen",
-    "away": "Bayer Leverkusen",
-    "kickoff": "2026-12-13T18:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "bundesliga|bayernmunich|werderbremen|2026-12-18",
     "competition": "bundesliga",
     "home": "Bayern Munich",
@@ -85,6 +55,36 @@
     "home": "RB Leipzig",
     "away": "Borussia Dortmund",
     "kickoff": "2026-12-19T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|freiburg|stuttgart|2026-12-20",
+    "competition": "bundesliga",
+    "home": "Freiburg",
+    "away": "Stuttgart",
+    "kickoff": "2026-12-20T14:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|unionberlin|hoffenheim|2026-12-20",
+    "competition": "bundesliga",
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-20T16:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "bundesliga|schalke04|borussiamonchengladbach|2026-12-20",
+    "competition": "bundesliga",
+    "home": "Schalke 04",
+    "away": "Borussia Monchengladbach",
+    "kickoff": "2026-12-20T18:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

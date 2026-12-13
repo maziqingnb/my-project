@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "epl|hullcity|tottenhamhotspur|2026-12-14",
+    "competition": "epl",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "kickoff": "2026-12-14T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T17:06:00.308603+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 2.5,
+    "over": 0.98,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "epl|hullcity|tottenhamhotspur|2026-12-14",
+    "competition": "epl",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "kickoff": "2026-12-14T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T20:00:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.88,
+    "under": 1.0
+  }
+]

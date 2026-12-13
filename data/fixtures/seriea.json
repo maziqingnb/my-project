@@ -1,35 +1,5 @@
 [
   {
-    "key": "seriea|intermilan|torino|2026-12-13",
-    "competition": "seriea",
-    "home": "Inter Milan",
-    "away": "Torino",
-    "kickoff": "2026-12-13T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|parma|fiorentina|2026-12-13",
-    "competition": "seriea",
-    "home": "Parma",
-    "away": "Fiorentina",
-    "kickoff": "2026-12-13T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|napoli|acmilan|2026-12-13",
-    "competition": "seriea",
-    "home": "Napoli",
-    "away": "AC Milan",
-    "kickoff": "2026-12-13T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|atalanta|genoa|2026-12-14",
     "competition": "seriea",
     "home": "Atalanta",
@@ -95,6 +65,56 @@
     "home": "Roma",
     "away": "Juventus",
     "kickoff": "2026-12-19T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|fiorentina|bologna|2026-12-20",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "kickoff": "2026-12-20T11:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|torino|cagliari|2026-12-20",
+    "competition": "seriea",
+    "home": "Torino",
+    "away": "Cagliari",
+    "kickoff": "2026-12-20T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|venezia|monza|2026-12-20",
+    "competition": "seriea",
+    "home": "Venezia",
+    "away": "Monza",
+    "kickoff": "2026-12-20T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|genoa|udinese|2026-12-20",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Udinese",
+    "kickoff": "2026-12-20T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|atalanta|napoli|2026-12-20",
+    "competition": "seriea",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "kickoff": "2026-12-20T19:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

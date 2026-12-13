@@ -2,6 +2,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Inter Milan",
+    "away": "Torino",
+    "home_goals": 3,
+    "away_goals": 3,
+    "date": "2026-12-13",
+    "handicap_line": -1.75,
+    "total_line": 3.5
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Lazio",
     "away": "Roma",
     "home_goals": 2,

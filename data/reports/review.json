@@ -1,7 +1,102 @@
 {
-  "generated_at": "2026-12-13T13:57:45.569016+00:00",
-  "total_missed": 63,
+  "generated_at": "2026-12-13T17:06:28.994458+00:00",
+  "total_missed": 65,
   "days": [
+    {
+      "date": "2026-12-13",
+      "missed": 2,
+      "items": [
+        {
+          "competition": "epl",
+          "home": "Arsenal",
+          "away": "Bournemouth",
+          "kickoff": "2026-12-13T14:00:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "客队（受让 1）",
+          "side": "away",
+          "line": -1.0,
+          "score": 60.5,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 4,
+          "away_goals": 1,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终 4-1，推荐侧相对盘口 -2.00 球（未打穿）"
+          ],
+          "note": "客队（受让 1） · 最终 4-1（客队净胜 -3），未打穿",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "handicap",
+                "side": "away",
+                "line": -1.0,
+                "score": 48,
+                "confidence": "watch",
+                "reason": "阿森纳主让一球水位从0.93升到1.03，赔付意愿减弱；伯恩茅斯近5场不败且防守尚可，+1稍有价值。"
+              },
+              "kimi": {
+                "market": "handicap",
+                "side": "away",
+                "line": -1.0,
+                "score": 73,
+                "confidence": "watch",
+                "reason": "阿森纳近5场仅1胜且让1球持续升水，伯恩茅斯近5场3胜，受让1球还有一球小负走盘保护"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 阿森纳主让一球水位从0.93升到1.03，赔付意愿减弱；伯恩茅斯近5场不败且防守尚可，+1稍有价值。",
+            "[kimi] 阿森纳近5场仅1胜且让1球持续升水，伯恩茅斯近5场3胜，受让1球还有一球小负走盘保护",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        },
+        {
+          "competition": "superlig",
+          "home": "里泽体育",
+          "away": "伊斯坦布尔巴萨克塞尔",
+          "kickoff": "2026-12-13T13:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.25）",
+          "side": "over",
+          "line": 3.25,
+          "score": 72.7,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 2,
+          "away_goals": 0,
+          "book": "盘口 3.25 → 3.25，水位 大1.01/小0.86 → 大0.83/小1.04",
+          "diagnosis": [
+            "盘口 3.25 → 3.25，水位 大1.01/小0.86 → 大0.83/小1.04",
+            "最终总进球 2，相对盘口 3.25 偏小"
+          ],
+          "note": "大球（3.25） · 最终 2-0（总进球 2），未打出",
+          "signals": {
+            "line_desc": "盘口不变",
+            "over_desc": "大球降水 1.01->0.83",
+            "line_first": 3.25,
+            "line_last": 3.25,
+            "over_first": 1.01,
+            "over_last": 0.83,
+            "under_first": 0.86,
+            "under_last": 1.04,
+            "conflict": false
+          },
+          "reasons": [
+            "大小球 盘口不变",
+            "大球降水 1.01->0.83",
+            "主队近5场场均总进球 3.0",
+            "客队近5场场均总进球 5.2"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "missed": 3,
