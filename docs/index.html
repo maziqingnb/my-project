@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0a0e16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ccircle cx='50' cy='50' r='31' fill='white' fill-opacity='0.96'/%3E%3Cpath d='M50 36 L62.6 45.1 L57.7 60.3 L42.3 60.3 L37.4 45.1 Z' fill='%232563eb'/%3E%3C/svg%3E">
 <title>足球水位分析看板</title>
 <style>
   /* ============================================================
@@ -306,6 +307,30 @@
   .pager button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
   .pager button:disabled { opacity: .4; cursor: default; }
   .pager .pageinfo { color: var(--muted); }
+
+  /* 防止超长 token 把表格单元格撑破 */
+  .reasons li, .market, .brand-sub { overflow-wrap: anywhere; }
+
+  /* ============================================================
+     移动端：压缩粘性顶栏，避免占用过多纵向空间
+     ============================================================ */
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px; }
+    .topbar-inner { padding-top: 12px; }
+    .brand-mark { width: 38px; height: 38px; font-size: 19px; border-radius: 11px; }
+    .brand-text h1 { font-size: 17px; }
+    .brand-sub { display: none; }
+    .hero { gap: 8px; }
+    .live-pill { padding: 5px 11px; font-size: 11px; gap: 6px; }
+    .tabs { margin-top: 10px; }
+    .tab { padding: 10px 13px; font-size: 13px; }
+    .page { padding-top: 18px; padding-bottom: 72px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .stat { padding: 14px 14px 13px; }
+    .stat .num { font-size: 24px; }
+    .live-list { grid-template-columns: 1fr; }
+    th, td { padding: 10px 11px; }
+  }
 </style>
 </head>
 <body>
