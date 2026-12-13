@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T13:39:12.106598+00:00",
+  "generated_at": "2026-12-13T13:57:45.481082+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 2,
+  "total": 5,
   "stats": {
     "overall": {
       "counts": {
@@ -474,6 +474,12 @@
           "under": 0.83
         },
         {
+          "ts": "2026-12-12T16:30:00+00:00",
+          "total_line": 3.0,
+          "over": 1.05,
+          "under": 0.83
+        },
+        {
           "ts": "2026-12-12T19:16:46.887453+00:00",
           "total_line": 3.0,
           "over": 1.03,
@@ -514,13 +520,601 @@
           "total_line": 3.0,
           "over": 1.05,
           "under": 0.84
+        },
+        {
+          "ts": "2026-12-13T13:52:12.540956+00:00",
+          "total_line": 3.0,
+          "over": 1.05,
+          "under": 0.84
         }
       ],
       "reliability": 0.85,
       "competition_name": "英格兰超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 2.868566696666667,
+      "lead_hours": 2.629849734444444,
+      "prematch": false,
+      "result": {
+        "settled": false
+      }
+    },
+    {
+      "fixture_key": "ligue1|rennes|monaco|2026-12-13",
+      "competition": "ligue1",
+      "home": "Rennes",
+      "away": "Monaco",
+      "kickoff": "2026-12-13T16:15:00",
+      "market": "totals",
+      "pick": "大球（3）",
+      "side": "over",
+      "confidence": "strong",
+      "score": 65.5,
+      "line": 3.0,
+      "reasons": [
+        "[deepseek] 雷恩防守差且近期大球频出，摩纳哥客场也有进球，大球水位降至0.86，机构倾向进球数不低于3。",
+        "[kimi] 雷恩近5场场均总进球高达4.8，大球水位由1.03显著降至0.86，3球线还提供走盘保护",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "totals",
+            "side": "over",
+            "line": 3.0,
+            "score": 46,
+            "confidence": "watch",
+            "reason": "雷恩防守差且近期大球频出，摩纳哥客场也有进球，大球水位降至0.86，机构倾向进球数不低于3。"
+          },
+          "kimi": {
+            "market": "totals",
+            "side": "over",
+            "line": 3.0,
+            "score": 85,
+            "confidence": "strong",
+            "reason": "雷恩近5场场均总进球高达4.8，大球水位由1.03显著降至0.86，3球线还提供走盘保护"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T16:15:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-12T19:16:40.700162+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.05,
+          "handicap_away": 0.83,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.84
+        },
+        {
+          "ts": "2026-12-12T21:21:11.013347+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.04,
+          "handicap_away": 0.84,
+          "total_line": 3.0,
+          "over": 1.03,
+          "under": 0.84
+        },
+        {
+          "ts": "2026-12-13T08:05:22.248592+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.99,
+          "handicap_away": 0.9,
+          "total_line": 3.0,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-13T10:58:17.701732+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.01,
+          "handicap_away": 0.88,
+          "total_line": 3.0,
+          "over": 0.94,
+          "under": 0.94
+        },
+        {
+          "ts": "2026-12-13T12:50:47.852451+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.03,
+          "handicap_away": 0.86,
+          "total_line": 3.0,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-12-13T13:27:57.917329+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.03,
+          "handicap_away": 0.86,
+          "total_line": 3.0,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-12-13T13:37:50.064972+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.03,
+          "handicap_away": 0.86,
+          "total_line": 3.0,
+          "over": 0.88,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-12-13T13:52:07.141571+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 1.03,
+          "handicap_away": 0.86,
+          "total_line": 3.0,
+          "over": 0.86,
+          "under": 1.02
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "法国甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 2.3813495636111113,
+      "prematch": false,
+      "result": {
+        "settled": false
+      }
+    },
+    {
+      "fixture_key": "epl|arsenal|bournemouth|2026-12-13",
+      "competition": "epl",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-13T14:00:00",
+      "market": "handicap",
+      "pick": "客队（受让 1）",
+      "side": "away",
+      "confidence": "strong",
+      "score": 60.5,
+      "line": -1.0,
+      "reasons": [
+        "[deepseek] 阿森纳主让一球水位从0.93升到1.03，赔付意愿减弱；伯恩茅斯近5场不败且防守尚可，+1稍有价值。",
+        "[kimi] 阿森纳近5场仅1胜且让1球持续升水，伯恩茅斯近5场3胜，受让1球还有一球小负走盘保护",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "handicap",
+            "side": "away",
+            "line": -1.0,
+            "score": 48,
+            "confidence": "watch",
+            "reason": "阿森纳主让一球水位从0.93升到1.03，赔付意愿减弱；伯恩茅斯近5场不败且防守尚可，+1稍有价值。"
+          },
+          "kimi": {
+            "market": "handicap",
+            "side": "away",
+            "line": -1.0,
+            "score": 73,
+            "confidence": "watch",
+            "reason": "阿森纳近5场仅1胜且让1球持续升水，伯恩茅斯近5场3胜，受让1球还有一球小负走盘保护"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T14:00:00+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.75,
+          "over": 0.95,
+          "under": 0.93
+        },
+        {
+          "ts": "2026-12-12T19:16:45.697166+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 2.75,
+          "over": 1.07,
+          "under": 0.81
+        },
+        {
+          "ts": "2026-12-12T21:21:14.221566+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 1.07,
+          "handicap_away": 0.81,
+          "total_line": 2.75,
+          "over": 1.07,
+          "under": 0.81
+        },
+        {
+          "ts": "2026-12-13T08:05:18.204346+00:00",
+          "handicap_line": -0.75,
+          "handicap_home": 0.84,
+          "handicap_away": 1.05,
+          "total_line": 2.5,
+          "over": 0.84,
+          "under": 1.04
+        },
+        {
+          "ts": "2026-12-13T10:58:07.954214+00:00",
+          "handicap_line": -0.75,
+          "handicap_home": 0.83,
+          "handicap_away": 1.06,
+          "total_line": 2.75,
+          "over": 1.01,
+          "under": 0.88
+        },
+        {
+          "ts": "2026-12-13T12:50:40.362328+00:00",
+          "handicap_line": -0.75,
+          "handicap_home": 0.82,
+          "handicap_away": 1.07,
+          "total_line": 2.75,
+          "over": 1.06,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-13T13:27:52.462513+00:00",
+          "handicap_line": -0.75,
+          "handicap_home": 0.8,
+          "handicap_away": 1.09,
+          "total_line": 2.75,
+          "over": 0.94,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-13T13:37:51.859330+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 1.08,
+          "handicap_away": 0.81,
+          "total_line": 2.75,
+          "over": 0.94,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-13T13:52:09.419541+00:00",
+          "handicap_line": -1.0,
+          "handicap_home": 1.03,
+          "handicap_away": 0.86,
+          "total_line": 2.75,
+          "over": 0.92,
+          "under": 0.97
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 0.13071679416666668,
+      "prematch": true,
+      "result": {
+        "settled": false
+      }
+    },
+    {
+      "fixture_key": "epl|crystalpalace|manchesterunited|2026-12-13",
+      "competition": "epl",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "kickoff": "2026-12-13T19:00:00",
+      "market": "totals",
+      "pick": "大球（3.25）",
+      "side": "over",
+      "confidence": "strong",
+      "score": 60.5,
+      "line": 3.25,
+      "reasons": [
+        "[deepseek] 水晶宫和曼联近期防线都很差，总进球数盘口上扬，双方互漏可能性较大。",
+        "[kimi] 两队近5场场均总进球同为4.6且场均失球接近3球，总线升至3.25仍具备大球基础",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "totals",
+            "side": "over",
+            "line": 3.25,
+            "score": 47,
+            "confidence": "watch",
+            "reason": "水晶宫和曼联近期防线都很差，总进球数盘口上扬，双方互漏可能性较大。"
+          },
+          "kimi": {
+            "market": "totals",
+            "side": "over",
+            "line": 3.25,
+            "score": 74,
+            "confidence": "watch",
+            "reason": "两队近5场场均总进球同为4.6且场均失球接近3球，总线升至3.25仍具备大球基础"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:00:00+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.06,
+          "handicap_away": 0.82,
+          "total_line": 3.0,
+          "over": 0.97,
+          "under": 0.91
+        },
+        {
+          "ts": "2026-12-12T19:16:47.315241+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.96,
+          "handicap_away": 0.92,
+          "total_line": 3.0,
+          "over": 0.85,
+          "under": 1.03
+        },
+        {
+          "ts": "2026-12-12T21:21:15.567383+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.96,
+          "handicap_away": 0.92,
+          "total_line": 3.0,
+          "over": 0.85,
+          "under": 1.03
+        },
+        {
+          "ts": "2026-12-13T08:05:21.090576+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.98,
+          "handicap_away": 0.91,
+          "total_line": 3.25,
+          "over": 1.05,
+          "under": 0.83
+        },
+        {
+          "ts": "2026-12-13T10:58:11.403548+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.99,
+          "handicap_away": 0.9,
+          "total_line": 3.25,
+          "over": 1.05,
+          "under": 0.84
+        },
+        {
+          "ts": "2026-12-13T12:50:43.344359+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.0,
+          "handicap_away": 0.89,
+          "total_line": 3.25,
+          "over": 1.08,
+          "under": 0.81
+        },
+        {
+          "ts": "2026-12-13T13:27:55.206782+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.0,
+          "handicap_away": 0.89,
+          "total_line": 3.25,
+          "over": 1.08,
+          "under": 0.81
+        },
+        {
+          "ts": "2026-12-13T13:37:54.058020+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 1.0,
+          "handicap_away": 0.89,
+          "total_line": 3.25,
+          "over": 1.08,
+          "under": 0.81
+        },
+        {
+          "ts": "2026-12-13T13:52:12.541018+00:00",
+          "handicap_line": 0.25,
+          "handicap_home": 0.98,
+          "handicap_away": 0.91,
+          "total_line": 3.25,
+          "over": 1.08,
+          "under": 0.81
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 5.129849717222222,
       "prematch": false,
       "result": {
         "settled": false
