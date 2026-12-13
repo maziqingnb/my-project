@@ -13,7 +13,7 @@ GitHub Pages 也只是静态站，每次提交才刷新一次。真正「每秒�
 
 用法：
   python src/live_daemon.py                     # 每秒轮询 + 本地服务 :8080
-  python src/live_daemon.py --interval 1        # 真·每秒轮询（默认 2 秒）
+  python src/live_daemon.py --interval 1        # 真·每秒轮询（现在默认就是 1 秒）
   python src/live_daemon.py --analyze-interval 5  # 推荐/结算每 5 秒重算
   python src/live_daemon.py --push              # 变化时自动提交推送（更新线上 Pages）
   python src/live_daemon.py --no-serve          # 不起本地服务，只写文件
@@ -134,7 +134,7 @@ def _serve(port: int) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="本地常驻实时守护进程（每秒更新）")
-    ap.add_argument("--interval", type=float, default=2.0, help="实时比分轮询间隔秒数（默认 2，可设 1 真·每秒）")
+    ap.add_argument("--interval", type=float, default=1.0, help="实时比分轮询间隔秒数（默认 1 = 每秒）")
     ap.add_argument("--analyze-interval", type=float, default=20.0, help="推荐/结算重算间隔秒数（默认 20；比分一变会立即重算）")
     ap.add_argument("--settle-interval", type=float, default=60.0, help="拉取刚完场赛果并结算的间隔秒数（默认 60）")
     ap.add_argument("--slow-interval", type=float, default=30.0, help="NBA/非 ESPN 联赛比分轮询间隔秒数（默认 30）")

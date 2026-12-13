@@ -8,7 +8,7 @@
   Cache-Control: public, max-age=15
 
 /reports/live.json
-  Cache-Control: public, max-age=5
+  Cache-Control: public, max-age=1
 
 /reports/history.json
   Cache-Control: public, max-age=300
