@@ -66,6 +66,21 @@
     "away": "Fiorentina",
     "kickoff": "2026-12-13T17:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T17:00:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "seriea|parma|fiorentina|2026-12-13",
+    "competition": "seriea",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "kickoff": "2026-12-13T17:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:41.478179+00:00",
     "handicap_line": 1.0,
     "handicap_home": 0.89,
@@ -118,5 +133,20 @@
     "total_line": 2.5,
     "over": 0.87,
     "under": 1.01
+  },
+  {
+    "fixture_key": "seriea|parma|fiorentina|2026-12-13",
+    "competition": "seriea",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "kickoff": "2026-12-13T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T12:50:44.217165+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 2.5,
+    "over": 0.88,
+    "under": 1.0
   }
 ]

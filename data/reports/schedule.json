@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-13T10:57:26.991753+00:00",
+  "generated_at": "2026-12-13T12:50:02.995579+00:00",
   "matches": [
-    {
-      "fixture_key": "poland|哥罗纳|比亚韦斯托克雅盖隆|2026-12-13",
-      "competition": "poland",
-      "competition_name": "波兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "哥罗纳",
-      "away": "比亚韦斯托克雅盖隆",
-      "kickoff": "2026-12-13T11:15:00"
-    },
-    {
-      "fixture_key": "seriea|lazio|roma|2026-12-13",
-      "competition": "seriea",
-      "competition_name": "意大利甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Lazio",
-      "away": "Roma",
-      "kickoff": "2026-12-13T11:30:00"
-    },
     {
       "fixture_key": "laliga|atleticomadrid|valencia|2026-12-13",
       "competition": "laliga",

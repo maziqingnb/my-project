@@ -1,15 +1,5 @@
 [
   {
-    "key": "seriea|lazio|roma|2026-12-13",
-    "competition": "seriea",
-    "home": "Lazio",
-    "away": "Roma",
-    "kickoff": "2026-12-13T11:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|intermilan|torino|2026-12-13",
     "competition": "seriea",
     "home": "Inter Milan",
