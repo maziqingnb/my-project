@@ -36,6 +36,21 @@
     "away": "Valencia",
     "kickoff": "2026-12-13T13:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T13:00:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.89,
+    "total_line": 2.75,
+    "over": 0.9,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "laliga|atleticomadrid|valencia|2026-12-13",
+    "competition": "laliga",
+    "home": "Atletico Madrid",
+    "away": "Valencia",
+    "kickoff": "2026-12-13T13:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:44.048099+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.84,
@@ -58,5 +73,20 @@
     "total_line": 2.75,
     "over": 0.99,
     "under": 0.89
+  },
+  {
+    "fixture_key": "laliga|atleticomadrid|valencia|2026-12-13",
+    "competition": "laliga",
+    "home": "Atletico Madrid",
+    "away": "Valencia",
+    "kickoff": "2026-12-13T13:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T08:05:15.394520+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.97,
+    "handicap_away": 0.92,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.91
   }
 ]

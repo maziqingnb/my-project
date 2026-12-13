@@ -36,6 +36,21 @@
     "away": "根克勒比利吉",
     "kickoff": "2026-12-13T10:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T10:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 2.5,
+    "over": 0.96,
+    "under": 0.91
+  },
+  {
+    "fixture_key": "superlig|科贾埃利体育|根克勒比利吉|2026-12-13",
+    "competition": "superlig",
+    "home": "科贾埃利体育",
+    "away": "根克勒比利吉",
+    "kickoff": "2026-12-13T10:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:47.553953+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.98,
@@ -58,5 +73,20 @@
     "total_line": 2.5,
     "over": 0.9,
     "under": 0.97
+  },
+  {
+    "fixture_key": "superlig|科贾埃利体育|根克勒比利吉|2026-12-13",
+    "competition": "superlig",
+    "home": "科贾埃利体育",
+    "away": "根克勒比利吉",
+    "kickoff": "2026-12-13T10:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T08:05:25.088598+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.89,
+    "handicap_away": 1.0,
+    "total_line": 2.5,
+    "over": 1.08,
+    "under": 0.79
   }
 ]

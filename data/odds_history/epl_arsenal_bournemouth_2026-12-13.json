@@ -36,6 +36,21 @@
     "away": "Bournemouth",
     "kickoff": "2026-12-13T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T14:00:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.75,
+    "over": 0.95,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "epl|arsenal|bournemouth|2026-12-13",
+    "competition": "epl",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "kickoff": "2026-12-13T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:45.697166+00:00",
     "handicap_line": -1.0,
     "handicap_home": 1.06,
@@ -58,5 +73,20 @@
     "total_line": 2.75,
     "over": 1.07,
     "under": 0.81
+  },
+  {
+    "fixture_key": "epl|arsenal|bournemouth|2026-12-13",
+    "competition": "epl",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "kickoff": "2026-12-13T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T08:05:18.204346+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.84,
+    "handicap_away": 1.05,
+    "total_line": 2.5,
+    "over": 0.84,
+    "under": 1.04
   }
 ]
