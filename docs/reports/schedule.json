@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-13T12:50:02.995579+00:00",
+  "generated_at": "2026-12-13T13:27:16.874284+00:00",
   "matches": [
-    {
-      "fixture_key": "laliga|atleticomadrid|valencia|2026-12-13",
-      "competition": "laliga",
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Atletico Madrid",
-      "away": "Valencia",
-      "kickoff": "2026-12-13T13:00:00"
-    },
-    {
-      "fixture_key": "superlig|哥兹塔比|科尼亚体育|2026-12-13",
-      "competition": "superlig",
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "哥兹塔比",
-      "away": "科尼亚体育",
-      "kickoff": "2026-12-13T13:00:00"
-    },
-    {
-      "fixture_key": "superlig|里泽体育|伊斯坦布尔巴萨克塞尔|2026-12-13",
-      "competition": "superlig",
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "里泽体育",
-      "away": "伊斯坦布尔巴萨克塞尔",
-      "kickoff": "2026-12-13T13:00:00"
-    },
     {
       "fixture_key": "poland|克拉科维亚|波兹南莱赫|2026-12-13",
       "competition": "poland",

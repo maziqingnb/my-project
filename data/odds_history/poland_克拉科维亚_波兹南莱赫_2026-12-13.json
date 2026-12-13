@@ -81,6 +81,21 @@
     "away": "波兹南莱赫",
     "kickoff": "2026-12-13T13:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-12T13:45:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.84,
+    "total_line": 2.75,
+    "over": 0.81,
+    "under": 0.99
+  },
+  {
+    "fixture_key": "poland|克拉科维亚|波兹南莱赫|2026-12-13",
+    "competition": "poland",
+    "home": "克拉科维亚",
+    "away": "波兹南莱赫",
+    "kickoff": "2026-12-13T13:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-12T19:16:51.787070+00:00",
     "handicap_line": 0.25,
     "handicap_home": 0.95,
@@ -148,5 +163,20 @@
     "total_line": 3.0,
     "over": 0.93,
     "under": 0.93
+  },
+  {
+    "fixture_key": "poland|克拉科维亚|波兹南莱赫|2026-12-13",
+    "competition": "poland",
+    "home": "克拉科维亚",
+    "away": "波兹南莱赫",
+    "kickoff": "2026-12-13T13:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-13T13:28:04.319785+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 3.0,
+    "over": 0.82,
+    "under": 1.04
   }
 ]

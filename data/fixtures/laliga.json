@@ -1,15 +1,5 @@
 [
   {
-    "key": "laliga|atleticomadrid|valencia|2026-12-13",
-    "competition": "laliga",
-    "home": "Atletico Madrid",
-    "away": "Valencia",
-    "kickoff": "2026-12-13T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|deportivolacoruna|athleticbilbao|2026-12-13",
     "competition": "laliga",
     "home": "Deportivo La Coruna",
