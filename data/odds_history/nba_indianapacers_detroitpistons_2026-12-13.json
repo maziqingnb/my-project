@@ -208,5 +208,35 @@
     "total_line": 218.0,
     "over": 1.94,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|indianapacers|detroitpistons|2026-12-13",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Detroit Pistons",
+    "kickoff": "2026-12-13T22:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-14T00:00:07.738531+00:00",
+    "handicap_line": -10.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.81,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|indianapacers|detroitpistons|2026-12-13",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Detroit Pistons",
+    "kickoff": "2026-12-13T22:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-14T00:00:07.738531+00:00",
+    "handicap_line": -12.0,
+    "handicap_home": 1.87,
+    "handicap_away": 1.87,
+    "total_line": 227.5,
+    "over": 1.84,
+    "under": 1.9
   }
 ]
