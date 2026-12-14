@@ -36,6 +36,21 @@
     "away": "贝西克塔斯",
     "kickoff": "2026-12-14T17:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-13T17:00:00+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.25,
+    "over": 1.04,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "superlig|加济安泰普大都会|贝西克塔斯|2026-12-14",
+    "competition": "superlig",
+    "home": "加济安泰普大都会",
+    "away": "贝西克塔斯",
+    "kickoff": "2026-12-14T17:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-13T17:06:03.019490+00:00",
     "handicap_line": 1.25,
     "handicap_home": 0.83,
@@ -58,5 +73,20 @@
     "total_line": 3.25,
     "over": 1.04,
     "under": 0.83
+  },
+  {
+    "fixture_key": "superlig|加济安泰普大都会|贝西克塔斯|2026-12-14",
+    "competition": "superlig",
+    "home": "加济安泰普大都会",
+    "away": "贝西克塔斯",
+    "kickoff": "2026-12-14T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-14T02:59:28.606323+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.25,
+    "over": 1.06,
+    "under": 0.81
   }
 ]
