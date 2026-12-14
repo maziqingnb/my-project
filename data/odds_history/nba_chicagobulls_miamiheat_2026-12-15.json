@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|chicagobulls|miamiheat|2026-12-15",
+    "competition": "nba",
+    "home": "Chicago Bulls",
+    "away": "Miami Heat",
+    "kickoff": "2026-12-15T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-14T13:50:17.125296+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.96,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]

@@ -66,6 +66,21 @@
     "away": "Monza",
     "kickoff": "2026-12-14T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-13T19:45:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 3.0,
+    "over": 1.04,
+    "under": 0.82
+  },
+  {
+    "fixture_key": "seriea|juventus|monza|2026-12-14",
+    "competition": "seriea",
+    "home": "Juventus",
+    "away": "Monza",
+    "kickoff": "2026-12-14T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-14T00:00:07.678842+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.88,
@@ -88,5 +103,20 @@
     "total_line": 2.75,
     "over": 0.96,
     "under": 0.92
+  },
+  {
+    "fixture_key": "seriea|juventus|monza|2026-12-14",
+    "competition": "seriea",
+    "home": "Juventus",
+    "away": "Monza",
+    "kickoff": "2026-12-14T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-14T13:50:22.427543+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.88,
+    "handicap_away": 1.01,
+    "total_line": 2.75,
+    "over": 0.87,
+    "under": 1.01
   }
 ]

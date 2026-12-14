@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|bostonceltics|washingtonwizards|2026-12-15",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Washington Wizards",
+    "kickoff": "2026-12-15T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-14T13:50:17.125296+00:00",
+    "handicap_line": -10.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]

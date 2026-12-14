@@ -66,6 +66,21 @@
     "away": "Genoa",
     "kickoff": "2026-12-14T17:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-13T17:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "seriea|atalanta|genoa|2026-12-14",
+    "competition": "seriea",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "kickoff": "2026-12-14T17:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-14T00:00:07.385910+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.83,
@@ -88,5 +103,20 @@
     "total_line": 2.75,
     "over": 0.89,
     "under": 0.99
+  },
+  {
+    "fixture_key": "seriea|atalanta|genoa|2026-12-14",
+    "competition": "seriea",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "kickoff": "2026-12-14T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-14T13:50:20.634725+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.84,
+    "handicap_away": 1.05,
+    "total_line": 3.0,
+    "over": 1.04,
+    "under": 0.84
   }
 ]

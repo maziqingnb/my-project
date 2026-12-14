@@ -66,6 +66,21 @@
     "away": "卢宾扎格勒比",
     "kickoff": "2026-12-14T18:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-13T18:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.82,
+    "handicap_away": 1.0,
+    "total_line": 2.5,
+    "over": 0.82,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "poland|皮亚斯特|卢宾扎格勒比|2026-12-14",
+    "competition": "poland",
+    "home": "皮亚斯特",
+    "away": "卢宾扎格勒比",
+    "kickoff": "2026-12-14T18:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-14T00:00:09.708363+00:00",
     "handicap_line": -0.25,
     "handicap_home": 0.79,
@@ -88,5 +103,20 @@
     "total_line": 2.5,
     "over": 0.8,
     "under": 0.96
+  },
+  {
+    "fixture_key": "poland|皮亚斯特|卢宾扎格勒比|2026-12-14",
+    "competition": "poland",
+    "home": "皮亚斯特",
+    "away": "卢宾扎格勒比",
+    "kickoff": "2026-12-14T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-14T13:50:18.782790+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 2.75,
+    "over": 0.93,
+    "under": 0.93
   }
 ]
