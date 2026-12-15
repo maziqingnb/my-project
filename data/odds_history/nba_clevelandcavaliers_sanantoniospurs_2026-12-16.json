@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "nba|clevelandcavaliers|sanantoniospurs|2026-12-16",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-16T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-15T11:10:19.453988+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|sanantoniospurs|2026-12-16",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-16T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-15T11:10:19.453988+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.94,
+    "total_line": 226.0,
+    "over": 1.98,
+    "under": 1.89
+  }
+]
