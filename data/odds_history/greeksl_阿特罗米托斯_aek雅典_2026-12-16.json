@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "greeksl|阿特罗米托斯|aek雅典|2026-12-16",
+    "competition": "greeksl",
+    "home": "阿特罗米托斯",
+    "away": "AEK雅典",
+    "kickoff": "2026-12-16T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-15T17:00:00+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.88,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.8
+  },
+  {
+    "fixture_key": "greeksl|阿特罗米托斯|aek雅典|2026-12-16",
+    "competition": "greeksl",
+    "home": "阿特罗米托斯",
+    "away": "AEK雅典",
+    "kickoff": "2026-12-16T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-15T18:58:17.499708+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.0,
+    "handicap_away": 0.82,
+    "total_line": 2.75,
+    "over": 0.91,
+    "under": 0.89
+  }
+]
