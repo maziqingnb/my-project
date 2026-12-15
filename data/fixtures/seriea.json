@@ -1,25 +1,5 @@
 [
   {
-    "key": "seriea|atalanta|genoa|2026-12-14",
-    "competition": "seriea",
-    "home": "Atalanta",
-    "away": "Genoa",
-    "kickoff": "2026-12-14T17:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|juventus|monza|2026-12-14",
-    "competition": "seriea",
-    "home": "Juventus",
-    "away": "Monza",
-    "kickoff": "2026-12-14T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|frosinone|lazio|2026-12-18",
     "competition": "seriea",
     "home": "Frosinone",

@@ -2,6 +2,17 @@
   {
     "competition": "poland",
     "cls": "league",
+    "home": "皮亚斯特",
+    "away": "卢宾扎格勒比",
+    "home_goals": 3,
+    "away_goals": 1,
+    "date": "2026-12-14",
+    "handicap_line": -0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "poland",
+    "cls": "league",
     "home": "GKS卡托威斯",
     "away": "克拉科夫",
     "home_goals": 5,

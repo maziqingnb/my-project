@@ -2,6 +2,17 @@
   {
     "competition": "greeksl",
     "cls": "league",
+    "home": "基菲萨",
+    "away": "OFI克里特",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-12-14",
+    "handicap_line": -0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "greeksl",
+    "cls": "league",
     "home": "AEK Athens",
     "away": "Volos NFC",
     "home_goals": 4,

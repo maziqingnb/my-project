@@ -1,15 +1,5 @@
 [
   {
-    "key": "laliga|espanyol|celtavigo|2026-12-14",
-    "competition": "laliga",
-    "home": "Espanyol",
-    "away": "Celta Vigo",
-    "kickoff": "2026-12-14T20:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|sevilla|racingsantander|2026-12-19",
     "competition": "laliga",
     "home": "Sevilla",
@@ -95,6 +85,16 @@
     "home": "Deportivo La Coruna",
     "away": "Real Madrid",
     "kickoff": "2026-12-20T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|athleticbilbao|realbetis|2026-12-21",
+    "competition": "laliga",
+    "home": "Athletic Bilbao",
+    "away": "Real Betis",
+    "kickoff": "2026-12-21T20:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

@@ -2,6 +2,17 @@
   {
     "competition": "epl",
     "cls": "league",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "home_goals": 2,
+    "away_goals": 0,
+    "date": "2026-12-14",
+    "handicap_line": 0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
     "home": "Arsenal",
     "away": "Bournemouth",
     "home_goals": 4,

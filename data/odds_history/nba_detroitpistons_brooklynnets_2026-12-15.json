@@ -13,5 +13,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|brooklynnets|2026-12-15",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-15T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-15T00:00:00.841759+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|brooklynnets|2026-12-15",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-15T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-15T00:00:00.841759+00:00",
+    "handicap_line": -9.0,
+    "handicap_home": 1.98,
+    "handicap_away": 1.93,
+    "total_line": 212.0,
+    "over": 1.99,
+    "under": 1.9
   }
 ]
