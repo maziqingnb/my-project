@@ -88,5 +88,35 @@
     "total_line": 213.0,
     "over": 2.01,
     "under": 1.88
+  },
+  {
+    "fixture_key": "nba|charlottehornets|losangelesclippers|2026-12-17",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2026-12-17T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-16T20:43:05.426770+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|charlottehornets|losangelesclippers|2026-12-17",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2026-12-17T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-16T20:43:05.426770+00:00",
+    "handicap_line": -4.0,
+    "handicap_home": 2.01,
+    "handicap_away": 1.9,
+    "total_line": 210.5,
+    "over": 1.92,
+    "under": 1.97
   }
 ]

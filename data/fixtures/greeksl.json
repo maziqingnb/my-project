@@ -1,15 +1,5 @@
 [
   {
-    "key": "greeksl|阿特罗米托斯|aek雅典|2026-12-16",
-    "competition": "greeksl",
-    "home": "阿特罗米托斯",
-    "away": "AEK雅典",
-    "kickoff": "2026-12-16T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "greeksl|维洛斯nfc|莱瓦贾科斯|2026-12-19",
     "competition": "greeksl",
     "home": "维洛斯NFC",
@@ -75,6 +65,16 @@
     "home": "阿里斯",
     "away": "AEK雅典",
     "kickoff": "2026-12-20T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
+    "competition": "greeksl",
+    "home": "奥林匹亚科斯",
+    "away": "AEK雅典",
+    "kickoff": "2026-12-23T18:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
