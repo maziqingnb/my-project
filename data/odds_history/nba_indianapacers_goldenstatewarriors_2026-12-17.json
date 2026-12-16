@@ -118,5 +118,35 @@
     "total_line": 228.5,
     "over": 1.9,
     "under": 1.95
+  },
+  {
+    "fixture_key": "nba|indianapacers|goldenstatewarriors|2026-12-17",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-17T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-16T23:10:19.200210+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.94,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|indianapacers|goldenstatewarriors|2026-12-17",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-17T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-16T23:10:19.200210+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.9,
+    "handicap_away": 2.0,
+    "total_line": 226.5,
+    "over": 1.93,
+    "under": 1.96
   }
 ]
