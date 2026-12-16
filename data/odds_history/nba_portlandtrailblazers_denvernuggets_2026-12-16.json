@@ -58,5 +58,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|denvernuggets|2026-12-16",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-16T04:12:56Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-16T05:08:59.162448+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.88,
+    "total_line": 226.0,
+    "over": 1.87,
+    "under": 1.91
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|denvernuggets|2026-12-16",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-16T04:12:56Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-16T05:08:59.162448+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.82,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
