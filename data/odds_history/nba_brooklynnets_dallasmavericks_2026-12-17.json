@@ -58,5 +58,35 @@
     "total_line": 225.5,
     "over": 1.94,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|brooklynnets|dallasmavericks|2026-12-17",
+    "competition": "nba",
+    "home": "Brooklyn Nets",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-17T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-16T16:13:32.408795+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.9,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|brooklynnets|dallasmavericks|2026-12-17",
+    "competition": "nba",
+    "home": "Brooklyn Nets",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-17T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-16T16:13:32.408795+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.93,
+    "total_line": 224.5,
+    "over": 1.95,
+    "under": 1.92
   }
 ]
