@@ -1,4 +1,5 @@
 """Publish a second opinion without changing the original picks or settlement."""
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from math import isfinite
 
@@ -59,6 +60,53 @@ def _view(rec):
             "models": list(rec.signals.get("models", {}))}
 
 
+def combine_ai_reviews(existing, openai):
+    """Add OpenAI as an independent vote only when it is configured.
+
+    A missing or dissenting vote cannot be silently replaced by another model's
+    conclusion. The original recommendations and provider opinions stay intact.
+    """
+    if openai is None:
+        return list(existing)
+    key = lambda r: (r.competition, r.fixture_key)
+    legacy = {key(r): r for r in existing}
+    extra = {key(r): r for r in openai}
+    output = []
+    for fixture in sorted(legacy.keys() | extra.keys()):
+        prior, fresh = legacy.get(fixture), extra.get(fixture)
+        base = prior or fresh
+        opinions = {}
+        for rec in (prior, fresh):
+            if rec:
+                opinions.update(rec.signals.get("models", {}))
+        signals = {**base.signals, "models": opinions}
+        if not prior:
+            confidence = "watch"
+            reasons = ["仅 OpenAI 给出方向，缺少已有模型的确认。", *fresh.reasons]
+        elif not fresh:
+            confidence = "watch" if prior.confidence == "strong" else prior.confidence
+            reasons = ["OpenAI 未给出有效方向，本场不作综合推荐。", *prior.reasons]
+        else:
+            market = {"handicap": "亚盘", "totals": "大小球"}.get(fresh.market, fresh.market)
+            summary = f"OpenAI：{market} {fresh.pick}。"
+            compatible = (prior.market == fresh.market and prior.side == fresh.side
+                          and _valid_number(prior.line) and prior.line == fresh.line
+                          and _ts(prior.kickoff) == _ts(fresh.kickoff))
+            if not compatible:
+                confidence = "pass"
+                signals["review_disagreement"] = True
+                detail = "OpenAI 与已有模型的市场、方向或盘口线位不一致。"
+            elif prior.confidence == fresh.confidence == "strong":
+                confidence = "strong"
+                detail = "OpenAI 与已有模型均支持同一盘口、线位和方向。"
+            else:
+                confidence = "pass" if "pass" in (prior.confidence, fresh.confidence) else "watch"
+                detail = "OpenAI 与已有模型方向一致，信号不足时只关注。"
+            reasons = [detail, summary, *fresh.reasons[:1], *prior.reasons[:1]]
+        output.append(replace(base, confidence=confidence, reasons=reasons, signals=signals))
+    return output
+
+
 def build_joint_report(cfg, rules, reviews, odds_by_comp, now=None):
     """Only name a direction when both engines and a recent quote agree."""
     now = now or datetime.now(timezone.utc)
@@ -88,6 +136,8 @@ def build_joint_report(cfg, rules, reviews, odds_by_comp, now=None):
         elif (_ts(rule.kickoff) != _ts(ai.kickoff) or rule.market != ai.market
               or rule.side != ai.side or rule.side not in SIDES.get(rule.market, ())):
             detail = "原推荐与 AI 的市场、方向或开赛时间不一致。"
+        elif ai.signals.get("review_disagreement"):
+            detail = "OpenAI 与已有 AI 模型的市场、方向或线位不一致。"
         elif not quote or expires <= now:
             detail = "缺少同一机构的初盘和最新双边水位，或水位快照已过期。"
         elif not (_valid_number(rule.line) and _valid_number(ai.line)
