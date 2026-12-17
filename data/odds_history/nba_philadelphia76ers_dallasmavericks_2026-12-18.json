@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|philadelphia76ers|dallasmavericks|2026-12-18",
+    "competition": "nba",
+    "home": "Philadelphia 76ers",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-18T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": -7.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]

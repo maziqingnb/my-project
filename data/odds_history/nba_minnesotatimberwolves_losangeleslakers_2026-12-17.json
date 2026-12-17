@@ -148,5 +148,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|losangeleslakers|2026-12-17",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2026-12-17T02:47:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": 11.0,
+    "handicap_home": 1.88,
+    "handicap_away": 1.91,
+    "total_line": 238.5,
+    "over": 1.9,
+    "under": 1.88
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|losangeleslakers|2026-12-17",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2026-12-17T02:47:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": 10.5,
+    "handicap_home": 1.82,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

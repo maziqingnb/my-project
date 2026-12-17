@@ -148,5 +148,20 @@
     "total_line": 225.0,
     "over": 1.94,
     "under": 1.94
+  },
+  {
+    "fixture_key": "nba|oklahomacitythunder|sacramentokings|2026-12-17",
+    "competition": "nba",
+    "home": "Oklahoma City Thunder",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-17T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": -14.5,
+    "handicap_home": 1.78,
+    "handicap_away": 1.96,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

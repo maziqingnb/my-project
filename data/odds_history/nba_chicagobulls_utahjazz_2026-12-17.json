@@ -148,5 +148,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|chicagobulls|utahjazz|2026-12-17",
+    "competition": "nba",
+    "home": "Chicago Bulls",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-17T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": -29.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": 223.0,
+    "over": 1.85,
+    "under": 1.96
+  },
+  {
+    "fixture_key": "nba|chicagobulls|utahjazz|2026-12-17",
+    "competition": "nba",
+    "home": "Chicago Bulls",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-17T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": -34.5,
+    "handicap_home": 1.76,
+    "handicap_away": 1.98,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

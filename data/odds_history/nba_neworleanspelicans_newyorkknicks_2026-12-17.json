@@ -148,5 +148,35 @@
     "total_line": 225.0,
     "over": 1.92,
     "under": 1.97
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|newyorkknicks|2026-12-17",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-17T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.77,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|newyorkknicks|2026-12-17",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-17T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-17T03:24:24.556690+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.83,
+    "handicap_away": 1.92,
+    "total_line": 234.0,
+    "over": 1.83,
+    "under": 1.9
   }
 ]
