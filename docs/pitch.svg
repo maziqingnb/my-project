@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" fill="none">
+ <defs>
+  <linearGradient id="grass" x1="0" y1="0" x2=".97" y2="1"><stop stop-color="#0c3434"/><stop offset=".7" stop-color="#0a4a42"/><stop offset="1" stop-color="#13574c"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#3baf77" stop-opacity=".26"/><stop offset="1" stop-color="#56c480" stop-opacity="0"/></radialGradient>
+  <pattern id="cut" width="114" height="236" patternUnits="userSpaceOnUse" patternTransform="skewX(-14)"><path d="M0 0h57v236H0Z" fill="#a1eab0" opacity=".026"/></pattern>
+  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#d2fee4" opacity=".2"/></pattern>
+  <linearGradient id="fade"><stop stop-color="white"/><stop offset=".3"/><stop offset=".7"/><stop offset="1" stop-color="white"/></linearGradient>
+  <mask id="edges"><rect width="880" height="236" fill="url(#fade)"/></mask>
+ </defs>
+ <path fill="url(#grass)" d="M0 0h880v236H0z"/><ellipse cx="732" cy="236" rx="584" ry="315" fill="url(#light)"/>
+ <path fill="url(#cut)" d="M0 0h880v236H0z"/><path fill="url(#grid)" mask="url(#edges)" d="M0 0h880v236H0z"/>
+ <g stroke="#acf8c8" stroke-opacity=".13" stroke-width="1.35" transform="translate(440,130) skewX(-14)">
+  <path d="M0-160V160 M-383-170V170M383-170V170M-383-90h108V90h-108m766 0H275V-90h108M-383-42h42v84h-42m766 0h-42v-84h42M-275-42a52 52 0 0 1 0 84m550-84a52 52 0 0 0 0 84"/>
+  <circle r="72"/><circle r="4"/><circle cx="304" r="3"/><circle cx="-304" r="3"/>
+ </g>
+ <g stroke="#d2ffd0" stroke-width="1.4" opacity=".29"><path stroke-dasharray="5 7" d="M-30 223Q39 218 68 186T140 173M774 69Q825 87 832 53T911 34"/><circle cx="68" cy="186" r="5"/><circle cx="832" cy="53" r="5"/><path d="m126 212 10 10m0-10-10 10m607-177 10 10m0-10-10 10"/></g>
+</svg>
