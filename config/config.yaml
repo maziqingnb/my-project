@@ -196,6 +196,11 @@ llm:
       client: openai
       extra: {"thinking": {"type": "disabled"}}   # 关掉思考直接出结果（否则推理模型 22 场要 4~5 分钟超时）
 
+# 可选：设好 Actions Secret OPENAI_API_KEY 才调用；只参与综合推荐，不影响原推荐。
+joint_openai:
+  model: gpt-5-mini
+  max_matches: 10
+
 # ------------------------------------------------------------
 # 数据源选择
 sources:

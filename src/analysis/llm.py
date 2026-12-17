@@ -52,7 +52,7 @@ class LLMClient:
             "content-type": "application/json",
             "authorization": f"Bearer {self.api_key}",
         }
-        if self.client == "openai":
+        if self.client in ("openai", "openai_official"):
             url = f"{self.base_url}/chat/completions"
             body = {
                 "model": self.model,
@@ -62,6 +62,8 @@ class LLMClient:
                     {"role": "user", "content": user},
                 ],
             }
+            if self.client == "openai_official":
+                body["max_completion_tokens"] = body.pop("max_tokens")
             body.update(self.extra)
             r = requests.post(url, headers=headers, json=body, timeout=self.timeout)
             r.raise_for_status()
@@ -281,7 +283,8 @@ def _parse_picks(text: str) -> dict:
             continue
         if item.get("market") not in ("handicap", "totals"):
             continue
-        if item.get("side") not in ("home", "away", "over", "under"):
+        valid_sides = {"handicap": ("home", "away"), "totals": ("over", "under")}
+        if item.get("side") not in valid_sides[item["market"]]:
             continue
         out[fk] = item
     return out
@@ -390,6 +393,22 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
 
 
 # ---------------------------------------------------------------- 入口
+
+def recommend_openai_review(cfg: dict, results_by_comp: dict, odds_by_comp: dict) -> Optional[list[Recommendation]]:
+    """Optional OpenAI reviewer; never changes the legacy report or uses browser login."""
+    config = cfg.get("joint_openai") or {}
+    if not config.get("model") or not os.getenv("OPENAI_API_KEY", "").strip():
+        return None
+    base = cfg.get("llm") or {}
+    review_cfg = {**cfg, "llm": {
+        **base, "enabled": True, "max_matches": int(config.get("max_matches", 10)),
+        "include_basketball": False, "timeout": 60,
+        "models": [{"name": "OpenAI", "model": config["model"],
+                    "api_key_env": "OPENAI_API_KEY", "client": "openai_official",
+                    "base_url": "https://api.openai.com/v1", "extra": {"reasoning_effort": "low"}}],
+    }}
+    return recommend_llm(review_cfg, results_by_comp, odds_by_comp)
+
 
 def recommend_llm(cfg: dict, results_by_comp: dict, odds_by_comp: dict,
                   demo: bool = False) -> list[Recommendation]:
