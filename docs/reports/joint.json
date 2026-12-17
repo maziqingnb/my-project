@@ -1,70 +1,10 @@
 {
-  "generated_at": "2026-12-17T15:55:17.914796+00:00",
-  "matches": [
-    {
-      "fixture_key": "poland|普沃茨克维斯瓦|波兹南莱赫|2026-12-17",
-      "competition_name": "波兰超级联赛",
-      "market": "totals",
-      "home": "普沃茨克维斯瓦",
-      "away": "波兹南莱赫",
-      "kickoff": "2026-12-17T19:00:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（3）",
-        "side": "over",
-        "line": 3.0,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 盘口不变",
-          "大球升水 0.9->0.99",
-          "主队近5场场均总进球 3.0",
-          "客队近5场场均总进球 3.4"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "totals",
-        "pick": "大球（3）",
-        "side": "over",
-        "line": 3.0,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。客队近况占优，但客让半球不变且客队升水；大球升水虽偏向小球，双方近五场场均总进球分别为3.0和3.4，且无交锋样本佐证，两项均无明确价值。",
-          "[deepseek] 两队近期比赛总进球都偏高，主队场均总进球3.0、客队3.4，初始大小球开3.0且临场大球继续升水但盘口未降，整体指向开放对攻，略看大球。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-16T16:13:34.834288+00:00",
-        "last_at": "2026-12-17T15:54:52.549171+00:00",
-        "first": [
-          3.0,
-          0.9,
-          0.86
-        ],
-        "last": [
-          3.0,
-          0.99,
-          0.87
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "至少一方选择观望。",
-      "expires_at": "2026-12-17T17:24:52.549171+00:00"
-    }
-  ],
+  "generated_at": "2026-12-17T21:39:34.253438+00:00",
+  "matches": [],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "ok",
-    "requested": 1,
-    "picks": 0,
-    "abstentions": 1
+    "status": "no_matches",
+    "requested": 0
   }
 }
