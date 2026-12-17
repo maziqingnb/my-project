@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|minnesotatimberwolves|losangeleslakers|2026-12-19",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2026-12-19T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T20:56:36.932498+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]
