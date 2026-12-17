@@ -326,5 +326,5 @@ GitHub Actions 已自动在分析后执行 `notify`，只需在仓库 Secrets �
 不会把综合结论改成单边推荐；超过 90 分钟的最新水位快照不再显示为推荐。
 两方都强推同一市场、方向和线位，且同一机构有完整的初始/最新双边水位，才会合成推荐；
 无共识则观望，信号较弱只关注。不改原推荐、历史结算、命中率或微信提醒。
-默认由已配置的模型复核；如要专用 OpenAI 复核，在仓库 Actions Secrets 加入 `OPENAI_API_KEY`，
+默认由已配置的模型复核；如要启用 OpenAI 复核，在仓库 Actions Secrets 加入 `OPENAI_API_KEY`，并在 `Analyze Matches` 的分析步骤将该 secret 注入同名环境变量。
 模型与单轮场次上限见 `joint_openai`。不会从浏览器或前端读取密钥，OpenAI 弃权不会回退成其他模型的推荐。
