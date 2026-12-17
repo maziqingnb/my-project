@@ -181,6 +181,8 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
     if with_llm and not fast and not demo:
         from src.analysis.llm import recommend_llm
         llm_recs = recommend_llm(cfg, results_by_comp, odds_by_comp)
+        # Keep the combined second opinion separate from the legacy picks and ledger.
+        rule_recs = all_recs[:]
         if llm_recs:
             by_fk = {r.fixture_key: r for r in all_recs}
             for r in llm_recs:
@@ -188,6 +190,18 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
             all_recs = list(by_fk.values())
 
     report = render_report(cfg, all_recs, results_by_comp, demo=demo)
+    if with_llm and not fast and not demo:
+        from src.analysis.joint import publish_joint_report
+        from src.analysis.llm import recommend_openai_review
+        try:
+            # Once OpenAI is enabled, an OpenAI abstention must not become a pick
+            # by falling back to another provider on the same match.
+            reviews = recommend_openai_review(cfg, results_by_comp, odds_by_comp)
+            publish_joint_report(cfg, rule_recs, llm_recs if reviews is None else reviews,
+                                 odds_by_comp)
+        except Exception as exc:
+            # The original report and notification flow must survive review failures.
+            print(f"[综合推荐] 生成失败：{type(exc).__name__}")
     # 每日复盘与主动分析较重（按球队/按日分组），不适合每秒/每 20 秒的实时刷新；
     # fast 模式只重算推荐+结算，复盘/主动分析由整轮 analyze 或常驻守护进程定期补。
     if not demo and not fast:

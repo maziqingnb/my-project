@@ -378,6 +378,7 @@
   </div>
   <div id="history" class="tab-panel" data-tab="history"></div>
   <div id="stats" class="tab-panel" data-tab="rec"></div>
+  <div id="joint-analysis" class="tab-panel" data-tab="rec"></div>
   <div id="content" class="tab-panel" data-tab="rec"></div>
   <div id="bball" class="tab-panel" data-tab="bball"></div>
   <div id="review" class="tab-panel" data-tab="rec"></div>
@@ -886,6 +887,53 @@ function loadLive() {
     .then(live => renderLive(live, latestData));
 }
 
+function renderJointAnalysis(report) {
+  const anchor = document.getElementById("joint-analysis");
+  const section = document.createElement("section");
+  anchor.replaceChildren(section);
+  const add = (parent, tag, text, cls) => {
+    const ele = document.createElement(tag);
+    if (cls) ele.className = cls;
+    ele.textContent = text;
+    parent.append(ele);
+    return ele;
+  };
+  const cnTime = t => new Date(t).toLocaleString("zh-CN", {
+    timeZone: "Asia/Shanghai", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit"
+  });
+  add(section, "h2", "综合推荐 · 原推荐 × AI 复核");
+  add(section, "p", "独立于原推荐和命中率统计；只有方向、线位和水位满足条件才给出推荐。", "meta");
+  if (!report) {
+    add(section, "div", "等待下一次完整分析生成综合推荐。", "empty");
+    return;
+  }
+  add(section, "p", `报告时间：北京时间 ${cnTime(report.generated_at)}`, "meta");
+  const now = Date.now();
+  const matches = (report.matches || []).filter(r => Date.parse(r.kickoff) > now);
+  if (!matches.length) {
+    add(section, "div", "暂无可综合的未开赛场次：观望。", "empty");
+    return;
+  }
+  matches.forEach(r => {
+    const card = add(section, "article", "", "team-mkt");
+    const valid = Date.parse(r.expires_at) > now;
+    const status = r.status === "recommend" && valid ? `综合推荐：${r.pick}`
+      : r.status === "watch" && valid ? "可关注 · 不出单" : "观望 · 不出单";
+    add(card, "h3", `${r.home} vs ${r.away} · ${status}`);
+    add(card, "p", `${r.competition_name} · 北京时间 ${cnTime(r.kickoff)} 开球`);
+    const view = v => v ? `${MARKET[v.market] || v.market} ${v.pick}（${CONF[v.confidence] || "未定"}）` : "未给出方向";
+    add(card, "p", `原推荐：${view(r.rule)} ｜ AI 复核${r.ai?.models?.length ? `（${r.ai.models.join("、")}）` : ""}：${view(r.ai)}`);
+    if (r.quote) {
+      const [labelA, labelB] = r.market === "handicap" ? ["主队", "客队"] : ["大球", "小球"];
+      const a = r.quote.first, b = r.quote.last;
+      add(card, "p", `${r.quote.bookmaker} · 盘口 ${a[0]} → ${b[0]} · ${labelA}水位 ${a[1]} → ${b[1]} · ${labelB}水位 ${a[2]} → ${b[2]}（北京时间 ${cnTime(r.quote.last_at)} 快照）`);
+    }
+    const reason = !valid && r.status !== "pass" ? "快照超过 90 分钟，等待重新复核。" : r.reason;
+    add(card, "p", reason);
+    if (r.ai?.reasons?.length) add(card, "p", `AI 理由：${r.ai.reasons.join("；")}`, "meta");
+  });
+}
+
 function loadAll() {
   return Promise.all([
     fetch(bust("./reports/latest.json", 30)).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
@@ -893,8 +941,10 @@ function loadAll() {
     fetch(bust("./reports/live.json", 1)).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch(bust("./reports/review.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch(bust("./reports/schedule.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null),
-    fetch(bust("./reports/team_analysis.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null)
-  ]).then(([d, hist, live, review, schedule, team]) => {
+    fetch(bust("./reports/team_analysis.json", 300)).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch(bust("./reports/joint.json", 30)).then(r => r.ok ? r.json() : null).catch(() => null)
+  ]).then(([d, hist, live, review, schedule, team, joint]) => {
+    renderJointAnalysis(joint);
     latestData = d;
     teamData = team;
     const picks = (d.recommendations || []).filter(r => r.confidence === "strong");
