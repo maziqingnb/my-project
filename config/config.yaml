@@ -198,7 +198,7 @@ llm:
 
 # 可选：设好 Actions Secret OPENAI_API_KEY 才调用；只参与综合推荐，不影响原推荐。
 joint_openai:
-  model: gpt-5-mini
+  model: ""  # 第三方网关地址及模型待确认；留空时不向默认地址发送令牌。
   max_matches: 10
 
 # ------------------------------------------------------------
