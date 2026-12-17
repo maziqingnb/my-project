@@ -148,5 +148,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|indianapacers|portlandtrailblazers|2026-12-18",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-18T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-17T15:54:49.000155+00:00",
+    "handicap_line": 2.0,
+    "handicap_home": 1.95,
+    "handicap_away": 1.95,
+    "total_line": 226.5,
+    "over": 1.91,
+    "under": 1.97
+  },
+  {
+    "fixture_key": "nba|indianapacers|portlandtrailblazers|2026-12-18",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-18T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-17T15:54:49.000155+00:00",
+    "handicap_line": 2.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
