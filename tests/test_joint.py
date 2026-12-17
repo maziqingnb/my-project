@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 from types import SimpleNamespace
 
-from src.analysis.joint import build_joint_report
+from src.analysis.joint import build_joint_report, combine_ai_reviews
 from src.analysis.llm import LLMClient, recommend_openai_review, _parse_picks
 from src.models import OddsSnapshot, Recommendation
 
@@ -58,6 +58,26 @@ class JointTest(unittest.TestCase):
         self.assertIsNone(row["pick"])
         self.rule.kickoff = self.now.isoformat()
         self.assertEqual(self.build(self.ai, self.first, self.last), [])
+
+    def test_openai_adds_a_vote_without_overwriting_existing_provider(self):
+        new = replace(self.ai, signals={"models": {"OpenAI": {"market": "totals", "side": "over", "line": 3}}})
+        together, = combine_ai_reviews([self.ai], [new])
+        self.assertEqual(set(together.signals["models"]), {"AI", "OpenAI"})
+        self.assertEqual(set(self.ai.signals["models"]), {"AI"})
+        row, = self.build(together, self.first, self.last)
+        self.assertEqual(row["status"], "recommend")
+
+    def test_configured_openai_abstention_and_disagreement_cannot_be_strong(self):
+        self.assertEqual(combine_ai_reviews([self.ai], None), [self.ai])
+        missing, = combine_ai_reviews([self.ai], [])
+        self.assertEqual(missing.confidence, "watch")
+        disagrees = replace(self.ai, side="under", signals={"models": {
+            "OpenAI": {"market": "totals", "side": "under", "line": 3}}})
+        both, = combine_ai_reviews([self.ai], [disagrees])
+        self.assertEqual(both.confidence, "pass")
+        row, = self.build(both, self.first, self.last)
+        self.assertEqual(row["status"], "pass")
+        self.assertIn("OpenAI", row["reason"])
 
     def test_openai_is_optional_and_never_exposes_key(self):
         with patch.dict(os.environ, {"OPENAI_API_KEY": ""}):

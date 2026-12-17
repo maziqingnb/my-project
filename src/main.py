@@ -191,13 +191,11 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
 
     report = render_report(cfg, all_recs, results_by_comp, demo=demo)
     if with_llm and not fast and not demo:
-        from src.analysis.joint import publish_joint_report
+        from src.analysis.joint import combine_ai_reviews, publish_joint_report
         from src.analysis.llm import recommend_openai_review
         try:
-            # Once OpenAI is enabled, an OpenAI abstention must not become a pick
-            # by falling back to another provider on the same match.
-            reviews = recommend_openai_review(cfg, results_by_comp, odds_by_comp)
-            publish_joint_report(cfg, rule_recs, llm_recs if reviews is None else reviews,
+            openai_recs = recommend_openai_review(cfg, results_by_comp, odds_by_comp)
+            publish_joint_report(cfg, rule_recs, combine_ai_reviews(llm_recs, openai_recs),
                                  odds_by_comp)
         except Exception as exc:
             # The original report and notification flow must survive review failures.
