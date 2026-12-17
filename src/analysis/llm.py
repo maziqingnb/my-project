@@ -394,9 +394,16 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
 
 # ---------------------------------------------------------------- 入口
 
-def recommend_openai_review(cfg: dict, results_by_comp: dict, odds_by_comp: dict) -> Optional[list[Recommendation]]:
-    """Optional OpenAI reviewer; never changes the legacy report or uses browser login."""
+def recommend_openai_review(cfg: dict, results_by_comp: dict, odds_by_comp: dict,
+                            audit: Optional[dict] = None) -> Optional[list[Recommendation]]:
+    """Return only additional votes, never replace the existing model panel."""
     config = cfg.get("joint_openai") or {}
+    provider = config.get("provider", "official")
+    if provider == "ddaigpt":
+        from .newapi import review
+        return review(cfg, results_by_comp, odds_by_comp, audit if audit is not None else {})
+    if provider != "official":
+        raise ValueError("Unknown review provider")
     if not config.get("model") or not os.getenv("OPENAI_API_KEY", "").strip():
         return None
     base = cfg.get("llm") or {}

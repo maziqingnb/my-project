@@ -194,9 +194,10 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
         from src.analysis.joint import combine_ai_reviews, publish_joint_report
         from src.analysis.llm import recommend_openai_review
         try:
-            openai_recs = recommend_openai_review(cfg, results_by_comp, odds_by_comp)
-            publish_joint_report(cfg, rule_recs, combine_ai_reviews(llm_recs, openai_recs),
-                                 odds_by_comp)
+            audit = {}
+            extra = recommend_openai_review(cfg, results_by_comp, odds_by_comp, audit)
+            combined = combine_ai_reviews(llm_recs, extra, audit)
+            publish_joint_report(cfg, rule_recs, combined, odds_by_comp, audit)
         except Exception as exc:
             # The original report and notification flow must survive review failures.
             print(f"[综合推荐] 生成失败：{type(exc).__name__}")

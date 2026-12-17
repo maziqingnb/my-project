@@ -908,6 +908,14 @@ function renderJointAnalysis(report) {
     return;
   }
   add(section, "p", `报告时间：北京时间 ${cnTime(report.generated_at)}`, "meta");
+  const reviewer = report.reviewer;
+  if (reviewer) {
+    const states = {no_matches: "暂无待复核场次", error: "接口调用失败，未计入投票",
+      invalid: "未返回有效判断", unconfigured: "尚未配置令牌"};
+    const state = states[reviewer.status] ||
+      `${reviewer.status === "partial" ? "部分完成 · " : ""}复核 ${reviewer.requested} 场 · 给出方向 ${reviewer.picks} 场 · 观望 ${reviewer.abstentions} 场`;
+    add(section, "p", `${reviewer.provider} · ${reviewer.model} ｜ ${state}`, "meta");
+  }
   const now = Date.now();
   const matches = (report.matches || []).filter(r => Date.parse(r.kickoff) > now);
   if (!matches.length) {

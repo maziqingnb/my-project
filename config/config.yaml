@@ -196,9 +196,10 @@ llm:
       client: openai
       extra: {"thinking": {"type": "disabled"}}   # 关掉思考直接出结果（否则推理模型 22 场要 4~5 分钟超时）
 
-# 可选：设好 Actions Secret OPENAI_API_KEY 才调用；只参与综合推荐，不影响原推荐。
+# 此仓库的 Actions Secret OPENAI_API_KEY 是 New API 令牌，不是官方平台密钥。
 joint_openai:
-  model: ""  # 第三方网关地址及模型待确认；留空时不向默认地址发送令牌。
+  provider: ddaigpt
+  model: gpt-6.2-sol
   max_matches: 10
 
 # ------------------------------------------------------------
