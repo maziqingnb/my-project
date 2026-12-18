@@ -2,8 +2,8 @@ name: Analyze Matches
 
 on:
   schedule:
-    # 每 6 小时跑一次（UTC）；临场水位变动主要靠多次快照对比
-    - cron: "0 */6 * * *"
+    # 每小时第 17 分钟同步并完整分析，错开整点和半点的临场提醒
+    - cron: "17 * * * *"
   workflow_dispatch: {}
 
 permissions:
