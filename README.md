@@ -31,7 +31,7 @@ win007/7m/ESPN（赛程/赔率/全季赛果）  the-odds-api（NBA 赔率）
         │                       │
         └──────┬────────────────┘
                ▼
-      GitHub Actions 定时任务（每 6 小时）
+      GitHub Actions 定时任务（每小时第 17 分钟）
                │  同步(并发) -> 存 SQLite -> 分析 -> 导出 JSON
                ▼
         data/app.db（SQLite） + data/（JSON，入库）  docs/reports/（推荐结果）
@@ -98,7 +98,7 @@ export API_FOOTBALL_KEY="你的key"
 2. 在仓库 **Settings → Secrets and variables → Actions** 添加：
    - `THE_ODDS_API_KEY`
    - `API_FOOTBALL_KEY`
-3. 推送后，`.github/workflows/analyze.yml` 会每 6 小时自动同步+分析并提交数据；
+3. 推送后，`.github/workflows/analyze.yml` 计划在北京时间每小时第 17 分钟自动同步、完整分析并提交数据；
    没配 key 时会自动回退到演示数据，保证流程可用。
 4. 在 **Settings → Pages** 里把 Source 设为 `main` 分支的 `/docs` 目录，即可访问看板。
 
@@ -166,7 +166,7 @@ export API_FOOTBALL_KEY="你的key"
 
 **推荐时机（6h / 2h 两档）**：默认只保留**开赛前 6 小时内 + 已开赛（进行中）**的场次（更早的
 场次不进看板/账本，由 `analysis.publish_hours: 6` 控制；进行中比赛继续留在看板直至结算），
-**开赛前 2 小时**内标记「临场」标签（`analysis.prematch_hours: 2`）。两条 GitHub Actions 分别每 6 小时、每 2 小时刷新。
+**开赛前 2 小时**内标记「临场」标签（`analysis.prematch_hours: 2`）。完整分析计划每小时第 17 分钟运行，临场提醒任务计划每 30 分钟运行。
 
 **每日复盘（结合当时盘口）**：`python src/main.py review --notify` 会把没中/半输的推荐
 逐场复盘——还原**推荐当时的盘口（初盘→临场的盘口+水位）**，并结合最终比分给出
@@ -305,7 +305,7 @@ GitHub Actions 已自动在分析后执行 `notify`，只需在仓库 Secrets �
 ### 综合推荐（原推荐 × AI 复核）
 
 足球推荐页展示独立的「综合推荐」板块，数据来自 `docs/reports/joint.json`，由现有
-`Analyze Matches` 流程的完整分析生成（每 6 小时，或手动运行）。临场和比分工作流
+`Analyze Matches` 流程的完整分析生成（每小时一次，或手动运行）。临场和比分工作流
 不会把综合结论改成单边推荐；超过 90 分钟的最新水位快照不再显示为推荐。
 两方都强推同一市场、方向和线位，且同一机构有完整的初始/最新双边水位，才会合成推荐；
 无共识则观望，信号较弱只关注。不改原推荐、历史结算、命中率或微信提醒。
