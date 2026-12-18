@@ -1,125 +1,95 @@
 {
-  "generated_at": "2026-12-18T11:20:31.874747+00:00",
+  "generated_at": "2026-12-18T17:44:21.498562+00:00",
   "matches": [
     {
-      "fixture_key": "superlig|卡斯帕萨|费内巴切|2026-12-18",
-      "competition_name": "土耳其超级联赛",
+      "fixture_key": "bundesliga|bayernmunich|werderbremen|2026-12-18",
+      "competition_name": "德国甲级联赛",
       "market": "handicap",
-      "home": "卡斯帕萨",
-      "away": "费内巴切",
-      "kickoff": "2026-12-18T17:00:00+00:00",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00+00:00",
       "rule": {
         "market": "handicap",
-        "pick": "客队（让 1.25）",
-        "side": "away",
-        "line": 1.25,
+        "pick": "主队（让 1.5）",
+        "side": "home",
+        "line": -1.5,
         "confidence": "watch",
         "reasons": [
           "亚盘 盘口不变",
-          "主队升水 0.83->0.99",
-          "主队近5场 3胜1平1负，场均进1.6/失1.0",
-          "客队近5场 3胜2平0负，场均进2.6/失1.2"
+          "主队降水 1.02->0.86",
+          "主队近5场 2胜2平1负，场均进1.0/失1.0",
+          "客队近5场 1胜1平3负，场均进1.6/失1.8"
         ],
         "models": []
       },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（让 1.25）",
-        "side": "away",
-        "line": 1.25,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。费内巴切近五场不败且客队降水，但客场胜率仅两成，又无交锋样本支持其净胜两球的机会足以匹配当前报价。",
-          "[kimi] 费内巴切近五场不败且场均攻入2.6球，受让盘客队水位由1.05降至0.90显示支持增强，可看客队方向但深盘赢盘压力限制信心。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "kimi"
-        ]
-      },
+      "ai": null,
       "quote": {
         "bookmaker": "crown",
-        "first_at": "2026-12-17T16:47:29.769638+00:00",
-        "last_at": "2026-12-18T11:20:10.818684+00:00",
+        "first_at": "2026-12-17T16:47:29.137169+00:00",
+        "last_at": "2026-12-18T11:58:08.940922+00:00",
         "first": [
-          1.25,
-          0.83,
-          1.05
+          -1.5,
+          1.02,
+          0.86
         ],
         "last": [
-          1.25,
-          0.99,
+          -1.5,
+          0.86,
+          1.03
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
+      "expires_at": "2026-12-18T13:28:08.940922+00:00"
+    },
+    {
+      "fixture_key": "seriea|lecce|intermilan|2026-12-18",
+      "competition_name": "意大利甲级联赛",
+      "market": "totals",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3.25）",
+        "side": "over",
+        "line": 3.25,
+        "confidence": "strong",
+        "reasons": [
+          "大小球 降盘 3.5->3.25（看小）",
+          "大球降水 1.07->0.98",
+          "主队近5场场均总进球 2.0",
+          "客队近5场场均总进球 5.6"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-17T16:47:28.000582+00:00",
+        "last_at": "2026-12-18T11:58:07.558062+00:00",
+        "first": [
+          3.5,
+          1.07,
+          0.81
+        ],
+        "last": [
+          3.25,
+          0.98,
           0.9
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "至少一方选择观望。",
-      "expires_at": "2026-12-18T12:50:10.818684+00:00"
-    },
-    {
-      "fixture_key": "superlig|阿美德|哥兹塔比|2026-12-18",
-      "competition_name": "土耳其超级联赛",
-      "market": "totals",
-      "home": "阿美德",
-      "away": "哥兹塔比",
-      "kickoff": "2026-12-18T17:00:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（2.5）",
-        "side": "over",
-        "line": 2.5,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 降盘 2.75->2.5（看小）",
-          "大球降水 1.03->0.85",
-          "主队近5场场均总进球 3.6",
-          "客队近5场场均总进球 2.2"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "totals",
-        "pick": "小球（2.5）",
-        "side": "under",
-        "line": 2.5,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。客队降水与主客场胜率对比指向不同方向，大小球降至2.5后又转为大球低水，两边都缺乏明确价值。",
-          "[deepseek] 临场大球由2.75降盘至2.5且大球水位显著下降，机构明确看小；客队近期场均总进球仅2.2，支持小球方向。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-17T16:47:28.325877+00:00",
-        "last_at": "2026-12-18T11:20:09.466799+00:00",
-        "first": [
-          2.75,
-          1.03,
-          0.84
-        ],
-        "last": [
-          2.5,
-          0.85,
-          1.02
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
-      "expires_at": "2026-12-18T12:50:09.466799+00:00"
+      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
+      "expires_at": "2026-12-18T13:28:07.558062+00:00"
     }
   ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "ok",
-    "requested": 2,
-    "picks": 0,
-    "abstentions": 2
+    "status": "no_matches",
+    "requested": 0
   }
 }

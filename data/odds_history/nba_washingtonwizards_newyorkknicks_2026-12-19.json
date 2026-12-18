@@ -193,5 +193,35 @@
     "total_line": 219.0,
     "over": 1.97,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|newyorkknicks|2026-12-19",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-19T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-18T17:44:03.725364+00:00",
+    "handicap_line": 6.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|newyorkknicks|2026-12-19",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-19T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-18T17:44:03.725364+00:00",
+    "handicap_line": 7.0,
+    "handicap_home": 1.99,
+    "handicap_away": 1.92,
+    "total_line": 219.0,
+    "over": 1.88,
+    "under": 2.01
   }
 ]
