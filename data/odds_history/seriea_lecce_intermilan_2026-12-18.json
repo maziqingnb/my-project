@@ -96,6 +96,21 @@
     "away": "Inter Milan",
     "kickoff": "2026-12-18T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-17T19:45:00+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 3.5,
+    "over": 1.01,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "seriea|lecce|intermilan|2026-12-18",
+    "competition": "seriea",
+    "home": "Lecce",
+    "away": "Inter Milan",
+    "kickoff": "2026-12-18T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-17T20:56:38.504458+00:00",
     "handicap_line": 1.75,
     "handicap_home": 0.85,
@@ -148,5 +163,20 @@
     "total_line": 3.25,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "seriea|lecce|intermilan|2026-12-18",
+    "competition": "seriea",
+    "home": "Lecce",
+    "away": "Inter Milan",
+    "kickoff": "2026-12-18T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T05:44:33.028756+00:00",
+    "handicap_line": 1.75,
+    "handicap_home": 0.84,
+    "handicap_away": 1.05,
+    "total_line": 3.25,
+    "over": 0.95,
+    "under": 0.93
   }
 ]

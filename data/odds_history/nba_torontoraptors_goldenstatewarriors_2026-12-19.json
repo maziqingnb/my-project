@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|torontoraptors|goldenstatewarriors|2026-12-19",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-19T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-18T05:44:29.453656+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
