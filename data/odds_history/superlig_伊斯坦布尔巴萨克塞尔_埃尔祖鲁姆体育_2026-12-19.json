@@ -36,6 +36,21 @@
     "away": "埃尔祖鲁姆体育",
     "kickoff": "2026-12-19T13:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T13:00:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.98,
+    "handicap_away": 0.84,
+    "total_line": 2.75,
+    "over": 0.86,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "superlig|伊斯坦布尔巴萨克塞尔|埃尔祖鲁姆体育|2026-12-19",
+    "competition": "superlig",
+    "home": "伊斯坦布尔巴萨克塞尔",
+    "away": "埃尔祖鲁姆体育",
+    "kickoff": "2026-12-19T13:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:47.620370+00:00",
     "handicap_line": -1.0,
     "handicap_home": 1.01,
@@ -58,5 +73,20 @@
     "total_line": 2.75,
     "over": 0.83,
     "under": 1.04
+  },
+  {
+    "fixture_key": "superlig|伊斯坦布尔巴萨克塞尔|埃尔祖鲁姆体育|2026-12-19",
+    "competition": "superlig",
+    "home": "伊斯坦布尔巴萨克塞尔",
+    "away": "埃尔祖鲁姆体育",
+    "kickoff": "2026-12-19T13:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T21:34:45.450388+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.0,
+    "over": 1.0,
+    "under": 0.87
   }
 ]
