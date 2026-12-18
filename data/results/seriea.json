@@ -13,6 +13,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Lecce",
+    "away": "Inter Milan",
+    "home_goals": 1,
+    "away_goals": 5,
+    "date": "2026-12-18",
+    "handicap_line": 1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Atalanta",
     "away": "Genoa",
     "home_goals": 3,

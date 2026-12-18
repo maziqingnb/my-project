@@ -1,89 +1,47 @@
 {
-  "generated_at": "2026-12-18T17:44:21.498562+00:00",
+  "generated_at": "2026-12-18T22:04:16.715793+00:00",
   "matches": [
     {
-      "fixture_key": "bundesliga|bayernmunich|werderbremen|2026-12-18",
-      "competition_name": "德国甲级联赛",
-      "market": "handicap",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "kickoff": "2026-12-18T19:30:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "主队（让 1.5）",
-        "side": "home",
-        "line": -1.5,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队降水 1.02->0.86",
-          "主队近5场 2胜2平1负，场均进1.0/失1.0",
-          "客队近5场 1胜1平3负，场均进1.6/失1.8"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-17T16:47:29.137169+00:00",
-        "last_at": "2026-12-18T11:58:08.940922+00:00",
-        "first": [
-          -1.5,
-          1.02,
-          0.86
-        ],
-        "last": [
-          -1.5,
-          0.86,
-          1.03
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-18T13:28:08.940922+00:00"
-    },
-    {
-      "fixture_key": "seriea|lecce|intermilan|2026-12-18",
-      "competition_name": "意大利甲级联赛",
+      "fixture_key": "mls|温哥华白浪|新英格兰革命|2026-12-19",
+      "competition_name": "美国职业大联盟",
       "market": "totals",
-      "home": "Lecce",
-      "away": "Inter Milan",
-      "kickoff": "2026-12-18T19:45:00+00:00",
+      "home": "温哥华白浪",
+      "away": "新英格兰革命",
+      "kickoff": "2026-12-19T02:00:00+00:00",
       "rule": {
         "market": "totals",
-        "pick": "大球（3.25）",
+        "pick": "大球（3）",
         "side": "over",
-        "line": 3.25,
-        "confidence": "strong",
+        "line": 3.0,
+        "confidence": "watch",
         "reasons": [
-          "大小球 降盘 3.5->3.25（看小）",
-          "大球降水 1.07->0.98",
-          "主队近5场场均总进球 2.0",
-          "客队近5场场均总进球 5.6"
+          "大小球 盘口不变",
+          "大球升水 1.04->1.07",
+          "主队近5场场均总进球 3.4",
+          "客队近5场场均总进球 2.2"
         ],
         "models": []
       },
       "ai": null,
       "quote": {
         "bookmaker": "crown",
-        "first_at": "2026-12-17T16:47:28.000582+00:00",
-        "last_at": "2026-12-18T11:58:07.558062+00:00",
+        "first_at": "2026-12-17T16:47:29.267554+00:00",
+        "last_at": "2026-12-18T11:58:08.222028+00:00",
         "first": [
-          3.5,
-          1.07,
-          0.81
+          3.0,
+          1.04,
+          0.83
         ],
         "last": [
-          3.25,
-          0.98,
-          0.9
+          3.0,
+          1.07,
+          0.8
         ]
       },
       "status": "pass",
       "pick": null,
       "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-18T13:28:07.558062+00:00"
+      "expires_at": "2026-12-18T13:28:08.222028+00:00"
     }
   ],
   "reviewer": {

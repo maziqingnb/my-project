@@ -2,6 +2,17 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "home_goals": 2,
+    "away_goals": 0,
+    "date": "2026-12-18",
+    "handicap_line": -2.25,
+    "total_line": 4.0
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Hoffenheim",
     "away": "Bayern Munich",
     "home_goals": 3,
