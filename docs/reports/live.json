@@ -1,4 +1,25 @@
 {
-  "generated_at": "2026-12-18T15:37:16.848171+00:00",
-  "matches": []
+  "generated_at": "2026-12-18T19:58:40.767736+00:00",
+  "matches": [
+    {
+      "fixture_key": "seriea|lecce|intermilan|2026-12-18",
+      "competition": "seriea",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "bundesliga|bayernmunich|werderbremen|2026-12-18",
+      "competition": "bundesliga",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    }
+  ]
 }
