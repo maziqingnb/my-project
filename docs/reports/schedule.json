@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:39:02.334351+00:00",
+  "generated_at": "2026-12-18T03:22:21.660739+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|philadelphia76ers|dallasmavericks|2026-12-18",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Philadelphia 76ers",
-      "away": "Dallas Mavericks",
-      "kickoff": "2026-12-18T00:00:00"
-    },
-    {
-      "fixture_key": "nba|indianapacers|portlandtrailblazers|2026-12-18",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Indiana Pacers",
-      "away": "Portland Trail Blazers",
-      "kickoff": "2026-12-18T00:00:00"
-    },
-    {
-      "fixture_key": "nba|denvernuggets|atlantahawks|2026-12-18",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks",
-      "kickoff": "2026-12-18T02:00:00"
-    },
     {
       "fixture_key": "superlig|阿美德|哥兹塔比|2026-12-18",
       "competition": "superlig",

@@ -358,5 +358,35 @@
     "total_line": 234.0,
     "over": 1.93,
     "under": 1.95
+  },
+  {
+    "fixture_key": "nba|denvernuggets|atlantahawks|2026-12-18",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Atlanta Hawks",
+    "kickoff": "2026-12-18T02:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-18T03:22:49.843519+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.84,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|denvernuggets|atlantahawks|2026-12-18",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Atlanta Hawks",
+    "kickoff": "2026-12-18T02:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-18T03:22:49.843519+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.97,
+    "total_line": 239.0,
+    "over": 1.94,
+    "under": 1.94
   }
 ]

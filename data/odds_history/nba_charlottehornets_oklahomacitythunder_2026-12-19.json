@@ -43,5 +43,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|charlottehornets|oklahomacitythunder|2026-12-19",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-19T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-18T03:22:49.843519+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.9,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|charlottehornets|oklahomacitythunder|2026-12-19",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-19T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-18T03:22:49.843519+00:00",
+    "handicap_line": 4.0,
+    "handicap_home": 1.97,
+    "handicap_away": 1.92,
+    "total_line": 212.0,
+    "over": 1.9,
+    "under": 1.97
   }
 ]
