@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|memphisgrizzlies|houstonrockets|2026-12-19",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-19T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-18T00:15:35.763716+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
