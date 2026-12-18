@@ -123,32 +123,15 @@ export API_FOOTBALL_KEY="你的key"
 > `live.json` 5s / `latest.json` 15s / 其余 300s，既让 CDN 共享缓存、又不失新鲜。
 > GitHub Pages 会忽略 `_headers`（由 GitHub 自己的 10 分钟缓存兜底），换到 Cloudflare Pages 才生效。
 
-## 每秒更新（真·实时）
+## 实时比分和刷新频率
 
-**先说清边界**：GitHub Actions 的定时任务最细只能 **5 分钟**，GitHub Pages 又是「每次提交才
-重建一次」的静态站——所以无论怎么调工作流，**线上托管站点都做不到每秒更新**（物理上限）。
+推荐看板、篮球和赛程页在前台时，浏览器每秒检查比分和开赛倒计时。足球使用 ESPN 已覆盖的联赛，篮球使用 NBA。足球赛事列表每 30 秒检查一次，已有赛程从开赛前 15 秒开始检查相应联赛。发现进行中比赛后，每个活跃联赛每秒最多一次请求，前一请求未结束时跳过。后台标签页暂停，返回前台后立即重查。
 
-真正的「每秒更新」只能靠一台常开的机器跑常驻进程。本项目提供 `src/live_daemon.py`：
+页面分别标出报告生成时间和获取比分的时间。比赛时钟取自比分源，源站缓存、采集和网络都可能带来延迟。请求失败时保留最近的比分并标出延迟，遇到限流时退避。波兰联赛、亚冠二级等未覆盖赛事仍依赖 `reports/live.json`，超过五分钟的快照不显示。网页只读取公开比分，不传递用户凭据。
 
-```bash
-# 在你自己的 Windows 电脑上（装了 Python + 本项目即可）常开：
-python src/live_daemon.py                     # 实时比分每 2 秒轮询、看板起在 http://127.0.0.1:8080
-python src/live_daemon.py --interval 1        # 真·每秒轮询
-python src/live_daemon.py --analyze-interval 5  # 推荐/结算每 5 秒重算
-python src/live_daemon.py --push              # 数据有变化时自动 git commit+push（同步线上 Pages）
-```
+前台每秒检查当前页面所需的 `latest.json`、`joint.json` 和 `live.json` 是否变化，赛程列表、历史与复盘仍按需缓存。GitHub Actions 负责生成和结算报告，页面刷新不会触发额外的 AI 调用。公开站点的浏览器比分不写入历史账本。
 
-原理：
-- **实时比分**：用 ESPN 免费公开接口（免 key、秒级更新）并发轮询全部足球联赛，改动即写
-  `live.json`；NBA 走球探网篮球（30s 慢节奏）。看板自动每 2 秒拉一次 `live.json`，配合本地
-  服务就是真·每秒。
-- **推荐 + 结算**：比分一变立即重跑 `analyze`（快速路径，跳过复盘/主动分析，秒级完成），
-  让进行中比赛的推荐与命中结算跟着最新比分实时更新。
-- **`--push`**：把本地最新数据推到线上，让 GitHub Pages 也尽快跟上（受 Pages 部署延迟，
-  最快约 1 分钟，仍做不到每秒，但比 5 分钟快得多）。
-
-盘口/水位（初盘→临场）本身来自球探网，赛前不会每秒变动，仍由 GitHub Actions 每 6 小时
-同步一次；守护进程负责把「进行中比分」和「推荐/结算」推到每秒级。
+本地仍可运行 `python src/live_daemon.py --interval 1`，在 `http://127.0.0.1:8080` 查看本地看板。`--analyze-interval` 调整快速分析间隔，`--push` 可选，部署延迟取决于 GitHub Pages。
 
 ## 推荐逻辑（透明、可调）
 
