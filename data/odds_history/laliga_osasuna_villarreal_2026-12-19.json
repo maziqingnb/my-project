@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "laliga|osasuna|villarreal|2026-12-19",
+    "competition": "laliga",
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "kickoff": "2026-12-19T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T17:30:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.8,
+    "handicap_away": 1.08,
+    "total_line": 2.75,
+    "over": 0.88,
+    "under": 0.98
+  },
+  {
+    "fixture_key": "laliga|osasuna|villarreal|2026-12-19",
+    "competition": "laliga",
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "kickoff": "2026-12-19T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T17:32:44.942646+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.95,
+    "handicap_away": 0.93,
+    "total_line": 2.75,
+    "over": 0.95,
+    "under": 0.93
+  }
+]

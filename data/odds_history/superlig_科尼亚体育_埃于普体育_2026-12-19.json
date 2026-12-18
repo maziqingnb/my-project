@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "superlig|科尼亚体育|埃于普体育|2026-12-19",
+    "competition": "superlig",
+    "home": "科尼亚体育",
+    "away": "埃于普体育",
+    "kickoff": "2026-12-19T10:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T10:30:00+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.02,
+    "handicap_away": 0.8,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.83
+  },
+  {
+    "fixture_key": "superlig|科尼亚体育|埃于普体育|2026-12-19",
+    "competition": "superlig",
+    "home": "科尼亚体育",
+    "away": "埃于普体育",
+    "kickoff": "2026-12-19T10:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T17:32:46.829292+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 2.75,
+    "over": 1.01,
+    "under": 0.86
+  }
+]

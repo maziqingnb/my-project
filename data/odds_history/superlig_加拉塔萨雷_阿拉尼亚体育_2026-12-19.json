@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "superlig|加拉塔萨雷|阿拉尼亚体育|2026-12-19",
+    "competition": "superlig",
+    "home": "加拉塔萨雷",
+    "away": "阿拉尼亚体育",
+    "kickoff": "2026-12-19T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T16:00:00+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 1.02,
+    "handicap_away": 0.8,
+    "total_line": 3.5,
+    "over": 0.96,
+    "under": 0.84
+  },
+  {
+    "fixture_key": "superlig|加拉塔萨雷|阿拉尼亚体育|2026-12-19",
+    "competition": "superlig",
+    "home": "加拉塔萨雷",
+    "away": "阿拉尼亚体育",
+    "kickoff": "2026-12-19T16:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-18T17:32:47.919830+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 3.5,
+    "over": 0.99,
+    "under": 0.88
+  }
+]
