@@ -1869,3 +1869,130 @@ details[open] .showless {
     min-width: 110px;
   }
 }
+/* Live results have a separate update clock and never replace the prematch forecast. */
+.lc-box {
+  margin-bottom: var(--gap);
+  padding: 13px 20px;
+}
+.lc-top,
+.lc-meta,
+.lc-name,
+.lc-state,
+.lc-score {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lc-top {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.lc-name {
+  font-weight: 600;
+  line-height: 1.5;
+  gap: 8px;
+}
+.lc-name svg {
+  color: var(--green);
+}
+.lc-state,
+.lc-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+.lc-state {
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+.lc-state span:first-child:not(:only-child) {
+  color: var(--green);
+  font-weight: 600;
+}
+.lc-alert,
+.lc-alert span:first-child:not(:only-child) {
+  color: var(--amber);
+}
+.lc-open .lc-name {
+  font-size: 17px;
+}
+.lc-match {
+  border-top: 1px solid var(--line);
+  padding: 12px 0 1px;
+  margin-top: 12px;
+}
+.lc-meta b {
+  color: var(--soft);
+  font-size: 13px;
+}
+.lc-seen {
+  margin-left: auto;
+}
+.lc-score {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 22px;
+  padding: 8px 0 3px;
+  line-height: 1.4;
+}
+.lc-score strong {
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.lc-score strong:first-child {
+  text-align: right;
+}
+.lc-score .num {
+  font-size: 23px;
+  letter-spacing: 0.5px;
+  padding: 5px 16px;
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--sub);
+  min-width: 96px;
+  text-align: center;
+}
+.lc-changed .num {
+  background: var(--tint);
+  color: var(--green);
+  box-shadow: inset 0 0 0 1px var(--green);
+}
+@media (max-width: 680px) {
+  .lc-box {
+    padding: 12px 14px;
+  }
+  .lc-name {
+    font-size: 13px;
+  }
+  .lc-state,
+  .lc-meta {
+    font-size: 11px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .lc-score {
+    gap: 10px;
+  }
+  .lc-score strong {
+    font-size: 14px;
+  }
+  .lc-score .num {
+    font-size: 18px;
+    min-width: 66px;
+    padding: 6px 9px;
+  }
+  .lc-open .lc-name {
+    font-size: 15px;
+  }
+  .lc-top {
+    gap: 4px 7px;
+  }
+  .lc-meta .tag {
+    padding: 2px 5px;
+    font-size: 11px;
+  }
+  .clock {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+}

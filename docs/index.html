@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=4b81627657">
+<link rel="stylesheet" href="./board.css?v=9f04fd494ac6">
 
 </head>
 <body>
@@ -22,10 +22,12 @@
   <div class="title"><h1 id="title">综合推荐</h1><span id="timestamp" class="muted">正在同步数据…</span></div>
   <div id="notice" role="status"></div>
   <div id="toolbar"></div>
+  <div id="live-panel" hidden></div>
   <div id="main"><div class="empty panel">正在加载赛事…</div></div>
   <noscript>请开启 JavaScript 后再查看本页。</noscript>
 </main>
 <footer class="wrap"><span>所有时间均为北京时间（UTC+8）</span><span>数据仅供研究参考，历史表现不代表未来结果。</span></footer>
+<script src="./scores.js?v=47fdab44e519"></script>
 <script>
 "use strict";
 // Page state lives in memory; changing views never resets other filters.
@@ -260,7 +262,7 @@ function toolbar() {
     hist = tab === "history",
     sch = tab === "schedule";
   const rows = rec
-    ? [...upcoming(data.joint?.matches), ...array(data.latest?.recommendations).filter(football)]
+    ? [...upcoming(data.joint?.matches), ...array(data.latest?.recommendations).filter(football), ...array(liveSource?.read().rows).filter(football)]
     : sch
       ? array(data.schedule?.matches)
       : array(data.history?.records);
@@ -314,10 +316,10 @@ function kit(name, away = false) {
   return `<svg class="shirt" aria-hidden="true" viewBox="0 0 72 72" fill="none"><path d="M24 6 12 10 2 27 14 34 18 29V64Q36 68 54 64V29L58 34 70 27 60 10 48 6Q36 16 24 6Z" fill="${c}" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 6Q36 16 48 6Q46 20 36 20T24 6M12 11 3 27 14 33 19 25M60 11 69 27 58 33 53 25" fill="${alt}"/><path d="M7 22L16 27M65 22 56 27" stroke="${c}" stroke-width="2.4"/><path d="${away ? "M19 46 53 22V33L19 57Z" : "M23 18V64H30V21ZM42 21V64H49V18Z"}" fill="${alt}" opacity=".28"/><path d="m42 25 5-1 5 1v5l-5 4-5-4z" fill="${alt}"/><path d="M20 60Q36 63 52 60" stroke="${alt}" stroke-width="2" opacity=".5"/></svg>`;
 }
 function countdown(ko) {
-  let minutes = Math.ceil((ko - Date.now()) / 60000);
-  if (minutes <= 0) return "已开赛";
-  if (minutes >= 1440) return "距开赛 " + Math.floor(minutes / 1440) + " 天";
-  return `距开赛 ${minutes >= 60 ? Math.floor(minutes / 60) + " 小时 " : ""}${minutes % 60} 分`;
+  const left=Math.ceil((ko-Date.now())/1000);
+  if(left<=0)return '已开赛';
+  const pad=n=>String(n).padStart(2,'0');
+  return `距开赛 ${left>=86400?Math.floor(left/86400)+'天 ':''}${pad(Math.floor(left/3600)%24)}:${pad(Math.floor(left/60)%60)}:${pad(left%60)}`;
 }
 function stadium(m) {
   const ko = ts(m.kickoff);
@@ -437,23 +439,47 @@ function spark(r) {
 function pickBody(r) {
   return `<div class="pick wrapline">${vs(r)}<div class="row miniline muted">${safe(comp(r))} · ${when(r.kickoff)} · ${market(r)} ${badge(r)}</div><div class="row"><strong>${safe(r.pick)}</strong><span class="muted">系数 ${safe(r.score)}</span>${spark(r)}<span class="push-right"></span>${result(r)}</div>${details("pick:" + r.fixture_key, "推荐理由", list(r.reasons))}</div>`;
 }
-function liveGames(ball) {
-  const matches = array(data.live?.matches).filter(
-    (m) =>
-      football(m) !== ball &&
-      matchesFilters({
-        ...m,
-        market: array(data.latest?.recommendations).find((p) => p.fixture_key === m.fixture_key)?.market,
-      }),
-  );
-  if (!matches.length) return "";
-  const stale = Date.now() - ts(data.live?.generated_at) > 900000;
-  return `<section class="panel livebar">${title("pulse", stale ? "最近比分" : "进行中", `<span class="muted">${when(data.live?.generated_at)} 更新</span>`)}${matches
-    .map((m) => {
-      const p = array(data.latest?.recommendations).find((x) => x.fixture_key === m.fixture_key);
-      return `<div class="row"><strong>${safe(team(m.home))}</strong><span class="num">${safe(m.home_goals ?? "—")} : ${safe(m.away_goals ?? "—")}</span><strong style="text-align:right">${safe(team(m.away))}</strong></div><div class="muted">${safe(comp(m))}${p ? " · " + safe(p.pick) + " " + badge(p) : ""}</div>`;
-    })
-    .join("")}</section>`;
+// Keep live changes out of the filters and open analysis panels.
+const liveSource = window.ScoreStream?.create({fetcher:window.fetch.bind(window),notify:drawScores});
+const liveTab = () => ['rec','bball','schedule'].includes(tab);
+const clockText = t => beijing(t).slice(11,19);
+function liveTick(force=false){
+  if(document.hidden || !liveTab()) {liveSource?.pause();return;}
+  liveSource?.update({football:tab==='rec'||(tab==='schedule'&&view().sport!=='basketball'),
+    basketball:tab==='bball'||(tab==='schedule'&&view().sport!=='football'),
+    schedule:data.schedule?.matches,picks:data.latest?.recommendations,snapshot:data.live},force);
+  drawScores();
+}
+function drawScores(){
+  const box=$('live-panel');
+  if(!liveTab()){box.hidden=true;return;}
+  box.hidden=false;
+  const now=Date.now();
+  const fallback=(now-ts(data.live?.generated_at)<300000?array(data.live?.matches):[]).map(m=>({...m,source:'看板快照',seen:ts(data.live?.generated_at),phase:'快照',old:true}));
+  const board=liveSource?.read()||{rows:fallback,trouble:true};
+  const shown=[];
+  for(const m of board.rows){
+    if((tab==='bball'&&football(m))||(tab==='rec'&&!football(m)))continue;
+    if(tab==='schedule'&&((view().day&&view().day!==dateOf(m.kickoff))||(view().sport!=='all'&&(view().sport==='football')!==football(m))))continue;
+    const pick=array(data.latest?.recommendations).find(r=>(r.fixture_key&&m.fixture_key===r.fixture_key)||window.ScoreStream?.same(m,r));
+    if(!matchesFilters({...m,market:pick?.market}))continue;
+    const complete=m.state==='post';
+    const marker=complete?'已完场':m.old?'比分延迟':m.phase||'进行中';
+    const changed=now-m.changed<4000;
+    shown.push(`<article class="lc-match${changed?' lc-changed':''}"><div class="lc-meta"><b>${safe(comp(m))}</b><span class="tag ${complete?'':m.old?'warn':'live'}">${safe(marker)}</span><span class="lc-seen">${safe(m.source)} · ${clockText(m.seen)} 收到</span></div>
+      <div class="lc-score"><strong>${safe(team(m.home))}</strong><b class="num" aria-live="polite">${safe(m.home_goals??'—')} : ${safe(m.away_goals??'—')}</b><strong>${safe(team(m.away))}</strong></div>
+      ${pick?`<div class="muted">${market(pick)} · ${safe(pick.pick)} ${badge(pick)}</div>`:''}</article>`);
+  }
+  const isStale=board.trouble||board.rows.some(m=>m.old);
+  const status=isStale?'数据源延迟，正在重试':board.active?'比赛中 · 每秒检查':board.checked?'暂无正在直播的比赛':'正在连接比分源…';
+  const stamp=board.checked?`上次获取 ${clockText(board.checked)}`:'等待比分源';
+  const label=shown.length?(board.active?'实时比分':board.rows.every(r=>r.state==='post')?'刚刚完场':'最近比分'):board.rows.length?'当前筛选暂无比分':status;
+  const head=`<div class="lc-top"><div class="lc-name">${icon('pulse')}${label}</div><div class="lc-state ${isStale?'lc-alert':''}">${shown.length||board.rows.length?`<span>${isStale?'部分延迟':board.active?'每秒检查':'比分快照'}</span>`:''}<span title="北京时间，接口响应到达时间">${stamp}</span></div></div>`;
+  const html=head+shown.join('');
+  if(box._markup!==html){
+    box.className='panel lc-box'+(shown.length?' lc-open':'');
+    box.innerHTML=html;box._markup=html;
+  }
 }
 const clearBtn = '<button class="btn" data-action="reset">清空筛选</button>';
 function board(ball = false) {
@@ -495,7 +521,7 @@ function board(ball = false) {
       : `<p class="muted">${active ? "当前条件下没有强推。" : "本期暂无强推。可关注与观望不计入命中率。"}</p>`
   }</section>`;
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
-  return `<div class="grid"><div class="stack">${liveGames(ball)}${!ball && cards ? `<div><div class="stack">${cards}</div>${reviewer}</div>` : next}${strong.length || (!ball && cards) ? original : !next ? `<div class="panel pad">${empty}${reviewer}</div>` : ""}${!ball && !cards && (next || strong.length) ? reviewer : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
+  return `<div class="grid"><div class="stack">${!ball && cards ? `<div><div class="stack">${cards}</div>${reviewer}</div>` : next}${strong.length || (!ball && cards) ? original : !next ? `<div class="panel pad">${empty}${reviewer}</div>` : ""}${!ball && !cards && (next || strong.length) ? reviewer : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -631,7 +657,7 @@ function required() {
     case "team":
       return ["team_analysis"];
     case "schedule":
-      return ["schedule"];
+      return ["schedule", "live"];
     case "bball":
       return ["latest", "live", "schedule", "history"];
     default:
@@ -640,10 +666,9 @@ function required() {
 }
 const nextCheck = {},
   openStates = new Map();
-const local = ["127.0.0.1", "localhost", "::1", "[::1]"].includes(location.hostname);
+const instantFeeds = new Set(["live","latest","joint"]);
 function interval(name) {
-  if (name === "live") return local ? 2000 : array(data.live?.matches).length ? 15000 : 60000;
-  return ["latest", "joint"].includes(name) ? (local ? 10000 : 60000) : 300000;
+  return instantFeeds.has(name)?1000:300000;
 }
 async function fetchFeed(name, force) {
   if (requests.has(name)) return requests.get(name);
@@ -652,10 +677,12 @@ async function fetchFeed(name, force) {
     const timeout = new AbortController(),
       id = setTimeout(() => timeout.abort(), 16000);
     try {
-      const version = force ? Date.now() : Math.floor(Date.now() / interval(name));
-      const r = await fetch(`./reports/${name}.json?v=${version}`, {
+      const quick=instantFeeds.has(name),started=Date.now();
+      const version = force ? Date.now() : Math.floor(started / interval(name));
+      const suffix = quick&&!force?'':`?v=${version}`;
+      const r = await fetch(`./reports/${name}.json${suffix}`, {
         signal: timeout.signal,
-        cache: force ? "reload" : "default",
+        cache: force ? "reload" : quick?"no-cache":"default",
       });
       if (!r.ok) throw Error("Report unavailable");
       const value = await r.json();
@@ -670,7 +697,7 @@ async function fetchFeed(name, force) {
       }[name];
       if (!ts(value?.generated_at) || !Array.isArray(value[collection])) throw Error("Incomplete report");
       const recovered = failures.delete(name);
-      nextCheck[name] = Date.now() + interval(name);
+      nextCheck[name] = started+interval(name)-30;
       if (data[name] && ts(data[name].generated_at) > ts(value.generated_at)) return recovered;
       if (!force && data[name]?.generated_at === value.generated_at) return recovered;
       data[name] = value;
@@ -678,7 +705,7 @@ async function fetchFeed(name, force) {
     } catch {
       const changed = !failures.has(name);
       failures.add(name);
-      nextCheck[name] = Date.now() + 30000;
+      nextCheck[name] = Date.now() + (instantFeeds.has(name)?5000:30000);
       return changed;
     } finally {
       clearTimeout(id);
@@ -699,7 +726,7 @@ function stamp() {
   const old = timestamp > 0 && Date.now() - timestamp > 90 * 60000;
   el.className = "muted stamp" + (old || failures.has(name) ? " stale" : "");
   el.textContent = timestamp
-    ? `北京时间 ${when(timestamp)} 更新`
+    ? `${liveTab()?"报告":"北京"} ${when(timestamp)} 更新`
     : failures.has(name)
       ? "数据暂不可用"
       : "同步中…";
@@ -707,6 +734,7 @@ function stamp() {
 function paint(updateToolbar = true) {
   saveDetails();
   stamp();
+  drawScores();
   if (updateToolbar) toolbar();
   const names = required(),
     errors = names.filter((n) => failures.has(n));
@@ -768,9 +796,10 @@ function route() {
   }
   paint();
   window.scrollTo(0, 0);
+  liveTick();
   refresh();
 }
-$("refresh").onclick = () => refresh(true);
+$("refresh").onclick = () => {liveTick(true);refresh(true);};
 $("toolbar").addEventListener("input", (e) => {
   if (e.target.id === "search") {
     view().q = e.target.value;
@@ -845,10 +874,22 @@ function tick() {
     n.textContent = countdown(+n.dataset.ko);
   });
   stamp();
-  if (!requests.size && required().some((n) => Date.now() >= (nextCheck[n] || 0))) refresh();
+  liveTick();
+  // A delayed feed must not block the other polls or rebuild the whole page every second.
+  for (const n of required()) {
+    if(requests.has(n)||Date.now()<(nextCheck[n]||0)) continue;
+    fetchFeed(n,false).then(changed=>{
+      if(!changed||document.hidden||!required().includes(n))return;
+      if(n==='live'&&!failures.has(n)&&!$('notice').textContent)liveTick();else paint();
+    });
+  }
 }
-document.addEventListener("visibilitychange", tick);
-setInterval(tick, local ? 2000 : 10000);
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)liveSource?.pause();
+  else {paint();liveTick(true);tick();}
+});
+window.addEventListener('online',()=>{if(!document.hidden){liveTick(true);refresh(true);}});
+setInterval(tick,1000);
 route();
 
 </script>
