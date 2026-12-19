@@ -156,6 +156,21 @@
     "away": "Real Sociedad",
     "kickoff": "2026-12-19T20:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T20:00:00+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 4.25,
+    "over": 0.9,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "laliga|barcelona|realsociedad|2026-12-19",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "kickoff": "2026-12-19T20:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T21:34:40.788160+00:00",
     "handicap_line": -2.75,
     "handicap_home": 1.03,
@@ -238,5 +253,20 @@
     "total_line": 4.25,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "laliga|barcelona|realsociedad|2026-12-19",
+    "competition": "laliga",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "kickoff": "2026-12-19T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T12:56:20.715659+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.97,
+    "handicap_away": 0.92,
+    "total_line": 4.25,
+    "over": 0.89,
+    "under": 0.99
   }
 ]
