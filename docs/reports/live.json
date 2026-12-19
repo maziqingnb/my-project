@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-19T14:42:44.178330+00:00",
+  "generated_at": "2026-12-19T18:54:24.726813+00:00",
   "matches": [
     {
-      "fixture_key": "laliga|sevilla|racingsantander|2026-12-19",
-      "competition": "laliga",
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "kickoff": "2026-12-19T13:00:00",
+      "fixture_key": "epl|liverpool|tottenhamhotspur|2026-12-19",
+      "competition": "epl",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2026-12-19T17:30:00",
       "status": "live",
-      "home_goals": 2,
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "laliga|osasuna|villarreal|2026-12-19",
+      "competition": "laliga",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "kickoff": "2026-12-19T17:30:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 3
+    },
+    {
+      "fixture_key": "seriea|acmilan|como|2026-12-19",
+      "competition": "seriea",
+      "home": "AC Milan",
+      "away": "Como",
+      "kickoff": "2026-12-19T17:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "bundesliga|rbleipzig|borussiadortmund|2026-12-19",
+      "competition": "bundesliga",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "kickoff": "2026-12-19T17:30:00",
+      "status": "live",
+      "home_goals": 1,
       "away_goals": 0
     },
     {
-      "fixture_key": "seriea|sassuolo|parma|2026-12-19",
-      "competition": "seriea",
-      "home": "Sassuolo",
-      "away": "Parma",
-      "kickoff": "2026-12-19T14:00:00",
+      "fixture_key": "primeira|alverca|gilvicente|2026-12-19",
+      "competition": "primeira",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "kickoff": "2026-12-19T18:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "greeksl|asterastripoli|paok|2026-12-19",
+      "competition": "greeksl",
+      "home": "Asteras Tripoli",
+      "away": "PAOK",
+      "kickoff": "2026-12-19T17:30:00",
       "status": "live",
       "home_goals": 0,
       "away_goals": 1
     },
     {
-      "fixture_key": "bundesliga|bayerleverkusen|eintrachtfrankfurt|2026-12-19",
-      "competition": "bundesliga",
-      "home": "Bayer Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "kickoff": "2026-12-19T14:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "bundesliga|augsburg|paderborn|2026-12-19",
-      "competition": "bundesliga",
-      "home": "Augsburg",
-      "away": "Paderborn",
-      "kickoff": "2026-12-19T14:30:00",
+      "fixture_key": "greeksl|kifisia|atromitos|2026-12-19",
+      "competition": "greeksl",
+      "home": "Kifisia",
+      "away": "Atromitos",
+      "kickoff": "2026-12-19T18:00:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "bundesliga|mainz|fckoln|2026-12-19",
-      "competition": "bundesliga",
-      "home": "Mainz",
-      "away": "FC Koln",
-      "kickoff": "2026-12-19T14:30:00",
-      "status": "live",
-      "home_goals": 2,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "bundesliga|elversberg|hamburgersv|2026-12-19",
-      "competition": "bundesliga",
-      "home": "Elversberg",
-      "away": "Hamburger SV",
-      "kickoff": "2026-12-19T14:30:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "superlig|istanbulbasaksehir|erzurumbb|2026-12-19",
-      "competition": "superlig",
-      "home": "Istanbul Basaksehir",
-      "away": "Erzurum BB",
-      "kickoff": "2026-12-19T13:00:00",
-      "status": "live",
-      "home_goals": 1,
       "away_goals": 1
     }
   ]
