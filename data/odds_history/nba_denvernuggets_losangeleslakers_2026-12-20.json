@@ -28,5 +28,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|denvernuggets|losangeleslakers|2026-12-20",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2026-12-20T02:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-19T07:56:08.136118+00:00",
+    "handicap_line": -4.0,
+    "handicap_home": 1.91,
+    "handicap_away": 1.98,
+    "total_line": 232.0,
+    "over": 1.93,
+    "under": 1.93
+  },
+  {
+    "fixture_key": "nba|denvernuggets|losangeleslakers|2026-12-20",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2026-12-20T02:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-19T07:56:08.136118+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.87,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

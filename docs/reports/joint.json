@@ -1,53 +1,243 @@
 {
-  "generated_at": "2026-12-19T01:19:18.885449+00:00",
+  "generated_at": "2026-12-19T07:56:48.539287+00:00",
   "matches": [
     {
-      "fixture_key": "mls|温哥华白浪|新英格兰革命|2026-12-19",
-      "competition_name": "美国职业大联盟",
-      "market": "totals",
-      "home": "温哥华白浪",
-      "away": "新英格兰革命",
-      "kickoff": "2026-12-19T02:00:00+00:00",
+      "fixture_key": "superlig|科尼亚体育|埃于普体育|2026-12-19",
+      "competition_name": "土耳其超级联赛",
+      "market": "handicap",
+      "home": "科尼亚体育",
+      "away": "埃于普体育",
+      "kickoff": "2026-12-19T10:30:00+00:00",
       "rule": {
-        "market": "totals",
-        "pick": "大球（3）",
-        "side": "over",
-        "line": 3.0,
+        "market": "handicap",
+        "pick": "主队（让 1.5）",
+        "side": "home",
+        "line": -1.5,
         "confidence": "watch",
         "reasons": [
-          "大小球 盘口不变",
-          "大球升水 1.04->1.07",
-          "主队近5场场均总进球 3.4",
-          "客队近5场场均总进球 2.2"
+          "亚盘 盘口不变",
+          "主队降水 1.02->0.93",
+          "主队近5场 2胜0平3负，场均进1.4/失1.8",
+          "客队近5场 0胜1平4负，场均进0.2/失2.4"
         ],
         "models": []
       },
-      "ai": null,
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 1.5）",
+        "side": "home",
+        "line": -1.5,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。客队近五场仅进一球，但主队同期只赢两场，让一球半偏深，而大小球降至2.5后也缺乏明确的价格优势。",
+          "[deepseek] 主队近期进球效率与主场抢分能力明显高于客队，客队近5场仅1平4负且场均失球2.4，初盘深让一球半下主队降水，支持主队打穿。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
       "quote": {
         "bookmaker": "crown",
-        "first_at": "2026-12-17T16:47:29.267554+00:00",
-        "last_at": "2026-12-18T11:58:08.222028+00:00",
+        "first_at": "2026-12-18T10:30:00+00:00",
+        "last_at": "2026-12-19T07:56:15.092730+00:00",
         "first": [
-          3.0,
-          1.04,
-          0.83
+          -1.5,
+          1.02,
+          0.8
         ],
         "last": [
-          3.0,
-          1.07,
-          0.8
+          -1.5,
+          0.93,
+          0.96
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-18T13:28:08.222028+00:00"
+      "reason": "AI 模型对同一盘口仍有相反方向。",
+      "expires_at": "2026-12-19T09:26:15.092730+00:00"
+    },
+    {
+      "fixture_key": "epl|brentford|newcastleunited|2026-12-19",
+      "competition_name": "英格兰超级联赛",
+      "market": "handicap",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "kickoff": "2026-12-19T12:30:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 降盘 -0.75->-0.5（主队走弱）",
+          "主队升水 1.02->1.06",
+          "主队近5场 3胜2平0负，场均进2.4/失0.4",
+          "客队近5场 3胜1平1负，场均进1.6/失0.8"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "小球（3）",
+        "side": "under",
+        "line": 3.0,
+        "confidence": "watch",
+        "reasons": [
+          "仅 New API 给出方向，缺少已有模型的确认。",
+          "[New API · gpt-6.2-sol] 看小3.0，两队近五场各自场均失球均低于1球，且总进球盘从3.25降至3.0，恰好三球可走水。",
+          "单模型判断"
+        ],
+        "models": [
+          "New API · gpt-6.2-sol"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-18T12:30:00+00:00",
+        "last_at": "2026-12-19T07:56:07.002109+00:00",
+        "first": [
+          -0.75,
+          1.02,
+          0.86
+        ],
+        "last": [
+          -0.5,
+          1.06,
+          0.83
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
+      "expires_at": "2026-12-19T09:26:07.002109+00:00"
+    },
+    {
+      "fixture_key": "laliga|sevilla|racingsantander|2026-12-19",
+      "competition_name": "西班牙甲级联赛",
+      "market": "totals",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "kickoff": "2026-12-19T13:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3.25）",
+        "side": "over",
+        "line": 3.25,
+        "confidence": "strong",
+        "reasons": [
+          "大小球 升盘 3.0->3.25（看大）",
+          "大球降水 0.86->0.81",
+          "主队近5场场均总进球 3.0",
+          "客队近5场场均总进球 3.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "大球（3.25）",
+        "side": "over",
+        "line": 3.25,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。总进球盘升至3.25后大球仍降水，方向偏大，但两队近五场场均总进球分别为3.0和3.4，不足以支撑在0.81的水位追大。",
+          "[deepseek] 主客双方近5场场均总进球均达到3球以上，总盘从3球升至3.25并大水降水，具备一定大球支撑，但升盘存在热度，仅谨慎看好。",
+          "[kimi] 双方近5场总进球均值分别为3.0和3.4且进攻输出稳定，大小球升至3.25同时大球降水，顺势看大但升盘后价值有限。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-18T13:00:00+00:00",
+        "last_at": "2026-12-19T07:56:10.677272+00:00",
+        "first": [
+          3.0,
+          0.86,
+          1.0
+        ],
+        "last": [
+          3.25,
+          0.81,
+          1.07
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "至少一方选择观望。",
+      "expires_at": "2026-12-19T09:26:10.677272+00:00"
+    },
+    {
+      "fixture_key": "superlig|伊斯坦布尔巴萨克塞尔|埃尔祖鲁姆体育|2026-12-19",
+      "competition_name": "土耳其超级联赛",
+      "market": "handicap",
+      "home": "伊斯坦布尔巴萨克塞尔",
+      "away": "埃尔祖鲁姆体育",
+      "kickoff": "2026-12-19T13:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（让 1）",
+        "side": "home",
+        "line": -1.0,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队降水 0.98->0.94",
+          "主队近5场 3胜1平1负，场均进2.6/失1.6",
+          "客队近5场 0胜1平4负，场均进0.6/失1.8"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 1）",
+        "side": "home",
+        "line": -1.0,
+        "confidence": "watch",
+        "reasons": [
+          "New API 与已有模型方向一致，信号不足时只关注。",
+          "New API：亚盘 主队（让 1）。",
+          "[New API · gpt-6.2-sol] 看好主队让一球，主队近五场进13球而客队同期仅进3球且输掉4场，临场维持让一球并下调主队水位。",
+          "[deepseek] 主队近期攻击力稳定，客队状态糟糕且连续不胜，主让一球水位下降，基本面支持主胜，但深盘一球仍有走水风险，建议谨慎看好主队方向。"
+        ],
+        "models": [
+          "deepseek",
+          "kimi",
+          "New API · gpt-6.2-sol"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-18T13:00:00+00:00",
+        "last_at": "2026-12-19T07:56:15.098081+00:00",
+        "first": [
+          -1.0,
+          0.98,
+          0.84
+        ],
+        "last": [
+          -1.0,
+          0.94,
+          0.95
+        ]
+      },
+      "status": "watch",
+      "pick": null,
+      "reason": "方向一致，但至少一方仅建议关注。",
+      "expires_at": "2026-12-19T09:26:15.098081+00:00"
     }
   ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 4,
+    "picks": 2,
+    "abstentions": 2
   }
 }

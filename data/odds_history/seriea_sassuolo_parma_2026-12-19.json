@@ -111,6 +111,21 @@
     "away": "Parma",
     "kickoff": "2026-12-19T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T14:00:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.02,
+    "handicap_away": 0.86,
+    "total_line": 2.75,
+    "over": 0.94,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "seriea|sassuolo|parma|2026-12-19",
+    "competition": "seriea",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "kickoff": "2026-12-19T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:42.631896+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.89,
@@ -208,5 +223,20 @@
     "total_line": 2.5,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "seriea|sassuolo|parma|2026-12-19",
+    "competition": "seriea",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "kickoff": "2026-12-19T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T07:56:03.517830+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.86,
+    "handicap_away": 1.03,
+    "total_line": 2.5,
+    "over": 0.9,
+    "under": 0.98
   }
 ]

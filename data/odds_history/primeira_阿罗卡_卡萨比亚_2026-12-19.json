@@ -141,6 +141,21 @@
     "away": "卡萨比亚",
     "kickoff": "2026-12-19T20:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T20:30:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.84,
+    "handicap_away": 1.04,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "primeira|阿罗卡|卡萨比亚|2026-12-19",
+    "competition": "primeira",
+    "home": "阿罗卡",
+    "away": "卡萨比亚",
+    "kickoff": "2026-12-19T20:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T21:34:45.176375+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.89,
@@ -208,5 +223,20 @@
     "total_line": 2.25,
     "over": 0.96,
     "under": 0.9
+  },
+  {
+    "fixture_key": "primeira|阿罗卡|卡萨比亚|2026-12-19",
+    "competition": "primeira",
+    "home": "阿罗卡",
+    "away": "卡萨比亚",
+    "kickoff": "2026-12-19T20:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T07:56:12.946116+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.06,
+    "handicap_away": 0.83,
+    "total_line": 2.25,
+    "over": 0.88,
+    "under": 0.98
   }
 ]
