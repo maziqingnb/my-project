@@ -1,56 +1,6 @@
 {
-  "generated_at": "2026-12-19T07:55:27.654974+00:00",
+  "generated_at": "2026-12-19T14:11:08.729266+00:00",
   "matches": [
-    {
-      "fixture_key": "superlig|科尼亚体育|埃于普体育|2026-12-19",
-      "competition": "superlig",
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "科尼亚体育",
-      "away": "埃于普体育",
-      "kickoff": "2026-12-19T10:30:00"
-    },
-    {
-      "fixture_key": "epl|brentford|newcastleunited|2026-12-19",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "kickoff": "2026-12-19T12:30:00"
-    },
-    {
-      "fixture_key": "laliga|sevilla|racingsantander|2026-12-19",
-      "competition": "laliga",
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "kickoff": "2026-12-19T13:00:00"
-    },
-    {
-      "fixture_key": "superlig|伊斯坦布尔巴萨克塞尔|埃尔祖鲁姆体育|2026-12-19",
-      "competition": "superlig",
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "伊斯坦布尔巴萨克塞尔",
-      "away": "埃尔祖鲁姆体育",
-      "kickoff": "2026-12-19T13:00:00"
-    },
-    {
-      "fixture_key": "seriea|sassuolo|parma|2026-12-19",
-      "competition": "seriea",
-      "competition_name": "意大利甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Sassuolo",
-      "away": "Parma",
-      "kickoff": "2026-12-19T14:00:00"
-    },
     {
       "fixture_key": "bundesliga|augsburg|paderborn|2026-12-19",
       "competition": "bundesliga",

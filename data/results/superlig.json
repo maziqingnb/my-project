@@ -2,6 +2,17 @@
   {
     "competition": "superlig",
     "cls": "league",
+    "home": "科尼亚体育",
+    "away": "埃于普体育",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-19",
+    "handicap_line": -1.5,
+    "total_line": 2.75
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
     "home": "Amed SFK",
     "away": "Goztepe",
     "home_goals": 3,

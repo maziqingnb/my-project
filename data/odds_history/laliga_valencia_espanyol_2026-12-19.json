@@ -141,6 +141,21 @@
     "away": "Espanyol",
     "kickoff": "2026-12-19T15:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T15:15:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 2.25,
+    "over": 0.81,
+    "under": 1.05
+  },
+  {
+    "fixture_key": "laliga|valencia|espanyol|2026-12-19",
+    "competition": "laliga",
+    "home": "Valencia",
+    "away": "Espanyol",
+    "kickoff": "2026-12-19T15:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:44.503389+00:00",
     "handicap_line": -0.25,
     "handicap_home": 0.86,
@@ -268,5 +283,20 @@
     "total_line": 2.25,
     "over": 0.92,
     "under": 0.96
+  },
+  {
+    "fixture_key": "laliga|valencia|espanyol|2026-12-19",
+    "competition": "laliga",
+    "home": "Valencia",
+    "away": "Espanyol",
+    "kickoff": "2026-12-19T15:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T14:11:50.805016+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 2.25,
+    "over": 0.94,
+    "under": 0.94
   }
 ]

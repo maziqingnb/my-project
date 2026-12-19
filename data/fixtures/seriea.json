@@ -1,15 +1,5 @@
 [
   {
-    "key": "seriea|sassuolo|parma|2026-12-19",
-    "competition": "seriea",
-    "home": "Sassuolo",
-    "away": "Parma",
-    "kickoff": "2026-12-19T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|acmilan|como|2026-12-19",
     "competition": "seriea",
     "home": "AC Milan",

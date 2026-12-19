@@ -141,6 +141,21 @@
     "away": "Coventry City",
     "kickoff": "2026-12-19T15:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T15:00:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 3.0,
+    "over": 0.95,
+    "under": 0.91
+  },
+  {
+    "fixture_key": "epl|bournemouth|coventrycity|2026-12-19",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "kickoff": "2026-12-19T15:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:52.718942+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.83,
@@ -268,5 +283,20 @@
     "total_line": 3.0,
     "over": 0.89,
     "under": 1.0
+  },
+  {
+    "fixture_key": "epl|bournemouth|coventrycity|2026-12-19",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "kickoff": "2026-12-19T15:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T14:11:54.377072+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.87,
+    "handicap_away": 1.02,
+    "total_line": 3.0,
+    "over": 0.93,
+    "under": 0.96
   }
 ]

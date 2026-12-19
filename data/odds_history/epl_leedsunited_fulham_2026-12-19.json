@@ -141,6 +141,21 @@
     "away": "Fulham",
     "kickoff": "2026-12-19T15:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T15:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "epl|leedsunited|fulham|2026-12-19",
+    "competition": "epl",
+    "home": "Leeds United",
+    "away": "Fulham",
+    "kickoff": "2026-12-19T15:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:52.718998+00:00",
     "handicap_line": -0.75,
     "handicap_home": 1.06,
@@ -268,5 +283,20 @@
     "total_line": 2.25,
     "over": 0.93,
     "under": 0.96
+  },
+  {
+    "fixture_key": "epl|leedsunited|fulham|2026-12-19",
+    "competition": "epl",
+    "home": "Leeds United",
+    "away": "Fulham",
+    "kickoff": "2026-12-19T15:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T14:11:55.440162+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.88,
+    "handicap_away": 1.01,
+    "total_line": 2.0,
+    "over": 0.79,
+    "under": 1.11
   }
 ]
