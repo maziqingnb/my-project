@@ -66,6 +66,21 @@
     "away": "Eintracht Frankfurt",
     "kickoff": "2026-12-19T14:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T14:30:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 3.75,
+    "over": 0.9,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "bundesliga|bayerleverkusen|eintrachtfrankfurt|2026-12-19",
+    "competition": "bundesliga",
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "kickoff": "2026-12-19T14:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:49.550139+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.88,
@@ -118,5 +133,20 @@
     "total_line": 4.0,
     "over": 0.89,
     "under": 0.99
+  },
+  {
+    "fixture_key": "bundesliga|bayerleverkusen|eintrachtfrankfurt|2026-12-19",
+    "competition": "bundesliga",
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "kickoff": "2026-12-19T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T01:00:32.666750+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 4.0,
+    "over": 0.87,
+    "under": 1.01
   }
 ]
