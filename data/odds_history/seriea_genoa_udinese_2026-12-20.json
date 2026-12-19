@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "seriea|genoa|udinese|2026-12-20",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Udinese",
+    "kickoff": "2026-12-20T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T17:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 2.25,
+    "over": 0.95,
+    "under": 0.91
+  },
+  {
+    "fixture_key": "seriea|genoa|udinese|2026-12-20",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Udinese",
+    "kickoff": "2026-12-20T17:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T17:28:01.612862+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.98,
+    "handicap_away": 0.9,
+    "total_line": 2.0,
+    "over": 0.8,
+    "under": 1.08
+  }
+]

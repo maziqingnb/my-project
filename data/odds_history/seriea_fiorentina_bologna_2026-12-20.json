@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "seriea|fiorentina|bologna|2026-12-20",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "kickoff": "2026-12-20T11:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T11:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.05,
+    "handicap_away": 0.83,
+    "total_line": 2.5,
+    "over": 0.93,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "seriea|fiorentina|bologna|2026-12-20",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "kickoff": "2026-12-20T11:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T17:28:01.598657+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 2.5,
+    "over": 0.93,
+    "under": 0.95
+  }
+]
