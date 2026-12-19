@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T21:54:45.701968+00:00",
+  "generated_at": "2026-12-19T22:10:07.563576+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 1,
+  "total": 0,
   "stats": {
     "overall": {
       "counts": {
@@ -10,11 +10,11 @@
         "half_win": 9,
         "push": 10,
         "half_loss": 8,
-        "loss": 47
+        "loss": 48
       },
-      "settled": 167,
+      "settled": 168,
       "hit": 112,
-      "rate": 67.1
+      "rate": 66.7
     },
     "by_market": {
       "handicap": {
@@ -35,11 +35,11 @@
           "half_win": 5,
           "push": 5,
           "half_loss": 5,
-          "loss": 30
+          "loss": 31
         },
-        "settled": 101,
+        "settled": 102,
         "hit": 66,
-        "rate": 65.3
+        "rate": 64.7
       }
     },
     "by_competition": {
@@ -169,11 +169,11 @@
           "half_win": 2,
           "push": 0,
           "half_loss": 0,
-          "loss": 2
+          "loss": 3
         },
-        "settled": 11,
+        "settled": 12,
         "hit": 9,
-        "rate": 81.8
+        "rate": 75.0
       },
       "ligue1": {
         "counts": {
@@ -291,176 +291,13 @@
           "half_win": 9,
           "push": 10,
           "half_loss": 8,
-          "loss": 47
+          "loss": 48
         },
-        "settled": 167,
+        "settled": 168,
         "hit": 112,
-        "rate": 67.1
+        "rate": 66.7
       }
     }
   },
-  "recommendations": [
-    {
-      "fixture_key": "laliga|barcelona|realsociedad|2026-12-19",
-      "competition": "laliga",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "kickoff": "2026-12-19T20:00:00",
-      "market": "totals",
-      "pick": "大球（4.25）",
-      "side": "over",
-      "confidence": "strong",
-      "score": 73.4,
-      "line": 4.25,
-      "reasons": [
-        "大小球 降盘 4.5->4.25（看小）",
-        "大球降水 0.91->0.89",
-        "主队近5场场均总进球 5.0",
-        "客队近5场场均总进球 4.2",
-        "大小球盘口与水位方向背离，不好买"
-      ],
-      "signals": {
-        "line_desc": "降盘 4.5->4.25（看小）",
-        "over_desc": "大球降水 0.91->0.89",
-        "line_first": 4.5,
-        "line_last": 4.25,
-        "over_first": 0.91,
-        "over_last": 0.89,
-        "under_first": 0.97,
-        "under_last": 0.99,
-        "conflict": true
-      },
-      "history": [
-        {
-          "ts": "2026-12-18T17:32:46.283906+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-18T17:44:07.920569+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T21:34:40.788160+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-18T22:04:06.032390+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-19T01:00:21.857428+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-19T01:19:06.514647+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-19T06:43:23.837995+00:00",
-          "total_line": 4.25,
-          "over": 0.88,
-          "under": 1.0
-        },
-        {
-          "ts": "2026-12-19T07:56:12.359756+00:00",
-          "total_line": 4.25,
-          "over": 0.88,
-          "under": 1.0
-        },
-        {
-          "ts": "2026-12-19T12:56:20.715659+00:00",
-          "total_line": 4.25,
-          "over": 0.89,
-          "under": 0.99
-        },
-        {
-          "ts": "2026-12-19T14:11:51.565863+00:00",
-          "total_line": 4.25,
-          "over": 0.89,
-          "under": 0.99
-        }
-      ],
-      "reliability": 0.6,
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 5.802342815833334,
-      "prematch": false,
-      "result": {
-        "settled": false
-      }
-    }
-  ]
+  "recommendations": []
 }
