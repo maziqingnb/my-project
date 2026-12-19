@@ -2,6 +2,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "AC Milan",
+    "away": "Como",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-19",
+    "handicap_line": 0.0,
+    "total_line": 2.75
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Sassuolo",
     "away": "Parma",
     "home_goals": 4,
