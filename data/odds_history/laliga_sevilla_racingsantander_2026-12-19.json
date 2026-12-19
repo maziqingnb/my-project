@@ -96,6 +96,21 @@
     "away": "Racing Santander",
     "kickoff": "2026-12-19T13:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T13:00:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 1.06,
+    "handicap_away": 0.82,
+    "total_line": 3.0,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "laliga|sevilla|racingsantander|2026-12-19",
+    "competition": "laliga",
+    "home": "Sevilla",
+    "away": "Racing Santander",
+    "kickoff": "2026-12-19T13:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:44.332136+00:00",
     "handicap_line": -1.0,
     "handicap_home": 0.8,
@@ -178,5 +193,20 @@
     "total_line": 3.25,
     "over": 0.88,
     "under": 1.0
+  },
+  {
+    "fixture_key": "laliga|sevilla|racingsantander|2026-12-19",
+    "competition": "laliga",
+    "home": "Sevilla",
+    "away": "Racing Santander",
+    "kickoff": "2026-12-19T13:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T06:43:22.140915+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.92,
+    "handicap_away": 0.97,
+    "total_line": 3.25,
+    "over": 0.81,
+    "under": 1.07
   }
 ]

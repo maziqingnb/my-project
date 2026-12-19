@@ -96,6 +96,21 @@
     "away": "FC Koln",
     "kickoff": "2026-12-19T14:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-18T14:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.95,
+    "handicap_away": 0.93,
+    "total_line": 3.0,
+    "over": 0.92,
+    "under": 0.94
+  },
+  {
+    "fixture_key": "bundesliga|mainz|fckoln|2026-12-19",
+    "competition": "bundesliga",
+    "home": "Mainz",
+    "away": "FC Koln",
+    "kickoff": "2026-12-19T14:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-18T17:32:49.915189+00:00",
     "handicap_line": -0.5,
     "handicap_home": 1.0,
@@ -178,5 +193,20 @@
     "total_line": 3.0,
     "over": 0.94,
     "under": 0.94
+  },
+  {
+    "fixture_key": "bundesliga|mainz|fckoln|2026-12-19",
+    "competition": "bundesliga",
+    "home": "Mainz",
+    "away": "FC Koln",
+    "kickoff": "2026-12-19T14:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T06:43:27.756008+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.06,
+    "handicap_away": 0.83,
+    "total_line": 3.0,
+    "over": 0.84,
+    "under": 1.04
   }
 ]
