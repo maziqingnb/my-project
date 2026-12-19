@@ -1,25 +1,5 @@
 [
   {
-    "key": "primeira|艾华卡|吉维森特|2026-12-19",
-    "competition": "primeira",
-    "home": "艾华卡",
-    "away": "吉维森特",
-    "kickoff": "2026-12-19T18:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|阿罗卡|卡萨比亚|2026-12-19",
-    "competition": "primeira",
-    "home": "阿罗卡",
-    "away": "卡萨比亚",
-    "kickoff": "2026-12-19T20:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|葡萄牙国民|摩里伦斯|2026-12-20",
     "competition": "primeira",
     "home": "葡萄牙国民",

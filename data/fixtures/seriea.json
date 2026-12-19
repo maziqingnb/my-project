@@ -1,25 +1,5 @@
 [
   {
-    "key": "seriea|acmilan|como|2026-12-19",
-    "competition": "seriea",
-    "home": "AC Milan",
-    "away": "Como",
-    "kickoff": "2026-12-19T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "seriea|roma|juventus|2026-12-19",
-    "competition": "seriea",
-    "home": "Roma",
-    "away": "Juventus",
-    "kickoff": "2026-12-19T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|fiorentina|bologna|2026-12-20",
     "competition": "seriea",
     "home": "Fiorentina",

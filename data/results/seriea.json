@@ -2,6 +2,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "home_goals": 4,
+    "away_goals": 1,
+    "date": "2026-12-19",
+    "handicap_line": -0.75,
+    "total_line": 2.75
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Frosinone",
     "away": "Lazio",
     "home_goals": 2,

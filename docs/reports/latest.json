@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T17:28:21.456582+00:00",
+  "generated_at": "2026-12-19T18:31:51.402621+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 3,
+  "total": 1,
   "stats": {
     "overall": {
       "counts": {
@@ -10,11 +10,11 @@
         "half_win": 9,
         "push": 10,
         "half_loss": 8,
-        "loss": 45
+        "loss": 46
       },
-      "settled": 166,
+      "settled": 167,
       "hit": 113,
-      "rate": 68.1
+      "rate": 67.7
     },
     "by_market": {
       "handicap": {
@@ -23,11 +23,11 @@
           "half_win": 4,
           "push": 5,
           "half_loss": 3,
-          "loss": 16
+          "loss": 17
         },
-        "settled": 65,
+        "settled": 66,
         "hit": 46,
-        "rate": 70.8
+        "rate": 69.7
       },
       "totals": {
         "counts": {
@@ -253,11 +253,11 @@
           "half_win": 0,
           "push": 1,
           "half_loss": 0,
-          "loss": 3
+          "loss": 4
         },
-        "settled": 6,
+        "settled": 7,
         "hit": 3,
-        "rate": 50.0
+        "rate": 42.9
       },
       "sweden": {
         "counts": {
@@ -291,11 +291,11 @@
           "half_win": 9,
           "push": 10,
           "half_loss": 8,
-          "loss": 45
+          "loss": 46
         },
-        "settled": 166,
+        "settled": 167,
         "hit": 113,
-        "rate": 68.1
+        "rate": 67.7
       }
     }
   },
@@ -456,330 +456,6 @@
       "competition_class": "league",
       "sport": "football",
       "lead_hours": 3.3027973858333337,
-      "prematch": false,
-      "result": {
-        "settled": false
-      }
-    },
-    {
-      "fixture_key": "superlig|加拉塔萨雷|阿拉尼亚体育|2026-12-19",
-      "competition": "superlig",
-      "home": "加拉塔萨雷",
-      "away": "阿拉尼亚体育",
-      "kickoff": "2026-12-19T16:00:00",
-      "market": "handicap",
-      "pick": "主队（让 2）",
-      "side": "home",
-      "confidence": "strong",
-      "score": 77.0,
-      "line": -2.0,
-      "reasons": [
-        "亚盘 盘口不变",
-        "主队降水 1.02->0.87",
-        "主队近5场 4胜1平0负，场均进3.0/失1.0",
-        "客队近5场 0胜1平4负，场均进0.8/失1.8",
-        "交手0次：主队0胜0平0负"
-      ],
-      "signals": {
-        "line_desc": "盘口不变",
-        "water_desc": "主队降水 1.02->0.87",
-        "line_first": -2.0,
-        "line_last": -2.0,
-        "home_water_first": 1.02,
-        "home_water_last": 0.87,
-        "away_water_first": 0.8,
-        "away_water_last": 1.02,
-        "conflict": false
-      },
-      "history": [
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T16:00:00+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 1.02,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-18T17:32:47.919830+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-12-18T17:44:09.373742+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-12-18T21:34:46.265645+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-12-18T22:04:09.365072+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-12-19T01:00:31.838499+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-12-19T01:19:06.998412+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.94,
-          "handicap_away": 0.94
-        },
-        {
-          "ts": "2026-12-19T06:43:27.324768+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.92,
-          "handicap_away": 0.97
-        },
-        {
-          "ts": "2026-12-19T07:56:15.098124+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.9,
-          "handicap_away": 0.99
-        },
-        {
-          "ts": "2026-12-19T12:56:26.069383+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.88,
-          "handicap_away": 1.01
-        },
-        {
-          "ts": "2026-12-19T14:11:55.652948+00:00",
-          "handicap_line": -2.0,
-          "handicap_home": 0.87,
-          "handicap_away": 1.02
-        }
-      ],
-      "reliability": 1.0,
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 1.8012075144444444,
-      "prematch": true,
-      "result": {
-        "settled": false
-      }
-    },
-    {
-      "fixture_key": "laliga|barcelona|realsociedad|2026-12-19",
-      "competition": "laliga",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "kickoff": "2026-12-19T20:00:00",
-      "market": "totals",
-      "pick": "大球（4.25）",
-      "side": "over",
-      "confidence": "strong",
-      "score": 73.4,
-      "line": 4.25,
-      "reasons": [
-        "大小球 降盘 4.5->4.25（看小）",
-        "大球降水 0.91->0.89",
-        "主队近5场场均总进球 5.0",
-        "客队近5场场均总进球 4.2",
-        "大小球盘口与水位方向背离，不好买"
-      ],
-      "signals": {
-        "line_desc": "降盘 4.5->4.25（看小）",
-        "over_desc": "大球降水 0.91->0.89",
-        "line_first": 4.5,
-        "line_last": 4.25,
-        "over_first": 0.91,
-        "over_last": 0.89,
-        "under_first": 0.97,
-        "under_last": 0.99,
-        "conflict": true
-      },
-      "history": [
-        {
-          "ts": "2026-12-18T17:32:46.283906+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-18T17:44:07.920569+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T20:00:00+00:00",
-          "total_line": 4.25,
-          "over": 0.9,
-          "under": 0.96
-        },
-        {
-          "ts": "2026-12-18T21:34:40.788160+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-18T22:04:06.032390+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-19T01:00:21.857428+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-19T01:19:06.514647+00:00",
-          "total_line": 4.5,
-          "over": 0.91,
-          "under": 0.97
-        },
-        {
-          "ts": "2026-12-19T06:43:23.837995+00:00",
-          "total_line": 4.25,
-          "over": 0.88,
-          "under": 1.0
-        },
-        {
-          "ts": "2026-12-19T07:56:12.359756+00:00",
-          "total_line": 4.25,
-          "over": 0.88,
-          "under": 1.0
-        },
-        {
-          "ts": "2026-12-19T12:56:20.715659+00:00",
-          "total_line": 4.25,
-          "over": 0.89,
-          "under": 0.99
-        },
-        {
-          "ts": "2026-12-19T14:11:51.565863+00:00",
-          "total_line": 4.25,
-          "over": 0.89,
-          "under": 0.99
-        }
-      ],
-      "reliability": 0.6,
-      "competition_name": "西班牙甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 5.802342815833334,
       "prematch": false,
       "result": {
         "settled": false

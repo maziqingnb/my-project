@@ -2,6 +2,50 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "Augsburg",
+    "away": "Paderborn",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-19",
+    "handicap_line": -0.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "home_goals": 4,
+    "away_goals": 1,
+    "date": "2026-12-19",
+    "handicap_line": -1.25,
+    "total_line": 3.75
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
+    "home": "Elversberg",
+    "away": "Hamburger SV",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-19",
+    "handicap_line": -0.25,
+    "total_line": 3.0
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
+    "home": "Mainz",
+    "away": "FC Koln",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-12-19",
+    "handicap_line": -0.75,
+    "total_line": 3.0
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Bayern Munich",
     "away": "Werder Bremen",
     "home_goals": 2,

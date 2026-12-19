@@ -13,6 +13,28 @@
   {
     "competition": "superlig",
     "cls": "league",
+    "home": "伊斯坦布尔巴萨克塞尔",
+    "away": "埃尔祖鲁姆体育",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-19",
+    "handicap_line": -1.0,
+    "total_line": 2.75
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
+    "home": "加拉塔萨雷",
+    "away": "阿拉尼亚体育",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-19",
+    "handicap_line": -2.0,
+    "total_line": 3.5
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
     "home": "科尼亚体育",
     "away": "埃于普体育",
     "home_goals": 1,
