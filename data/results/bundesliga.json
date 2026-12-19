@@ -46,6 +46,17 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "home_goals": 2,
+    "away_goals": 0,
+    "date": "2026-12-19",
+    "handicap_line": -0.25,
+    "total_line": 3.5
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Bayern Munich",
     "away": "Werder Bremen",
     "home_goals": 2,

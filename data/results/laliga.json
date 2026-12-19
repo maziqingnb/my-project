@@ -2,6 +2,17 @@
   {
     "competition": "laliga",
     "cls": "league",
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "home_goals": 1,
+    "away_goals": 3,
+    "date": "2026-12-19",
+    "handicap_line": 0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "laliga",
+    "cls": "league",
     "home": "Sevilla",
     "away": "Racing Santander",
     "home_goals": 4,
