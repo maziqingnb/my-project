@@ -58,5 +58,35 @@
     "total_line": 3.5,
     "over": 0.99,
     "under": 0.87
+  },
+  {
+    "fixture_key": "laliga|deportivolacoruna|realmadrid|2026-12-20",
+    "competition": "laliga",
+    "home": "Deportivo La Coruna",
+    "away": "Real Madrid",
+    "kickoff": "2026-12-20T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T20:00:00+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.5,
+    "over": 0.99,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "laliga|deportivolacoruna|realmadrid|2026-12-20",
+    "competition": "laliga",
+    "home": "Deportivo La Coruna",
+    "away": "Real Madrid",
+    "kickoff": "2026-12-20T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-19T20:26:58.876344+00:00",
+    "handicap_line": 2.0,
+    "handicap_home": 0.92,
+    "handicap_away": 0.96,
+    "total_line": 3.5,
+    "over": 0.92,
+    "under": 0.96
   }
 ]
