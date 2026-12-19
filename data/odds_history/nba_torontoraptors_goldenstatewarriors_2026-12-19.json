@@ -238,5 +238,35 @@
     "total_line": 224.0,
     "over": 1.9,
     "under": 1.95
+  },
+  {
+    "fixture_key": "nba|torontoraptors|goldenstatewarriors|2026-12-19",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-19T00:13:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-19T01:19:01.934894+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|torontoraptors|goldenstatewarriors|2026-12-19",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-19T00:13:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-19T01:19:01.934894+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.89,
+    "total_line": 221.0,
+    "over": 1.89,
+    "under": 1.89
   }
 ]

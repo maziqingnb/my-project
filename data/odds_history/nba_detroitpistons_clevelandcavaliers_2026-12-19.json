@@ -283,5 +283,35 @@
     "total_line": 217.5,
     "over": 1.9,
     "under": 1.88
+  },
+  {
+    "fixture_key": "nba|detroitpistons|clevelandcavaliers|2026-12-19",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Cleveland Cavaliers",
+    "kickoff": "2026-12-19T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-19T01:19:01.934894+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.86,
+    "handicap_away": 1.87,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|clevelandcavaliers|2026-12-19",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Cleveland Cavaliers",
+    "kickoff": "2026-12-19T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-19T01:19:01.934894+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.93,
+    "total_line": 227.5,
+    "over": 1.94,
+    "under": 1.91
   }
 ]
