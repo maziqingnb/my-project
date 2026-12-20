@@ -51,6 +51,18 @@ def _quote_history(snaps, market, now):
             "last_at": last_ts.isoformat(), "first": first[2], "last": current}
 
 
+def _review_status(fixture_key, audit):
+    if fixture_key in audit.get("issues", {}):
+        return audit["issues"][fixture_key]
+    if fixture_key in audit.get("passes", {}):
+        return "pass"
+    if audit.get("status") == "unconfigured":
+        return "unconfigured"
+    if "reviewed" in audit:
+        return "outside_batch"
+    return "missing"
+
+
 def _view(rec):
     if rec is None:
         return None
@@ -90,6 +102,10 @@ def combine_ai_reviews(existing, openai, audit=None):
             abstained = audit.get("passes", {})
             if base.fixture_key in abstained:
                 note = f"{reviewer} 选择观望。{abstained[base.fixture_key]}"
+            elif base.fixture_key in audit.get("issues", {}):
+                note = f"{reviewer} 本场复核未完成，以下是已有模型的判断。"
+            elif "reviewed" in audit:
+                note = f"本场未纳入 {reviewer} 本轮复核，仅展示已有模型的判断。"
             else:
                 note = f"{reviewer} 未给出有效方向，本场不作综合推荐。"
             reasons = [note, *prior.reasons]
@@ -111,6 +127,8 @@ def combine_ai_reviews(existing, openai, audit=None):
                 confidence = "pass" if "pass" in (prior.confidence, fresh.confidence) else "watch"
                 detail = f"{reviewer} 与已有模型方向一致，信号不足时只关注。"
             reasons = [detail, summary, *fresh.reasons[:1], *prior.reasons[:1]]
+        if audit:
+            signals["extra_status"] = "voted" if fresh else _review_status(base.fixture_key, audit)
         output.append(replace(base, confidence=confidence, reasons=reasons, signals=signals))
     return output
 
@@ -181,6 +199,16 @@ def publish_joint_report(cfg, rules, reviews, odds_by_comp, audit=None):
     report = build_joint_report(cfg, rules, reviews, odds_by_comp)
     if audit:
         report["reviewer"] = {k: audit[k] for k in ("provider", "model", "status", "requested",
-                                                   "picks", "abstentions") if k in audit}
+                                                   "picks", "abstentions", "reviewed", "errors", "batches",
+                                                   "retries", "attempts") if k in audit}
+        by_key = {rec.fixture_key: rec for rec in reviews}
+        for item in report["matches"]:
+            fk = item["fixture_key"]
+            record = by_key.get(fk)
+            item["extra_status"] = (record.signals.get("extra_status") if record else None) or _review_status(fk, audit)
+            if item["extra_status"] not in ("voted", "pass"):
+                item.update(status="pass", pick=None, reason="第三路复核未完成，仅展示原规则与已有模型的分析。")
+            elif item["extra_status"] == "pass":
+                item.update(status="pass", pick=None, reason="第三路模型明确选择观望。")
     write_json(C.DOCS_REPORTS_DIR / "joint.json", report)
     return report

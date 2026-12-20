@@ -345,18 +345,30 @@ function quotePanel(r) {
     .join("");
   return `<div class="quotes"><div class="head"><h3>${icon("pulse")}盘口与水位</h3><span class="muted">${safe(q.bookmaker)} · 初盘 → ${when(q.last_at)}</span></div><div class="prices">${values}</div></div>`;
 }
+const reviewIssues = {
+  timeout: "接口响应超时", network: "网关连接异常", authentication: "令牌验证失败，请检查密钥",
+  quota: "网关余额或额度不足", forbidden: "访问权限不足", model: "模型不可用",
+  rate_limit: "请求受到限流", unavailable: "上游服务暂不可用", rejected: "网关拒绝请求",
+  invalid: "未返回有效判断", budget: "本轮复核时间已用完", internal: "复核处理异常",
+  unconfigured: "未配置复核令牌", outside_batch: "本场不在本轮复核范围内", missing: "未收到有效判断",
+};
 function auditLine(a) {
   if (!a) return "";
-  const states = {
-    no_matches: "暂无待复核场次",
-    error: "接口调用失败，本轮未计票",
-    invalid: "未返回有效判断",
-    unconfigured: "当前未配置",
-  };
-  const text =
-    states[a.status] ||
-    `${a.status === "partial" ? "部分完成 · " : ""}复核 ${a.requested} 场 · 给出方向 ${a.picks} 场 · 观望 ${a.abstentions} 场`;
-  return `<div class="statusline ${["error", "invalid", "unconfigured"].includes(a.status) ? "err" : ""}">${icon("cpu")}<span>${safe(a.provider)} · ${safe(a.model)}</span><i class="sep"></i><span>${safe(text)}</span></div>`;
+  const counts = Object.entries(a.errors || {}).filter(([key,n])=> Object.hasOwn(reviewIssues,key) && Number.isInteger(n) && n>0);
+  const done = a.reviewed ?? ((a.picks || 0) + (a.abstentions || 0));
+  const parts = [];
+  if (a.status === "no_matches") parts.push("暂无待复核场次");
+  else if (a.status === "unconfigured") parts.push(reviewIssues.unconfigured);
+  else {
+    if (Number.isInteger(a.requested)) parts.push(`完成 ${done}/${a.requested} 场`);
+    if (done) parts.push(`方向 ${a.picks || 0} 场`, `观望 ${a.abstentions || 0} 场`);
+    if (a.retries) parts.push(`重试 ${a.retries} 次`);
+    for (const [key,n] of counts) parts.push(reviewIssues[key] + (key === 'internal' ? '' : ` ${n} 场`));
+    if (!counts.length && ['invalid','error','partial'].includes(a.status))
+      parts.push(a.status==='error'?'接口未完成复核':a.status==='partial'?'部分场次未完成':'未返回有效判断');
+  }
+  const warn = ['error','partial','invalid','unconfigured'].includes(a.status);
+  return `<div class="statusline${warn?' err':''}" role="status">${icon("cpu")}<span>${safe(a.provider)} · ${safe(a.model)}</span><i class="sep"></i><span>${safe(parts.join(' · '))}</span></div>`;
 }
 const providers = (r) => {
   const names = array(r.ai?.models).map((m) => ({ deepseek: "DeepSeek", kimi: "Kimi" })[m] || m);
@@ -384,8 +396,10 @@ function jointCard(r) {
           : "本场不作推荐";
   const ai = array(r.ai?.reasons),
     rule = array(r.rule?.reasons);
+  const issue = Object.hasOwn(reviewIssues, r.extra_status) ? reviewIssues[r.extra_status] : "";
   const note = expired
     ? "等待新的双边水位和模型复核。"
+    : issue ? `${issue}，本场未计入 GPT 复核。可展开查看其他分析。`
     : ai
         .find((x) => typeof x === "string" && x.startsWith("New API 选择观望。"))
         ?.replace("New API 选择观望。", "") ||
@@ -521,7 +535,7 @@ function board(ball = false) {
       : `<p class="muted">${active ? "当前条件下没有强推。" : "本期暂无强推。可关注与观望不计入命中率。"}</p>`
   }</section>`;
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
-  return `<div class="grid"><div class="stack">${!ball && cards ? `<div><div class="stack">${cards}</div>${reviewer}</div>` : next}${strong.length || (!ball && cards) ? original : !next ? `<div class="panel pad">${empty}${reviewer}</div>` : ""}${!ball && !cards && (next || strong.length) ? reviewer : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
+  return `<div class="grid"><div class="stack">${reviewer}${!ball && cards ? `<div class="stack">${cards}</div>` : next}${strong.length || (!ball && cards) ? original : !next ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -726,7 +740,7 @@ function stamp() {
   const old = timestamp > 0 && Date.now() - timestamp > 90 * 60000;
   el.className = "muted stamp" + (old || failures.has(name) ? " stale" : "");
   el.textContent = timestamp
-    ? `${liveTab()?"报告":"北京"} ${when(timestamp)} 更新`
+    ? `${liveTab()?"报告":"北京"} ${when(timestamp)} ${old && tab === "rec" ? "· 等待新报告" : "更新"}`
     : failures.has(name)
       ? "数据暂不可用"
       : "同步中…";

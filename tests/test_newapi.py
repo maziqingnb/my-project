@@ -28,7 +28,7 @@ class GatewayTests(unittest.TestCase):
 
     def simulate(self, answers, status=200, env=None):
         with patch.dict(os.environ, self.env if env is None else env, clear=True), \
-                patch("src.analysis.newapi.requests.post") as send:
+                patch("src.analysis.newapi.time.sleep"), patch("src.analysis.newapi.requests.post") as send:
             send.return_value.status_code = status
             send.return_value.json.return_value = {"choices": [{"message": {"content": json.dumps(answers)}}]}
             recs = recommend_openai_review(self.cfg, {}, {"poland": [self.snap]}, self.audit)
@@ -66,7 +66,7 @@ class GatewayTests(unittest.TestCase):
             out = StringIO()
             with redirect_stdout(out):
                 send, recs = self.simulate([self.vote], status)
-            send.assert_called_once()
+            self.assertEqual(send.call_count, 3 if status in (429, 500) else 1)
             self.assertFalse(recs)
             self.assertEqual(self.audit["status"], "error")
             self.assertNotIn("fixture-dummy-token", out.getvalue())

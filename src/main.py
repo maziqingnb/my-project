@@ -195,7 +195,14 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
         from src.analysis.llm import recommend_openai_review
         try:
             audit = {}
-            extra = recommend_openai_review(cfg, results_by_comp, odds_by_comp, audit)
+            try:
+                extra = recommend_openai_review(cfg, results_by_comp, odds_by_comp, audit)
+            except Exception as exc:
+                # Publish the current legacy opinions even if the optional provider fails.
+                print(f"[New API] 复核异常：{type(exc).__name__}")
+                audit = {"provider": "New API", "model": (cfg.get("joint_openai") or {}).get("model"),
+                         "status": "error", "errors": {"internal": 1}}
+                extra = []
             combined = combine_ai_reviews(llm_recs, extra, audit)
             publish_joint_report(cfg, rule_recs, combined, odds_by_comp, audit)
         except Exception as exc:
