@@ -2,6 +2,39 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "home_goals": 1,
+    "away_goals": 3,
+    "date": "2026-12-20",
+    "handicap_line": -0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
+    "home": "Torino",
+    "away": "Cagliari",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-20",
+    "handicap_line": -0.25,
+    "total_line": 2.5
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
+    "home": "Venezia",
+    "away": "Monza",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-12-20",
+    "handicap_line": -0.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "AC Milan",
     "away": "Como",
     "home_goals": 1,

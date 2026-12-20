@@ -1,15 +1,65 @@
 {
-  "generated_at": "2026-12-20T11:10:50.907286+00:00",
+  "generated_at": "2026-12-20T16:09:19.958422+00:00",
   "matches": [
     {
-      "fixture_key": "superlig|genclerbirligi|orumfk|2026-12-20",
-      "competition": "superlig",
-      "home": "Genclerbirligi",
-      "away": "Çorum FK",
-      "kickoff": "2026-12-20T10:30:00",
+      "fixture_key": "laliga|celtavigo|atleticomadrid|2026-12-20",
+      "competition": "laliga",
+      "home": "Celta Vigo",
+      "away": "Atletico Madrid",
+      "kickoff": "2026-12-20T15:15:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "bundesliga|freiburg|stuttgart|2026-12-20",
+      "competition": "bundesliga",
+      "home": "Freiburg",
+      "away": "Stuttgart",
+      "kickoff": "2026-12-20T14:30:00",
       "status": "live",
       "home_goals": 1,
       "away_goals": 1
+    },
+    {
+      "fixture_key": "primeira|cdnacional|moreirense|2026-12-20",
+      "competition": "primeira",
+      "home": "C.D. Nacional",
+      "away": "Moreirense",
+      "kickoff": "2026-12-20T15:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "superlig|besiktas|caykurrizespor|2026-12-20",
+      "competition": "superlig",
+      "home": "Besiktas",
+      "away": "Caykur Rizespor",
+      "kickoff": "2026-12-20T16:00:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "greeksl|奥林匹亚科斯|panetolikos|2026-12-20",
+      "competition": "greeksl",
+      "home": "奥林匹亚科斯",
+      "away": "Panetolikos",
+      "kickoff": "2026-12-20T15:00:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "greeksl|panathinaikos|iraklis|2026-12-20",
+      "competition": "greeksl",
+      "home": "Panathinaikos",
+      "away": "Iraklis",
+      "kickoff": "2026-12-20T15:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
     }
   ]
 }

@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-20T15:01:45.927589+00:00",
+  "generated_at": "2026-12-20T16:09:27.916249+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 2,
+  "total": 1,
   "stats": {
     "overall": {
       "counts": {
-        "win": 103,
+        "win": 105,
         "half_win": 9,
         "push": 10,
         "half_loss": 8,
         "loss": 48
       },
-      "settled": 168,
-      "hit": 112,
-      "rate": 66.7
+      "settled": 170,
+      "hit": 114,
+      "rate": 67.1
     },
     "by_market": {
       "handicap": {
         "counts": {
-          "win": 42,
+          "win": 44,
           "half_win": 4,
           "push": 5,
           "half_loss": 3,
           "loss": 17
         },
-        "settled": 66,
-        "hit": 46,
-        "rate": 69.7
+        "settled": 68,
+        "hit": 48,
+        "rate": 70.6
       },
       "totals": {
         "counts": {
@@ -117,15 +117,15 @@
       },
       "epl": {
         "counts": {
-          "win": 8,
+          "win": 9,
           "half_win": 0,
           "push": 0,
           "half_loss": 1,
           "loss": 1
         },
-        "settled": 10,
-        "hit": 8,
-        "rate": 80.0
+        "settled": 11,
+        "hit": 9,
+        "rate": 81.8
       },
       "europa_league": {
         "counts": {
@@ -237,15 +237,15 @@
       },
       "seriea": {
         "counts": {
-          "win": 9,
+          "win": 10,
           "half_win": 3,
           "push": 0,
           "half_loss": 1,
           "loss": 1
         },
-        "settled": 14,
-        "hit": 12,
-        "rate": 85.7
+        "settled": 15,
+        "hit": 13,
+        "rate": 86.7
       },
       "superlig": {
         "counts": {
@@ -287,15 +287,15 @@
     "by_sport": {
       "football": {
         "counts": {
-          "win": 103,
+          "win": 105,
           "half_win": 9,
           "push": 10,
           "half_loss": 8,
           "loss": 48
         },
-        "settled": 168,
-        "hit": 112,
-        "rate": 66.7
+        "settled": 170,
+        "hit": 114,
+        "rate": 67.1
       }
     }
   },
@@ -469,176 +469,6 @@
       "competition_class": "league",
       "sport": "football",
       "lead_hours": 0.4739093147222222,
-      "prematch": true,
-      "result": {
-        "settled": false
-      }
-    },
-    {
-      "fixture_key": "seriea|venezia|monza|2026-12-20",
-      "competition": "seriea",
-      "home": "Venezia",
-      "away": "Monza",
-      "kickoff": "2026-12-20T14:00:00",
-      "market": "handicap",
-      "pick": "客队（受让 0.25）",
-      "side": "away",
-      "confidence": "strong",
-      "score": 60.5,
-      "line": -0.25,
-      "reasons": [
-        "[deepseek] 蒙扎近5轮3胜且客场拿分效率高，主队威尼斯水位从1.01升至1.12体现支撑不足，平半盘下可轻看客队。",
-        "[kimi] 蒙扎近5场3胜且客场胜率75%，受让平半下水持续走低，受让方向更有价值。",
-        "双模型共识（2/2 个模型同向）"
-      ],
-      "signals": {
-        "source": "llm",
-        "models": {
-          "deepseek": {
-            "market": "handicap",
-            "side": "away",
-            "line": -0.25,
-            "score": 55,
-            "confidence": "watch",
-            "reason": "蒙扎近5轮3胜且客场拿分效率高，主队威尼斯水位从1.01升至1.12体现支撑不足，平半盘下可轻看客队。"
-          },
-          "kimi": {
-            "market": "handicap",
-            "side": "away",
-            "line": -0.25,
-            "score": 66,
-            "confidence": "watch",
-            "reason": "蒙扎近5场3胜且客场胜率75%，受让平半下水持续走低，受让方向更有价值。"
-          }
-        }
-      },
-      "history": [
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T14:00:00+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.01,
-          "handicap_away": 0.87
-        },
-        {
-          "ts": "2026-12-19T17:28:01.600087+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-19T18:31:19.720405+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-19T20:26:59.453780+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-19T22:09:49.329889+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-19T23:18:22.632539+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.03,
-          "handicap_away": 0.85
-        },
-        {
-          "ts": "2026-12-20T00:58:31.663544+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.03,
-          "handicap_away": 0.85
-        },
-        {
-          "ts": "2026-12-20T02:07:06.563190+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.03,
-          "handicap_away": 0.85
-        },
-        {
-          "ts": "2026-12-20T06:20:33.060869+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.09,
-          "handicap_away": 0.8
-        },
-        {
-          "ts": "2026-12-20T08:34:19.826107+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.12,
-          "handicap_away": 0.78
-        },
-        {
-          "ts": "2026-12-20T13:20:44.742575+00:00",
-          "handicap_line": -0.25,
-          "handicap_home": 1.12,
-          "handicap_away": 0.78
-        }
-      ],
-      "reliability": 1.0,
-      "competition_name": "意大利甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 0.654238173611111,
       "prematch": true,
       "result": {
         "settled": false
