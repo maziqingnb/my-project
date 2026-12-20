@@ -13,6 +13,17 @@
   {
     "competition": "bundesliga",
     "cls": "league",
+    "home": "Schalke 04",
+    "away": "Borussia Monchengladbach",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-12-20",
+    "handicap_line": -0.25,
+    "total_line": 3.0
+  },
+  {
+    "competition": "bundesliga",
+    "cls": "league",
     "home": "Union Berlin",
     "away": "Hoffenheim",
     "home_goals": 1,
