@@ -1,4 +1,15 @@
 {
-  "generated_at": "2026-12-20T05:35:39.321268+00:00",
-  "matches": []
+  "generated_at": "2026-12-20T11:10:50.907286+00:00",
+  "matches": [
+    {
+      "fixture_key": "superlig|genclerbirligi|orumfk|2026-12-20",
+      "competition": "superlig",
+      "home": "Genclerbirligi",
+      "away": "Çorum FK",
+      "kickoff": "2026-12-20T10:30:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 1
+    }
+  ]
 }
