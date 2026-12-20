@@ -1,65 +1,6 @@
 {
-  "generated_at": "2026-12-20T18:24:20.938156+00:00",
+  "generated_at": "2026-12-20T19:33:05.044835+00:00",
   "matches": [
-    {
-      "fixture_key": "bundesliga|schalke04|borussiamonchengladbach|2026-12-20",
-      "competition_name": "德国甲级联赛",
-      "market": "handicap",
-      "home": "Schalke 04",
-      "away": "Borussia Monchengladbach",
-      "kickoff": "2026-12-20T18:30:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（受让 0.25）",
-        "side": "away",
-        "line": -0.25,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队升水 0.9->1.09",
-          "主队近5场 1胜1平3负，场均进1.0/失2.4",
-          "客队近5场 0胜2平3负，场均进1.4/失2.4"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（受让 0.25）",
-        "side": "away",
-        "line": -0.25,
-        "confidence": "watch",
-        "reasons": [
-          "New API 与已有模型方向一致，信号不足时只关注。",
-          "New API：亚盘 客队（受让 0.25）。",
-          "[New API · gpt-6.2-sol] 看门兴受让，客水从0.98降至0.80，主客场胜率对比也偏向门兴，但客队近五场未胜，信心有限。",
-          "[kimi] 沙尔克让平半却大幅升水、门兴受让方降至低水，且门兴客场胜率约71%，倾向客队受让不败。"
-        ],
-        "models": [
-          "kimi",
-          "New API · gpt-6.2-sol"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T17:28:11.623617+00:00",
-        "last_at": "2026-12-20T15:01:33.852833+00:00",
-        "first": [
-          -0.25,
-          0.9,
-          0.98
-        ],
-        "last": [
-          -0.25,
-          1.09,
-          0.8
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "缺少同一机构的初盘和最新双边水位，或水位快照已过期。",
-      "expires_at": "2026-12-20T16:31:33.852833+00:00",
-      "extra_status": "voted"
-    },
     {
       "fixture_key": "seriea|atalanta|napoli|2026-12-20",
       "competition_name": "意大利甲级联赛",
@@ -82,18 +23,19 @@
         "models": []
       },
       "ai": {
-        "market": "handicap",
-        "pick": "主队（平手盘）",
-        "side": "home",
-        "line": 0.0,
-        "confidence": "watch",
+        "market": "totals",
+        "pick": "大球（3.25）",
+        "side": "over",
+        "line": 3.25,
+        "confidence": "pass",
         "reasons": [
-          "New API 与已有模型方向一致，信号不足时只关注。",
+          "New API 与已有模型的市场、方向或盘口线位不一致。",
           "New API：亚盘 主队（平手盘）。",
-          "[New API · gpt-6.2-sol] 看亚特兰大平手，主队近五场3胜2平而那不勒斯同期仅1胜，主水从0.90小幅降至0.86，方向与近况一致。",
-          "[kimi] 亚特兰大近5场不败且场均进2.4球，平手盘主队降水而那不勒斯近5场仅进3球，主队平手更有价值。"
+          "[New API · gpt-6.2-sol] 看好亚特兰大平手盘，主队近5场3胜2平保持不败且场均进球2.4个，明显优于那不勒斯的0.6个，临场主队降水至0.86进一步支持主队方向，但缺少历史交锋样本，不宜重仓。",
+          "[deepseek] 亚特兰大近期场均总进球高达3.8，主场进攻火力稳定；那不勒斯近期攻击偏弱但客战会放大空间，且大球水位从0.99大幅降至0.82，资金对大球方向更支持，可关注3.25大球。"
         ],
         "models": [
+          "deepseek",
           "kimi",
           "New API · gpt-6.2-sol"
         ]
@@ -115,7 +57,7 @@
       },
       "status": "pass",
       "pick": null,
-      "reason": "缺少同一机构的初盘和最新双边水位，或水位快照已过期。",
+      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
       "expires_at": "2026-12-20T16:31:28.736947+00:00",
       "extra_status": "voted"
     },
@@ -147,12 +89,14 @@
         "line": 2.0,
         "confidence": "pass",
         "reasons": [
-          "New API 选择观望。皇马虽近况占优，但客让两球须净胜至少三球才能赢盘，现有客场数据不足以支持深盘，大小球水位变动也有限。",
-          "[deepseek] 皇马近期攻防明显强于拉科，场均净胜约1.8球，盘口维持两球但客队水位走低至0.88，存在客队让球方向价值。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
+          "New API 选择观望。皇马近期攻防表现占优且客队水位下降，但客让两球门槛较高，客场胜率仅22.2%，缺少历史深盘覆盖数据支持，大小球亦无明显定价偏差，选择观望。",
+          "[deepseek] 皇马近5场攻入13球且状态明显强于拉科，客场让2球盘口虽深但客水从0.96降至0.88，机构逐步压缩皇马赔付风险，拉科主场防守漏洞较大，可关注皇马让球方向。",
+          "[kimi] 皇马近5场攻入13球且状态明显占优，客队让两球水位由0.96降至0.88获得支持，但两球深盘存在赢球走盘风险。",
+          "双模型共识（2/2 个模型同向）"
         ],
         "models": [
-          "deepseek"
+          "deepseek",
+          "kimi"
         ]
       },
       "quote": {
@@ -198,18 +142,20 @@
         "models": []
       },
       "ai": {
-        "market": "totals",
-        "pick": "小球（2.25）",
-        "side": "under",
-        "line": 2.25,
-        "confidence": "pass",
+        "market": "handicap",
+        "pick": "客队（平手盘）",
+        "side": "away",
+        "line": 0.0,
+        "confidence": "watch",
         "reasons": [
-          "New API 选择观望。主队由让0.25退至平手后水位更低，不宜仅凭退盘追客；大小球维持2.25且水位微调，双方近五场场均总进球差异较大，又无交锋样本佐证，暂不出手。",
-          "[kimi] 吉马良斯近5场场均总进球仅1.6，圣克拉拉也只有2.6，2.25球小球持续低水，支持低比分方向。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
+          "New API 与已有模型方向一致，信号不足时只关注。",
+          "New API：亚盘 客队（平手盘）。",
+          "[New API · gpt-6.2-sol] 看好吉马良斯平手盘，主队由让0.25球退至平手反映让球优势减弱，吉马良斯客场胜率66.7%且近期场均仅失0.8球，具备客场抗衡能力，但退盘幅度有限且缺乏交锋数据，维持谨慎判断。",
+          "[kimi] 主队由让0.25退至平手显示让步支撑减弱，吉马良斯客场胜率约66.7%且近5场仅失4球，平手盘客队具备一定防守价值。"
         ],
         "models": [
-          "kimi"
+          "kimi",
+          "New API · gpt-6.2-sol"
         ]
       },
       "quote": {
@@ -229,22 +175,22 @@
       },
       "status": "pass",
       "pick": null,
-      "reason": "第三路模型明确选择观望。",
+      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
       "expires_at": "2026-12-20T16:31:32.696654+00:00",
-      "extra_status": "pass"
+      "extra_status": "voted"
     }
   ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
     "status": "ok",
-    "requested": 4,
+    "requested": 3,
     "picks": 2,
-    "abstentions": 2,
-    "reviewed": 4,
+    "abstentions": 1,
+    "reviewed": 3,
     "errors": {},
-    "batches": 2,
+    "batches": 1,
     "retries": 0,
-    "attempts": 2
+    "attempts": 1
   }
 }

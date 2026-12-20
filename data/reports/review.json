@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-20T19:27:36.859358+00:00",
-  "total_missed": 69,
+  "generated_at": "2026-12-20T19:33:05.071029+00:00",
+  "total_missed": 70,
   "days": [
+    {
+      "date": "2026-12-21",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "greeksl",
+          "home": "阿里斯",
+          "away": "AEK雅典",
+          "kickoff": "2026-12-20T17:30:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "客队（让 0.75）",
+          "side": "away",
+          "line": 0.75,
+          "score": 81.5,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 0,
+          "away_goals": 0,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终 0-0，推荐侧相对盘口 -0.75 球（未打穿）"
+          ],
+          "note": "客队（让 0.75） · 最终 0-0（客队净胜 0），未打穿",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "handicap",
+                "side": "away",
+                "line": 0.75,
+                "score": 85,
+                "confidence": "strong",
+                "reason": "AEK雅典近期5战全胜且火力强，盘口从受让0.5升至受让0.75配合客队高水，主队走弱信号明确，看好AEK客场赢盘。"
+              },
+              "kimi": {
+                "market": "handicap",
+                "side": "away",
+                "line": 0.75,
+                "score": 78,
+                "confidence": "strong",
+                "reason": "AEK雅典五连胜场均2.6球，盘口由主受让0.5升至0.75明确力挺客队，客队让0.75值得跟进"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] AEK雅典近期5战全胜且火力强，盘口从受让0.5升至受让0.75配合客队高水，主队走弱信号明确，看好AEK客场赢盘。",
+            "[kimi] AEK雅典五连胜场均2.6球，盘口由主受让0.5升至0.75明确力挺客队，客队让0.75值得跟进",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "missed": 3,

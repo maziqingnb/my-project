@@ -13,6 +13,17 @@
   {
     "competition": "seriea",
     "cls": "league",
+    "home": "Genoa",
+    "away": "Udinese",
+    "home_goals": 0,
+    "away_goals": 2,
+    "date": "2026-12-20",
+    "handicap_line": -0.25,
+    "total_line": 2.25
+  },
+  {
+    "competition": "seriea",
+    "cls": "league",
     "home": "Torino",
     "away": "Cagliari",
     "home_goals": 1,
