@@ -126,6 +126,21 @@
     "away": "Everton",
     "kickoff": "2026-12-20T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T14:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.04,
+    "handicap_away": 0.84,
+    "total_line": 2.5,
+    "over": 1.04,
+    "under": 0.82
+  },
+  {
+    "fixture_key": "epl|nottinghamforest|everton|2026-12-20",
+    "competition": "epl",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "kickoff": "2026-12-20T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:06.285823+00:00",
     "handicap_line": -0.25,
     "handicap_home": 0.83,
@@ -238,5 +253,20 @@
     "total_line": 2.25,
     "over": 0.89,
     "under": 0.99
+  },
+  {
+    "fixture_key": "epl|nottinghamforest|everton|2026-12-20",
+    "competition": "epl",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "kickoff": "2026-12-20T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T08:34:24.480203+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.99,
+    "handicap_away": 0.9,
+    "total_line": 2.25,
+    "over": 0.91,
+    "under": 0.97
   }
 ]

@@ -141,6 +141,21 @@
     "away": "Levante",
     "kickoff": "2026-12-20T17:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T17:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.08,
+    "handicap_away": 0.8,
+    "total_line": 2.25,
+    "over": 1.03,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "laliga|getafe|levante|2026-12-20",
+    "competition": "laliga",
+    "home": "Getafe",
+    "away": "Levante",
+    "kickoff": "2026-12-20T17:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T18:31:25.249068+00:00",
     "handicap_line": -0.25,
     "handicap_home": 1.09,
@@ -238,5 +253,20 @@
     "total_line": 2.25,
     "over": 0.87,
     "under": 1.01
+  },
+  {
+    "fixture_key": "laliga|getafe|levante|2026-12-20",
+    "competition": "laliga",
+    "home": "Getafe",
+    "away": "Levante",
+    "kickoff": "2026-12-20T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T08:34:23.356056+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.13,
+    "handicap_away": 0.77,
+    "total_line": 2.25,
+    "over": 0.85,
+    "under": 1.03
   }
 ]

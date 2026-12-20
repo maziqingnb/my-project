@@ -141,6 +141,21 @@
     "away": "马里迪莫",
     "kickoff": "2026-12-20T18:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T18:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.82,
+    "handicap_away": 1.06,
+    "total_line": 2.25,
+    "over": 0.82,
+    "under": 1.04
+  },
+  {
+    "fixture_key": "primeira|阿马多拉|马里迪莫|2026-12-20",
+    "competition": "primeira",
+    "home": "阿马多拉",
+    "away": "马里迪莫",
+    "kickoff": "2026-12-20T18:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T18:31:27.883528+00:00",
     "handicap_line": -0.5,
     "handicap_home": 1.01,
@@ -238,5 +253,20 @@
     "total_line": 2.5,
     "over": 0.92,
     "under": 0.94
+  },
+  {
+    "fixture_key": "primeira|阿马多拉|马里迪莫|2026-12-20",
+    "competition": "primeira",
+    "home": "阿马多拉",
+    "away": "马里迪莫",
+    "kickoff": "2026-12-20T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T08:34:16.379091+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.07,
+    "handicap_away": 0.82,
+    "total_line": 2.5,
+    "over": 1.09,
+    "under": 0.77
   }
 ]

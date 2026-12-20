@@ -58,5 +58,35 @@
     "total_line": 222.5,
     "over": 1.87,
     "under": 2.0
+  },
+  {
+    "fixture_key": "nba|torontoraptors|houstonrockets|2026-12-20",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-20T20:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-20T08:34:20.066923+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|torontoraptors|houstonrockets|2026-12-20",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-20T20:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-20T08:34:20.066923+00:00",
+    "handicap_line": 7.0,
+    "handicap_home": 2.01,
+    "handicap_away": 1.88,
+    "total_line": 222.5,
+    "over": 1.87,
+    "under": 2.0
   }
 ]
