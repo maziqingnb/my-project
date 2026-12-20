@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|memphisgrizzlies|phoenixsuns|2026-12-20",
-    "competition": "nba",
-    "home": "Memphis Grizzlies",
-    "away": "Phoenix Suns",
-    "kickoff": "2026-12-20T21:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|miamiheat|sacramentokings|2026-12-20",
     "competition": "nba",
     "home": "Miami Heat",
