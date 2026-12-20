@@ -156,6 +156,21 @@
     "away": "Atletico Madrid",
     "kickoff": "2026-12-20T15:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T15:15:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.95,
+    "handicap_away": 0.93,
+    "total_line": 2.5,
+    "over": 0.98,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "laliga|celtavigo|atleticomadrid|2026-12-20",
+    "competition": "laliga",
+    "home": "Celta Vigo",
+    "away": "Atletico Madrid",
+    "kickoff": "2026-12-20T15:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:03.318828+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.81,
@@ -298,5 +313,20 @@
     "total_line": 2.25,
     "over": 0.95,
     "under": 0.93
+  },
+  {
+    "fixture_key": "laliga|celtavigo|atleticomadrid|2026-12-20",
+    "competition": "laliga",
+    "home": "Celta Vigo",
+    "away": "Atletico Madrid",
+    "kickoff": "2026-12-20T15:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T15:01:26.008329+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.93,
+    "handicap_away": 0.96,
+    "total_line": 2.25,
+    "over": 0.98,
+    "under": 0.91
   }
 ]

@@ -156,6 +156,21 @@
     "away": "Hoffenheim",
     "kickoff": "2026-12-20T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T16:30:00+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 3.25,
+    "over": 0.96,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "bundesliga|unionberlin|hoffenheim|2026-12-20",
+    "competition": "bundesliga",
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-20T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:10.772513+00:00",
     "handicap_line": 0.75,
     "handicap_home": 0.86,
@@ -298,5 +313,20 @@
     "total_line": 3.5,
     "over": 1.04,
     "under": 0.84
+  },
+  {
+    "fixture_key": "bundesliga|unionberlin|hoffenheim|2026-12-20",
+    "competition": "bundesliga",
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "kickoff": "2026-12-20T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T15:01:32.729834+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.91,
+    "handicap_away": 0.98,
+    "total_line": 3.5,
+    "over": 1.06,
+    "under": 0.82
   }
 ]
