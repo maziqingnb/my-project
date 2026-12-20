@@ -298,5 +298,35 @@
     "total_line": 200.5,
     "over": 1.91,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|atlantahawks|orlandomagic|2026-12-20",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-20T00:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-20T02:07:07.578955+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.81,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|atlantahawks|orlandomagic|2026-12-20",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-20T00:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-20T02:07:07.578955+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.83,
+    "total_line": 200.5,
+    "over": 1.86,
+    "under": 1.88
   }
 ]
