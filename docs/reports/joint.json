@@ -1,196 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:39:37.874766+00:00",
+  "generated_at": "2026-12-20T18:24:20.938156+00:00",
   "matches": [
-    {
-      "fixture_key": "seriea|genoa|udinese|2026-12-20",
-      "competition_name": "意大利甲级联赛",
-      "market": "totals",
-      "home": "Genoa",
-      "away": "Udinese",
-      "kickoff": "2026-12-20T17:00:00+00:00",
-      "rule": null,
-      "ai": {
-        "market": "totals",
-        "pick": "小球（2.25）",
-        "side": "under",
-        "line": 2.25,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。小球水位从0.91降至0.78，但双方近5场场均总进球均不低于3球，且缺少交锋样本，低水小球未见明确价值。",
-          "[kimi] 大球水位从0.95大幅升至1.11、小球压至0.78，资金明显看小，2.25低线下小球方向价值清晰",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T17:00:00+00:00",
-        "last_at": "2026-12-20T15:01:28.142844+00:00",
-        "first": [
-          2.25,
-          0.95,
-          0.91
-        ],
-        "last": [
-          2.25,
-          1.11,
-          0.78
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "第三路模型明确选择观望。",
-      "expires_at": "2026-12-20T16:31:28.142844+00:00",
-      "extra_status": "pass"
-    },
-    {
-      "fixture_key": "greeksl|阿里斯|aek雅典|2026-12-20",
-      "competition_name": "希腊超级联赛",
-      "market": "totals",
-      "home": "阿里斯",
-      "away": "AEK雅典",
-      "kickoff": "2026-12-20T17:30:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（2.25）",
-        "side": "over",
-        "line": 2.25,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 降盘 2.5->2.25（看小）",
-          "大球水位平稳",
-          "主队近5场场均总进球 2.2",
-          "客队近5场场均总进球 3.2"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（让 0.75）",
-        "side": "away",
-        "line": 0.75,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。AEK虽近5场全胜，但给定客场胜率仅约17%、交锋仅1场，阿里斯受让加深至0.75后，支持AEK穿盘的依据不足。",
-          "[deepseek] AEK雅典近期5战全胜且火力强，盘口从受让0.5升至受让0.75配合客队高水，主队走弱信号明确，看好AEK客场赢盘。",
-          "[kimi] AEK雅典五连胜场均2.6球，盘口由主受让0.5升至0.75明确力挺客队，客队让0.75值得跟进",
-          "双模型共识（2/2 个模型同向）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T17:28:15.028919+00:00",
-        "last_at": "2026-12-20T15:01:34.486907+00:00",
-        "first": [
-          2.5,
-          0.82,
-          0.98
-        ],
-        "last": [
-          2.25,
-          0.82,
-          1.04
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "第三路模型明确选择观望。",
-      "expires_at": "2026-12-20T16:31:34.486907+00:00",
-      "extra_status": "pass"
-    },
-    {
-      "fixture_key": "laliga|getafe|levante|2026-12-20",
-      "competition_name": "西班牙甲级联赛",
-      "market": "handicap",
-      "home": "Getafe",
-      "away": "Levante",
-      "kickoff": "2026-12-20T17:30:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "主队（让 0.25）",
-        "side": "home",
-        "line": -0.25,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队降水 1.09->0.98",
-          "主队近5场 0胜1平4负，场均进0.0/失2.0",
-          "客队近5场 0胜3平2负，场均进1.2/失1.8"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T17:28:04.609481+00:00",
-        "last_at": "2026-12-20T15:01:28.473291+00:00",
-        "first": [
-          -0.25,
-          1.09,
-          0.79
-        ],
-        "last": [
-          -0.25,
-          0.98,
-          0.91
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "第三路模型明确选择观望。",
-      "expires_at": "2026-12-20T16:31:28.473291+00:00",
-      "extra_status": "pass"
-    },
-    {
-      "fixture_key": "primeira|阿马多拉|马里迪莫|2026-12-20",
-      "competition_name": "葡萄牙超级联赛",
-      "market": "totals",
-      "home": "阿马多拉",
-      "away": "马里迪莫",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "rule": null,
-      "ai": {
-        "market": "totals",
-        "pick": "大球（2.25）",
-        "side": "over",
-        "line": 2.25,
-        "confidence": "watch",
-        "reasons": [
-          "仅 New API 给出方向，缺少已有模型的确认。",
-          "[New API · gpt-6.2-sol] 两队近5场场均总进球分别为3.2和3.6，马里迪莫场均失2.8球，降至2.25后倾向大球，但0.84的水位压缩了回报。",
-          "单模型判断"
-        ],
-        "models": [
-          "New API · gpt-6.2-sol"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T17:28:08.029164+00:00",
-        "last_at": "2026-12-20T15:01:31.067535+00:00",
-        "first": [
-          2.5,
-          0.96,
-          0.9
-        ],
-        "last": [
-          2.25,
-          0.84,
-          1.02
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T16:31:31.067535+00:00",
-      "extra_status": "voted"
-    },
     {
       "fixture_key": "bundesliga|schalke04|borussiamonchengladbach|2026-12-20",
       "competition_name": "德国甲级联赛",
@@ -221,8 +31,8 @@
         "reasons": [
           "New API 与已有模型方向一致，信号不足时只关注。",
           "New API：亚盘 客队（受让 0.25）。",
-          "[New API · gpt-6.2-sol] 主队让球盘不变时，门兴受让水位由0.98降至0.80，加上沙尔克在给定主场样本中未胜，倾向门兴受让，但门兴近5场无胜限制了信心。",
-          "[kimi] 沙尔克主场胜率为零且主队水位0.9升至1.09被明显看衰，门兴客场胜率七成，受让0.25下客队更稳"
+          "[New API · gpt-6.2-sol] 看门兴受让，客水从0.98降至0.80，主客场胜率对比也偏向门兴，但客队近五场未胜，信心有限。",
+          "[kimi] 沙尔克让平半却大幅升水、门兴受让方降至低水，且门兴客场胜率约71%，倾向客队受让不败。"
         ],
         "models": [
           "kimi",
@@ -280,8 +90,8 @@
         "reasons": [
           "New API 与已有模型方向一致，信号不足时只关注。",
           "New API：亚盘 主队（平手盘）。",
-          "[New API · gpt-6.2-sol] 看好亚特兰大平手盘，主队近五场3胜2平、场均进2.4球，对比那不勒斯同期仅1胜、场均进0.6球，且主队水位由0.90降至0.86。",
-          "[kimi] 亚特兰大近五轮不败场均2.4球，平手盘主队降水0.9至0.86获支持，那不勒斯进攻疲软，主队平手值得看好"
+          "[New API · gpt-6.2-sol] 看亚特兰大平手，主队近五场3胜2平而那不勒斯同期仅1胜，主水从0.90小幅降至0.86，方向与近况一致。",
+          "[kimi] 亚特兰大近5场不败且场均进2.4球，平手盘主队降水而那不勒斯近5场仅进3球，主队平手更有价值。"
         ],
         "models": [
           "kimi",
@@ -337,14 +147,12 @@
         "line": 2.0,
         "confidence": "pass",
         "reasons": [
-          "New API 选择观望。皇马近况占优且客队降水，但客让两球须净胜三球才能全赢，现有数据不足以支持追入深盘。",
-          "[deepseek] 皇马状态与攻防明显优于拉科，客让2球虽深但水位走低有控赔迹象，看好皇马赢下深盘。",
-          "[kimi] 皇马近五轮场均2.6球且客队水位0.96降至0.88获资金支持，拉科鲁尼亚防守场均失2球，客队让两球可小注跟进",
-          "双模型共识（2/2 个模型同向）"
+          "New API 选择观望。皇马虽近况占优，但客让两球须净胜至少三球才能赢盘，现有客场数据不足以支持深盘，大小球水位变动也有限。",
+          "[deepseek] 皇马近期攻防明显强于拉科，场均净胜约1.8球，盘口维持两球但客队水位走低至0.88，存在客队让球方向价值。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
         ],
         "models": [
-          "deepseek",
-          "kimi"
+          "deepseek"
         ]
       },
       "quote": {
@@ -389,7 +197,21 @@
         ],
         "models": []
       },
-      "ai": null,
+      "ai": {
+        "market": "totals",
+        "pick": "小球（2.25）",
+        "side": "under",
+        "line": 2.25,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。主队由让0.25退至平手后水位更低，不宜仅凭退盘追客；大小球维持2.25且水位微调，双方近五场场均总进球差异较大，又无交锋样本佐证，暂不出手。",
+          "[kimi] 吉马良斯近5场场均总进球仅1.6，圣克拉拉也只有2.6，2.25球小球持续低水，支持低比分方向。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
       "quote": {
         "bookmaker": "crown",
         "first_at": "2026-12-19T17:28:08.029181+00:00",
@@ -416,13 +238,13 @@
     "provider": "New API",
     "model": "gpt-6.2-sol",
     "status": "ok",
-    "requested": 9,
-    "picks": 3,
-    "abstentions": 6,
-    "reviewed": 9,
+    "requested": 4,
+    "picks": 2,
+    "abstentions": 2,
+    "reviewed": 4,
     "errors": {},
-    "batches": 3,
+    "batches": 2,
     "retries": 0,
-    "attempts": 3
+    "attempts": 2
   }
 }

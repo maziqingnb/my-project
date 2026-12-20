@@ -2,6 +2,39 @@
   {
     "competition": "greeksl",
     "cls": "league",
+    "home": "OFI克里特",
+    "away": "卡拉玛达",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-20",
+    "handicap_line": -0.75,
+    "total_line": 2.5
+  },
+  {
+    "competition": "greeksl",
+    "cls": "league",
+    "home": "奥林匹亚科斯",
+    "away": "帕纳多里高斯",
+    "home_goals": 4,
+    "away_goals": 0,
+    "date": "2026-12-20",
+    "handicap_line": -2.5,
+    "total_line": 3.25
+  },
+  {
+    "competition": "greeksl",
+    "cls": "league",
+    "home": "帕纳辛纳科斯",
+    "away": "伊拉克里斯",
+    "home_goals": 3,
+    "away_goals": 1,
+    "date": "2026-12-20",
+    "handicap_line": -2.0,
+    "total_line": 3.25
+  },
+  {
+    "competition": "greeksl",
+    "cls": "league",
     "home": "Asteras Tripoli",
     "away": "PAOK",
     "home_goals": 1,

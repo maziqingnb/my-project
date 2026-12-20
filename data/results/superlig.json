@@ -46,6 +46,17 @@
   {
     "competition": "superlig",
     "cls": "league",
+    "home": "贝西克塔斯",
+    "away": "里泽体育",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-12-20",
+    "handicap_line": -1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "superlig",
+    "cls": "league",
     "home": "Istanbul Basaksehir",
     "away": "Erzurum BB",
     "home_goals": 1,

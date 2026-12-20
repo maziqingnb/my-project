@@ -178,5 +178,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|miamiheat|sacramentokings|2026-12-20",
+    "competition": "nba",
+    "home": "Miami Heat",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-20T23:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-20T18:23:19.864045+00:00",
+    "handicap_line": -13.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.98,
+    "total_line": 232.0,
+    "over": 1.87,
+    "under": 2.02
+  },
+  {
+    "fixture_key": "nba|miamiheat|sacramentokings|2026-12-20",
+    "competition": "nba",
+    "home": "Miami Heat",
+    "away": "Sacramento Kings",
+    "kickoff": "2026-12-20T23:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-20T18:23:19.864045+00:00",
+    "handicap_line": -13.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

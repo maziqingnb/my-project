@@ -2,6 +2,17 @@
   {
     "competition": "primeira",
     "cls": "league",
+    "home": "葡萄牙国民",
+    "away": "摩里伦斯",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-20",
+    "handicap_line": 0.0,
+    "total_line": 2.25
+  },
+  {
+    "competition": "primeira",
+    "cls": "league",
     "home": "Alverca",
     "away": "Gil Vicente",
     "home_goals": 0,
