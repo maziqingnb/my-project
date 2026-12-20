@@ -111,6 +111,21 @@
     "away": "帕纳多里高斯",
     "kickoff": "2026-12-20T15:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T15:00:00+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.82,
+    "total_line": 3.25,
+    "over": 0.84,
+    "under": 0.96
+  },
+  {
+    "fixture_key": "greeksl|奥林匹亚科斯|帕纳多里高斯|2026-12-20",
+    "competition": "greeksl",
+    "home": "奥林匹亚科斯",
+    "away": "帕纳多里高斯",
+    "kickoff": "2026-12-20T15:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:10.824383+00:00",
     "handicap_line": -2.5,
     "handicap_home": 0.88,
@@ -208,5 +223,20 @@
     "total_line": 3.25,
     "over": 0.84,
     "under": 0.96
+  },
+  {
+    "fixture_key": "greeksl|奥林匹亚科斯|帕纳多里高斯|2026-12-20",
+    "competition": "greeksl",
+    "home": "奥林匹亚科斯",
+    "away": "帕纳多里高斯",
+    "kickoff": "2026-12-20T15:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T06:20:41.439991+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 3.25,
+    "over": 1.08,
+    "under": 0.78
   }
 ]

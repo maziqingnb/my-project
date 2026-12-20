@@ -111,6 +111,21 @@
     "away": "Crystal Palace",
     "kickoff": "2026-12-20T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T14:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 2.5,
+    "over": 1.01,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "epl|sunderland|crystalpalace|2026-12-20",
+    "competition": "epl",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-20T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:06.285883+00:00",
     "handicap_line": -0.25,
     "handicap_home": 1.03,
@@ -208,5 +223,20 @@
     "total_line": 2.5,
     "over": 1.06,
     "under": 0.82
+  },
+  {
+    "fixture_key": "epl|sunderland|crystalpalace|2026-12-20",
+    "competition": "epl",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "kickoff": "2026-12-20T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T06:20:26.036979+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 1.11,
+    "handicap_away": 0.79,
+    "total_line": 2.25,
+    "over": 0.83,
+    "under": 1.05
   }
 ]

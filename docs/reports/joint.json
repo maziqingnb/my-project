@@ -1,10 +1,127 @@
 {
-  "generated_at": "2026-12-20T00:58:49.551036+00:00",
-  "matches": [],
+  "generated_at": "2026-12-20T06:21:09.830067+00:00",
+  "matches": [
+    {
+      "fixture_key": "superlig|根克勒比利吉|科鲁姆|2026-12-20",
+      "competition_name": "土耳其超级联赛",
+      "market": "totals",
+      "home": "根克勒比利吉",
+      "away": "科鲁姆",
+      "kickoff": "2026-12-20T10:30:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 0.87->0.91",
+          "主队近5场场均总进球 2.2",
+          "客队近5场场均总进球 3.8"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（平手盘）",
+        "side": "home",
+        "line": 0.0,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。科鲁姆近五场全败且丢了17球，但根克勒比利吉同期也只赢一场，平手盘主队仅小幅降水，暂未见明确价值。",
+          "[deepseek] 客队近期5连败且防守崩盘，场均失3.4球；初盘平手但临场主队小幅降水，给予主队一定支撑，小博主队不败。",
+          "[kimi] 科鲁姆近5场全败且场均失3.4球，平手盘下主队水位由0.97降至0.95，支持根克勒比利吉主场不败方向。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-19T10:30:00+00:00",
+        "last_at": "2026-12-20T06:20:37.867306+00:00",
+        "first": [
+          2.5,
+          0.87,
+          0.93
+        ],
+        "last": [
+          2.5,
+          0.91,
+          0.96
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
+      "expires_at": "2026-12-20T07:50:37.867306+00:00"
+    },
+    {
+      "fixture_key": "seriea|fiorentina|bologna|2026-12-20",
+      "competition_name": "意大利甲级联赛",
+      "market": "handicap",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "kickoff": "2026-12-20T11:30:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（让 0.25）",
+        "side": "home",
+        "line": -0.25,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队降水 1.05->0.88",
+          "主队近5场 1胜1平3负，场均进1.0/失1.6",
+          "客队近5场 2胜2平1负，场均进1.0/失0.8"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（受让 0.25）",
+        "side": "away",
+        "line": -0.25,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。佛罗伦萨让0.25球的主队水位从1.05降至0.88，但博洛尼亚近五场战绩和防守均更好，盘口与近况信号相左，选择观望。",
+          "[kimi] 佛罗伦萨近5场仅1胜且主场胜率偏低，博洛尼亚同期2胜2平1负、场均失球仅0.8，受让0.25下客队更有保护。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-19T11:30:00+00:00",
+        "last_at": "2026-12-20T06:20:32.957249+00:00",
+        "first": [
+          -0.25,
+          1.05,
+          0.83
+        ],
+        "last": [
+          -0.25,
+          0.88,
+          1.01
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
+      "expires_at": "2026-12-20T07:50:32.957249+00:00"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 2,
+    "picks": 0,
+    "abstentions": 2
   }
 }

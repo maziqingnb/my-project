@@ -111,6 +111,21 @@
     "away": "卡拉玛达",
     "kickoff": "2026-12-20T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T16:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.96,
+    "handicap_away": 0.86,
+    "total_line": 2.5,
+    "over": 0.81,
+    "under": 0.99
+  },
+  {
+    "fixture_key": "greeksl|ofi克里特|卡拉玛达|2026-12-20",
+    "competition": "greeksl",
+    "home": "OFI克里特",
+    "away": "卡拉玛达",
+    "kickoff": "2026-12-20T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:12.164732+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.96,
@@ -208,5 +223,20 @@
     "total_line": 2.5,
     "over": 0.81,
     "under": 0.99
+  },
+  {
+    "fixture_key": "greeksl|ofi克里特|卡拉玛达|2026-12-20",
+    "competition": "greeksl",
+    "home": "OFI克里特",
+    "away": "卡拉玛达",
+    "kickoff": "2026-12-20T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T06:20:42.580400+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.07,
+    "handicap_away": 0.81,
+    "total_line": 2.5,
+    "over": 1.12,
+    "under": 0.75
   }
 ]
