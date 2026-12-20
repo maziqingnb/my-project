@@ -5,30 +5,46 @@ on:
     # 每小时第 17 分钟同步并完整分析，错开整点和半点的临场提醒
     - cron: "17 * * * *"
   workflow_dispatch: {}
+  # Only scheduled, successful, same-repository runs on main are eligible.
+  workflow_run:
+    workflows: ["Pre-match Alerts", "Live Scores & Real-time Settle", "Bug Check (every 30 min)"]
+    branches: [main]
+    types: [completed]
 
 permissions:
   contents: write
 
-# 多个工作流（analyze/live/prematch/review）都会向 main 提交 data/ docs/reports/，
-# 并发提交会 push 冲突导致 commit 步骤失败。用同一 concurrency group 串行化，避免互相踩踏。
-concurrency:
-  group: data-commit
-  cancel-in-progress: false
-
 jobs:
   analyze:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.event == 'schedule' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.conclusion == 'success')
+    concurrency:
+      group: data-commit
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check the latest report inside the data lock
+        id: hourly
+        run: python3 src/hourly.py
 
       - uses: actions/setup-python@v5
+        if: steps.hourly.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Install dependencies
+        if: steps.hourly.outputs.run == 'true'
         run: pip install -r requirements.txt
 
       - name: Sync & analyze
+        if: steps.hourly.outputs.run == 'true'
         env:
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -40,12 +56,14 @@ jobs:
           python src/main.py analyze
 
       - name: Notify via WeChat
+        if: steps.hourly.outputs.run == 'true'
         env:
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
           SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
         run: python src/main.py notify
 
       - name: Commit data & report
+        if: steps.hourly.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
