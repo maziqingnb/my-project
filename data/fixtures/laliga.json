@@ -1,15 +1,5 @@
 [
   {
-    "key": "laliga|rayovallecano|malaga|2026-12-20",
-    "competition": "laliga",
-    "home": "Rayo Vallecano",
-    "away": "Malaga",
-    "kickoff": "2026-12-20T13:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "laliga|celtavigo|atleticomadrid|2026-12-20",
     "competition": "laliga",
     "home": "Celta Vigo",

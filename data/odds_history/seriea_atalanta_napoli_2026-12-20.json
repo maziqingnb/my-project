@@ -171,6 +171,21 @@
     "away": "Napoli",
     "kickoff": "2026-12-20T19:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T19:45:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.87,
+    "handicap_away": 1.01,
+    "total_line": 3.25,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "seriea|atalanta|napoli|2026-12-20",
+    "competition": "seriea",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "kickoff": "2026-12-20T19:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T20:27:00.523517+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.87,
@@ -268,5 +283,20 @@
     "total_line": 3.25,
     "over": 0.85,
     "under": 1.03
+  },
+  {
+    "fixture_key": "seriea|atalanta|napoli|2026-12-20",
+    "competition": "seriea",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "kickoff": "2026-12-20T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T13:20:47.204658+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.86,
+    "handicap_away": 1.03,
+    "total_line": 3.25,
+    "over": 0.82,
+    "under": 1.06
   }
 ]

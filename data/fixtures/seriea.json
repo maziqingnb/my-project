@@ -1,15 +1,5 @@
 [
   {
-    "key": "seriea|fiorentina|bologna|2026-12-20",
-    "competition": "seriea",
-    "home": "Fiorentina",
-    "away": "Bologna",
-    "kickoff": "2026-12-20T11:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|torino|cagliari|2026-12-20",
     "competition": "seriea",
     "home": "Torino",

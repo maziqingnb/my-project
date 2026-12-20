@@ -141,6 +141,21 @@
     "away": "Cagliari",
     "kickoff": "2026-12-20T14:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-19T14:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.84,
+    "handicap_away": 1.04,
+    "total_line": 2.5,
+    "over": 1.01,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "seriea|torino|cagliari|2026-12-20",
+    "competition": "seriea",
+    "home": "Torino",
+    "away": "Cagliari",
+    "kickoff": "2026-12-20T14:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-19T17:28:01.600066+00:00",
     "handicap_line": -0.5,
     "handicap_home": 1.02,
@@ -268,5 +283,20 @@
     "total_line": 2.25,
     "over": 0.87,
     "under": 1.01
+  },
+  {
+    "fixture_key": "seriea|torino|cagliari|2026-12-20",
+    "competition": "seriea",
+    "home": "Torino",
+    "away": "Cagliari",
+    "kickoff": "2026-12-20T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-20T13:20:44.518826+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.82,
+    "handicap_away": 1.07,
+    "total_line": 2.25,
+    "over": 0.9,
+    "under": 0.99
   }
 ]
