@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T16:09:27.916249+00:00",
+  "generated_at": "2026-12-20T16:38:21.937492+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 1,
+  "total": 3,
   "stats": {
     "overall": {
       "counts": {
@@ -301,6 +301,254 @@
   },
   "recommendations": [
     {
+      "fixture_key": "greeksl|阿里斯|aek雅典|2026-12-20",
+      "competition": "greeksl",
+      "home": "阿里斯",
+      "away": "AEK雅典",
+      "kickoff": "2026-12-20T17:30:00",
+      "market": "handicap",
+      "pick": "客队（让 0.75）",
+      "side": "away",
+      "confidence": "strong",
+      "score": 81.5,
+      "line": 0.75,
+      "reasons": [
+        "[deepseek] AEK雅典近期5战全胜且火力强，盘口从受让0.5升至受让0.75配合客队高水，主队走弱信号明确，看好AEK客场赢盘。",
+        "[kimi] AEK雅典五连胜场均2.6球，盘口由主受让0.5升至0.75明确力挺客队，客队让0.75值得跟进",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "handicap",
+            "side": "away",
+            "line": 0.75,
+            "score": 85,
+            "confidence": "strong",
+            "reason": "AEK雅典近期5战全胜且火力强，盘口从受让0.5升至受让0.75配合客队高水，主队走弱信号明确，看好AEK客场赢盘。"
+          },
+          "kimi": {
+            "market": "handicap",
+            "side": "away",
+            "line": 0.75,
+            "score": 78,
+            "confidence": "strong",
+            "reason": "AEK雅典五连胜场均2.6球，盘口由主受让0.5升至0.75明确力挺客队，客队让0.75值得跟进"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-19T17:28:15.028919+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T17:30:00+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T18:31:31.308932+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T20:27:06.072414+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T22:09:58.514374+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-19T23:18:29.402704+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-20T00:58:38.563860+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-20T02:07:13.962395+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.0,
+          "handicap_away": 0.82,
+          "total_line": 2.5,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-20T06:20:42.580458+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.03,
+          "handicap_away": 0.85,
+          "total_line": 2.5,
+          "over": 1.08,
+          "under": 0.78
+        },
+        {
+          "ts": "2026-12-20T08:34:27.238426+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 1.03,
+          "handicap_away": 0.85,
+          "total_line": 2.5,
+          "over": 1.11,
+          "under": 0.76
+        },
+        {
+          "ts": "2026-12-20T13:20:50.998668+00:00",
+          "handicap_line": 0.75,
+          "handicap_home": 0.83,
+          "handicap_away": 1.05,
+          "total_line": 2.25,
+          "over": 0.86,
+          "under": 1.0
+        },
+        {
+          "ts": "2026-12-20T15:01:34.486907+00:00",
+          "handicap_line": 0.75,
+          "handicap_home": 0.83,
+          "handicap_away": 1.05,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 1.04
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "希腊超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 2.473753636944444,
+      "prematch": false,
+      "result": {
+        "settled": false
+      }
+    },
+    {
       "fixture_key": "greeksl|帕纳辛纳科斯|伊拉克里斯|2026-12-20",
       "competition": "greeksl",
       "home": "帕纳辛纳科斯",
@@ -470,6 +718,254 @@
       "sport": "football",
       "lead_hours": 0.4739093147222222,
       "prematch": true,
+      "result": {
+        "settled": false
+      }
+    },
+    {
+      "fixture_key": "laliga|deportivolacoruna|realmadrid|2026-12-20",
+      "competition": "laliga",
+      "home": "Deportivo La Coruna",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-20T20:00:00",
+      "market": "handicap",
+      "pick": "客队（让 2）",
+      "side": "away",
+      "confidence": "strong",
+      "score": 68.0,
+      "line": 2.0,
+      "reasons": [
+        "[deepseek] 皇马状态与攻防明显优于拉科，客让2球虽深但水位走低有控赔迹象，看好皇马赢下深盘。",
+        "[kimi] 皇马近五轮场均2.6球且客队水位0.96降至0.88获资金支持，拉科鲁尼亚防守场均失2球，客队让两球可小注跟进",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "handicap",
+            "side": "away",
+            "line": 2.0,
+            "score": 72,
+            "confidence": "watch",
+            "reason": "皇马状态与攻防明显优于拉科，客让2球虽深但水位走低有控赔迹象，看好皇马赢下深盘。"
+          },
+          "kimi": {
+            "market": "handicap",
+            "side": "away",
+            "line": 2,
+            "score": 64,
+            "confidence": "watch",
+            "reason": "皇马近五轮场均2.6球且客队水位0.96降至0.88获资金支持，拉科鲁尼亚防守场均失2球，客队让两球可小注跟进"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-19T17:28:04.826478+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-19T18:31:25.678981+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:00:00+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.98,
+          "total_line": 3.5,
+          "over": 0.99,
+          "under": 0.87
+        },
+        {
+          "ts": "2026-12-19T20:26:58.876344+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-19T22:09:54.216686+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-19T23:18:25.147467+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-20T00:58:36.942103+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-20T02:07:09.730719+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 0.92,
+          "handicap_away": 0.96,
+          "total_line": 3.5,
+          "over": 0.92,
+          "under": 0.96
+        },
+        {
+          "ts": "2026-12-20T06:20:32.300116+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 1.0,
+          "handicap_away": 0.89,
+          "total_line": 3.5,
+          "over": 0.9,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-20T08:34:24.131781+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 1.03,
+          "handicap_away": 0.86,
+          "total_line": 3.5,
+          "over": 0.9,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-20T13:20:46.814896+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 1.02,
+          "handicap_away": 0.87,
+          "total_line": 3.5,
+          "over": 0.9,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-20T15:01:29.523222+00:00",
+          "handicap_line": 2.0,
+          "handicap_home": 1.01,
+          "handicap_away": 0.88,
+          "total_line": 3.5,
+          "over": 0.88,
+          "under": 1.0
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 4.9751324383333335,
+      "prematch": false,
       "result": {
         "settled": false
       }

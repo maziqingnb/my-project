@@ -1,45 +1,5 @@
 [
   {
-    "key": "greeksl|奥林匹亚科斯|帕纳多里高斯|2026-12-20",
-    "competition": "greeksl",
-    "home": "奥林匹亚科斯",
-    "away": "帕纳多里高斯",
-    "kickoff": "2026-12-20T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "greeksl|帕纳辛纳科斯|伊拉克里斯|2026-12-20",
-    "competition": "greeksl",
-    "home": "帕纳辛纳科斯",
-    "away": "伊拉克里斯",
-    "kickoff": "2026-12-20T15:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "greeksl|ofi克里特|卡拉玛达|2026-12-20",
-    "competition": "greeksl",
-    "home": "OFI克里特",
-    "away": "卡拉玛达",
-    "kickoff": "2026-12-20T16:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "greeksl|阿里斯|aek雅典|2026-12-20",
-    "competition": "greeksl",
-    "home": "阿里斯",
-    "away": "AEK雅典",
-    "kickoff": "2026-12-20T17:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
     "competition": "greeksl",
     "home": "奥林匹亚科斯",

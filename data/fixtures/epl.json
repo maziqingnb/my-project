@@ -1,45 +1,5 @@
 [
   {
-    "key": "epl|brighton|ipswichtown|2026-12-20",
-    "competition": "epl",
-    "home": "Brighton",
-    "away": "Ipswich Town",
-    "kickoff": "2026-12-20T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|nottinghamforest|everton|2026-12-20",
-    "competition": "epl",
-    "home": "Nottingham Forest",
-    "away": "Everton",
-    "kickoff": "2026-12-20T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|sunderland|crystalpalace|2026-12-20",
-    "competition": "epl",
-    "home": "Sunderland",
-    "away": "Crystal Palace",
-    "kickoff": "2026-12-20T14:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|arsenal|manchesterunited|2026-12-20",
-    "competition": "epl",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "kickoff": "2026-12-20T16:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|chelsea|astonvilla|2026-12-21",
     "competition": "epl",
     "home": "Chelsea",
@@ -115,6 +75,36 @@
     "home": "Newcastle United",
     "away": "Manchester City",
     "kickoff": "2026-12-26T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|coventrycity|chelsea|2026-12-27",
+    "competition": "epl",
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "kickoff": "2026-12-27T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|manchesterunited|nottinghamforest|2026-12-27",
+    "competition": "epl",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "kickoff": "2026-12-27T16:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|crystalpalace|arsenal|2026-12-27",
+    "competition": "epl",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "kickoff": "2026-12-27T19:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

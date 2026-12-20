@@ -1,644 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:23:33.351425+00:00",
+  "generated_at": "2026-12-20T16:39:37.874766+00:00",
   "matches": [
-    {
-      "fixture_key": "epl|brighton|ipswichtown|2026-12-20",
-      "competition_name": "英格兰超级联赛",
-      "market": "totals",
-      "home": "Brighton",
-      "away": "Ipswich Town",
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "小球（3）",
-        "side": "under",
-        "line": 3.0,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 盘口不变",
-          "大球降水 0.89->0.83",
-          "主队近5场场均总进球 1.2",
-          "客队近5场场均总进球 2.8"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "主队（让 1.75）",
-        "side": "home",
-        "line": -1.75,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 升盘至主让1.75且主队水位1.07，市场强化布莱顿，客队近5轮仅1平4负丢11球，主队主场具备压制力，但深盘升水存在阻上风险，轻仓看主队打出。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T14:00:00+00:00",
-        "last_at": "2026-12-20T13:20:37.113485+00:00",
-        "first": [
-          3.0,
-          0.89,
-          0.97
-        ],
-        "last": [
-          3.0,
-          0.83,
-          1.06
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
-      "expires_at": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "fixture_key": "epl|nottinghamforest|everton|2026-12-20",
-      "competition_name": "英格兰超级联赛",
-      "market": "handicap",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（受让 0.25）",
-        "side": "away",
-        "line": -0.25,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 降盘 -0.5->-0.25（主队走弱）",
-          "主队升水 1.04->1.06",
-          "主队近5场 1胜3平1负，场均进1.2/失1.4",
-          "客队近5场 0胜2平3负，场均进1.0/失2.2"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T14:00:00+00:00",
-        "last_at": "2026-12-20T13:20:37.119889+00:00",
-        "first": [
-          -0.5,
-          1.04,
-          0.84
-        ],
-        "last": [
-          -0.25,
-          1.06,
-          0.83
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "fixture_key": "seriea|torino|cagliari|2026-12-20",
-      "competition_name": "意大利甲级联赛",
-      "market": "totals",
-      "home": "Torino",
-      "away": "Cagliari",
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "小球（2.25）",
-        "side": "under",
-        "line": 2.25,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 降盘 2.5->2.25（看小）",
-          "大球降水 1.01->0.9",
-          "主队近5场场均总进球 3.2",
-          "客队近5场场均总进球 1.6"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T14:00:00+00:00",
-        "last_at": "2026-12-20T13:20:44.518826+00:00",
-        "first": [
-          2.5,
-          1.01,
-          0.85
-        ],
-        "last": [
-          2.25,
-          0.9,
-          0.99
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "fixture_key": "seriea|venezia|monza|2026-12-20",
-      "competition_name": "意大利甲级联赛",
-      "market": "handicap",
-      "home": "Venezia",
-      "away": "Monza",
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（受让 0.25）",
-        "side": "away",
-        "line": -0.25,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队升水 1.01->1.12",
-          "主队近5场 2胜2平1负，场均进0.8/失1.2",
-          "客队近5场 3胜0平2负，场均进1.4/失1.2"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（受让 0.25）",
-        "side": "away",
-        "line": -0.25,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 蒙扎近5轮3胜且客场拿分效率高，主队威尼斯水位从1.01升至1.12体现支撑不足，平半盘下可轻看客队。",
-          "[kimi] 蒙扎近5场3胜且客场胜率75%，受让平半下水持续走低，受让方向更有价值。",
-          "双模型共识（2/2 个模型同向）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T14:00:00+00:00",
-        "last_at": "2026-12-20T13:20:44.742575+00:00",
-        "first": [
-          -0.25,
-          1.01,
-          0.87
-        ],
-        "last": [
-          -0.25,
-          1.12,
-          0.78
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "至少一方选择观望。",
-      "expires_at": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "fixture_key": "bundesliga|freiburg|stuttgart|2026-12-20",
-      "competition_name": "德国甲级联赛",
-      "market": "totals",
-      "home": "Freiburg",
-      "away": "Stuttgart",
-      "kickoff": "2026-12-20T14:30:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（3）",
-        "side": "over",
-        "line": 3.0,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 降盘 3.25->3.0（看小）",
-          "大球升水 1.0->1.02",
-          "主队近5场场均总进球 2.8",
-          "客队近5场场均总进球 3.0"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T14:30:00+00:00",
-        "last_at": "2026-12-20T13:20:37.496330+00:00",
-        "first": [
-          3.25,
-          1.0,
-          0.86
-        ],
-        "last": [
-          3.0,
-          1.02,
-          0.86
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:30:00+00:00"
-    },
-    {
-      "fixture_key": "greeksl|奥林匹亚科斯|帕纳多里高斯|2026-12-20",
-      "competition_name": "希腊超级联赛",
-      "market": "handicap",
-      "home": "奥林匹亚科斯",
-      "away": "帕纳多里高斯",
-      "kickoff": "2026-12-20T15:00:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "主队（让 2.5）",
-        "side": "home",
-        "line": -2.5,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队降水 1.0->0.9",
-          "主队近5场 4胜1平0负，场均进1.6/失0.4",
-          "客队近5场 2胜0平3负，场均进0.8/失1.8"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T15:00:00+00:00",
-        "last_at": "2026-12-20T13:20:49.181255+00:00",
-        "first": [
-          -2.5,
-          1.0,
-          0.82
-        ],
-        "last": [
-          -2.5,
-          0.9,
-          0.98
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:50:49.181255+00:00"
-    },
-    {
-      "fixture_key": "laliga|celtavigo|atleticomadrid|2026-12-20",
-      "competition_name": "西班牙甲级联赛",
-      "market": "totals",
-      "home": "Celta Vigo",
-      "away": "Atletico Madrid",
-      "kickoff": "2026-12-20T15:15:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（2.25）",
-        "side": "over",
-        "line": 2.25,
-        "confidence": "strong",
-        "reasons": [
-          "大小球 降盘 2.5->2.25（看小）",
-          "大球降水 0.98->0.95",
-          "主队近5场场均总进球 2.6",
-          "客队近5场场均总进球 5.2"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（让 0.5）",
-        "side": "away",
-        "line": 0.5,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 塞尔塔近况1胜难求且近5轮丢9球，盘口稳定在客让半球但主队降水，马竞整体攻击力更强，可关注客胜方向。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T15:15:00+00:00",
-        "last_at": "2026-12-20T13:20:37.172828+00:00",
-        "first": [
-          2.5,
-          0.98,
-          0.88
-        ],
-        "last": [
-          2.25,
-          0.95,
-          0.93
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
-      "expires_at": "2026-12-20T14:50:37.172828+00:00"
-    },
-    {
-      "fixture_key": "greeksl|帕纳辛纳科斯|伊拉克里斯|2026-12-20",
-      "competition_name": "希腊超级联赛",
-      "market": "totals",
-      "home": "帕纳辛纳科斯",
-      "away": "伊拉克里斯",
-      "kickoff": "2026-12-20T15:30:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（3.25）",
-        "side": "over",
-        "line": 3.25,
-        "confidence": "strong",
-        "reasons": [
-          "大小球 盘口不变",
-          "大球升水 0.95->1.0",
-          "主队近5场场均总进球 2.8",
-          "客队近5场场均总进球 3.8"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T15:30:00+00:00",
-        "last_at": "2026-12-20T13:20:50.998561+00:00",
-        "first": [
-          3.25,
-          0.95,
-          0.85
-        ],
-        "last": [
-          3.25,
-          1.0,
-          0.86
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:50:50.998561+00:00"
-    },
-    {
-      "fixture_key": "primeira|葡萄牙国民|摩里伦斯|2026-12-20",
-      "competition_name": "葡萄牙超级联赛",
-      "market": "handicap",
-      "home": "葡萄牙国民",
-      "away": "摩里伦斯",
-      "kickoff": "2026-12-20T15:30:00+00:00",
-      "rule": null,
-      "ai": {
-        "market": "handicap",
-        "pick": "主队（平手盘）",
-        "side": "home",
-        "line": 0.0,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 葡萄牙国民主场全胜率高达八成且近期拿分能力更强，平手盘维持主水0.74低位，看好主队不败甚至小胜。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T15:30:00+00:00",
-        "last_at": "2026-12-20T13:20:39.881796+00:00",
-        "first": [
-          0.0,
-          0.76,
-          1.13
-        ],
-        "last": [
-          0.0,
-          0.74,
-          1.17
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:50:39.881796+00:00"
-    },
-    {
-      "fixture_key": "superlig|贝西克塔斯|里泽体育|2026-12-20",
-      "competition_name": "土耳其超级联赛",
-      "market": "handicap",
-      "home": "贝西克塔斯",
-      "away": "里泽体育",
-      "kickoff": "2026-12-20T16:00:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "主队（让 1.5）",
-        "side": "home",
-        "line": -1.5,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队降水 1.03->0.85",
-          "主队近5场 4胜1平0负，场均进3.4/失1.2",
-          "客队近5场 4胜0平1负，场均进2.2/失1.2"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "主队（让 1.5）",
-        "side": "home",
-        "line": -1.5,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 贝西克塔斯主场全胜且近5场轰17球，盘口维持主让1.5且主队从1.03降至0.85显著降水，机构真实防范主队大胜。",
-          "[kimi] 贝西克塔斯近5场4胜1平、场均进3.4球且主场胜率87.5%，球半盘主队水位由1.03降至0.85，支持明显。",
-          "双模型共识（2/2 个模型同向）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T16:00:00+00:00",
-        "last_at": "2026-12-20T13:20:47.756186+00:00",
-        "first": [
-          -1.5,
-          1.03,
-          0.85
-        ],
-        "last": [
-          -1.5,
-          0.85,
-          1.04
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "至少一方选择观望。",
-      "expires_at": "2026-12-20T14:50:47.756186+00:00"
-    },
-    {
-      "fixture_key": "bundesliga|unionberlin|hoffenheim|2026-12-20",
-      "competition_name": "德国甲级联赛",
-      "market": "handicap",
-      "home": "Union Berlin",
-      "away": "Hoffenheim",
-      "kickoff": "2026-12-20T16:30:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（让 0.75）",
-        "side": "away",
-        "line": 0.75,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 降盘 0.5->0.75（主队走弱）",
-          "水位平稳",
-          "主队近5场 0胜0平5负，场均进0.8/失2.6",
-          "客队近5场 2胜1平2负，场均进1.2/失1.6"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（让 0.75）",
-        "side": "away",
-        "line": 0.75,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 柏林联近期联赛5连败且攻防崩溃，霍芬海姆状态更好，盘口由客让半球升至客让0.75，降水走势支持客队。",
-          "[kimi] 柏林联合近5场全败且场均失2.6球，主场胜率仅14.3%，盘口由受让半球升至半一持续支持霍芬海姆。",
-          "双模型共识（2/2 个模型同向）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T16:30:00+00:00",
-        "last_at": "2026-12-20T13:20:42.607152+00:00",
-        "first": [
-          0.5,
-          0.94,
-          0.94
-        ],
-        "last": [
-          0.75,
-          0.92,
-          0.97
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "至少一方选择观望。",
-      "expires_at": "2026-12-20T14:50:42.607152+00:00"
-    },
-    {
-      "fixture_key": "epl|arsenal|manchesterunited|2026-12-20",
-      "competition_name": "英格兰超级联赛",
-      "market": "totals",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "kickoff": "2026-12-20T16:30:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（3.25）",
-        "side": "over",
-        "line": 3.25,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 升盘 3.0->3.25（看大）",
-          "大球升水 0.91->0.99",
-          "主队近5场场均总进球 3.4",
-          "客队近5场场均总进球 3.6"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "主队（让 1.5）",
-        "side": "home",
-        "line": -1.5,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 阿森纳主场火力稳定，曼联近期客场1平4负走势低迷，盘口升到主让1.5且主水1.01，让步力度充足，可看阿森纳方向。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T16:30:00+00:00",
-        "last_at": "2026-12-20T13:20:39.685858+00:00",
-        "first": [
-          3.0,
-          0.91,
-          0.95
-        ],
-        "last": [
-          3.25,
-          0.99,
-          0.9
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
-      "expires_at": "2026-12-20T14:50:39.685858+00:00"
-    },
-    {
-      "fixture_key": "greeksl|ofi克里特|卡拉玛达|2026-12-20",
-      "competition_name": "希腊超级联赛",
-      "market": "handicap",
-      "home": "OFI克里特",
-      "away": "卡拉玛达",
-      "kickoff": "2026-12-20T16:30:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（受让 0.75）",
-        "side": "away",
-        "line": -0.75,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "主队升水 0.96->1.04",
-          "主队近5场 2胜2平1负，场均进1.0/失0.8",
-          "客队近5场 2胜2平1负，场均进1.6/失1.2"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T16:30:00+00:00",
-        "last_at": "2026-12-20T13:20:50.998643+00:00",
-        "first": [
-          -0.75,
-          0.96,
-          0.86
-        ],
-        "last": [
-          -0.75,
-          1.04,
-          0.84
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:50:50.998643+00:00"
-    },
     {
       "fixture_key": "seriea|genoa|udinese|2026-12-20",
       "competition_name": "意大利甲级联赛",
@@ -654,8 +16,8 @@
         "line": 2.25,
         "confidence": "pass",
         "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[kimi] 盘口维持2.25而小球水位由0.91降至0.82，意甲低比分定价下小球获得明确临场支持。",
+          "New API 选择观望。小球水位从0.91降至0.78，但双方近5场场均总进球均不低于3球，且缺少交锋样本，低水小球未见明确价值。",
+          "[kimi] 大球水位从0.95大幅升至1.11、小球压至0.78，资金明显看小，2.25低线下小球方向价值清晰",
           "单模型判断（未获第二模型同向确认，降级为可关注）"
         ],
         "models": [
@@ -665,7 +27,7 @@
       "quote": {
         "bookmaker": "crown",
         "first_at": "2026-12-19T17:00:00+00:00",
-        "last_at": "2026-12-20T13:20:45.130467+00:00",
+        "last_at": "2026-12-20T15:01:28.142844+00:00",
         "first": [
           2.25,
           0.95,
@@ -673,14 +35,15 @@
         ],
         "last": [
           2.25,
-          1.06,
-          0.82
+          1.11,
+          0.78
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:50:45.130467+00:00"
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-20T16:31:28.142844+00:00",
+      "extra_status": "pass"
     },
     {
       "fixture_key": "greeksl|阿里斯|aek雅典|2026-12-20",
@@ -697,7 +60,7 @@
         "confidence": "watch",
         "reasons": [
           "大小球 降盘 2.5->2.25（看小）",
-          "大球升水 0.82->0.86",
+          "大球水位平稳",
           "主队近5场场均总进球 2.2",
           "客队近5场场均总进球 3.2"
         ],
@@ -710,18 +73,20 @@
         "line": 0.75,
         "confidence": "pass",
         "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[kimi] AEK近5场全胜、进13球仅失3球，交锋亦取胜，盘口由客让半球升至半一，客让方向明确。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
+          "New API 选择观望。AEK虽近5场全胜，但给定客场胜率仅约17%、交锋仅1场，阿里斯受让加深至0.75后，支持AEK穿盘的依据不足。",
+          "[deepseek] AEK雅典近期5战全胜且火力强，盘口从受让0.5升至受让0.75配合客队高水，主队走弱信号明确，看好AEK客场赢盘。",
+          "[kimi] AEK雅典五连胜场均2.6球，盘口由主受让0.5升至0.75明确力挺客队，客队让0.75值得跟进",
+          "双模型共识（2/2 个模型同向）"
         ],
         "models": [
+          "deepseek",
           "kimi"
         ]
       },
       "quote": {
         "bookmaker": "crown",
         "first_at": "2026-12-19T17:28:15.028919+00:00",
-        "last_at": "2026-12-20T13:20:50.998668+00:00",
+        "last_at": "2026-12-20T15:01:34.486907+00:00",
         "first": [
           2.5,
           0.82,
@@ -729,169 +94,102 @@
         ],
         "last": [
           2.25,
-          0.86,
-          1.0
+          0.82,
+          1.04
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
-      "expires_at": "2026-12-20T14:50:50.998668+00:00"
-    },
-    {
-      "fixture_key": "laliga|alaves|elche|2026-12-20",
-      "competition_name": "西班牙甲级联赛",
-      "market": "handicap",
-      "home": "Alaves",
-      "away": "Elche",
-      "kickoff": "2026-12-20T17:30:00+00:00",
-      "rule": null,
-      "ai": {
-        "market": "handicap",
-        "pick": "主队（让 0.75）",
-        "side": "home",
-        "line": -0.75,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 阿拉维斯不败率高且主场稳定，埃尔切客场连续不胜，主让0.75让步合理但主水略高，可谨慎看主队。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-19T17:28:04.106504+00:00",
-        "last_at": "2026-12-20T13:20:40.551577+00:00",
-        "first": [
-          -0.75,
-          1.03,
-          0.85
-        ],
-        "last": [
-          -0.75,
-          1.06,
-          0.83
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
-      "expires_at": "2026-12-20T14:50:40.551577+00:00"
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-20T16:31:34.486907+00:00",
+      "extra_status": "pass"
     },
     {
       "fixture_key": "laliga|getafe|levante|2026-12-20",
       "competition_name": "西班牙甲级联赛",
-      "market": "totals",
+      "market": "handicap",
       "home": "Getafe",
       "away": "Levante",
       "kickoff": "2026-12-20T17:30:00+00:00",
       "rule": {
-        "market": "totals",
-        "pick": "小球（2.25）",
-        "side": "under",
-        "line": 2.25,
+        "market": "handicap",
+        "pick": "主队（让 0.25）",
+        "side": "home",
+        "line": -0.25,
         "confidence": "watch",
         "reasons": [
-          "大小球 盘口不变",
-          "大球降水 1.03->0.83",
-          "主队近5场场均总进球 2.0",
-          "客队近5场场均总进球 3.0"
+          "亚盘 盘口不变",
+          "主队降水 1.09->0.98",
+          "主队近5场 0胜1平4负，场均进0.0/失2.0",
+          "客队近5场 0胜3平2负，场均进1.2/失1.8"
         ],
         "models": []
       },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（受让 0.25）",
-        "side": "away",
-        "line": -0.25,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 赫塔菲主场0进球5战4负，莱万特状态略稳，平半盘下主队水位走低但基本面太差，倾向客队小胜方向。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "deepseek"
-        ]
-      },
+      "ai": null,
       "quote": {
         "bookmaker": "crown",
         "first_at": "2026-12-19T17:28:04.609481+00:00",
-        "last_at": "2026-12-20T13:20:46.795103+00:00",
+        "last_at": "2026-12-20T15:01:28.473291+00:00",
         "first": [
-          2.25,
-          1.03,
-          0.85
+          -0.25,
+          1.09,
+          0.79
         ],
         "last": [
-          2.25,
-          0.83,
-          1.05
+          -0.25,
+          0.98,
+          0.91
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "原推荐与 AI 的市场、方向或开赛时间不一致。",
-      "expires_at": "2026-12-20T14:50:46.795103+00:00"
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-20T16:31:28.473291+00:00",
+      "extra_status": "pass"
     },
     {
       "fixture_key": "primeira|阿马多拉|马里迪莫|2026-12-20",
       "competition_name": "葡萄牙超级联赛",
-      "market": "handicap",
+      "market": "totals",
       "home": "阿马多拉",
       "away": "马里迪莫",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "主队（让 0.25）",
-        "side": "home",
-        "line": -0.25,
+      "rule": null,
+      "ai": {
+        "market": "totals",
+        "pick": "大球（2.25）",
+        "side": "over",
+        "line": 2.25,
         "confidence": "watch",
         "reasons": [
-          "亚盘 降盘 -0.5->-0.25（主队走弱）",
-          "主队降水 1.01->0.88",
-          "主队近5场 1胜1平3负，场均进1.4/失1.8",
-          "客队近5场 0胜0平5负，场均进0.8/失2.8"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "主队（让 0.25）",
-        "side": "home",
-        "line": -0.25,
-        "confidence": "pass",
-        "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[deepseek] 马里迪莫5连败且场均丢2.8球，阿马多拉主场拿分能力稍好，盘口退至主让平半但水位降至0.88，可轻看主队。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
+          "仅 New API 给出方向，缺少已有模型的确认。",
+          "[New API · gpt-6.2-sol] 两队近5场场均总进球分别为3.2和3.6，马里迪莫场均失2.8球，降至2.25后倾向大球，但0.84的水位压缩了回报。",
+          "单模型判断"
         ],
         "models": [
-          "deepseek"
+          "New API · gpt-6.2-sol"
         ]
       },
       "quote": {
         "bookmaker": "crown",
         "first_at": "2026-12-19T17:28:08.029164+00:00",
-        "last_at": "2026-12-20T13:20:42.634445+00:00",
+        "last_at": "2026-12-20T15:01:31.067535+00:00",
         "first": [
-          -0.5,
-          1.01,
-          0.87
+          2.5,
+          0.96,
+          0.9
         ],
         "last": [
-          -0.25,
-          0.88,
-          1.01
+          2.25,
+          0.84,
+          1.02
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "盘口与水位方向背离。",
-      "expires_at": "2026-12-20T14:50:42.634445+00:00"
+      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
+      "expires_at": "2026-12-20T16:31:31.067535+00:00",
+      "extra_status": "voted"
     },
     {
       "fixture_key": "bundesliga|schalke04|borussiamonchengladbach|2026-12-20",
@@ -908,7 +206,7 @@
         "confidence": "watch",
         "reasons": [
           "亚盘 盘口不变",
-          "主队升水 0.9->1.07",
+          "主队升水 0.9->1.09",
           "主队近5场 1胜1平3负，场均进1.0/失2.4",
           "客队近5场 0胜2平3负，场均进1.4/失2.4"
         ],
@@ -919,20 +217,22 @@
         "pick": "客队（受让 0.25）",
         "side": "away",
         "line": -0.25,
-        "confidence": "pass",
+        "confidence": "watch",
         "reasons": [
-          "New API 未给出有效方向，本场不作综合推荐。",
-          "[kimi] 沙尔克主场胜率为0且近5场失12球，门兴客场胜率71.4%，受让平半客队水位由0.98降至0.82。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
+          "New API 与已有模型方向一致，信号不足时只关注。",
+          "New API：亚盘 客队（受让 0.25）。",
+          "[New API · gpt-6.2-sol] 主队让球盘不变时，门兴受让水位由0.98降至0.80，加上沙尔克在给定主场样本中未胜，倾向门兴受让，但门兴近5场无胜限制了信心。",
+          "[kimi] 沙尔克主场胜率为零且主队水位0.9升至1.09被明显看衰，门兴客场胜率七成，受让0.25下客队更稳"
         ],
         "models": [
-          "kimi"
+          "kimi",
+          "New API · gpt-6.2-sol"
         ]
       },
       "quote": {
         "bookmaker": "crown",
         "first_at": "2026-12-19T17:28:11.623617+00:00",
-        "last_at": "2026-12-20T13:20:42.739566+00:00",
+        "last_at": "2026-12-20T15:01:33.852833+00:00",
         "first": [
           -0.25,
           0.9,
@@ -940,20 +240,189 @@
         ],
         "last": [
           -0.25,
-          1.07,
-          0.82
+          1.09,
+          0.8
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "至少一方选择观望。",
-      "expires_at": "2026-12-20T14:50:42.739566+00:00"
+      "reason": "缺少同一机构的初盘和最新双边水位，或水位快照已过期。",
+      "expires_at": "2026-12-20T16:31:33.852833+00:00",
+      "extra_status": "voted"
+    },
+    {
+      "fixture_key": "seriea|atalanta|napoli|2026-12-20",
+      "competition_name": "意大利甲级联赛",
+      "market": "handicap",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "kickoff": "2026-12-20T19:45:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（平手盘）",
+        "side": "home",
+        "line": 0.0,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队降水 0.9->0.86",
+          "主队近5场 3胜2平0负，场均进2.4/失1.4",
+          "客队近5场 1胜3平1负，场均进0.6/失0.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（平手盘）",
+        "side": "home",
+        "line": 0.0,
+        "confidence": "watch",
+        "reasons": [
+          "New API 与已有模型方向一致，信号不足时只关注。",
+          "New API：亚盘 主队（平手盘）。",
+          "[New API · gpt-6.2-sol] 看好亚特兰大平手盘，主队近五场3胜2平、场均进2.4球，对比那不勒斯同期仅1胜、场均进0.6球，且主队水位由0.90降至0.86。",
+          "[kimi] 亚特兰大近五轮不败场均2.4球，平手盘主队降水0.9至0.86获支持，那不勒斯进攻疲软，主队平手值得看好"
+        ],
+        "models": [
+          "kimi",
+          "New API · gpt-6.2-sol"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-19T17:28:03.942046+00:00",
+        "last_at": "2026-12-20T15:01:28.736947+00:00",
+        "first": [
+          0.0,
+          0.9,
+          0.98
+        ],
+        "last": [
+          0.0,
+          0.86,
+          1.03
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "缺少同一机构的初盘和最新双边水位，或水位快照已过期。",
+      "expires_at": "2026-12-20T16:31:28.736947+00:00",
+      "extra_status": "voted"
+    },
+    {
+      "fixture_key": "laliga|deportivolacoruna|realmadrid|2026-12-20",
+      "competition_name": "西班牙甲级联赛",
+      "market": "totals",
+      "home": "Deportivo La Coruna",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-20T20:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3.5）",
+        "side": "over",
+        "line": 3.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 0.92->0.88",
+          "主队近5场场均总进球 3.0",
+          "客队近5场场均总进球 3.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（让 2）",
+        "side": "away",
+        "line": 2.0,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。皇马近况占优且客队降水，但客让两球须净胜三球才能全赢，现有数据不足以支持追入深盘。",
+          "[deepseek] 皇马状态与攻防明显优于拉科，客让2球虽深但水位走低有控赔迹象，看好皇马赢下深盘。",
+          "[kimi] 皇马近五轮场均2.6球且客队水位0.96降至0.88获资金支持，拉科鲁尼亚防守场均失2球，客队让两球可小注跟进",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-19T17:28:04.826478+00:00",
+        "last_at": "2026-12-20T15:01:29.523222+00:00",
+        "first": [
+          3.5,
+          0.92,
+          0.96
+        ],
+        "last": [
+          3.5,
+          0.88,
+          1.0
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-20T16:31:29.523222+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "primeira|圣克拉拉|吉马良斯|2026-12-20",
+      "competition_name": "葡萄牙超级联赛",
+      "market": "totals",
+      "home": "圣克拉拉",
+      "away": "吉马良斯",
+      "kickoff": "2026-12-20T20:30:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.25）",
+        "side": "under",
+        "line": 2.25,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 0.96->0.98",
+          "主队近5场场均总进球 2.6",
+          "客队近5场场均总进球 1.6"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-19T17:28:08.029181+00:00",
+        "last_at": "2026-12-20T15:01:32.696654+00:00",
+        "first": [
+          2.25,
+          0.96,
+          0.9
+        ],
+        "last": [
+          2.25,
+          0.98,
+          0.88
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-20T16:31:32.696654+00:00",
+      "extra_status": "pass"
     }
   ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "error",
-    "requested": 10
+    "status": "ok",
+    "requested": 9,
+    "picks": 3,
+    "abstentions": 6,
+    "reviewed": 9,
+    "errors": {},
+    "batches": 3,
+    "retries": 0,
+    "attempts": 3
   }
 }
