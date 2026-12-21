@@ -373,5 +373,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|sanantoniospurs|2026-12-21",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-21T00:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-21T01:48:17.196156+00:00",
+    "handicap_line": 15.0,
+    "handicap_home": 1.89,
+    "handicap_away": 1.89,
+    "total_line": 201.5,
+    "over": 1.87,
+    "under": 1.91
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|sanantoniospurs|2026-12-21",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-21T00:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-21T01:48:17.196156+00:00",
+    "handicap_line": 17.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

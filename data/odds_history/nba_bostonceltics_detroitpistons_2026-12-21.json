@@ -343,5 +343,35 @@
     "total_line": 214.5,
     "over": 1.91,
     "under": 1.97
+  },
+  {
+    "fixture_key": "nba|bostonceltics|detroitpistons|2026-12-21",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Detroit Pistons",
+    "kickoff": "2026-12-21T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-21T01:48:17.196156+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.84,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|detroitpistons|2026-12-21",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Detroit Pistons",
+    "kickoff": "2026-12-21T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-21T01:48:17.196156+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.91,
+    "handicap_away": 1.94,
+    "total_line": 226.0,
+    "over": 1.93,
+    "under": 1.93
   }
 ]

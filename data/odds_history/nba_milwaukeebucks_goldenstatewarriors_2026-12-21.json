@@ -343,5 +343,35 @@
     "total_line": 231.5,
     "over": 1.95,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|milwaukeebucks|goldenstatewarriors|2026-12-21",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-21T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-21T01:48:17.196156+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.82,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|milwaukeebucks|goldenstatewarriors|2026-12-21",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-21T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-21T01:48:17.196156+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.9,
+    "total_line": 221.0,
+    "over": 1.91,
+    "under": 1.88
   }
 ]
