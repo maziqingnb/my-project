@@ -1,15 +1,4 @@
 {
-  "generated_at": "2026-12-20T23:28:43.916026+00:00",
-  "matches": [
-    {
-      "fixture_key": "nba|torontoraptors|houstonrockets|2026-12-20",
-      "competition": "nba",
-      "home": "Toronto Raptors",
-      "away": "Houston Rockets",
-      "kickoff": "2026-12-20T20:30:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    }
-  ]
+  "generated_at": "2026-12-21T02:33:50.334684+00:00",
+  "matches": []
 }
