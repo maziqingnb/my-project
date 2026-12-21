@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|denvernuggets|2026-12-22",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-22T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-21T08:55:08.845601+00:00",
+    "handicap_line": 9.5,
+    "handicap_home": 1.86,
+    "handicap_away": 1.95,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

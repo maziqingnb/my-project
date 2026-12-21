@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-21T01:49:15.182336+00:00",
+  "generated_at": "2026-12-21T08:54:47.141722+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|losangelesclippers|indianapacers|2026-12-21",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Los Angeles Clippers",
-      "away": "Indiana Pacers",
-      "kickoff": "2026-12-21T03:00:00"
-    },
     {
       "fixture_key": "superlig|特拉布宗体育|科贾埃利体育|2026-12-21",
       "competition": "superlig",
@@ -62,16 +52,6 @@
       "kickoff": "2026-12-21T20:45:00"
     },
     {
-      "fixture_key": "nba|orlandomagic|sacramentokings|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Orlando Magic",
-      "away": "Sacramento Kings",
-      "kickoff": "2026-12-22T00:00:00"
-    },
-    {
       "fixture_key": "nba|clevelandcavaliers|newyorkknicks|2026-12-22",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
@@ -89,6 +69,16 @@
       "sport": "basketball",
       "home": "Charlotte Hornets",
       "away": "Philadelphia 76ers",
+      "kickoff": "2026-12-22T00:00:00"
+    },
+    {
+      "fixture_key": "nba|orlandomagic|sacramentokings|2026-12-22",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Orlando Magic",
+      "away": "Sacramento Kings",
       "kickoff": "2026-12-22T00:00:00"
     },
     {
@@ -592,6 +582,16 @@
       "kickoff": "2026-12-27T15:30:00"
     },
     {
+      "fixture_key": "afc_cl|利雅得胜利|迪拜青年国民|2026-12-27",
+      "competition": "afc_cl",
+      "competition_name": "亚冠精英",
+      "competition_class": "cup",
+      "sport": "football",
+      "home": "利雅得胜利",
+      "away": "迪拜青年国民",
+      "kickoff": "2026-12-27T16:00:00"
+    },
+    {
       "fixture_key": "epl|manchesterunited|nottinghamforest|2026-12-27",
       "competition": "epl",
       "competition_name": "英格兰超级联赛",
@@ -710,6 +710,26 @@
       "home": "Golden State Warriors",
       "away": "Minnesota Timberwolves",
       "kickoff": "2026-12-28T01:30:00"
+    },
+    {
+      "fixture_key": "nba|losangeleslakers|memphisgrizzlies|2026-12-28",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Los Angeles Lakers",
+      "away": "Memphis Grizzlies",
+      "kickoff": "2026-12-28T02:00:00"
+    },
+    {
+      "fixture_key": "nba|losangelesclippers|philadelphia76ers|2026-12-28",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Los Angeles Clippers",
+      "away": "Philadelphia 76ers",
+      "kickoff": "2026-12-28T02:00:00"
     }
   ]
 }
