@@ -1,4 +1,15 @@
 {
-  "generated_at": "2026-12-21T09:38:15.414236+00:00",
-  "matches": []
+  "generated_at": "2026-12-21T19:28:30.919079+00:00",
+  "matches": [
+    {
+      "fixture_key": "primeira|rioave|benfica|2026-12-21",
+      "competition": "primeira",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "kickoff": "2026-12-21T18:45:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 2
+    }
+  ]
 }
