@@ -1,77 +1,183 @@
 {
-  "generated_at": "2026-12-21T12:17:34.285321+00:00",
+  "generated_at": "2026-12-21T18:07:26.651947+00:00",
   "matches": [
     {
-      "fixture_key": "superlig|特拉布宗体育|科贾埃利体育|2026-12-21",
-      "competition_name": "土耳其超级联赛",
+      "fixture_key": "primeira|里奥阿维|本菲卡|2026-12-21",
+      "competition_name": "葡萄牙超级联赛",
       "market": "handicap",
-      "home": "特拉布宗体育",
-      "away": "科贾埃利体育",
-      "kickoff": "2026-12-21T17:00:00+00:00",
+      "home": "里奥阿维",
+      "away": "本菲卡",
+      "kickoff": "2026-12-21T18:45:00+00:00",
       "rule": {
         "market": "handicap",
-        "pick": "主队（让 1）",
-        "side": "home",
-        "line": -1.0,
-        "confidence": "watch",
+        "pick": "客队（让 2.75）",
+        "side": "away",
+        "line": 2.75,
+        "confidence": "strong",
         "reasons": [
-          "亚盘 降盘 -1.25->-1.0（主队走弱）",
-          "主队降水 1.04->0.93",
-          "主队近5场 4胜0平1负，场均进1.6/失0.6",
-          "客队近5场 3胜2平0负，场均进1.8/失1.0"
+          "亚盘 降盘 2.5->2.75（主队走弱）",
+          "主队升水 0.9->1.0",
+          "主队近5场 1胜2平2负，场均进1.0/失1.2",
+          "客队近5场 5胜0平0负，场均进3.0/失0.8"
         ],
         "models": []
       },
-      "ai": {
-        "market": "totals",
-        "pick": "小球（2.75）",
-        "side": "under",
-        "line": 2.75,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。主队让球从一球/球半退至一球后降水，小球虽降水至0.87，但双方近况各只有5场且缺少交锋样本，现价下两项均无明确价值。",
-          "[deepseek] 主队近况防守强势场均仅失0.6球，总进球盘口维持2.75但大球水位明显抬升，市场对进球预期下降，倾向小2.75。",
-          "[kimi] 大球水位由0.82升至1.00、小球降至0.87，资金明显偏向小球，且特拉布宗近5场场均总进球仅2.2、防守稳固，2.75线下小球更具价值。",
-          "双模型共识（2/2 个模型同向）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
+      "ai": null,
       "quote": {
         "bookmaker": "crown",
-        "first_at": "2026-12-20T16:37:55.314259+00:00",
-        "last_at": "2026-12-21T12:17:12.407005+00:00",
+        "first_at": "2026-12-20T16:37:53.899948+00:00",
+        "last_at": "2026-12-21T12:17:12.268408+00:00",
         "first": [
-          -1.25,
-          1.04,
-          0.84
+          2.5,
+          0.9,
+          0.98
         ],
         "last": [
-          -1.0,
-          0.93,
-          0.96
+          2.75,
+          1.0,
+          0.89
         ]
       },
       "status": "pass",
       "pick": null,
-      "reason": "第三路模型明确选择观望。",
-      "expires_at": "2026-12-21T13:47:12.407005+00:00",
-      "extra_status": "pass"
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-21T13:47:12.268408+00:00",
+      "extra_status": "missing"
+    },
+    {
+      "fixture_key": "epl|chelsea|astonvilla|2026-12-21",
+      "competition_name": "英格兰超级联赛",
+      "market": "totals",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3）",
+        "side": "over",
+        "line": 3.0,
+        "confidence": "strong",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 0.83->0.91",
+          "主队近5场场均总进球 4.4",
+          "客队近5场场均总进球 3.8"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-20T16:37:53.195345+00:00",
+        "last_at": "2026-12-21T12:17:10.885819+00:00",
+        "first": [
+          3.0,
+          0.83,
+          1.05
+        ],
+        "last": [
+          3.0,
+          0.91,
+          0.97
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-21T13:47:10.885819+00:00",
+      "extra_status": "missing"
+    },
+    {
+      "fixture_key": "laliga|athleticbilbao|realbetis|2026-12-21",
+      "competition_name": "西班牙甲级联赛",
+      "market": "totals",
+      "home": "Athletic Bilbao",
+      "away": "Real Betis",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3）",
+        "side": "over",
+        "line": 3.0,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 升盘 2.75->3.0（看大）",
+          "大球升水 0.9->0.97",
+          "主队近5场场均总进球 3.4",
+          "客队近5场场均总进球 3.6"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-20T16:37:52.756623+00:00",
+        "last_at": "2026-12-21T12:17:11.152203+00:00",
+        "first": [
+          2.75,
+          0.9,
+          0.98
+        ],
+        "last": [
+          3.0,
+          0.97,
+          0.91
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-21T13:47:11.152203+00:00",
+      "extra_status": "missing"
+    },
+    {
+      "fixture_key": "primeira|法马利康|波尔图|2026-12-21",
+      "competition_name": "葡萄牙超级联赛",
+      "market": "totals",
+      "home": "法马利康",
+      "away": "波尔图",
+      "kickoff": "2026-12-21T20:45:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "strong",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 0.84->0.8",
+          "主队近5场场均总进球 3.2",
+          "客队近5场场均总进球 3.6"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-20T16:37:53.900026+00:00",
+        "last_at": "2026-12-21T12:17:12.268467+00:00",
+        "first": [
+          2.5,
+          0.84,
+          1.02
+        ],
+        "last": [
+          2.5,
+          0.8,
+          1.06
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-21T13:47:12.268467+00:00",
+      "extra_status": "missing"
     }
   ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "ok",
-    "requested": 1,
-    "picks": 0,
-    "abstentions": 1,
-    "reviewed": 1,
-    "errors": {},
-    "batches": 1,
-    "retries": 0,
-    "attempts": 1
+    "status": "no_matches",
+    "requested": 0
   }
 }

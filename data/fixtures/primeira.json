@@ -1,25 +1,5 @@
 [
   {
-    "key": "primeira|里奥阿维|本菲卡|2026-12-21",
-    "competition": "primeira",
-    "home": "里奥阿维",
-    "away": "本菲卡",
-    "kickoff": "2026-12-21T18:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|法马利康|波尔图|2026-12-21",
-    "competition": "primeira",
-    "home": "法马利康",
-    "away": "波尔图",
-    "kickoff": "2026-12-21T20:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|布拉加|维塞乌|2026-12-22",
     "competition": "primeira",
     "home": "布拉加",
@@ -45,6 +25,36 @@
     "home": "圣克拉拉",
     "away": "阿马多拉",
     "kickoff": "2026-12-27T15:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|马里迪莫|布拉加|2026-12-28",
+    "competition": "primeira",
+    "home": "马里迪莫",
+    "away": "布拉加",
+    "kickoff": "2026-12-28T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|吉维森特|阿罗卡|2026-12-28",
+    "competition": "primeira",
+    "home": "吉维森特",
+    "away": "阿罗卡",
+    "kickoff": "2026-12-28T18:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|波尔图|葡萄牙国民|2026-12-28",
+    "competition": "primeira",
+    "home": "波尔图",
+    "away": "葡萄牙国民",
+    "kickoff": "2026-12-28T20:45:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
