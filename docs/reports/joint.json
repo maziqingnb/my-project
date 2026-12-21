@@ -1,49 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:07:26.651947+00:00",
+  "generated_at": "2026-12-21T18:58:47.816647+00:00",
   "matches": [
-    {
-      "fixture_key": "primeira|里奥阿维|本菲卡|2026-12-21",
-      "competition_name": "葡萄牙超级联赛",
-      "market": "handicap",
-      "home": "里奥阿维",
-      "away": "本菲卡",
-      "kickoff": "2026-12-21T18:45:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（让 2.75）",
-        "side": "away",
-        "line": 2.75,
-        "confidence": "strong",
-        "reasons": [
-          "亚盘 降盘 2.5->2.75（主队走弱）",
-          "主队升水 0.9->1.0",
-          "主队近5场 1胜2平2负，场均进1.0/失1.2",
-          "客队近5场 5胜0平0负，场均进3.0/失0.8"
-        ],
-        "models": []
-      },
-      "ai": null,
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-20T16:37:53.899948+00:00",
-        "last_at": "2026-12-21T12:17:12.268408+00:00",
-        "first": [
-          2.5,
-          0.9,
-          0.98
-        ],
-        "last": [
-          2.75,
-          1.0,
-          0.89
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
-      "expires_at": "2026-12-21T13:47:12.268408+00:00",
-      "extra_status": "missing"
-    },
     {
       "fixture_key": "epl|chelsea|astonvilla|2026-12-21",
       "competition_name": "英格兰超级联赛",

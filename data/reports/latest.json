@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21T18:07:26.491345+00:00",
+  "generated_at": "2026-12-21T18:58:47.711356+00:00",
   "scope": "16 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 1,
+  "total": 0,
   "stats": {
     "overall": {
       "counts": {
-        "win": 108,
+        "win": 109,
         "half_win": 9,
         "push": 10,
         "half_loss": 8,
         "loss": 49
       },
-      "settled": 174,
-      "hit": 117,
-      "rate": 67.2
+      "settled": 175,
+      "hit": 118,
+      "rate": 67.4
     },
     "by_market": {
       "handicap": {
@@ -31,15 +31,15 @@
       },
       "totals": {
         "counts": {
-          "win": 63,
+          "win": 64,
           "half_win": 5,
           "push": 5,
           "half_loss": 5,
           "loss": 31
         },
-        "settled": 104,
-        "hit": 68,
-        "rate": 65.4
+        "settled": 105,
+        "hit": 69,
+        "rate": 65.7
       }
     },
     "by_competition": {
@@ -249,15 +249,15 @@
       },
       "superlig": {
         "counts": {
-          "win": 3,
+          "win": 4,
           "half_win": 0,
           "push": 1,
           "half_loss": 0,
           "loss": 4
         },
-        "settled": 7,
-        "hit": 3,
-        "rate": 42.9
+        "settled": 8,
+        "hit": 4,
+        "rate": 50.0
       },
       "sweden": {
         "counts": {
@@ -287,224 +287,17 @@
     "by_sport": {
       "football": {
         "counts": {
-          "win": 108,
+          "win": 109,
           "half_win": 9,
           "push": 10,
           "half_loss": 8,
           "loss": 49
         },
-        "settled": 174,
-        "hit": 117,
-        "rate": 67.2
+        "settled": 175,
+        "hit": 118,
+        "rate": 67.4
       }
     }
   },
-  "recommendations": [
-    {
-      "fixture_key": "superlig|特拉布宗体育|科贾埃利体育|2026-12-21",
-      "competition": "superlig",
-      "home": "特拉布宗体育",
-      "away": "科贾埃利体育",
-      "kickoff": "2026-12-21T17:00:00",
-      "market": "totals",
-      "pick": "小球（2.75）",
-      "side": "under",
-      "confidence": "strong",
-      "score": 62.5,
-      "line": 2.75,
-      "reasons": [
-        "[deepseek] 主队近况防守强势场均仅失0.6球，总进球盘口维持2.75但大球水位明显抬升，市场对进球预期下降，倾向小2.75。",
-        "[kimi] 大球水位由0.82升至1.00、小球降至0.87，资金明显偏向小球，且特拉布宗近5场场均总进球仅2.2、防守稳固，2.75线下小球更具价值。",
-        "双模型共识（2/2 个模型同向）"
-      ],
-      "signals": {
-        "source": "llm",
-        "models": {
-          "deepseek": {
-            "market": "totals",
-            "side": "under",
-            "line": 2.75,
-            "score": 62,
-            "confidence": "watch",
-            "reason": "主队近况防守强势场均仅失0.6球，总进球盘口维持2.75但大球水位明显抬升，市场对进球预期下降，倾向小2.75。"
-          },
-          "kimi": {
-            "market": "totals",
-            "side": "under",
-            "line": 2.75,
-            "score": 63,
-            "confidence": "watch",
-            "reason": "大球水位由0.82升至1.00、小球降至0.87，资金明显偏向小球，且特拉布宗近5场场均总进球仅2.2、防守稳固，2.75线下小球更具价值。"
-          }
-        }
-      },
-      "history": [
-        {
-          "ts": "2026-12-20T16:37:55.314259+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.04,
-          "handicap_away": 0.84
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T17:00:00+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.0,
-          "handicap_away": 0.88
-        },
-        {
-          "ts": "2026-12-20T18:23:22.363201+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.04,
-          "handicap_away": 0.84
-        },
-        {
-          "ts": "2026-12-20T19:27:24.363062+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.04,
-          "handicap_away": 0.84
-        },
-        {
-          "ts": "2026-12-20T19:32:32.771569+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.04,
-          "handicap_away": 0.84
-        },
-        {
-          "ts": "2026-12-20T20:31:22.314117+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.04,
-          "handicap_away": 0.84
-        },
-        {
-          "ts": "2026-12-20T22:24:44.255741+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.07,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-12-20T22:40:27.094946+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.07,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-12-20T23:29:58.216367+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.07,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-12-21T01:48:19.083842+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.07,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-12-21T01:50:08.257892+00:00",
-          "handicap_line": -1.25,
-          "handicap_home": 1.07,
-          "handicap_away": 0.81
-        },
-        {
-          "ts": "2026-12-21T08:22:51.952967+00:00",
-          "handicap_line": -1.0,
-          "handicap_home": 0.82,
-          "handicap_away": 1.07
-        },
-        {
-          "ts": "2026-12-21T08:55:10.725159+00:00",
-          "handicap_line": -1.0,
-          "handicap_home": 0.9,
-          "handicap_away": 0.99
-        },
-        {
-          "ts": "2026-12-21T12:17:12.407005+00:00",
-          "handicap_line": -1.0,
-          "handicap_home": 0.93,
-          "handicap_away": 0.96
-        }
-      ],
-      "reliability": 1.0,
-      "competition_name": "土耳其超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "lead_hours": 4.713220276388888,
-      "prematch": false,
-      "result": {
-        "settled": false
-      }
-    }
-  ]
+  "recommendations": []
 }
