@@ -58,5 +58,35 @@
     "total_line": 224.0,
     "over": 1.96,
     "under": 1.91
+  },
+  {
+    "fixture_key": "nba|sanantoniospurs|milwaukeebucks|2026-12-22",
+    "competition": "nba",
+    "home": "San Antonio Spurs",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-22T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-21T18:05:15.176799+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|sanantoniospurs|milwaukeebucks|2026-12-22",
+    "competition": "nba",
+    "home": "San Antonio Spurs",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-22T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-21T18:05:15.176799+00:00",
+    "handicap_line": -8.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.96,
+    "total_line": 221.5,
+    "over": 1.88,
+    "under": 2.02
   }
 ]
