@@ -1,10 +1,77 @@
 {
-  "generated_at": "2026-12-21T08:55:18.694663+00:00",
-  "matches": [],
+  "generated_at": "2026-12-21T12:17:34.285321+00:00",
+  "matches": [
+    {
+      "fixture_key": "superlig|特拉布宗体育|科贾埃利体育|2026-12-21",
+      "competition_name": "土耳其超级联赛",
+      "market": "handicap",
+      "home": "特拉布宗体育",
+      "away": "科贾埃利体育",
+      "kickoff": "2026-12-21T17:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（让 1）",
+        "side": "home",
+        "line": -1.0,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 降盘 -1.25->-1.0（主队走弱）",
+          "主队降水 1.04->0.93",
+          "主队近5场 4胜0平1负，场均进1.6/失0.6",
+          "客队近5场 3胜2平0负，场均进1.8/失1.0"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "小球（2.75）",
+        "side": "under",
+        "line": 2.75,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。主队让球从一球/球半退至一球后降水，小球虽降水至0.87，但双方近况各只有5场且缺少交锋样本，现价下两项均无明确价值。",
+          "[deepseek] 主队近况防守强势场均仅失0.6球，总进球盘口维持2.75但大球水位明显抬升，市场对进球预期下降，倾向小2.75。",
+          "[kimi] 大球水位由0.82升至1.00、小球降至0.87，资金明显偏向小球，且特拉布宗近5场场均总进球仅2.2、防守稳固，2.75线下小球更具价值。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-20T16:37:55.314259+00:00",
+        "last_at": "2026-12-21T12:17:12.407005+00:00",
+        "first": [
+          -1.25,
+          1.04,
+          0.84
+        ],
+        "last": [
+          -1.0,
+          0.93,
+          0.96
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-21T13:47:12.407005+00:00",
+      "extra_status": "pass"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 1,
+    "picks": 0,
+    "abstentions": 1,
+    "reviewed": 1,
+    "errors": {},
+    "batches": 1,
+    "retries": 0,
+    "attempts": 1
   }
 }
