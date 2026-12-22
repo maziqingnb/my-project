@@ -252,7 +252,7 @@ def _publish_plugins():
             subprocess.run([sys.executable, "-m", "src.plugin_report", str(report_path)],
                            cwd=C.ROOT, timeout=55, check=True, env=env)
     except (OSError, subprocess.SubprocessError) as exc:
-        print(f"[plugins] ??????{type(exc).__name__}???????")
+        print(f"[plugins] 数据未更新：{type(exc).__name__}，保留上次复盘")
 
 
 def _publish_daily():

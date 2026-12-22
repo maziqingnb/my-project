@@ -592,7 +592,7 @@ function board(ball = false) {
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
   const daily = ball ? "" : dailySpotlight();
   const hasLeader = daily.includes('data-leader=');
-  return `<div class="grid"><div class="stack">${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "?????????????")}</div>`}</aside></div>`;
+  return `<div class="grid"><div class="stack">${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "查看足球分析工具与历史回测")}</div>`}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -656,26 +656,26 @@ function teams() {
 }
 function pluginStats() {
   const report = data.plugin_report;
-  if (!report) return `<section class="panel pad">${title("chart", "??????")}${blank("??????????")}</section>`;
+  if (!report) return `<section class="panel pad">${title("chart", "足球分析工具")}${blank("暂无历史赔率对照数据")}</section>`;
   const versions = ["penaltyblog", "soccerdata", "sports-betting", "shin"]
     .filter(key => typeof report.plugins?.[key] === "string")
     .map(key => tag(`${key} ${report.plugins[key]}`, "blue")).join("");
-  const pct = probs => array(probs).slice(0,3).map(x => Number.isFinite(x) ? `${(x*100).toFixed(1)}%` : "?").join(" / ");
-  const metric = x => Number.isFinite(x) ? x.toFixed(4) : "?";
+  const pct = probs => array(probs).slice(0,3).map(x => Number.isFinite(x) ? `${(x*100).toFixed(1)}%` : "—").join(" / ");
+  const metric = x => Number.isFinite(x) ? x.toFixed(4) : "—";
   const leagues = array(report.leagues).map(r => {
-    if (r.status !== "ok") return `<div class="plugin-league"><b>${safe(r.label)}</b><span class="muted">??????</span></div>`;
+    if (r.status !== "ok") return `<div class="plugin-league"><b>${safe(r.label)}</b><span class="muted">数据暂不可用</span></div>`;
     const tested = r.model === "evaluated";
     const comparison = tested
-      ? `?? ${safe(r.test)} ? ? Shin ${metric(r.shin_brier)} ? Sports Betting ${metric(r.calibration_brier)} ? ${r.beats_baseline ? "????" : "?????"}`
-      : "??????????";
-    return `<div class="plugin-league"><b>${safe(r.label)}</b><div class="muted">SoccerData ${safe(r.finished_matches)} ???? ? ${safe(r.valid_1x2)} ??????</div>
-      ${r.latest ? `<div>Shin ????? / ? / ????${safe(pct(r.latest.shin))}</div><div class="muted">${safe(r.latest.game)}</div>` : ""}
+      ? `留出验证 ${safe(r.test)} 场 · Shin ${metric(r.shin_brier)} → Sports Betting ${metric(r.calibration_brier)} · ${r.beats_baseline ? "优于基线" : "未优于基线"}`
+      : "样本不足，未进行回测";
+    return `<div class="plugin-league"><b>${safe(r.label)}</b><div class="muted">SoccerData：${safe(r.finished_matches)} 场已完赛 · ${safe(r.valid_1x2)} 场有完整欧赔</div>
+      ${r.latest ? `<div>Shin 去水概率（主胜 / 平局 / 客胜）：${safe(pct(r.latest.shin))}</div><div class="muted">${safe(r.latest.game)}</div>` : ""}
       <div class="muted">${comparison}</div></div>`;
   }).join("");
-  return `<section id="football-plugins" class="panel pad">${title("chart", "?????? ? ????")}
-    <div class="row plugin-versions">${versions}</div><div class="muted">${safe(report.source)} ? ??? ${when(report.generated_at)}</div>
+  return `<section id="football-plugins" class="panel pad">${title("chart", "足球分析工具 · 历史对照")}
+    <div class="row plugin-versions">${versions}</div><div class="muted">${safe(report.source)} · 更新于 ${when(report.generated_at)}</div>
     <div class="plugin-grid">${leagues}</div>
-    <p class="muted">Shin ??????????Sports Betting ?????????????????? Brier ?????????Penaltyblog ???????????????????????????????</p></section>`;
+    <p class="muted">Shin 从历史欧赔估算去水后的胜平负概率。Sports Betting 使用留出的比赛比较校准前后的 Brier 分数（越低越好）。Penaltyblog 的亚洲盘口估算在每日榜首卡片展示；历史回测不改变强推评级。</p></section>`;
 }
 function fullStats() {
   const h = data.history,
