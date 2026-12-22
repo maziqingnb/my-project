@@ -20,10 +20,69 @@
     if (!water.every((x) => Number.isFinite(x) && x > 0)) return null;
     return { at, water };
   }
+  function modelEstimate(record, pick, quote, at) {
+    if (!record?.audit || !quote || Math.abs(time(record.quote_ts) - at) > 2000) return null;
+    const selected = record[pick.market]?.[pick.side];
+    const container = record[pick.market];
+    if (!selected || !container) return null;
+    const line = container.line;
+    const recordedLine = record.quote?.[pick.market === "totals" ? "total_line" : "handicap_line"];
+    if (!Number.isFinite(line) || !Number.isFinite(recordedLine) || Math.abs(line - recordedLine) > 0.001)
+      return null;
+    if (
+      ![
+        selected.win,
+        selected.push,
+        selected.lose,
+        selected.expected_return,
+        record.audit.validation_brier,
+        record.audit.baseline_brier,
+      ].every(Number.isFinite)
+    )
+      return null;
+    const match = String(pick.pick || "").match(/([0-9]+(?:\.[0-9]+)?)/);
+    if (!match) return null;
+    const number = Number(match[1]);
+    const desc = String(pick.pick);
+    let expectedLine = number;
+    if (pick.market === "handicap") {
+      const home = pick.side === "home";
+      const teamWord = home ? "主队" : "客队";
+      const isHomeGiving = home ? desc.includes("主队（让") : desc.includes("客队（受让");
+      if (!desc.includes(teamWord) || (!isHomeGiving && !desc.includes(home ? "主队（受让" : "客队（让")))
+        return null;
+      expectedLine = isHomeGiving ? -number : number;
+    }
+    if (Math.abs(line - expectedLine) > 0.001) return null;
+    const q = record.quote || {};
+    const samePrice =
+      pick.market === "totals"
+        ? Math.abs((q.over ?? NaN) - quote.water[0]) < 0.001 &&
+          Math.abs((q.under ?? NaN) - quote.water[1]) < 0.001
+        : Math.abs((q.handicap_home ?? NaN) - quote.water[0]) < 0.001 &&
+          Math.abs((q.handicap_away ?? NaN) - quote.water[1]) < 0.001;
+    if (!samePrice) return null;
+    return {
+      method: record.audit.method || "Penaltyblog Dixon-Coles",
+      version: record.audit.version,
+      validated: record.audit.validated === true,
+      samples: record.audit.validation_matches,
+      brier: record.audit.validation_brier,
+      baseline: record.audit.baseline_brier,
+      win: selected.win,
+      push: selected.push,
+      lose: selected.lose,
+      expected_return: selected.expected_return,
+      expected_home_goals: record.forecast?.expected_home_goals,
+      expected_away_goals: record.forecast?.expected_away_goals,
+    };
+  }
+
   function choose(data, now = Date.now()) {
     const candidates = [],
       entries = new Map(),
-      games = new Map();
+      games = new Map(),
+      forecasts = new Map(list(data.market_model?.records).map((x) => [x.fixture_key, x]));
     let next = Infinity;
     const due = (t) => {
       if (t > now && t < next) next = t;
@@ -94,6 +153,7 @@
         (Number.isFinite(p.line) ? j.rule?.line === p.line : j.rule?.pick === p.pick);
       const agreed = same && j.status === "recommend" && j.pick;
       const fresh = now - q.at < 90 * 60000;
+      const model = modelEstimate(forecasts.get(m.fixture_key), p, q, q.at);
       // Only the official feed may confer a strong rating. A stale or conflicting signal stays a preview.
       const strong = !!(official && fresh && ko - now <= 6 * hour && (!sameTime || agreed));
       const review = agreed
@@ -129,6 +189,7 @@
         reasons: list(p.reasons).filter((x) => typeof x === "string"),
         strong,
         agreed: !!agreed,
+        model,
         review,
         fresh,
         official,
@@ -139,6 +200,8 @@
       (a, b) =>
         Number(b.strong) - Number(a.strong) ||
         Number(b.agreed) - Number(a.agreed) ||
+        Number(!!b.model?.validated && b.model.expected_return > 0) -
+          Number(!!a.model?.validated && a.model.expected_return > 0) ||
         Number(b.fresh) - Number(a.fresh) ||
         b.score - a.score ||
         a.ko - b.ko ||

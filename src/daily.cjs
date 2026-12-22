@@ -33,7 +33,7 @@ function refresh(dir) {
   const read=name=>JSON.parse(fs.readFileSync(path.join(dir,name+'.json'),'utf8').replace(/^\uFEFF/,''));
   const before=fs.existsSync(file)?read('daily'):{days:[]};
   const feeds={latest:read('latest'),team_analysis:read('team_analysis')};
-  for (const name of ['joint','live']) if(fs.existsSync(path.join(dir,name+'.json')))feeds[name]=read(name);
+  for (const name of ['joint','live','market_model']) if(fs.existsSync(path.join(dir,name+'.json')))feeds[name]=read(name);
   const after=record(before,feeds);
   if(after!==before){
     const tmp=file+'.tmp-'+process.pid;
