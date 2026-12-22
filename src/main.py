@@ -216,7 +216,26 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
     if not fast:
         from src.analysis.team import build_team_analysis
         build_team_analysis(cfg, results_by_comp, odds_by_comp)
+        if not demo:
+            _publish_daily()
     return report
+
+
+def _publish_daily():
+    """Run the shared daily selector on published report data only."""
+    import shutil
+    import subprocess
+
+    node = shutil.which("node")
+    if not node:
+        print("[daily] Node.js 未安装，保留已有日榜记录")
+        return
+    env = {k: os.environ[k] for k in ("PATH", "SystemRoot", "TEMP", "TMP") if k in os.environ}
+    try:
+        subprocess.run([node, str(Path(__file__).resolve().with_name("daily.cjs")),
+                        str(C.DOCS_REPORTS_DIR)], timeout=15, check=True, env=env)
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f"[daily] 记录写入失败：{type(exc).__name__}，保留已有记录")
 
 
 def main() -> None:

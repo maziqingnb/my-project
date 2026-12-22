@@ -2009,3 +2009,9 @@ details[open] .showless {
 .daily details {border-top:1px solid var(--line);padding-top:11px;margin-top:13px;font-size:13px}
 .daily .reasons {font-size:14px}
 @media(max-width:680px){.daily .matchname{font-size:17px}.daily-direction{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;text-align:left}.daily-direction strong{font-size:17px}.daily-meta,.daily-price,.daily-direction span{font-size:12px}.daily .head h2{gap:5px}.daily .head{gap:5px;flex-wrap:wrap}.daily-note{font-size:12px}}
+
+.frozen-panel {font-size:13px;overflow-wrap:anywhere}
+.frozen-panel summary {font-size:14px}
+.frozen-day {border-top:1px solid var(--line);margin-top:14px;padding:12px 0 6px}
+.frozen-day .frozen {padding-block:8px;display:grid;gap:4px}
+.frozen-panel .link {margin-top:9px}
