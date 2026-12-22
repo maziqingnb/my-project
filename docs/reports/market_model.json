@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-22T06:12:02.519782+00:00",
+  "model": "Penaltyblog Dixon-Coles",
+  "version": "1.14.0",
+  "window_hours": 24,
+  "records": [
+    {
+      "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
+      "competition": "primeira",
+      "home": "布拉加",
+      "away": "维塞乌",
+      "kickoff": "2026-12-22T18:45:00",
+      "quote_ts": "2026-12-22T02:50:07.511604+00:00",
+      "quote": {
+        "handicap_line": -1.25,
+        "handicap_home": 0.93,
+        "handicap_away": 0.95,
+        "total_line": 2.75,
+        "over": 0.91,
+        "under": 0.95
+      },
+      "forecast": {
+        "home": 0.43466352403234904,
+        "draw": 0.2863457316709517,
+        "away": 0.27899074429669934,
+        "expected_home_goals": 1.3653108084182235,
+        "expected_away_goals": 1.0424650004623397
+      },
+      "handicap": {
+        "line": -1.25,
+        "home": {
+          "win": 0.20828158346419617,
+          "push": 0.11319097028407642,
+          "lose": 0.6785274462517275,
+          "price": 0.93,
+          "expected_return": -0.484825573630025
+        },
+        "away": {
+          "win": 0.6785274462517275,
+          "push": 0.11319097028407642,
+          "lose": 0.20828158346419617,
+          "price": 0.95,
+          "expected_return": 0.43631949047494484
+        }
+      },
+      "totals": {
+        "line": 2.75,
+        "over": {
+          "win": 0.3276126890826909,
+          "push": 0.10470879414111822,
+          "lose": 0.567678516776191,
+          "price": 0.91,
+          "expected_return": -0.2695509697109422
+        },
+        "under": {
+          "win": 0.567678516776191,
+          "push": 0.10470879414111822,
+          "lose": 0.3276126890826909,
+          "price": 0.95,
+          "expected_return": 0.2116819018546905
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 125,
+        "all_matches": 157,
+        "validation_matches": 31,
+        "validation_brier": 0.2764,
+        "baseline_brier": 0.2373,
+        "window_days": 365,
+        "cutoff": "2025-12-22",
+        "through": "2026-12-21"
+      }
+    },
+    {
+      "fixture_key": "primeira|葡萄牙体育|埃斯托里尔|2026-12-22",
+      "competition": "primeira",
+      "home": "葡萄牙体育",
+      "away": "埃斯托里尔",
+      "kickoff": "2026-12-22T20:45:00",
+      "quote_ts": "2026-12-22T02:50:07.770314+00:00",
+      "quote": {
+        "handicap_line": -2.0,
+        "handicap_home": 0.85,
+        "handicap_away": 1.03,
+        "total_line": 3.5,
+        "over": 0.98,
+        "under": 0.88
+      },
+      "forecast": {
+        "home": 0.8503876698623347,
+        "draw": 0.11140403005045679,
+        "away": 0.03820830008720859,
+        "expected_home_goals": 2.850471627937465,
+        "expected_away_goals": 0.4967607758151004
+      },
+      "handicap": {
+        "line": -2.0,
+        "home": {
+          "win": 0.43954058254247785,
+          "push": 0.22353814773923664,
+          "lose": 0.3369212697182856,
+          "price": 0.85,
+          "expected_return": 0.03668822544282052
+        },
+        "away": {
+          "win": 0.3369212697182856,
+          "push": 0.22353814773923664,
+          "lose": 0.43954058254247785,
+          "price": 1.03,
+          "expected_return": -0.09251167473264366
+        }
+      },
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "win": 0.4300473444188219,
+          "push": 0.0,
+          "lose": 0.5699526555811781,
+          "price": 0.98,
+          "expected_return": -0.14850625805073264
+        },
+        "under": {
+          "win": 0.5699526555811781,
+          "push": 0.0,
+          "lose": 0.4300473444188219,
+          "price": 0.88,
+          "expected_return": 0.07151099249261489
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 125,
+        "all_matches": 157,
+        "validation_matches": 31,
+        "validation_brier": 0.2764,
+        "baseline_brier": 0.2373,
+        "window_days": 365,
+        "cutoff": "2025-12-22",
+        "through": "2026-12-21"
+      }
+    }
+  ]
+}

@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=d45c0d10a36f">
+<link rel="stylesheet" href="./board.css?v=8fe872c82e1e">
 
 </head>
 <body>
@@ -27,7 +27,7 @@
   <noscript>请开启 JavaScript 后再查看本页。</noscript>
 </main>
 <footer class="wrap"><span>所有时间均为北京时间（UTC+8）</span><span>数据仅供研究参考，历史表现不代表未来结果。</span></footer>
-<script src="./daily.js?v=9bb51899d354"></script>
+<script src="./daily.js?v=13a92258e458"></script>
 <script src="./scores.js?v=47fdab44e519"></script>
 <script>
 "use strict";
@@ -512,6 +512,9 @@ function dailySpotlight() {
   const price = m.water.map(v=>v.toFixed(2));
   const labels = m.market === "totals" ? ["大球", "小球"] : ["主队", "客队"];
   const stage = m.strong ? "达标强推" : "每日候选";
+  const simulation = m.model
+    ? `${m.model.method} v${m.model.version} · 模型结算占比：赢 ${Math.round(m.model.win*100)}% / 走 ${Math.round(m.model.push*100)}% / 输 ${Math.round(m.model.lose*100)}% · 单位期望收益 ${m.model.expected_return>0?'+':''}${(m.model.expected_return*100).toFixed(1)}% · 留出样本 Brier ${Number(m.model.brier).toFixed(3)} vs 联赛基线 ${Number(m.model.baseline).toFixed(3)}（${m.model.samples}场）${m.model.validated?' · 仅作排序参考，非盘口胜率校准':' · 未胜过基线，不参与排名'}。不修改原评级。`
+    : 'Penaltyblog：当前盘口快照或盘口线不一致，暂未匹配到模型概率。';
   const rating = m.confidence === "strong" ? "强推" : "可关注";
   const note = m.strong ? "原始强推已达标" : !m.fresh ? "水位为历史快照，等待更新" : m.ko-Date.now()>21600000 ? "赛前预览，暂未进入 6 小时推荐窗口" : "仅供关注，不计入强推统计";
   const source = m.official ? "原推荐" : "规则";
@@ -522,6 +525,7 @@ function dailySpotlight() {
     <div class="daily-main">${vs(m)}<div class="daily-direction"><strong>${safe(m.pick)}</strong><span>${source}评分 ${m.score.toFixed(1)} · ${rating}</span></div></div>
     <div class="daily-price">${labels[0]} ${price[0]}<span> / </span>${labels[1]} ${price[1]}<span> · </span>${when(m.at)} 快照</div>
     <p class="daily-note">${safe(m.review)} · ${note}</p>
+    <p class="daily-model">${safe(simulation)}</p>
     ${details('daily:'+m.fixture_key, '查看选择依据',list(m.reasons)+`<p class="muted note">日榜按有效强推、综合复核、水位时效和评分排序。候选不计入强推，评分不是胜率。</p>`)}
   </section>`;
 }
@@ -715,6 +719,7 @@ const sources = {
   live: "比分",
   history: "历史",
   team_analysis: "球队分析",
+  market_model: "Penaltyblog 模型",
   daily: "每日记录",
   review: "复盘",
 };
@@ -729,7 +734,7 @@ function required() {
     case "bball":
       return ["latest", "live", "schedule", "history"];
     default:
-      return ["joint", "latest", "live", "schedule", "team_analysis", "daily"];
+      return ["joint", "latest", "live", "schedule", "team_analysis", "market_model", "daily"];
   }
 }
 const nextCheck = {},
@@ -762,6 +767,7 @@ async function fetchFeed(name, force) {
         history: "records",
         review: "days",
         team_analysis: "teams",
+        market_model: "records",
         daily: "days",
       }[name];
       if (!ts(value?.generated_at) || !Array.isArray(value[collection])) throw Error("Incomplete report");

@@ -217,6 +217,19 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
         from src.analysis.team import build_team_analysis
         build_team_analysis(cfg, results_by_comp, odds_by_comp)
         if not demo:
+            try:
+                from src.analysis.market_model import publish_market_model
+                model_report = publish_market_model(cfg, results_by_comp, odds_by_comp)
+                print(f"[Penaltyblog] 输出 {len(model_report['records'])} 场盘口概率")
+            except Exception as exc:
+                from src.storage import write_json
+                from datetime import datetime, timezone
+                write_json(C.DOCS_REPORTS_DIR / "market_model.json", {
+                    "generated_at": datetime.now(timezone.utc).isoformat(),
+                    "model": "Penaltyblog Dixon-Coles", "version": "1.14.0", "records": [],
+                    "error": type(exc).__name__,
+                })
+                print(f"[Penaltyblog] 模型未完成：{type(exc).__name__}，保留原规则评分")
             _publish_daily()
     return report
 
