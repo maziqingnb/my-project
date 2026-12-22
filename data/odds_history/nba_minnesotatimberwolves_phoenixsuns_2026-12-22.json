@@ -268,5 +268,35 @@
     "total_line": 220.5,
     "over": 1.97,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|phoenixsuns|2026-12-22",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-22T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-22T01:50:04.334975+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|phoenixsuns|2026-12-22",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-22T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-22T01:50:04.334975+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 1.89,
+    "handicap_away": 1.89,
+    "total_line": 224.0,
+    "over": 1.9,
+    "under": 1.88
   }
 ]

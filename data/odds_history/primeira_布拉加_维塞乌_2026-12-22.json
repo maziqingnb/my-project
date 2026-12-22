@@ -126,6 +126,21 @@
     "away": "维塞乌",
     "kickoff": "2026-12-22T18:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-21T18:45:00+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.83,
+    "handicap_away": 1.05,
+    "total_line": 2.75,
+    "over": 0.93,
+    "under": 0.93
+  },
+  {
+    "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
+    "competition": "primeira",
+    "home": "布拉加",
+    "away": "维塞乌",
+    "kickoff": "2026-12-22T18:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-21T18:58:40.823010+00:00",
     "handicap_line": -1.25,
     "handicap_home": 0.99,
@@ -178,5 +193,20 @@
     "total_line": 2.75,
     "over": 0.95,
     "under": 0.91
+  },
+  {
+    "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
+    "competition": "primeira",
+    "home": "布拉加",
+    "away": "维塞乌",
+    "kickoff": "2026-12-22T18:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-22T01:50:05.174177+00:00",
+    "handicap_line": -1.25,
+    "handicap_home": 0.93,
+    "handicap_away": 0.95,
+    "total_line": 2.75,
+    "over": 0.91,
+    "under": 0.95
   }
 ]

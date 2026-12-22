@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:56:47.083489+00:00",
+  "generated_at": "2026-12-22T01:49:45.551484+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|minnesotatimberwolves|phoenixsuns|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Minnesota Timberwolves",
-      "away": "Phoenix Suns",
-      "kickoff": "2026-12-22T01:00:00"
-    },
-    {
-      "fixture_key": "nba|sanantoniospurs|milwaukeebucks|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "San Antonio Spurs",
-      "away": "Milwaukee Bucks",
-      "kickoff": "2026-12-22T01:00:00"
-    },
-    {
-      "fixture_key": "nba|neworleanspelicans|memphisgrizzlies|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "New Orleans Pelicans",
-      "away": "Memphis Grizzlies",
-      "kickoff": "2026-12-22T01:00:00"
-    },
     {
       "fixture_key": "nba|losangeleslakers|indianapacers|2026-12-22",
       "competition": "nba",
@@ -670,6 +640,16 @@
       "home": "Toronto Raptors",
       "away": "New Orleans Pelicans",
       "kickoff": "2026-12-29T00:30:00"
+    },
+    {
+      "fixture_key": "nba|bostonceltics|clevelandcavaliers|2026-12-29",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Boston Celtics",
+      "away": "Cleveland Cavaliers",
+      "kickoff": "2026-12-29T01:00:00"
     }
   ]
 }
