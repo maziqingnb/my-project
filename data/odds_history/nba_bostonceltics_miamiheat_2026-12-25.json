@@ -3013,5 +3013,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|miamiheat|2026-12-25",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Miami Heat",
+    "kickoff": "2026-12-25T19:30:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-22T07:20:23.244717+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
