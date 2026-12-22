@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:54:36.925350+00:00",
+  "generated_at": "2026-12-22T14:29:35.062349+00:00",
   "matches": [
     {
       "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
@@ -272,6 +272,36 @@
       "kickoff": "2026-12-26T12:30:00"
     },
     {
+      "fixture_key": "championship|boltonwanderers|burnley|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "kickoff": "2026-12-26T12:30:00"
+    },
+    {
+      "fixture_key": "championship|sheffieldunited|middlesbrough|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "kickoff": "2026-12-26T12:30:00"
+    },
+    {
+      "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Club Brugge",
+      "away": "Royal Charleroi SC",
+      "kickoff": "2026-12-26T12:30:00"
+    },
+    {
       "fixture_key": "epl|everton|sunderland|2026-12-26",
       "competition": "epl",
       "competition_name": "英格兰超级联赛",
@@ -312,6 +342,166 @@
       "kickoff": "2026-12-26T15:00:00"
     },
     {
+      "fixture_key": "championship|blackburnrovers|birminghamcity|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Blackburn Rovers",
+      "away": "Birmingham City",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|cardiffcity|millwall|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|charltonathletic|southampton|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|lincolncity|westbromwichalbion|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|portsmouth|watford|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|prestonnorthend|derbycounty|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|queensparkrangers|bristolcity|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Queens Park Rangers",
+      "away": "Bristol City",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|stokecity|wrexham|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|westhamunited|norwichcity|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "championship|wolverhamptonwanderers|swanseacity|2026-12-26",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "belgium|kvkortrijk|cerclebruggeksv|2026-12-26",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "KV Kortrijk",
+      "away": "Cercle Brugge KSV",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "scotland|celtic|motherwell|2026-12-26",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "scotland|dundee|stmirren|2026-12-26",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Dundee",
+      "away": "St Mirren",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "scotland|falkirk|dundeeunited|2026-12-26",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Falkirk",
+      "away": "Dundee United",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "scotland|stjohnstone|aberdeen|2026-12-26",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "St Johnstone",
+      "away": "Aberdeen",
+      "kickoff": "2026-12-26T15:00:00"
+    },
+    {
+      "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "OH Leuven",
+      "away": "KVC Westerlo",
+      "kickoff": "2026-12-26T17:15:00"
+    },
+    {
       "fixture_key": "epl|hullcity|liverpool|2026-12-26",
       "competition": "epl",
       "competition_name": "英格兰超级联赛",
@@ -322,6 +512,16 @@
       "kickoff": "2026-12-26T17:30:00"
     },
     {
+      "fixture_key": "scotland|kilmarnock|rangers|2026-12-26",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Kilmarnock",
+      "away": "Rangers",
+      "kickoff": "2026-12-26T17:45:00"
+    },
+    {
       "fixture_key": "nba|washingtonwizards|portlandtrailblazers|2026-12-26",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
@@ -330,6 +530,26 @@
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
       "kickoff": "2026-12-26T18:00:00"
+    },
+    {
+      "fixture_key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "RAAL La Louvière",
+      "away": "Waasland-Beveren",
+      "kickoff": "2026-12-26T19:45:00"
+    },
+    {
+      "fixture_key": "belgium|standardliege|unionstgilloise|2026-12-26",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Standard Liege",
+      "away": "Union St.-Gilloise",
+      "kickoff": "2026-12-26T19:45:00"
     },
     {
       "fixture_key": "epl|newcastleunited|manchestercity|2026-12-26",
@@ -412,6 +632,26 @@
       "kickoff": "2026-12-27T03:30:00"
     },
     {
+      "fixture_key": "scotland|heartofmidlothian|hibernian|2026-12-27",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian",
+      "kickoff": "2026-12-27T12:00:00"
+    },
+    {
+      "fixture_key": "belgium|anderlecht|sinttruidense|2026-12-27",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Anderlecht",
+      "away": "Sint-Truidense",
+      "kickoff": "2026-12-27T12:30:00"
+    },
+    {
       "fixture_key": "epl|coventrycity|chelsea|2026-12-27",
       "competition": "epl",
       "competition_name": "英格兰超级联赛",
@@ -420,6 +660,16 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "kickoff": "2026-12-27T14:00:00"
+    },
+    {
+      "fixture_key": "belgium|racinggenk|lommelsk|2026-12-27",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Racing Genk",
+      "away": "Lommel SK",
+      "kickoff": "2026-12-27T15:00:00"
     },
     {
       "fixture_key": "primeira|圣克拉拉|阿马多拉|2026-12-27",
@@ -450,6 +700,26 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "kickoff": "2026-12-27T16:30:00"
+    },
+    {
+      "fixture_key": "belgium|kaagent|antwerp|2026-12-27",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "KAA Gent",
+      "away": "Antwerp",
+      "kickoff": "2026-12-27T17:30:00"
+    },
+    {
+      "fixture_key": "belgium|kvmechelen|zultewaregem|2026-12-27",
+      "competition": "belgium",
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "KV Mechelen",
+      "away": "Zulte-Waregem",
+      "kickoff": "2026-12-27T18:15:00"
     },
     {
       "fixture_key": "epl|crystalpalace|arsenal|2026-12-27",
