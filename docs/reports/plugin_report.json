@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-22T12:07:19.407122+00:00",
+  "season": "2627",
+  "source": "Football-Data.co.uk",
+  "plugins": {
+    "penaltyblog": "1.14.0",
+    "soccerdata": "2026.43.0",
+    "sports-betting": "0.15.1",
+    "shin": "0.2.2"
+  },
+  "leagues": [
+    {
+      "key": "epl",
+      "label": "英超",
+      "finished_matches": 160,
+      "valid_1x2": 160,
+      "model": "evaluated",
+      "latest": {
+        "date": "2026-12-21",
+        "game": "2026-12-21 Chelsea-Aston Villa",
+        "shin": [
+          0.47884,
+          0.24532,
+          0.27583
+        ]
+      },
+      "train": 120,
+      "test": 40,
+      "split": "2026-12-01",
+      "shin_brier": 0.20306,
+      "calibration_brier": 0.20551,
+      "beats_baseline": false,
+      "status": "ok"
+    },
+    {
+      "key": "laliga",
+      "label": "西甲",
+      "finished_matches": 172,
+      "valid_1x2": 172,
+      "model": "evaluated",
+      "latest": {
+        "date": "2026-12-21",
+        "game": "2026-12-21 Ath Bilbao-Betis",
+        "shin": [
+          0.50218,
+          0.2454,
+          0.25241
+        ]
+      },
+      "train": 129,
+      "test": 43,
+      "split": "2026-11-23",
+      "shin_brier": 0.17954,
+      "calibration_brier": 0.18654,
+      "beats_baseline": false,
+      "status": "ok"
+    },
+    {
+      "key": "seriea",
+      "label": "意甲",
+      "finished_matches": 160,
+      "valid_1x2": 160,
+      "model": "evaluated",
+      "latest": {
+        "date": "2026-12-20",
+        "game": "2026-12-20 Atalanta-Napoli",
+        "shin": [
+          0.37463,
+          0.25074,
+          0.37463
+        ]
+      },
+      "train": 120,
+      "test": 40,
+      "split": "2026-11-27",
+      "shin_brier": 0.21267,
+      "calibration_brier": 0.21304,
+      "beats_baseline": false,
+      "status": "ok"
+    },
+    {
+      "key": "bundesliga",
+      "label": "德甲",
+      "finished_matches": 126,
+      "valid_1x2": 126,
+      "model": "evaluated",
+      "latest": {
+        "date": "2026-12-20",
+        "game": "2026-12-20 Schalke 04-M'gladbach",
+        "shin": [
+          0.44548,
+          0.24969,
+          0.30483
+        ]
+      },
+      "train": 91,
+      "test": 35,
+      "split": "2026-11-28",
+      "shin_brier": 0.19268,
+      "calibration_brier": 0.1928,
+      "beats_baseline": false,
+      "status": "ok"
+    },
+    {
+      "key": "ligue1",
+      "label": "法甲",
+      "finished_matches": 126,
+      "valid_1x2": 126,
+      "model": "evaluated",
+      "latest": {
+        "date": "2026-12-13",
+        "game": "2026-12-13 Lyon-Marseille",
+        "shin": [
+          0.44548,
+          0.24969,
+          0.30483
+        ]
+      },
+      "train": 91,
+      "test": 35,
+      "split": "2026-11-21",
+      "shin_brier": 0.2124,
+      "calibration_brier": 0.21169,
+      "beats_baseline": true,
+      "status": "ok"
+    },
+    {
+      "key": "primeira",
+      "label": "葡超",
+      "finished_matches": 132,
+      "valid_1x2": 132,
+      "model": "evaluated",
+      "latest": {
+        "date": "2026-12-21",
+        "game": "2026-12-21 Famalicao-Porto",
+        "shin": [
+          0.13285,
+          0.20826,
+          0.65888
+        ]
+      },
+      "train": 99,
+      "test": 33,
+      "split": "2026-11-28",
+      "shin_brier": 0.18241,
+      "calibration_brier": 0.20282,
+      "beats_baseline": false,
+      "status": "ok"
+    }
+  ]
+}

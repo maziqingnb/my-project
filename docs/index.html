@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=8fe872c82e1e">
+<link rel="stylesheet" href="./board.css?v=9ad0f2d6e935">
 
 </head>
 <body>
@@ -592,7 +592,7 @@ function board(ball = false) {
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
   const daily = ball ? "" : dailySpotlight();
   const hasLeader = daily.includes('data-leader=');
-  return `<div class="grid"><div class="stack">${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
+  return `<div class="grid"><div class="stack">${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "?????????????")}</div>`}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -654,6 +654,29 @@ function teams() {
     )
     .join("")}</div>`;
 }
+function pluginStats() {
+  const report = data.plugin_report;
+  if (!report) return `<section class="panel pad">${title("chart", "??????")}${blank("??????????")}</section>`;
+  const versions = ["penaltyblog", "soccerdata", "sports-betting", "shin"]
+    .filter(key => typeof report.plugins?.[key] === "string")
+    .map(key => tag(`${key} ${report.plugins[key]}`, "blue")).join("");
+  const pct = probs => array(probs).slice(0,3).map(x => Number.isFinite(x) ? `${(x*100).toFixed(1)}%` : "?").join(" / ");
+  const metric = x => Number.isFinite(x) ? x.toFixed(4) : "?";
+  const leagues = array(report.leagues).map(r => {
+    if (r.status !== "ok") return `<div class="plugin-league"><b>${safe(r.label)}</b><span class="muted">??????</span></div>`;
+    const tested = r.model === "evaluated";
+    const comparison = tested
+      ? `?? ${safe(r.test)} ? ? Shin ${metric(r.shin_brier)} ? Sports Betting ${metric(r.calibration_brier)} ? ${r.beats_baseline ? "????" : "?????"}`
+      : "??????????";
+    return `<div class="plugin-league"><b>${safe(r.label)}</b><div class="muted">SoccerData ${safe(r.finished_matches)} ???? ? ${safe(r.valid_1x2)} ??????</div>
+      ${r.latest ? `<div>Shin ????? / ? / ????${safe(pct(r.latest.shin))}</div><div class="muted">${safe(r.latest.game)}</div>` : ""}
+      <div class="muted">${comparison}</div></div>`;
+  }).join("");
+  return `<section id="football-plugins" class="panel pad">${title("chart", "?????? ? ????")}
+    <div class="row plugin-versions">${versions}</div><div class="muted">${safe(report.source)} ? ??? ${when(report.generated_at)}</div>
+    <div class="plugin-grid">${leagues}</div>
+    <p class="muted">Shin ??????????Sports Betting ?????????????????? Brier ?????????Penaltyblog ???????????????????????????????</p></section>`;
+}
 function fullStats() {
   const h = data.history,
     s = h?.stats;
@@ -672,7 +695,7 @@ function fullStats() {
         `<tr><td>${safe(COMP[key] || key)}</td><td>${safe(x.settled)}</td><td>${safe(x.hit)}</td><td>${rate(x)}</td></tr>`,
     )
     .join("");
-  return `<div class="stack"><section class="panel pad">${title("stats", "历史强推统计")}<div class="analytics">${nums.map(([label, n]) => `<div class="inset"><span class="muted">${label}</span><b class="num">${safe(n ?? "—")}</b></div>`).join("")}</div><div class="dist">${Object.entries(
+  return `<div class="stack">${pluginStats()}<section class="panel pad">${title("stats", "历史强推统计")}<div class="analytics">${nums.map(([label, n]) => `<div class="inset"><span class="muted">${label}</span><b class="num">${safe(n ?? "—")}</b></div>`).join("")}</div><div class="dist">${Object.entries(
     total.counts || {},
   )
     .map(([k, n]) => tag((outcomes[k] || k) + " " + n, k))
@@ -726,7 +749,7 @@ const sources = {
 function required() {
   switch (tab) {
     case "history":
-      return sub === "review" ? ["review"] : sub === "records" ? ["history", "daily"] : ["history"];
+      return sub === "review" ? ["review"] : sub === "records" ? ["history", "daily"] : ["history", "plugin_report"];
     case "team":
       return ["team_analysis"];
     case "schedule":
@@ -768,6 +791,7 @@ async function fetchFeed(name, force) {
         review: "days",
         team_analysis: "teams",
         market_model: "records",
+        plugin_report: "leagues",
         daily: "days",
       }[name];
       if (!ts(value?.generated_at) || !Array.isArray(value[collection])) throw Error("Incomplete report");
