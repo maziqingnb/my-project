@@ -3043,5 +3043,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-25T17:00:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-22T09:54:56.109879+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.84,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
