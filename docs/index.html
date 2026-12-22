@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=3dc2175faa4a">
+<link rel="stylesheet" href="./board.css?v=d45c0d10a36f">
 
 </head>
 <body>
@@ -525,6 +525,28 @@ function dailySpotlight() {
     ${details('daily:'+m.fixture_key, '查看选择依据',list(m.reasons)+`<p class="muted note">日榜按有效强推、综合复核、水位时效和评分排序。候选不计入强推，评分不是胜率。</p>`)}
   </section>`;
 }
+function dailyArchive(history=false) {
+  const days = array(data.daily?.days);
+  if (!days.length) return "";
+  const today = dateOf(Date.now());
+  const line = (m, label) => {
+    if (!m) return "";
+    const prices = array(m.water).filter(Number.isFinite).map(n=>n.toFixed(2)).join(" / ");
+    const state = ts(m.kickoff) <= Date.now() ? "已到开赛时间" : "赛前记录";
+    return `<div class="frozen"><div class="row">${tag(label,m.strong?'good':'blue')}<span class="muted">${when(m.published_at)} 记录 · ${state}</span></div>
+      ${vs(m)}<div>${safe(comp(m))} · ${when(m.kickoff)} 开赛 · ${safe(m.pick)} · ${safe(m.score)} 分（${safe(conf[m.confidence]||'待定')}）</div>
+      <div class="muted">${m.market==='totals'?'大 / 小':'主 / 客'} ${safe(prices)} · ${when(m.quote_at)} 水位${m.fresh?'':'（历史快照）'} · ${safe(m.review)}</div></div>`;
+  };
+  const visible = history ? days : days.slice(0,1);
+  const body = visible.map(d=>{
+    const first = d.first;
+    const strong = d.first_strong;
+    const same = first && strong && first.strong && first.fixture_key===strong.fixture_key && first.published_at===strong.published_at;
+    return `<div class="frozen-day"><b>${safe(d.date)} · 北京时间</b>${first?line(first,same?'首次上榜 · 达标强推':'首次上榜'):'<div class="muted">本日暂未记录符合条件的比赛</div>'}${strong && !same ? line(strong,'首场达标强推'):''}${!strong && first?'<div class="muted">当天尚无达标强推记录</div>':''}</div>`;
+  }).join('');
+  const heading = history?'每日首选记录 · 近 30 天':(days[0].date===today?'今日上榜记录':'最近上榜记录');
+  return `<section class="panel pad frozen-panel">${details('daily-record-'+(history?'history':'rec'),heading,body+(history?'':link('history','查看近 30 天记录')))}</section>`;
+}
 function board(ball = false) {
   const v = view(),
     active = v.q || v.league || v.market;
@@ -566,7 +588,7 @@ function board(ball = false) {
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
   const daily = ball ? "" : dailySpotlight();
   const hasLeader = daily.includes('data-leader=');
-  return `<div class="grid"><div class="stack">${daily}${reviewer}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
+  return `<div class="grid"><div class="stack">${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -693,12 +715,13 @@ const sources = {
   live: "比分",
   history: "历史",
   team_analysis: "球队分析",
+  daily: "每日记录",
   review: "复盘",
 };
 function required() {
   switch (tab) {
     case "history":
-      return [sub === "review" ? "review" : "history"];
+      return sub === "review" ? ["review"] : sub === "records" ? ["history", "daily"] : ["history"];
     case "team":
       return ["team_analysis"];
     case "schedule":
@@ -706,7 +729,7 @@ function required() {
     case "bball":
       return ["latest", "live", "schedule", "history"];
     default:
-      return ["joint", "latest", "live", "schedule", "team_analysis"];
+      return ["joint", "latest", "live", "schedule", "team_analysis", "daily"];
   }
 }
 const nextCheck = {},
@@ -739,6 +762,7 @@ async function fetchFeed(name, force) {
         history: "records",
         review: "days",
         team_analysis: "teams",
+        daily: "days",
       }[name];
       if (!ts(value?.generated_at) || !Array.isArray(value[collection])) throw Error("Incomplete report");
       const recovered = failures.delete(name);
@@ -791,7 +815,8 @@ function paint(updateToolbar = true) {
     return;
   }
   const makers = { rec: () => board(), bball: () => board(true), schedule, history: historyView, team: teams };
-  $("main").innerHTML = makers[tab]();
+  const archive = tab === "history" && sub === "records" && view().sport === "football" ? dailyArchive(true) : "";
+  $("main").innerHTML = archive ? `<div class="stack">${archive}${makers[tab]()}</div>` : makers[tab]();
   document.querySelectorAll("#main details[data-key]").forEach((el) => {
     if (openStates.has(el.dataset.key)) el.open = openStates.get(el.dataset.key);
   });
@@ -800,6 +825,9 @@ function paint(updateToolbar = true) {
     tab === "rec" ? array(data.joint?.matches).flatMap((x) => [ts(x.expires_at), ts(x.kickoff)]) : [];
   if (["rec", "schedule", "bball"].includes(tab))
     events.push(...array(data.schedule?.matches).map((x) => ts(x.kickoff)));
+  if (tab === "rec" || tab === "history") for (const day of array(data.daily?.days)) {
+    events.push(ts(day.first?.kickoff), ts(day.first_strong?.kickoff));
+  }
   lastExpiry = Math.min(tab === "rec" && dailyDeadline > now ? dailyDeadline : Infinity, ...events.filter((t) => t > now));
 }
 let refreshId = 0;
