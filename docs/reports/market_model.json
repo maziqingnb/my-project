@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:04:52.480933+00:00",
+  "generated_at": "2026-12-22T08:14:47.971360+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,11 +10,11 @@
       "home": "布拉加",
       "away": "维塞乌",
       "kickoff": "2026-12-22T18:45:00",
-      "quote_ts": "2026-12-22T07:20:24.718224+00:00",
+      "quote_ts": "2026-12-22T08:14:30.497779+00:00",
       "quote": {
         "handicap_line": -1.25,
-        "handicap_home": 0.96,
-        "handicap_away": 0.93,
+        "handicap_home": 0.97,
+        "handicap_away": 0.92,
         "total_line": 2.75,
         "over": 0.84,
         "under": 1.02
@@ -32,15 +32,15 @@
           "win": 0.20828158346439526,
           "push": 0.11319097028418058,
           "lose": 0.678527446251424,
-          "price": 0.96,
-          "expected_return": -0.47857712612560455
+          "price": 0.97,
+          "expected_return": -0.4764943102909606
         },
         "away": {
           "win": 0.678527446251424,
           "push": 0.11319097028418058,
           "lose": 0.20828158346439526,
-          "price": 0.93,
-          "expected_return": 0.4227489415494291
+          "price": 0.92,
+          "expected_return": 0.4159636670869148
         }
       },
       "totals": {
@@ -80,14 +80,14 @@
       "home": "葡萄牙体育",
       "away": "埃斯托里尔",
       "kickoff": "2026-12-22T20:45:00",
-      "quote_ts": "2026-12-22T07:20:24.718292+00:00",
+      "quote_ts": "2026-12-22T08:14:30.650153+00:00",
       "quote": {
         "handicap_line": -2.0,
-        "handicap_home": 0.84,
-        "handicap_away": 1.04,
+        "handicap_home": 0.86,
+        "handicap_away": 1.02,
         "total_line": 3.5,
-        "over": 0.96,
-        "under": 0.9
+        "over": 0.92,
+        "under": 0.94
       },
       "forecast": {
         "home": 0.8503876698624973,
@@ -102,15 +102,15 @@
           "win": 0.43954058254285067,
           "push": 0.2235381477391648,
           "lose": 0.33692126971798453,
-          "price": 0.84,
-          "expected_return": 0.032292819618010005
+          "price": 0.86,
+          "expected_return": 0.04108363126886705
         },
         "away": {
           "win": 0.33692126971798453,
           "push": 0.2235381477391648,
           "lose": 0.43954058254285067,
-          "price": 1.04,
-          "expected_return": -0.08914246203614673
+          "price": 1.02,
+          "expected_return": -0.09588088743050643
         }
       },
       "totals": {
@@ -119,15 +119,15 @@
           "win": 0.43004734441929726,
           "push": 0.0,
           "lose": 0.5699526555807026,
-          "price": 0.96,
-          "expected_return": -0.15710720493817726
+          "price": 0.92,
+          "expected_return": -0.17430909871494915
         },
         "under": {
           "win": 0.5699526555807026,
           "push": 0.0,
           "lose": 0.43004734441929726,
-          "price": 0.9,
-          "expected_return": 0.08291004560333515
+          "price": 0.94,
+          "expected_return": 0.10570815182656312
         }
       },
       "audit": {

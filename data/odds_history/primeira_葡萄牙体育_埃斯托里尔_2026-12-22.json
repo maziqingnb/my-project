@@ -186,6 +186,21 @@
     "away": "埃斯托里尔",
     "kickoff": "2026-12-22T20:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-21T20:45:00+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.91,
+    "handicap_away": 0.97,
+    "total_line": 3.5,
+    "over": 0.94,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "primeira|葡萄牙体育|埃斯托里尔|2026-12-22",
+    "competition": "primeira",
+    "home": "葡萄牙体育",
+    "away": "埃斯托里尔",
+    "kickoff": "2026-12-22T20:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-21T21:14:57.918777+00:00",
     "handicap_line": -2.0,
     "handicap_home": 0.84,
@@ -268,5 +283,20 @@
     "total_line": 3.5,
     "over": 0.96,
     "under": 0.9
+  },
+  {
+    "fixture_key": "primeira|葡萄牙体育|埃斯托里尔|2026-12-22",
+    "competition": "primeira",
+    "home": "葡萄牙体育",
+    "away": "埃斯托里尔",
+    "kickoff": "2026-12-22T20:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-22T08:14:30.650153+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 0.86,
+    "handicap_away": 1.02,
+    "total_line": 3.5,
+    "over": 0.92,
+    "under": 0.94
   }
 ]
