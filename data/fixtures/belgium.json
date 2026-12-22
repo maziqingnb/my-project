@@ -1,0 +1,92 @@
+[
+  {
+    "key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+    "competition": "belgium",
+    "home": "Club Brugge",
+    "away": "Royal Charleroi SC",
+    "kickoff": "2026-12-26T12:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|kvkortrijk|cerclebruggeksv|2026-12-26",
+    "competition": "belgium",
+    "home": "KV Kortrijk",
+    "away": "Cercle Brugge KSV",
+    "kickoff": "2026-12-26T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
+    "competition": "belgium",
+    "home": "OH Leuven",
+    "away": "KVC Westerlo",
+    "kickoff": "2026-12-26T17:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
+    "competition": "belgium",
+    "home": "RAAL La Louvière",
+    "away": "Waasland-Beveren",
+    "kickoff": "2026-12-26T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|standardliege|unionstgilloise|2026-12-26",
+    "competition": "belgium",
+    "home": "Standard Liege",
+    "away": "Union St.-Gilloise",
+    "kickoff": "2026-12-26T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|anderlecht|sinttruidense|2026-12-27",
+    "competition": "belgium",
+    "home": "Anderlecht",
+    "away": "Sint-Truidense",
+    "kickoff": "2026-12-27T12:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|racinggenk|lommelsk|2026-12-27",
+    "competition": "belgium",
+    "home": "Racing Genk",
+    "away": "Lommel SK",
+    "kickoff": "2026-12-27T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|kaagent|antwerp|2026-12-27",
+    "competition": "belgium",
+    "home": "KAA Gent",
+    "away": "Antwerp",
+    "kickoff": "2026-12-27T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "belgium|kvmechelen|zultewaregem|2026-12-27",
+    "competition": "belgium",
+    "home": "KV Mechelen",
+    "away": "Zulte-Waregem",
+    "kickoff": "2026-12-27T18:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]
