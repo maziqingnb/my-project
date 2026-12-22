@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=9f04fd494ac6">
+<link rel="stylesheet" href="./board.css?v=3dc2175faa4a">
 
 </head>
 <body>
@@ -27,6 +27,7 @@
   <noscript>请开启 JavaScript 后再查看本页。</noscript>
 </main>
 <footer class="wrap"><span>所有时间均为北京时间（UTC+8）</span><span>数据仅供研究参考，历史表现不代表未来结果。</span></footer>
+<script src="./daily.js?v=9bb51899d354"></script>
 <script src="./scores.js?v=47fdab44e519"></script>
 <script>
 "use strict";
@@ -262,7 +263,7 @@ function toolbar() {
     hist = tab === "history",
     sch = tab === "schedule";
   const rows = rec
-    ? [...upcoming(data.joint?.matches), ...array(data.latest?.recommendations).filter(football), ...array(liveSource?.read().rows).filter(football)]
+    ? [...upcoming(data.joint?.matches), ...array(data.latest?.recommendations).filter(football), ...array(data.team_analysis?.teams).flatMap(t=>array(t.matches)).filter(football), ...array(liveSource?.read().rows).filter(football)]
     : sch
       ? array(data.schedule?.matches)
       : array(data.history?.records);
@@ -496,6 +497,34 @@ function drawScores(){
   }
 }
 const clearBtn = '<button class="btn" data-action="reset">清空筛选</button>';
+// Daily rank uses the same team report as the analysis tab, without extra AI calls.
+let dailyDeadline = Infinity;
+function dailySpotlight() {
+  const result = window.DailyFootball?.choose({...data, inPlay:liveSource?.read().rows});
+  dailyDeadline = result?.next ?? Infinity;
+  const m = result?.leader;
+  if (!m) {
+    if (!data.team_analysis && !failures.has("team_analysis")) return "";
+    const text = failures.has("team_analysis") ? "球队数据暂时不可用，等待重新同步。" : "未来 24 小时暂无符合条件的足球场次，等待新盘口。";
+    return `<section class="panel pad daily" id="daily"><div class="spread"><h2>每日强推榜</h2>${link('schedule','查看赛程')}</div><p class="muted note">${text}</p></section>`;
+  }
+  if (!matchesFilters(m)) return "";
+  const price = m.water.map(v=>v.toFixed(2));
+  const labels = m.market === "totals" ? ["大球", "小球"] : ["主队", "客队"];
+  const stage = m.strong ? "达标强推" : "每日候选";
+  const rating = m.confidence === "strong" ? "强推" : "可关注";
+  const note = m.strong ? "原始强推已达标" : !m.fresh ? "水位为历史快照，等待更新" : m.ko-Date.now()>21600000 ? "赛前预览，暂未进入 6 小时推荐窗口" : "仅供关注，不计入强推统计";
+  const source = m.official ? "原推荐" : "规则";
+  const action=`<button class="link" data-action="fixture" data-team="${safe(m.home)}">球队分析 ${icon('right')}</button>`;
+  return `<section class="panel pad daily" id="daily" aria-label="每日强推榜" data-leader="${safe(m.fixture_key)}">
+    <div class="head"><h2>${icon('cup')}每日强推榜 ${tag(stage,m.strong?'good':'watch')}</h2>${action}</div>
+    <div class="daily-meta">${safe(comp(m))} · 北京时间 ${when(m.kickoff)} 开赛 · 未来 24 小时 · ${result.count} 场中排第 1</div>
+    <div class="daily-main">${vs(m)}<div class="daily-direction"><strong>${safe(m.pick)}</strong><span>${source}评分 ${m.score.toFixed(1)} · ${rating}</span></div></div>
+    <div class="daily-price">${labels[0]} ${price[0]}<span> / </span>${labels[1]} ${price[1]}<span> · </span>${when(m.at)} 快照</div>
+    <p class="daily-note">${safe(m.review)} · ${note}</p>
+    ${details('daily:'+m.fixture_key, '查看选择依据',list(m.reasons)+`<p class="muted note">日榜按有效强推、综合复核、水位时效和评分排序。候选不计入强推，评分不是胜率。</p>`)}
+  </section>`;
+}
 function board(ball = false) {
   const v = view(),
     active = v.q || v.league || v.market;
@@ -535,7 +564,9 @@ function board(ball = false) {
       : `<p class="muted">${active ? "当前条件下没有强推。" : "本期暂无强推。可关注与观望不计入命中率。"}</p>`
   }</section>`;
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
-  return `<div class="grid"><div class="stack">${reviewer}${!ball && cards ? `<div class="stack">${cards}</div>` : next}${strong.length || (!ball && cards) ? original : !next ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
+  const daily = ball ? "" : dailySpotlight();
+  const hasLeader = daily.includes('data-leader=');
+  return `<div class="grid"><div class="stack">${daily}${reviewer}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -675,7 +706,7 @@ function required() {
     case "bball":
       return ["latest", "live", "schedule", "history"];
     default:
-      return ["joint", "latest", "live", "schedule"];
+      return ["joint", "latest", "live", "schedule", "team_analysis"];
   }
 }
 const nextCheck = {},
@@ -769,7 +800,7 @@ function paint(updateToolbar = true) {
     tab === "rec" ? array(data.joint?.matches).flatMap((x) => [ts(x.expires_at), ts(x.kickoff)]) : [];
   if (["rec", "schedule", "bball"].includes(tab))
     events.push(...array(data.schedule?.matches).map((x) => ts(x.kickoff)));
-  lastExpiry = Math.min(Infinity, ...events.filter((t) => t > now));
+  lastExpiry = Math.min(tab === "rec" && dailyDeadline > now ? dailyDeadline : Infinity, ...events.filter((t) => t > now));
 }
 let refreshId = 0;
 async function refresh(force = false) {
@@ -889,12 +920,17 @@ function tick() {
   });
   stamp();
   liveTick();
+  const currentLeader = $('daily')?.dataset.leader;
+  if(tab==='rec' && currentLeader && liveSource?.read().rows.some(m=>m.fixture_key===currentLeader))paint(false);
   // A delayed feed must not block the other polls or rebuild the whole page every second.
   for (const n of required()) {
     if(requests.has(n)||Date.now()<(nextCheck[n]||0)) continue;
     fetchFeed(n,false).then(changed=>{
       if(!changed||document.hidden||!required().includes(n))return;
-      if(n==='live'&&!failures.has(n)&&!$('notice').textContent)liveTick();else paint();
+      if(n==='live'&&!failures.has(n)&&!$('notice').textContent){
+        liveTick();
+        if(tab==='rec' && array(data.live?.matches).some(m=>m.fixture_key && m.fixture_key===$('daily')?.dataset.leader))paint(false);
+      }else paint();
     });
   }
 }
