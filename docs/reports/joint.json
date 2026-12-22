@@ -1,10 +1,134 @@
 {
-  "generated_at": "2026-12-22T09:55:08.930845+00:00",
-  "matches": [],
+  "generated_at": "2026-12-22T15:20:27.785637+00:00",
+  "matches": [
+    {
+      "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
+      "competition_name": "葡萄牙超级联赛",
+      "market": "totals",
+      "home": "布拉加",
+      "away": "维塞乌",
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3）",
+        "side": "over",
+        "line": 3.0,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 升盘 2.75->3.0（看大）",
+          "大球降水 0.91->0.86",
+          "主队近5场场均总进球 3.2",
+          "客队近5场场均总进球 2.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "大球（3）",
+        "side": "over",
+        "line": 3.0,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。总进球线从2.75升至3.0且大球降水，但双方近5场场均总进球分别为3.2和2.6，又无交锋样本，现价下大球优势不明。",
+          "[deepseek] 大小球升盘 2.75→3.0 且大球降水，机构明显偏大；布拉加近5场场均总进球3.2，主队攻击力强，维塞乌防守不稳，具备大球基础。",
+          "[kimi] 大小球由2.75升至3球且大球降水至0.86，主队近5场场均总进球3.2，市场与基本面同向支持大球。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-21T18:05:16.149821+00:00",
+        "last_at": "2026-12-22T15:20:04.598817+00:00",
+        "first": [
+          2.75,
+          0.91,
+          0.95
+        ],
+        "last": [
+          3.0,
+          0.86,
+          1.0
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-22T16:50:04.598817+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "primeira|葡萄牙体育|埃斯托里尔|2026-12-22",
+      "competition_name": "葡萄牙超级联赛",
+      "market": "totals",
+      "home": "葡萄牙体育",
+      "away": "埃斯托里尔",
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3.5）",
+        "side": "over",
+        "line": 3.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球水位平稳",
+          "主队近5场场均总进球 4.0",
+          "客队近5场场均总进球 3.0"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 2）",
+        "side": "home",
+        "line": -2.0,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。葡萄牙体育近5场赢了4场，但主让两球要净胜三球才全赢，且让球和大小球的盘口与水位均基本稳定，未见明确价值。",
+          "[deepseek] 葡萄牙体育主场强势且近期场均进球2.8，埃斯托里尔客场防守差，让2球盘口稳定水位微升，存在主队打穿盘口的价值。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-21T18:05:16.397228+00:00",
+        "last_at": "2026-12-22T15:20:04.813040+00:00",
+        "first": [
+          3.5,
+          0.94,
+          0.92
+        ],
+        "last": [
+          3.5,
+          0.93,
+          0.93
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-22T16:50:04.813040+00:00",
+      "extra_status": "pass"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 2,
+    "picks": 0,
+    "abstentions": 2,
+    "reviewed": 2,
+    "errors": {},
+    "batches": 1,
+    "retries": 0,
+    "attempts": 1
   }
 }

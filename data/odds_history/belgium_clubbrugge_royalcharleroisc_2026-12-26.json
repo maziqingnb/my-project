@@ -28,5 +28,20 @@
     "total_line": 3.5,
     "over": 0.909091,
     "under": 0.769231
+  },
+  {
+    "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+    "competition": "belgium",
+    "home": "Club Brugge",
+    "away": "Royal Charleroi SC",
+    "kickoff": "2026-12-26T12:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-22T15:15:22.192180+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.909091,
+    "handicap_away": 0.714286,
+    "total_line": 3.5,
+    "over": 0.909091,
+    "under": 0.769231
   }
 ]
