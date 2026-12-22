@@ -1,56 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:14:37.292784+00:00",
+  "generated_at": "2026-12-22T00:56:47.083489+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|clevelandcavaliers|newyorkknicks|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Cleveland Cavaliers",
-      "away": "New York Knicks",
-      "kickoff": "2026-12-22T00:00:00"
-    },
-    {
-      "fixture_key": "nba|charlottehornets|philadelphia76ers|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Charlotte Hornets",
-      "away": "Philadelphia 76ers",
-      "kickoff": "2026-12-22T00:00:00"
-    },
-    {
-      "fixture_key": "nba|orlandomagic|sacramentokings|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Orlando Magic",
-      "away": "Sacramento Kings",
-      "kickoff": "2026-12-22T00:00:00"
-    },
-    {
-      "fixture_key": "nba|brooklynnets|portlandtrailblazers|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Brooklyn Nets",
-      "away": "Portland Trail Blazers",
-      "kickoff": "2026-12-22T00:30:00"
-    },
-    {
-      "fixture_key": "nba|miamiheat|chicagobulls|2026-12-22",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Miami Heat",
-      "away": "Chicago Bulls",
-      "kickoff": "2026-12-22T00:30:00"
-    },
     {
       "fixture_key": "nba|minnesotatimberwolves|phoenixsuns|2026-12-22",
       "competition": "nba",
@@ -710,6 +660,16 @@
       "home": "波尔图",
       "away": "葡萄牙国民",
       "kickoff": "2026-12-28T20:45:00"
+    },
+    {
+      "fixture_key": "nba|torontoraptors|neworleanspelicans|2026-12-29",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Toronto Raptors",
+      "away": "New Orleans Pelicans",
+      "kickoff": "2026-12-29T00:30:00"
     }
   ]
 }
