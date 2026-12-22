@@ -61,6 +61,7 @@ class Competition:
     api_football_id: Optional[int] = None
     win007_id: Optional[int] = None  # 球探网 sclassid（英超36 西甲31 德甲8 意甲34 法甲11）
     sport: str = "football"         # "football" | "basketball"（NBA 等，结算口径不同）
+    source: Optional[str] = None    # 单联赛的数据源覆盖
     basketball_id: Optional[int] = None  # 球探网篮球联赛 id（NBA=3）
 
 
