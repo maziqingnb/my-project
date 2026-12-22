@@ -20,6 +20,13 @@
     greeksl: "gre.1",
     denmark: "den.1",
     sweden: "swe.1",
+    championship: "eng.2",
+    eredivisie: "ned.1",
+    belgium: "bel.1",
+    scotland: "sco.1",
+    bundesliga2: "ger.2",
+    ligue2: "fra.2",
+    laliga2: "esp.2",
     nba: "nba",
   };
   const bySlug = new Map(Object.entries(leagues).map(([key, slug]) => [slug, key]));

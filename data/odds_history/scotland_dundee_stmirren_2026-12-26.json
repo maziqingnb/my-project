@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "scotland|dundee|stmirren|2026-12-26",
+    "competition": "scotland",
+    "home": "Dundee",
+    "away": "St Mirren",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-22T14:20:23.241384+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.15,
+    "handicap_away": 0.571429,
+    "total_line": 2.5,
+    "over": 0.714286,
+    "under": 0.952381
+  }
+]

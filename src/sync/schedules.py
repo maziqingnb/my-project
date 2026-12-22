@@ -27,10 +27,12 @@ def sync_fixtures(cfg: dict, client_of) -> None:
             return comp, client_of(comp).fetch_upcoming(comp, days)
         except Exception as exc:      # 单个联赛失败（如站点超时）不应中断整轮同步
             print(f"[赛程] {comp.name}: 跳过（{exc}）")
-            return comp, []
+            return comp, None
 
     pairs = pmap(_one, cfg["competitions"], max_workers=_workers(cfg))
     for comp, fixtures in pairs:
+        if fixtures is None:
+            continue  # A network error is not proof that the schedule is empty.
         write_json(C.FIXTURES_DIR / f"{comp.key}.json", to_dicts(fixtures))
         print(f"[赛程] {comp.name}: {len(fixtures)} 场")
 
@@ -53,7 +55,8 @@ def sync_results(cfg: dict, client_of, days_back: int = 10, season_days: int = 9
     """
     def _one(comp):
         # 篮球走 bdata 整季，用大窗口；足球主源 win007 只回近 1 周，用小窗口省请求
-        primary_days = season_days if getattr(comp, "sport", "football") == "basketball" else days_back
+        primary_days = (150 if getattr(comp, "source", None) == "espn_header" else
+                        season_days if getattr(comp, "sport", "football") == "basketball" else days_back)
         results: list = []
         try:
             results = list(client_of(comp).fetch_results(comp, primary_days))

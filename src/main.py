@@ -84,7 +84,12 @@ def make_clients(cfg: dict, demo: bool):
                             cfg["odds"]["bookmakers"], ["spreads", "totals"])
     bball_fixtures = Basketball7mClient(sources.get("basketball_url", ""), name_map)
 
+    from src.adapters.expanded_espn import ExpandedESPN
+    expanded = ExpandedESPN()
+    expanded.days = int(cfg["sync"]["upcoming_days"])
+
     return {
+        "espn_header": {"odds": expanded, "fixtures": expanded},
         "football": {"odds": odds, "fixtures": fixtures},
         "basketball": {"odds": bball_odds, "fixtures": bball_fixtures},
     }
@@ -93,7 +98,9 @@ def make_clients(cfg: dict, demo: bool):
 def _client_of(clients: dict, kind: str):
     """返回一个 comp -> client 的解析器（按 comp.sport 路由到对应数据源）。"""
     def pick(comp):
-        bucket = clients.get(getattr(comp, "sport", "football"), clients["football"])
+        bucket = clients.get(getattr(comp, "source", None))
+        if bucket is None:
+            bucket = clients.get(getattr(comp, "sport", "football"), clients["football"])
         return bucket[kind]
     return pick
 
@@ -129,6 +136,11 @@ def do_sync(cfg: dict, clients: dict, what: str, demo: bool = False) -> None:
         schedules.sync_results(cfg, fixtures_of, football_7m=football_7m, espn=espn)
     if what in ("odds", "all"):
         odds_sync.sync_odds(cfg, odds_of)
+    if what == "odds" and not demo:
+        expanded = dict(cfg, competitions=[c for c in cfg["competitions"] if c.source == "espn_header"])
+        if expanded["competitions"]:
+            schedules.sync_fixtures(expanded, fixtures_of)
+            build_schedule(cfg)
     if what in ("lineups", "all"):
         lineups_sync.sync_lineups(cfg, fixtures_of)
 
