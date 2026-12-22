@@ -2018,3 +2018,8 @@ details[open] .showless {
 
 .daily-model{margin-top:5px;font-size:12px;line-height:1.7;color:var(--soft);overflow-wrap:anywhere}
 @media(max-width:680px){.daily-model{font-size:11px}}
+
+.plugin-versions {flex-wrap:wrap;margin:0 0 8px;gap:7px}
+.plugin-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.plugin-league {padding:12px;border:1px solid var(--line);border-radius:8px;display:grid;gap:4px;overflow-wrap:anywhere}
+@media(max-width:680px){.plugin-grid{grid-template-columns:minmax(0,1fr)}}

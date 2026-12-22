@@ -231,7 +231,28 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
                 })
                 print(f"[Penaltyblog] 模型未完成：{type(exc).__name__}，保留原规则评分")
             _publish_daily()
+            if with_llm:
+                _publish_plugins()
     return report
+
+
+def _publish_plugins():
+    """Run the external data readers without model, odds, or notifier credentials."""
+    import subprocess
+    import tempfile
+
+    report_path = (C.DOCS_REPORTS_DIR / "plugin_report.json").resolve()
+    env = {key: os.environ[key] for key in (
+        "PATH", "SystemRoot", "USERPROFILE", "HOMEDRIVE", "HOMEPATH", "HOME", "TEMP", "TMP",
+        "TMPDIR", "SSL_CERT_FILE", "SSL_CERT_DIR",
+        "REQUESTS_CA_BUNDLE", "CURL_CA_BUNDLE") if key in os.environ}
+    try:
+        with tempfile.TemporaryDirectory(prefix="soccerdata-") as cache:
+            env.update(SOCCERDATA_DIR=cache, SOCCERDATA_LOGLEVEL="ERROR", PYTHONIOENCODING="utf-8")
+            subprocess.run([sys.executable, "-m", "src.plugin_report", str(report_path)],
+                           cwd=C.ROOT, timeout=55, check=True, env=env)
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f"[plugins] ??????{type(exc).__name__}???????")
 
 
 def _publish_daily():
