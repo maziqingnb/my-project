@@ -2,6 +2,17 @@
   {
     "competition": "primeira",
     "cls": "league",
+    "home": "布拉加",
+    "away": "维塞乌",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-22",
+    "handicap_line": -1.25,
+    "total_line": 2.75
+  },
+  {
+    "competition": "primeira",
+    "cls": "league",
     "home": "FC Famalicao",
     "away": "FC Porto",
     "home_goals": 3,
