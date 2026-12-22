@@ -268,5 +268,35 @@
     "total_line": 228.0,
     "over": 1.9,
     "under": 1.88
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|memphisgrizzlies|2026-12-22",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-22T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-22T02:50:06.541950+00:00",
+    "handicap_line": 12.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.81,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|memphisgrizzlies|2026-12-22",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-22T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-22T02:50:06.541950+00:00",
+    "handicap_line": 10.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.86,
+    "total_line": 195.0,
+    "over": 1.9,
+    "under": 1.88
   }
 ]

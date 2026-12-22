@@ -298,5 +298,20 @@
     "total_line": 224.0,
     "over": 1.9,
     "under": 1.88
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|phoenixsuns|2026-12-22",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-22T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-22T02:50:06.541950+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.79,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

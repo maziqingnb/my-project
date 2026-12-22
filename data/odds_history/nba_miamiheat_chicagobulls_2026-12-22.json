@@ -298,5 +298,35 @@
     "total_line": 247.0,
     "over": 1.91,
     "under": 1.88
+  },
+  {
+    "fixture_key": "nba|miamiheat|chicagobulls|2026-12-22",
+    "competition": "nba",
+    "home": "Miami Heat",
+    "away": "Chicago Bulls",
+    "kickoff": "2026-12-22T00:42:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-22T02:50:06.541950+00:00",
+    "handicap_line": -7.5,
+    "handicap_home": 1.77,
+    "handicap_away": 1.97,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|miamiheat|chicagobulls|2026-12-22",
+    "competition": "nba",
+    "home": "Miami Heat",
+    "away": "Chicago Bulls",
+    "kickoff": "2026-12-22T00:42:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-22T02:50:06.541950+00:00",
+    "handicap_line": -16.0,
+    "handicap_home": 1.9,
+    "handicap_away": 1.92,
+    "total_line": 239.0,
+    "over": 1.95,
+    "under": 1.86
   }
 ]
