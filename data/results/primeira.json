@@ -2,6 +2,17 @@
   {
     "competition": "primeira",
     "cls": "league",
+    "home": "Braga",
+    "away": "Académico de Viseu",
+    "home_goals": 3,
+    "away_goals": 2,
+    "date": "2026-12-22",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "primeira",
+    "cls": "league",
     "home": "布拉加",
     "away": "维塞乌",
     "home_goals": 3,
