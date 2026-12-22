@@ -1,147 +1,77 @@
 {
-  "generated_at": "2026-12-22T16:54:03.384464+00:00",
+  "generated_at": "2026-12-22T20:58:35.369696+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
   "records": [
     {
-      "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
-      "competition": "primeira",
-      "home": "布拉加",
-      "away": "维塞乌",
-      "kickoff": "2026-12-22T18:45:00",
-      "quote_ts": "2026-12-22T15:20:04.598817+00:00",
+      "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
+      "competition": "greeksl",
+      "home": "奥林匹亚科斯",
+      "away": "AEK雅典",
+      "kickoff": "2026-12-23T18:00:00",
+      "quote_ts": "2026-12-22T20:58:10.871762+00:00",
       "quote": {
-        "handicap_line": -1.25,
-        "handicap_home": 1.01,
-        "handicap_away": 0.88,
-        "total_line": 3.0,
-        "over": 0.86,
-        "under": 1.0
+        "handicap_line": -0.5,
+        "handicap_home": 0.9,
+        "handicap_away": 0.92,
+        "total_line": 2.5,
+        "over": 0.85,
+        "under": 0.95
       },
       "forecast": {
-        "home": 0.4346635240327565,
-        "draw": 0.2863457316709902,
-        "away": 0.27899074429625326,
-        "expected_home_goals": 1.3653108084180268,
-        "expected_away_goals": 1.0424650004604754
+        "home": 0.3606113499354935,
+        "draw": 0.3856651065797964,
+        "away": 0.25372354348471005,
+        "expected_home_goals": 1.1531629137012784,
+        "expected_away_goals": 0.9445893576619331
       },
       "handicap": {
-        "line": -1.25,
+        "line": -0.5,
         "home": {
-          "win": 0.20828158346439526,
-          "push": 0.11319097028418058,
-          "lose": 0.678527446251424,
-          "price": 1.01,
-          "expected_return": -0.4681630469523848
+          "win": 0.3606113499354935,
+          "push": 0.0,
+          "lose": 0.6393886500645065,
+          "price": 0.9,
+          "expected_return": -0.3148384351225624
         },
         "away": {
-          "win": 0.678527446251424,
-          "push": 0.11319097028418058,
-          "lose": 0.20828158346439526,
-          "price": 0.88,
-          "expected_return": 0.3888225692368579
+          "win": 0.6393886500645065,
+          "push": 0.0,
+          "lose": 0.3606113499354935,
+          "price": 0.92,
+          "expected_return": 0.22762620812385248
         }
       },
       "totals": {
-        "line": 3.0,
+        "line": 2.5,
         "over": {
-          "win": 0.22290389494114105,
-          "push": 0.20941758828213025,
-          "lose": 0.5676785167767286,
-          "price": 0.86,
-          "expected_return": -0.37598116712734736
-        },
-        "under": {
-          "win": 0.5676785167767286,
-          "push": 0.20941758828213025,
-          "lose": 0.22290389494114105,
-          "price": 1.0,
-          "expected_return": 0.3447746218355876
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 125,
-        "all_matches": 157,
-        "validation_matches": 31,
-        "validation_brier": 0.2764,
-        "baseline_brier": 0.2373,
-        "window_days": 365,
-        "cutoff": "2025-12-22",
-        "through": "2026-12-21"
-      }
-    },
-    {
-      "fixture_key": "primeira|葡萄牙体育|埃斯托里尔|2026-12-22",
-      "competition": "primeira",
-      "home": "葡萄牙体育",
-      "away": "埃斯托里尔",
-      "kickoff": "2026-12-22T20:45:00",
-      "quote_ts": "2026-12-22T15:20:04.813040+00:00",
-      "quote": {
-        "handicap_line": -2.0,
-        "handicap_home": 0.85,
-        "handicap_away": 1.04,
-        "total_line": 3.5,
-        "over": 0.93,
-        "under": 0.93
-      },
-      "forecast": {
-        "home": 0.8503876698624973,
-        "draw": 0.11140403005031593,
-        "away": 0.03820830008718681,
-        "expected_home_goals": 2.850471627939361,
-        "expected_away_goals": 0.4967607758153666
-      },
-      "handicap": {
-        "line": -2.0,
-        "home": {
-          "win": 0.43954058254285067,
-          "push": 0.2235381477391648,
-          "lose": 0.33692126971798453,
+          "win": 0.34976168933320806,
+          "push": 0.0,
+          "lose": 0.6502383106667918,
           "price": 0.85,
-          "expected_return": 0.03668822544343853
-        },
-        "away": {
-          "win": 0.33692126971798453,
-          "push": 0.2235381477391648,
-          "lose": 0.43954058254285067,
-          "price": 1.04,
-          "expected_return": -0.08914246203614673
-        }
-      },
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "win": 0.43004734441929726,
-          "push": 0.0,
-          "lose": 0.5699526555807026,
-          "price": 0.93,
-          "expected_return": -0.17000862527075616
+          "expected_return": -0.352940874733565
         },
         "under": {
-          "win": 0.5699526555807026,
+          "win": 0.6502383106667918,
           "push": 0.0,
-          "lose": 0.43004734441929726,
-          "price": 0.93,
-          "expected_return": 0.10000862527075616
+          "lose": 0.34976168933320806,
+          "price": 0.95,
+          "expected_return": 0.2679647058002441
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
-        "validated": false,
-        "train_matches": 125,
-        "all_matches": 157,
-        "validation_matches": 31,
-        "validation_brier": 0.2764,
-        "baseline_brier": 0.2373,
+        "validated": true,
+        "train_matches": 112,
+        "all_matches": 141,
+        "validation_matches": 27,
+        "validation_brier": 0.1042,
+        "baseline_brier": 0.2269,
         "window_days": 365,
         "cutoff": "2025-12-22",
-        "through": "2026-12-21"
+        "through": "2026-12-20"
       }
     }
   ]

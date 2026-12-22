@@ -118,5 +118,125 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "championship|wrexham|blackburnrovers|2026-12-29",
+    "competition": "championship",
+    "home": "Wrexham",
+    "away": "Blackburn Rovers",
+    "kickoff": "2026-12-29T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|bristolcity|stokecity|2026-12-29",
+    "competition": "championship",
+    "home": "Bristol City",
+    "away": "Stoke City",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|burnley|lincolncity|2026-12-29",
+    "competition": "championship",
+    "home": "Burnley",
+    "away": "Lincoln City",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|derbycounty|sheffieldunited|2026-12-29",
+    "competition": "championship",
+    "home": "Derby County",
+    "away": "Sheffield United",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|middlesbrough|boltonwanderers|2026-12-29",
+    "competition": "championship",
+    "home": "Middlesbrough",
+    "away": "Bolton Wanderers",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|millwall|portsmouth|2026-12-29",
+    "competition": "championship",
+    "home": "Millwall",
+    "away": "Portsmouth",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|norwichcity|charltonathletic|2026-12-29",
+    "competition": "championship",
+    "home": "Norwich City",
+    "away": "Charlton Athletic",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|swanseacity|queensparkrangers|2026-12-29",
+    "competition": "championship",
+    "home": "Swansea City",
+    "away": "Queens Park Rangers",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|watford|wolverhamptonwanderers|2026-12-29",
+    "competition": "championship",
+    "home": "Watford",
+    "away": "Wolverhampton Wanderers",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|westbromwichalbion|prestonnorthend|2026-12-29",
+    "competition": "championship",
+    "home": "West Bromwich Albion",
+    "away": "Preston North End",
+    "kickoff": "2026-12-29T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|birminghamcity|cardiffcity|2026-12-29",
+    "competition": "championship",
+    "home": "Birmingham City",
+    "away": "Cardiff City",
+    "kickoff": "2026-12-29T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|southampton|westhamunited|2026-12-29",
+    "competition": "championship",
+    "home": "Southampton",
+    "away": "West Ham United",
+    "kickoff": "2026-12-29T20:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

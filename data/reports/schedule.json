@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:47:48.391801+00:00",
+  "generated_at": "2026-12-22T20:58:12.608578+00:00",
   "matches": [
     {
       "fixture_key": "nba|washingtonwizards|torontoraptors|2026-12-23",
@@ -902,6 +902,16 @@
       "kickoff": "2026-12-29T03:30:00"
     },
     {
+      "fixture_key": "championship|wrexham|blackburnrovers|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Wrexham",
+      "away": "Blackburn Rovers",
+      "kickoff": "2026-12-29T18:00:00"
+    },
+    {
       "fixture_key": "primeira|卡萨比亚|法马利康|2026-12-29",
       "competition": "primeira",
       "competition_name": "葡萄牙超级联赛",
@@ -932,6 +942,106 @@
       "kickoff": "2026-12-29T19:30:00"
     },
     {
+      "fixture_key": "championship|bristolcity|stokecity|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Bristol City",
+      "away": "Stoke City",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|burnley|lincolncity|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|derbycounty|sheffieldunited|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|middlesbrough|boltonwanderers|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Middlesbrough",
+      "away": "Bolton Wanderers",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|millwall|portsmouth|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|norwichcity|charltonathletic|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|swanseacity|queensparkrangers|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|watford|wolverhamptonwanderers|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|westbromwichalbion|prestonnorthend|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "kickoff": "2026-12-29T19:45:00"
+    },
+    {
+      "fixture_key": "championship|birminghamcity|cardiffcity|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Birmingham City",
+      "away": "Cardiff City",
+      "kickoff": "2026-12-29T20:00:00"
+    },
+    {
       "fixture_key": "epl|everton|manchestercity|2026-12-29",
       "competition": "epl",
       "competition_name": "英格兰超级联赛",
@@ -939,6 +1049,16 @@
       "sport": "football",
       "home": "Everton",
       "away": "Manchester City",
+      "kickoff": "2026-12-29T20:15:00"
+    },
+    {
+      "fixture_key": "championship|southampton|westhamunited|2026-12-29",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Southampton",
+      "away": "West Ham United",
       "kickoff": "2026-12-29T20:15:00"
     },
     {
