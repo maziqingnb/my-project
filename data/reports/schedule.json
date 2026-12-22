@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-22T15:19:33.567491+00:00",
+  "generated_at": "2026-12-22T16:47:48.391801+00:00",
   "matches": [
-    {
-      "fixture_key": "primeira|布拉加|维塞乌|2026-12-22",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "布拉加",
-      "away": "维塞乌",
-      "kickoff": "2026-12-22T18:45:00"
-    },
-    {
-      "fixture_key": "primeira|葡萄牙体育|埃斯托里尔|2026-12-22",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "葡萄牙体育",
-      "away": "埃斯托里尔",
-      "kickoff": "2026-12-22T20:45:00"
-    },
     {
       "fixture_key": "nba|washingtonwizards|torontoraptors|2026-12-23",
       "competition": "nba",
@@ -920,6 +900,56 @@
       "home": "Denver Nuggets",
       "away": "Minnesota Timberwolves",
       "kickoff": "2026-12-29T03:30:00"
+    },
+    {
+      "fixture_key": "primeira|卡萨比亚|法马利康|2026-12-29",
+      "competition": "primeira",
+      "competition_name": "葡萄牙超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "卡萨比亚",
+      "away": "法马利康",
+      "kickoff": "2026-12-29T18:45:00"
+    },
+    {
+      "fixture_key": "epl|hullcity|leedsunited|2026-12-29",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "kickoff": "2026-12-29T19:30:00"
+    },
+    {
+      "fixture_key": "epl|tottenhamhotspur|brighton|2026-12-29",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton",
+      "kickoff": "2026-12-29T19:30:00"
+    },
+    {
+      "fixture_key": "epl|everton|manchestercity|2026-12-29",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Everton",
+      "away": "Manchester City",
+      "kickoff": "2026-12-29T20:15:00"
+    },
+    {
+      "fixture_key": "primeira|本菲卡|葡萄牙体育|2026-12-29",
+      "competition": "primeira",
+      "competition_name": "葡萄牙超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "本菲卡",
+      "away": "葡萄牙体育",
+      "kickoff": "2026-12-29T20:45:00"
     }
   ]
 }

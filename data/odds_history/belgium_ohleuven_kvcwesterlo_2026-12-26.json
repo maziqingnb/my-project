@@ -43,5 +43,20 @@
     "total_line": 2.5,
     "over": 0.512821,
     "under": 1.3
+  },
+  {
+    "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
+    "competition": "belgium",
+    "home": "OH Leuven",
+    "away": "KVC Westerlo",
+    "kickoff": "2026-12-26T17:15:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-22T16:47:30.744155+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.869565,
+    "handicap_away": 0.769231,
+    "total_line": 2.5,
+    "over": 0.512821,
+    "under": 1.3
   }
 ]

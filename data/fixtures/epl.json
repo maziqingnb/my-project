@@ -98,5 +98,35 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "epl|hullcity|leedsunited|2026-12-29",
+    "competition": "epl",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "kickoff": "2026-12-29T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|tottenhamhotspur|brighton|2026-12-29",
+    "competition": "epl",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton",
+    "kickoff": "2026-12-29T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|everton|manchestercity|2026-12-29",
+    "competition": "epl",
+    "home": "Everton",
+    "away": "Manchester City",
+    "kickoff": "2026-12-29T20:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
