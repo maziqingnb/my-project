@@ -1996,3 +1996,16 @@ details[open] .showless {
     white-space: nowrap;
   }
 }
+
+/* A relative daily selection, with its original rating and the time of its quote. */
+.daily {border-top:3px solid var(--green);background:linear-gradient(122deg,var(--paper) 58%,var(--tint))}
+.daily .head {margin-bottom:10px}
+.daily-meta,.daily-price,.daily-direction span {color:var(--soft);font-size:13px;line-height:1.65}
+.daily-main {display:flex;flex-wrap:wrap;gap:9px 18px;align-items:center;justify-content:space-between;margin:12px 0}
+.daily .matchname {font-size:19px;line-height:1.4}
+.daily-direction {display:grid;text-align:right;overflow-wrap:anywhere}
+.daily-direction strong {color:var(--green);font-size:19px}
+.daily-note {font-size:13px;color:var(--soft);margin-top:4px}
+.daily details {border-top:1px solid var(--line);padding-top:11px;margin-top:13px;font-size:13px}
+.daily .reasons {font-size:14px}
+@media(max-width:680px){.daily .matchname{font-size:17px}.daily-direction{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;text-align:left}.daily-direction strong{font-size:17px}.daily-meta,.daily-price,.daily-direction span{font-size:12px}.daily .head h2{gap:5px}.daily .head{gap:5px;flex-wrap:wrap}.daily-note{font-size:12px}}
