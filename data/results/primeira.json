@@ -25,6 +25,17 @@
     "competition": "primeira",
     "cls": "league",
     "home": "葡萄牙体育",
+    "away": "Estoril",
+    "home_goals": 3,
+    "away_goals": 1,
+    "date": "2026-12-22",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "primeira",
+    "cls": "league",
+    "home": "葡萄牙体育",
     "away": "埃斯托里尔",
     "home_goals": 3,
     "away_goals": 1,
