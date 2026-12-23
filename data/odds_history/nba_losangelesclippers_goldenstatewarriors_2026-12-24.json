@@ -43,5 +43,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|goldenstatewarriors|2026-12-24",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-24T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T15:18:05.800043+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|goldenstatewarriors|2026-12-24",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-24T03:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-23T15:18:05.800043+00:00",
+    "handicap_line": 5.0,
+    "handicap_home": 1.91,
+    "handicap_away": 1.98,
+    "total_line": 227.0,
+    "over": 1.92,
+    "under": 1.95
   }
 ]

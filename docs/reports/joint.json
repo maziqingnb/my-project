@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-23T09:41:04.126259+00:00",
-  "matches": [],
+  "generated_at": "2026-12-23T15:18:37.137902+00:00",
+  "matches": [
+    {
+      "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
+      "competition_name": "希腊超级联赛",
+      "market": "totals",
+      "home": "奥林匹亚科斯",
+      "away": "AEK雅典",
+      "kickoff": "2026-12-23T18:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 0.85->0.81",
+          "主队近5场场均总进球 2.8",
+          "客队近5场场均总进球 2.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（受让 0.75）",
+        "side": "away",
+        "line": -0.75,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。主队从让半球升至让半一且水位同步上调，双方近五场同为4胜1平，又无交锋样本，让球和大小球均未见明确价值。",
+          "[deepseek] 主队让球从半球升至半一但临场给主队高水，上盘阻力加大；客队近况同样5场不败且客场不败率极高，受让半一可博AEK雅典赢盘。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-22T16:53:23.414658+00:00",
+        "last_at": "2026-12-23T15:18:09.377906+00:00",
+        "first": [
+          2.5,
+          0.85,
+          0.95
+        ],
+        "last": [
+          2.5,
+          0.81,
+          1.05
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-23T16:48:09.377906+00:00",
+      "extra_status": "pass"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 1,
+    "picks": 0,
+    "abstentions": 1,
+    "reviewed": 1,
+    "errors": {},
+    "batches": 1,
+    "retries": 0,
+    "attempts": 1
   }
 }
