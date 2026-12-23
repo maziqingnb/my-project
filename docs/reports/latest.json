@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T15:30:37.637663+00:00",
+  "generated_at": "2026-12-23T17:15:29.748262+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 0,
+  "total": 1,
   "stats": {
     "overall": {
       "counts": {
@@ -299,5 +299,272 @@
       }
     }
   },
-  "recommendations": []
+  "recommendations": [
+    {
+      "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
+      "competition": "greeksl",
+      "home": "奥林匹亚科斯",
+      "away": "AEK雅典",
+      "kickoff": "2026-12-23T18:00:00",
+      "market": "handicap",
+      "pick": "客队（受让 0.75）",
+      "side": "away",
+      "confidence": "strong",
+      "score": 59.5,
+      "line": -0.75,
+      "reasons": [
+        "[deepseek] 主队升盘但高水，赔付压力增加；两队近况均佳，但AEK雅典客场不败且受让0.75较安全，倾向客队受让。",
+        "[kimi] 主队升盘至-0.75却同步升水至1.02、客队受让降水至0.86，且AEK近5场同为4胜1平仅失2球，受让方向更有保护。",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "handicap",
+            "side": "away",
+            "line": -0.75,
+            "score": 56,
+            "confidence": "watch",
+            "reason": "主队升盘但高水，赔付压力增加；两队近况均佳，但AEK雅典客场不败且受让0.75较安全，倾向客队受让。"
+          },
+          "kimi": {
+            "market": "handicap",
+            "side": "away",
+            "line": -0.75,
+            "score": 63,
+            "confidence": "watch",
+            "reason": "主队升盘至-0.75却同步升水至1.02、客队受让降水至0.86，且AEK近5场同为4胜1平仅失2球，受让方向更有保护。"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-22T16:53:23.414658+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.92,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T18:00:00+00:00",
+          "handicap_line": -0.25,
+          "handicap_home": 0.84,
+          "handicap_away": 0.98,
+          "total_line": 2.25,
+          "over": 0.82,
+          "under": 0.98
+        },
+        {
+          "ts": "2026-12-22T20:58:10.871762+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.92,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-22T21:00:20.726755+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.92,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-22T22:00:03.090534+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.9,
+          "handicap_away": 0.92,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-23T01:08:35.437019+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.86,
+          "handicap_away": 0.96,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-23T01:10:53.220546+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.86,
+          "handicap_away": 0.96,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-23T02:22:22.593678+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.86,
+          "handicap_away": 0.96,
+          "total_line": 2.5,
+          "over": 0.85,
+          "under": 0.95
+        },
+        {
+          "ts": "2026-12-23T07:37:52.905689+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.91,
+          "handicap_away": 0.97,
+          "total_line": 2.5,
+          "over": 0.94,
+          "under": 0.92
+        },
+        {
+          "ts": "2026-12-23T07:43:22.408938+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.91,
+          "handicap_away": 0.97,
+          "total_line": 2.5,
+          "over": 0.94,
+          "under": 0.92
+        },
+        {
+          "ts": "2026-12-23T09:40:56.618449+00:00",
+          "handicap_line": -0.5,
+          "handicap_home": 0.93,
+          "handicap_away": 0.95,
+          "total_line": 2.5,
+          "over": 0.97,
+          "under": 0.89
+        },
+        {
+          "ts": "2026-12-23T15:18:09.377906+00:00",
+          "handicap_line": -0.75,
+          "handicap_home": 1.03,
+          "handicap_away": 0.85,
+          "total_line": 2.5,
+          "over": 0.81,
+          "under": 1.05
+        },
+        {
+          "ts": "2026-12-23T15:30:24.527604+00:00",
+          "handicap_line": -0.75,
+          "handicap_home": 1.02,
+          "handicap_away": 0.86,
+          "total_line": 2.5,
+          "over": 0.81,
+          "under": 1.05
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "希腊超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 2.4931867766666667,
+      "prematch": false,
+      "result": {
+        "settled": false
+      }
+    }
+  ]
 }

@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-23T15:30:26.691897+00:00",
+  "generated_at": "2026-12-23T17:09:40.898096+00:00",
   "matches": [
-    {
-      "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
-      "competition": "greeksl",
-      "competition_name": "希腊超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "奥林匹亚科斯",
-      "away": "AEK雅典",
-      "kickoff": "2026-12-23T18:00:00"
-    },
     {
       "fixture_key": "nba|atlantahawks|detroitpistons|2026-12-24",
       "competition": "nba",
@@ -1130,6 +1120,86 @@
       "home": "Los Angeles Lakers",
       "away": "Houston Rockets",
       "kickoff": "2026-12-30T03:30:00"
+    },
+    {
+      "fixture_key": "epl|coventrycity|brentford|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "kickoff": "2026-12-30T19:30:00"
+    },
+    {
+      "fixture_key": "epl|crystalpalace|bournemouth|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-30T19:30:00"
+    },
+    {
+      "fixture_key": "epl|fulham|arsenal|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "kickoff": "2026-12-30T19:30:00"
+    },
+    {
+      "fixture_key": "epl|manchesterunited|sunderland|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "kickoff": "2026-12-30T19:30:00"
+    },
+    {
+      "fixture_key": "epl|newcastleunited|nottinghamforest|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "kickoff": "2026-12-30T19:30:00"
+    },
+    {
+      "fixture_key": "epl|astonvilla|liverpool|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "kickoff": "2026-12-30T20:15:00"
+    },
+    {
+      "fixture_key": "epl|ipswichtown|chelsea|2026-12-30",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoff": "2026-12-30T20:15:00"
+    },
+    {
+      "fixture_key": "primeira|埃斯托里尔|艾华卡|2026-12-30",
+      "competition": "primeira",
+      "competition_name": "葡萄牙超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "埃斯托里尔",
+      "away": "艾华卡",
+      "kickoff": "2026-12-30T20:15:00"
     }
   ]
 }

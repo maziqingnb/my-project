@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-22T16:54:03.730Z",
+  "generated_at": "2026-12-23T17:15:47.086Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "first": {
+        "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
+        "home": "奥林匹亚科斯",
+        "away": "AEK雅典",
+        "kickoff": "2026-12-23T18:00:00",
+        "competition": "greeksl",
+        "competition_name": "希腊超级联赛",
+        "market": "handicap",
+        "side": "away",
+        "pick": "客队（受让 0.75）",
+        "score": 59.5,
+        "confidence": "strong",
+        "water": [
+          1.02,
+          0.86
+        ],
+        "quote_at": "2026-12-23T15:30:24.527Z",
+        "strong": false,
+        "review": "综合复核已过期",
+        "official": true,
+        "fresh": false,
+        "published_at": "2026-12-23T17:15:47.086Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-23",
       "first": {
