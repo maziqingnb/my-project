@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:08:37.115712+00:00",
+  "generated_at": "2026-12-23T01:10:25.653008+00:00",
   "matches": [
     {
       "fixture_key": "nba|goldenstatewarriors|dallasmavericks|2026-12-23",
@@ -1050,6 +1050,66 @@
       "home": "本菲卡",
       "away": "葡萄牙体育",
       "kickoff": "2026-12-29T20:45:00"
+    },
+    {
+      "fixture_key": "nba|indianapacers|losangelesclippers|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Indiana Pacers",
+      "away": "Los Angeles Clippers",
+      "kickoff": "2026-12-30T00:00:00"
+    },
+    {
+      "fixture_key": "nba|charlottehornets|orlandomagic|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Charlotte Hornets",
+      "away": "Orlando Magic",
+      "kickoff": "2026-12-30T00:00:00"
+    },
+    {
+      "fixture_key": "nba|atlantahawks|chicagobulls|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Atlanta Hawks",
+      "away": "Chicago Bulls",
+      "kickoff": "2026-12-30T00:00:00"
+    },
+    {
+      "fixture_key": "nba|oklahomacitythunder|milwaukeebucks|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Oklahoma City Thunder",
+      "away": "Milwaukee Bucks",
+      "kickoff": "2026-12-30T01:00:00"
+    },
+    {
+      "fixture_key": "nba|dallasmavericks|miamiheat|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Dallas Mavericks",
+      "away": "Miami Heat",
+      "kickoff": "2026-12-30T01:00:00"
+    },
+    {
+      "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "kickoff": "2026-12-30T01:00:00"
     }
   ]
 }

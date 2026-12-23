@@ -118,5 +118,20 @@
     "total_line": 2.5,
     "over": 1.35,
     "under": 0.555556
+  },
+  {
+    "fixture_key": "championship|stokecity|wrexham|2026-12-26",
+    "competition": "championship",
+    "home": "Stoke City",
+    "away": "Wrexham",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T01:10:11.918889+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.1,
+    "handicap_away": 0.606061,
+    "total_line": 2.5,
+    "over": 1.35,
+    "under": 0.555556
   }
 ]

@@ -283,5 +283,35 @@
     "total_line": 221.5,
     "over": 1.93,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|dallasmavericks|2026-12-23",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-23T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T01:10:51.704418+00:00",
+    "handicap_line": 2.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|dallasmavericks|2026-12-23",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-23T03:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-23T01:10:51.704418+00:00",
+    "handicap_line": 3.0,
+    "handicap_home": 1.98,
+    "handicap_away": 1.93,
+    "total_line": 221.5,
+    "over": 1.93,
+    "under": 1.96
   }
 ]
