@@ -328,5 +328,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|torontoraptors|2026-12-23",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "Toronto Raptors",
+    "kickoff": "2026-12-23T00:12:06Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-23T02:22:21.492126+00:00",
+    "handicap_line": 2.0,
+    "handicap_home": 1.83,
+    "handicap_away": 1.91,
+    "total_line": 211.0,
+    "over": 1.83,
+    "under": 1.9
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|torontoraptors|2026-12-23",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "Toronto Raptors",
+    "kickoff": "2026-12-23T00:12:06Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T02:22:21.492126+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

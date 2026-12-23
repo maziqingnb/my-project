@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:25:40.008726+00:00",
+  "generated_at": "2026-12-23T02:22:36.978118+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,7 +10,7 @@
       "home": "奥林匹亚科斯",
       "away": "AEK雅典",
       "kickoff": "2026-12-23T18:00:00",
-      "quote_ts": "2026-12-23T01:10:53.220546+00:00",
+      "quote_ts": "2026-12-23T02:22:22.593678+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.86,

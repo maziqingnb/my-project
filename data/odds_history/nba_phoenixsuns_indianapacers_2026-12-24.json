@@ -28,5 +28,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|indianapacers|2026-12-24",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Indiana Pacers",
+    "kickoff": "2026-12-24T02:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T02:22:21.492126+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.82,
+    "handicap_away": 2.0,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|indianapacers|2026-12-24",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Indiana Pacers",
+    "kickoff": "2026-12-24T02:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-23T02:22:21.492126+00:00",
+    "handicap_line": -3.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.95,
+    "total_line": 225.0,
+    "over": 1.98,
+    "under": 1.89
   }
 ]
