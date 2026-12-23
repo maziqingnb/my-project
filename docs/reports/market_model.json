@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:22:36.978118+00:00",
+  "generated_at": "2026-12-23T07:38:14.137352+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,14 +10,14 @@
       "home": "奥林匹亚科斯",
       "away": "AEK雅典",
       "kickoff": "2026-12-23T18:00:00",
-      "quote_ts": "2026-12-23T02:22:22.593678+00:00",
+      "quote_ts": "2026-12-23T07:37:52.905689+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.86,
-        "handicap_away": 0.96,
+        "handicap_home": 0.91,
+        "handicap_away": 0.97,
         "total_line": 2.5,
-        "over": 0.85,
-        "under": 0.95
+        "over": 0.94,
+        "under": 0.92
       },
       "forecast": {
         "home": 0.3606113499355901,
@@ -32,15 +32,15 @@
           "win": 0.3606113499355901,
           "push": 0.0,
           "lose": 0.6393886500644101,
-          "price": 0.86,
-          "expected_return": -0.32926288911980267
+          "price": 0.91,
+          "expected_return": -0.31123232162302317
         },
         "away": {
           "win": 0.6393886500644101,
           "push": 0.0,
           "lose": 0.3606113499355901,
-          "price": 0.96,
-          "expected_return": 0.2532017541262437
+          "price": 0.97,
+          "expected_return": 0.2595956406268878
         }
       },
       "totals": {
@@ -49,15 +49,15 @@
           "win": 0.34976168933365614,
           "push": 0.0,
           "lose": 0.650238310666344,
-          "price": 0.85,
-          "expected_return": -0.3529408747327363
+          "price": 0.94,
+          "expected_return": -0.3214623226927072
         },
         "under": {
           "win": 0.650238310666344,
           "push": 0.0,
           "lose": 0.34976168933365614,
-          "price": 0.95,
-          "expected_return": 0.2679647057993706
+          "price": 0.92,
+          "expected_return": 0.24845755647938028
         }
       },
       "audit": {

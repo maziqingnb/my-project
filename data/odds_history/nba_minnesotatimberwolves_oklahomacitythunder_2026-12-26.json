@@ -178,5 +178,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|oklahomacitythunder|2026-12-26",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-26T01:00:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T07:37:51.879723+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.84,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

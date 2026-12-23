@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-23T02:21:59.551732+00:00",
+  "generated_at": "2026-12-23T07:37:54.892651+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|goldenstatewarriors|dallasmavericks|2026-12-23",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Golden State Warriors",
-      "away": "Dallas Mavericks",
-      "kickoff": "2026-12-23T03:30:00"
-    },
     {
       "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
       "competition": "greeksl",

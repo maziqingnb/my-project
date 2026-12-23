@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|memphisgrizzlies|torontoraptors|2026-12-24",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "Toronto Raptors",
+    "kickoff": "2026-12-24T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T07:37:51.879723+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]
