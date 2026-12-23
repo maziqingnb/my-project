@@ -178,5 +178,20 @@
     "total_line": 2.5,
     "over": 0.666667,
     "under": 1.1
+  },
+  {
+    "fixture_key": "championship|queensparkrangers|bristolcity|2026-12-26",
+    "competition": "championship",
+    "home": "Queens Park Rangers",
+    "away": "Bristol City",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T09:40:20.127323+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.606061,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.666667,
+    "under": 1.1
   }
 ]

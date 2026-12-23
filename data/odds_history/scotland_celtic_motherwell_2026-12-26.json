@@ -178,5 +178,20 @@
     "total_line": 3.5,
     "over": 0.714286,
     "under": 0.952381
+  },
+  {
+    "fixture_key": "scotland|celtic|motherwell|2026-12-26",
+    "competition": "scotland",
+    "home": "Celtic",
+    "away": "Motherwell",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T09:40:20.127323+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.2,
+    "handicap_away": 0.540541,
+    "total_line": 3.5,
+    "over": 0.740741,
+    "under": 0.909091
   }
 ]
