@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-22T21:59:36.964235+00:00",
+  "generated_at": "2026-12-23T01:08:37.115712+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|washingtonwizards|torontoraptors|2026-12-23",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Washington Wizards",
-      "away": "Toronto Raptors",
-      "kickoff": "2026-12-23T00:00:00"
-    },
-    {
-      "fixture_key": "nba|oklahomacitythunder|detroitpistons|2026-12-23",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Oklahoma City Thunder",
-      "away": "Detroit Pistons",
-      "kickoff": "2026-12-23T01:00:00"
-    },
     {
       "fixture_key": "nba|goldenstatewarriors|dallasmavericks|2026-12-23",
       "competition": "nba",

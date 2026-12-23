@@ -103,5 +103,20 @@
     "total_line": 2.5,
     "over": 0.740741,
     "under": 0.952381
+  },
+  {
+    "fixture_key": "belgium|kaagent|antwerp|2026-12-27",
+    "competition": "belgium",
+    "home": "KAA Gent",
+    "away": "Antwerp",
+    "kickoff": "2026-12-27T17:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T01:08:31.243309+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.588235,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.740741,
+    "under": 0.952381
   }
 ]
