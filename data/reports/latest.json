@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T20:48:10.416919+00:00",
+  "generated_at": "2026-12-23T20:50:28.947733+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 0,
+  "total": 1,
   "stats": {
     "overall": {
       "counts": {
@@ -299,5 +299,114 @@
       }
     }
   },
-  "recommendations": []
+  "recommendations": [
+    {
+      "fixture_key": "nba|washingtonwizards|clevelandcavaliers|2026-12-24",
+      "competition": "nba",
+      "home": "Washington Wizards",
+      "away": "Cleveland Cavaliers",
+      "kickoff": "2026-12-24T00:10:00Z",
+      "market": "handicap",
+      "pick": "客队（让 8.5）",
+      "side": "away",
+      "confidence": "strong",
+      "score": 70.4,
+      "line": 8.5,
+      "reasons": [
+        "亚盘 降盘 7.5->8.5（主队走弱）",
+        "主队升水 1.97->2.03",
+        "主队近5场 2胜0平3负，场均进107.2/失113.0",
+        "客队近5场 3胜0平2负，场均进115.6/失112.4",
+        "交手1次：主队0胜0平1负"
+      ],
+      "signals": {
+        "line_desc": "降盘 7.5->8.5（主队走弱）",
+        "water_desc": "主队升水 1.97->2.03",
+        "line_first": 7.5,
+        "line_last": 8.5,
+        "home_water_first": 1.97,
+        "home_water_last": 2.03,
+        "away_water_first": 1.93,
+        "away_water_last": 1.86,
+        "conflict": false
+      },
+      "history": [
+        {
+          "ts": "2026-12-23T07:37:51.879723+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.94,
+          "handicap_away": 1.87
+        },
+        {
+          "ts": "2026-12-23T07:43:20.385716+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.94,
+          "handicap_away": 1.87
+        },
+        {
+          "ts": "2026-12-23T09:40:55.507861+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.94,
+          "handicap_away": 1.87
+        },
+        {
+          "ts": "2026-12-23T15:18:05.800043+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.95,
+          "handicap_away": 1.86
+        },
+        {
+          "ts": "2026-12-23T15:18:05.800043+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.97,
+          "handicap_away": 1.93
+        },
+        {
+          "ts": "2026-12-23T15:30:22.851534+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.95,
+          "handicap_away": 1.86
+        },
+        {
+          "ts": "2026-12-23T15:30:22.851534+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.97,
+          "handicap_away": 1.93
+        },
+        {
+          "ts": "2026-12-23T17:15:10.177009+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.96,
+          "handicap_away": 1.85
+        },
+        {
+          "ts": "2026-12-23T17:15:10.177009+00:00",
+          "handicap_line": 7.5,
+          "handicap_home": 1.97,
+          "handicap_away": 1.93
+        },
+        {
+          "ts": "2026-12-23T20:50:16.921540+00:00",
+          "handicap_line": 8.5,
+          "handicap_home": 1.92,
+          "handicap_away": 1.89
+        },
+        {
+          "ts": "2026-12-23T20:50:16.921540+00:00",
+          "handicap_line": 8.5,
+          "handicap_home": 2.03,
+          "handicap_away": 1.86
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "lead_hours": 3.3286329055555557,
+      "prematch": false,
+      "result": {
+        "settled": false
+      }
+    }
+  ]
 }

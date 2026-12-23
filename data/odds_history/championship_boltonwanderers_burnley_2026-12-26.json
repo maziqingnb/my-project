@@ -238,5 +238,20 @@
     "total_line": 2.5,
     "over": 0.625,
     "under": 1.2
+  },
+  {
+    "fixture_key": "championship|boltonwanderers|burnley|2026-12-26",
+    "competition": "championship",
+    "home": "Bolton Wanderers",
+    "away": "Burnley",
+    "kickoff": "2026-12-26T12:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T20:49:40.342697+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.2,
+    "handicap_away": 0.606061,
+    "total_line": 2.5,
+    "over": 0.645161,
+    "under": 1.2
   }
 ]

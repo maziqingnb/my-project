@@ -58,5 +58,65 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "scotland|aberdeen|motherwell|2026-12-30",
+    "competition": "scotland",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "kickoff": "2026-12-30T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "scotland|dundeeunited|celtic|2026-12-30",
+    "competition": "scotland",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "kickoff": "2026-12-30T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "scotland|hibernian|stmirren|2026-12-30",
+    "competition": "scotland",
+    "home": "Hibernian",
+    "away": "St Mirren",
+    "kickoff": "2026-12-30T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "scotland|kilmarnock|falkirk|2026-12-30",
+    "competition": "scotland",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "kickoff": "2026-12-30T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "scotland|rangers|dundee|2026-12-30",
+    "competition": "scotland",
+    "home": "Rangers",
+    "away": "Dundee",
+    "kickoff": "2026-12-30T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "scotland|stjohnstone|heartofmidlothian|2026-12-30",
+    "competition": "scotland",
+    "home": "St Johnstone",
+    "away": "Heart of Midlothian",
+    "kickoff": "2026-12-30T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

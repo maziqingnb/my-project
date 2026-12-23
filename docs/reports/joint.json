@@ -1,77 +1,10 @@
 {
-  "generated_at": "2026-12-23T17:15:36.063055+00:00",
-  "matches": [
-    {
-      "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
-      "competition_name": "希腊超级联赛",
-      "market": "totals",
-      "home": "奥林匹亚科斯",
-      "away": "AEK雅典",
-      "kickoff": "2026-12-23T18:00:00+00:00",
-      "rule": {
-        "market": "totals",
-        "pick": "大球（2.5）",
-        "side": "over",
-        "line": 2.5,
-        "confidence": "watch",
-        "reasons": [
-          "大小球 盘口不变",
-          "大球降水 0.85->0.81",
-          "主队近5场场均总进球 2.8",
-          "客队近5场场均总进球 2.6"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（受让 0.75）",
-        "side": "away",
-        "line": -0.75,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。主队虽由让0.5升至让0.75，但主队水位同步走高，双方近5场均为4胜1平且缺少交锋样本，大小球也仅降水未升盘，暂无明确价值。",
-          "[deepseek] 主队升盘但高水，赔付压力增加；两队近况均佳，但AEK雅典客场不败且受让0.75较安全，倾向客队受让。",
-          "[kimi] 主队升盘至-0.75却同步升水至1.02、客队受让降水至0.86，且AEK近5场同为4胜1平仅失2球，受让方向更有保护。",
-          "双模型共识（2/2 个模型同向）"
-        ],
-        "models": [
-          "deepseek",
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "crown",
-        "first_at": "2026-12-22T16:53:23.414658+00:00",
-        "last_at": "2026-12-23T15:30:24.527604+00:00",
-        "first": [
-          2.5,
-          0.85,
-          0.95
-        ],
-        "last": [
-          2.5,
-          0.81,
-          1.05
-        ]
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "第三路模型明确选择观望。",
-      "expires_at": "2026-12-23T17:00:24.527604+00:00",
-      "extra_status": "pass"
-    }
-  ],
+  "generated_at": "2026-12-23T20:50:29.108702+00:00",
+  "matches": [],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "ok",
-    "requested": 1,
-    "picks": 0,
-    "abstentions": 1,
-    "reviewed": 1,
-    "errors": {},
-    "batches": 1,
-    "retries": 0,
-    "attempts": 1
+    "status": "no_matches",
+    "requested": 0
   }
 }

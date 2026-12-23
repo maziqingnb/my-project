@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:09:40.898096+00:00",
+  "generated_at": "2026-12-23T20:49:54.229960+00:00",
   "matches": [
     {
       "fixture_key": "nba|atlantahawks|detroitpistons|2026-12-24",
@@ -1170,6 +1170,66 @@
       "home": "Newcastle United",
       "away": "Nottingham Forest",
       "kickoff": "2026-12-30T19:30:00"
+    },
+    {
+      "fixture_key": "scotland|aberdeen|motherwell|2026-12-30",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Aberdeen",
+      "away": "Motherwell",
+      "kickoff": "2026-12-30T19:45:00"
+    },
+    {
+      "fixture_key": "scotland|dundeeunited|celtic|2026-12-30",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Dundee United",
+      "away": "Celtic",
+      "kickoff": "2026-12-30T19:45:00"
+    },
+    {
+      "fixture_key": "scotland|hibernian|stmirren|2026-12-30",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Hibernian",
+      "away": "St Mirren",
+      "kickoff": "2026-12-30T19:45:00"
+    },
+    {
+      "fixture_key": "scotland|kilmarnock|falkirk|2026-12-30",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Kilmarnock",
+      "away": "Falkirk",
+      "kickoff": "2026-12-30T19:45:00"
+    },
+    {
+      "fixture_key": "scotland|rangers|dundee|2026-12-30",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Rangers",
+      "away": "Dundee",
+      "kickoff": "2026-12-30T19:45:00"
+    },
+    {
+      "fixture_key": "scotland|stjohnstone|heartofmidlothian|2026-12-30",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "St Johnstone",
+      "away": "Heart of Midlothian",
+      "kickoff": "2026-12-30T19:45:00"
     },
     {
       "fixture_key": "epl|astonvilla|liverpool|2026-12-30",
