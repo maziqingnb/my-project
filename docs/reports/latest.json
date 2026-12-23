@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:52:27.530649+00:00",
+  "generated_at": "2026-12-23T20:54:03.745673+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
   "total": 1,
@@ -396,13 +396,25 @@
           "handicap_line": 8.5,
           "handicap_home": 2.03,
           "handicap_away": 1.86
+        },
+        {
+          "ts": "2026-12-23T20:53:50.260103+00:00",
+          "handicap_line": 8.5,
+          "handicap_home": 1.92,
+          "handicap_away": 1.89
+        },
+        {
+          "ts": "2026-12-23T20:53:50.260103+00:00",
+          "handicap_line": 8.5,
+          "handicap_home": 2.03,
+          "handicap_away": 1.86
         }
       ],
       "reliability": 1.0,
       "competition_name": "NBA 美国职业篮球联赛",
       "competition_class": "league",
       "sport": "basketball",
-      "lead_hours": 3.3286329055555557,
+      "lead_hours": 3.269372193611111,
       "prematch": false,
       "result": {
         "settled": false
