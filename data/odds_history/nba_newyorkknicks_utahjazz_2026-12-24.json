@@ -298,5 +298,35 @@
     "total_line": 223.5,
     "over": 1.88,
     "under": 1.99
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|utahjazz|2026-12-24",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-24T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T22:00:38.372724+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|utahjazz|2026-12-24",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-24T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-23T22:00:38.372724+00:00",
+    "handicap_line": -6.0,
+    "handicap_home": 1.91,
+    "handicap_away": 1.98,
+    "total_line": 225.0,
+    "over": 1.96,
+    "under": 1.91
   }
 ]

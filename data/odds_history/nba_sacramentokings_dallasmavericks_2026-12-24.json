@@ -193,5 +193,35 @@
     "total_line": 227.5,
     "over": 1.92,
     "under": 1.97
+  },
+  {
+    "fixture_key": "nba|sacramentokings|dallasmavericks|2026-12-24",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-24T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T22:00:38.372724+00:00",
+    "handicap_line": 6.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|sacramentokings|dallasmavericks|2026-12-24",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Dallas Mavericks",
+    "kickoff": "2026-12-24T03:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-23T22:00:38.372724+00:00",
+    "handicap_line": 7.0,
+    "handicap_home": 1.95,
+    "handicap_away": 1.95,
+    "total_line": 227.5,
+    "over": 1.98,
+    "under": 1.9
   }
 ]

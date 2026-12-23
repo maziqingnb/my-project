@@ -268,5 +268,20 @@
     "total_line": 3.5,
     "over": 1.1,
     "under": 0.714286
+  },
+  {
+    "fixture_key": "championship|cardiffcity|millwall|2026-12-26",
+    "competition": "championship",
+    "home": "Cardiff City",
+    "away": "Millwall",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T22:00:09.752471+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.952381,
+    "handicap_away": 0.740741,
+    "total_line": 3.5,
+    "over": 1.1,
+    "under": 0.714286
   }
 ]
