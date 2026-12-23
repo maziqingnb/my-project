@@ -2,6 +2,39 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Golden State Warriors",
+    "away": "Dallas Mavericks",
+    "home_goals": 118,
+    "away_goals": 128,
+    "date": "2026-12-23",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Oklahoma City Thunder",
+    "away": "Detroit Pistons",
+    "home_goals": 117,
+    "away_goals": 127,
+    "date": "2026-12-23",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "Washington Wizards",
+    "away": "Toronto Raptors",
+    "home_goals": 109,
+    "away_goals": 102,
+    "date": "2026-12-23",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Brooklyn Nets",
     "away": "Portland Trail Blazers",
     "home_goals": 112,
