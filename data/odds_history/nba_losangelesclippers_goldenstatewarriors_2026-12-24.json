@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|goldenstatewarriors|2026-12-24",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-24T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T07:43:20.385716+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.9,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:37:54.892651+00:00",
+  "generated_at": "2026-12-23T07:42:49.002168+00:00",
   "matches": [
     {
       "fixture_key": "greeksl|奥林匹亚科斯|aek雅典|2026-12-23",
@@ -12,13 +12,13 @@
       "kickoff": "2026-12-23T18:00:00"
     },
     {
-      "fixture_key": "nba|washingtonwizards|clevelandcavaliers|2026-12-24",
+      "fixture_key": "nba|atlantahawks|detroitpistons|2026-12-24",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
       "competition_class": "league",
       "sport": "basketball",
-      "home": "Washington Wizards",
-      "away": "Cleveland Cavaliers",
+      "home": "Atlanta Hawks",
+      "away": "Detroit Pistons",
       "kickoff": "2026-12-24T00:00:00"
     },
     {
@@ -32,13 +32,13 @@
       "kickoff": "2026-12-24T00:00:00"
     },
     {
-      "fixture_key": "nba|atlantahawks|detroitpistons|2026-12-24",
+      "fixture_key": "nba|washingtonwizards|clevelandcavaliers|2026-12-24",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
       "competition_class": "league",
       "sport": "basketball",
-      "home": "Atlanta Hawks",
-      "away": "Detroit Pistons",
+      "home": "Washington Wizards",
+      "away": "Cleveland Cavaliers",
       "kickoff": "2026-12-24T00:00:00"
     },
     {
@@ -1100,6 +1100,36 @@
       "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs",
       "kickoff": "2026-12-30T01:00:00"
+    },
+    {
+      "fixture_key": "nba|portlandtrailblazers|brooklynnets|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Portland Trail Blazers",
+      "away": "Brooklyn Nets",
+      "kickoff": "2026-12-30T03:00:00"
+    },
+    {
+      "fixture_key": "nba|sacramentokings|philadelphia76ers|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Sacramento Kings",
+      "away": "Philadelphia 76ers",
+      "kickoff": "2026-12-30T03:00:00"
+    },
+    {
+      "fixture_key": "nba|losangeleslakers|houstonrockets|2026-12-30",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets",
+      "kickoff": "2026-12-30T03:30:00"
     }
   ]
 }

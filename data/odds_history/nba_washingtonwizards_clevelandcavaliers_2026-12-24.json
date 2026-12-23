@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|clevelandcavaliers|2026-12-24",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "Cleveland Cavaliers",
+    "kickoff": "2026-12-24T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-23T07:43:20.385716+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.87,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

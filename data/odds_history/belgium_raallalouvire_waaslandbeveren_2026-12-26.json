@@ -163,5 +163,20 @@
     "total_line": 2.5,
     "over": 0.740741,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
+    "competition": "belgium",
+    "home": "RAAL La Louvière",
+    "away": "Waasland-Beveren",
+    "kickoff": "2026-12-26T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-23T07:42:30.470985+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.526316,
+    "handicap_away": 1.25,
+    "total_line": 2.5,
+    "over": 0.740741,
+    "under": 0.909091
   }
 ]
