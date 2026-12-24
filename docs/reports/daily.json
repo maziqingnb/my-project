@@ -1,6 +1,11 @@
 {
-  "generated_at": "2026-12-23T17:15:47.086Z",
+  "generated_at": "2026-12-24T17:06:50.294Z",
   "days": [
+    {
+      "date": "2026-12-25",
+      "first": null,
+      "first_strong": null
+    },
     {
       "date": "2026-12-24",
       "first": {
