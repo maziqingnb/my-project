@@ -388,5 +388,35 @@
     "total_line": 216.0,
     "over": 1.97,
     "under": 1.91
+  },
+  {
+    "fixture_key": "nba|orlandomagic|charlottehornets|2026-12-24",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Charlotte Hornets",
+    "kickoff": "2026-12-24T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T02:40:11.226253+00:00",
+    "handicap_line": 13.5,
+    "handicap_home": 1.43,
+    "handicap_away": 2.65,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|orlandomagic|charlottehornets|2026-12-24",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Charlotte Hornets",
+    "kickoff": "2026-12-24T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T02:40:11.226253+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.87,
+    "total_line": 233.0,
+    "over": 1.82,
+    "under": 1.92
   }
 ]

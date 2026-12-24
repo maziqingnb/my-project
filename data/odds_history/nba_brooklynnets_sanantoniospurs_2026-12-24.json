@@ -388,5 +388,35 @@
     "total_line": 190.5,
     "over": 1.89,
     "under": 1.89
+  },
+  {
+    "fixture_key": "nba|brooklynnets|sanantoniospurs|2026-12-24",
+    "competition": "nba",
+    "home": "Brooklyn Nets",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-24T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T02:40:11.226253+00:00",
+    "handicap_line": 11.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|brooklynnets|sanantoniospurs|2026-12-24",
+    "competition": "nba",
+    "home": "Brooklyn Nets",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-24T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T02:40:11.226253+00:00",
+    "handicap_line": 12.0,
+    "handicap_home": 1.91,
+    "handicap_away": 1.83,
+    "total_line": 181.5,
+    "over": 1.83,
+    "under": 1.9
   }
 ]

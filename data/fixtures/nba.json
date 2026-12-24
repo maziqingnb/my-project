@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|phoenixsuns|indianapacers|2026-12-24",
-    "competition": "nba",
-    "home": "Phoenix Suns",
-    "away": "Indiana Pacers",
-    "kickoff": "2026-12-24T02:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|losangeleslakers|denvernuggets|2026-12-24",
     "competition": "nba",
     "home": "Los Angeles Lakers",
@@ -445,6 +435,26 @@
     "home": "Chicago Bulls",
     "away": "Boston Celtics",
     "kickoff": "2026-12-31T01:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|phoenixsuns|philadelphia76ers|2026-12-31",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-31T02:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|utahjazz|newyorkknicks|2026-12-31",
+    "competition": "nba",
+    "home": "Utah Jazz",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-31T02:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

@@ -388,5 +388,35 @@
     "total_line": 221.5,
     "over": 1.92,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|bostonceltics|portlandtrailblazers|2026-12-24",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-24T00:41:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T02:40:11.226253+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.83,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|portlandtrailblazers|2026-12-24",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-24T00:41:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T02:40:11.226253+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 1.87,
+    "handicap_away": 1.87,
+    "total_line": 191.0,
+    "over": 1.92,
+    "under": 1.82
   }
 ]
