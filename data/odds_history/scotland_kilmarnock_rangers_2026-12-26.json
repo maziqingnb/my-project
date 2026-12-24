@@ -373,5 +373,20 @@
     "total_line": 3.5,
     "over": 1.0,
     "under": 0.714286
+  },
+  {
+    "fixture_key": "scotland|kilmarnock|rangers|2026-12-26",
+    "competition": "scotland",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "kickoff": "2026-12-26T17:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-24T15:08:17.921650+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 0.909091,
+    "handicap_away": 0.740741,
+    "total_line": 3.5,
+    "over": 1.0,
+    "under": 0.714286
   }
 ]
