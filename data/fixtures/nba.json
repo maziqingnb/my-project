@@ -1,35 +1,5 @@
 [
   {
-    "key": "nba|losangeleslakers|denvernuggets|2026-12-24",
-    "competition": "nba",
-    "home": "Los Angeles Lakers",
-    "away": "Denver Nuggets",
-    "kickoff": "2026-12-24T03:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|sacramentokings|dallasmavericks|2026-12-24",
-    "competition": "nba",
-    "home": "Sacramento Kings",
-    "away": "Dallas Mavericks",
-    "kickoff": "2026-12-24T03:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|losangelesclippers|goldenstatewarriors|2026-12-24",
-    "competition": "nba",
-    "home": "Los Angeles Clippers",
-    "away": "Golden State Warriors",
-    "kickoff": "2026-12-24T03:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
     "competition": "nba",
     "home": "New York Knicks",
@@ -180,20 +150,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|newyorkknicks|brooklynnets|2026-12-27",
+    "key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
     "competition": "nba",
-    "home": "New York Knicks",
-    "away": "Brooklyn Nets",
+    "home": "Cleveland Cavaliers",
+    "away": "Washington Wizards",
     "kickoff": "2026-12-27T23:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
+    "key": "nba|newyorkknicks|brooklynnets|2026-12-27",
     "competition": "nba",
-    "home": "Cleveland Cavaliers",
-    "away": "Washington Wizards",
+    "home": "New York Knicks",
+    "away": "Brooklyn Nets",
     "kickoff": "2026-12-27T23:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -455,6 +425,16 @@
     "home": "Utah Jazz",
     "away": "New York Knicks",
     "kickoff": "2026-12-31T02:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|goldenstatewarriors|houstonrockets|2026-12-31",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-31T03:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

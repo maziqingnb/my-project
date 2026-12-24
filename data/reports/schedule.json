@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:42:35.571623+00:00",
+  "generated_at": "2026-12-24T07:44:27.039545+00:00",
   "matches": [
     {
       "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
@@ -542,16 +542,6 @@
       "kickoff": "2026-12-27T23:00:00"
     },
     {
-      "fixture_key": "nba|newyorkknicks|brooklynnets|2026-12-27",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "New York Knicks",
-      "away": "Brooklyn Nets",
-      "kickoff": "2026-12-27T23:00:00"
-    },
-    {
       "fixture_key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
@@ -559,6 +549,16 @@
       "sport": "basketball",
       "home": "Cleveland Cavaliers",
       "away": "Washington Wizards",
+      "kickoff": "2026-12-27T23:00:00"
+    },
+    {
+      "fixture_key": "nba|newyorkknicks|brooklynnets|2026-12-27",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "New York Knicks",
+      "away": "Brooklyn Nets",
       "kickoff": "2026-12-27T23:00:00"
     },
     {
@@ -1160,6 +1160,16 @@
       "home": "Utah Jazz",
       "away": "New York Knicks",
       "kickoff": "2026-12-31T02:00:00"
+    },
+    {
+      "fixture_key": "nba|goldenstatewarriors|houstonrockets|2026-12-31",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Golden State Warriors",
+      "away": "Houston Rockets",
+      "kickoff": "2026-12-31T03:00:00"
     }
   ]
 }
