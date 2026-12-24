@@ -3448,5 +3448,35 @@
     "total_line": 223.0,
     "over": 1.93,
     "under": 1.94
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|philadelphia76ers|2026-12-25",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-25T22:00:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T15:25:54.294886+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.93,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|philadelphia76ers|2026-12-25",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-25T22:00:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T15:25:54.294886+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.89,
+    "handicap_away": 2.0,
+    "total_line": 223.0,
+    "over": 1.93,
+    "under": 1.94
   }
 ]

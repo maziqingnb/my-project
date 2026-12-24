@@ -3493,5 +3493,35 @@
     "total_line": 214.5,
     "over": 1.94,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-25T17:00:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T15:25:54.294886+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.9,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-25T17:00:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T15:25:54.294886+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.98,
+    "handicap_away": 1.91,
+    "total_line": 214.5,
+    "over": 1.94,
+    "under": 1.93
   }
 ]
