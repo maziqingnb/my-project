@@ -358,5 +358,35 @@
     "total_line": 227.0,
     "over": 1.85,
     "under": 2.04
+  },
+  {
+    "fixture_key": "nba|milwaukeebucks|minnesotatimberwolves|2026-12-24",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-24T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T01:10:11.553264+00:00",
+    "handicap_line": 11.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|milwaukeebucks|minnesotatimberwolves|2026-12-24",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-24T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T01:10:11.553264+00:00",
+    "handicap_line": 11.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.97,
+    "total_line": 228.0,
+    "over": 1.88,
+    "under": 2.0
   }
 ]

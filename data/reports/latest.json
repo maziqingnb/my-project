@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T01:00:49.687339+00:00",
+  "generated_at": "2026-12-24T01:10:24.544807+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 2,
+  "total": 1,
   "stats": {
     "overall": {
       "counts": {
@@ -301,150 +301,6 @@
   },
   "recommendations": [
     {
-      "fixture_key": "nba|neworleanspelicans|oklahomacitythunder|2026-12-24",
-      "competition": "nba",
-      "home": "New Orleans Pelicans",
-      "away": "Oklahoma City Thunder",
-      "kickoff": "2026-12-24T01:10:00Z",
-      "market": "handicap",
-      "pick": "客队（让 2）",
-      "side": "away",
-      "confidence": "strong",
-      "score": 71.7,
-      "line": 2.0,
-      "reasons": [
-        "亚盘 降盘 1.0->2.0（主队走弱）",
-        "主队升水 1.88->2.0",
-        "主队近5场 0胜0平5负，场均进102.8/失111.8",
-        "客队近5场 3胜0平2负，场均进115.0/失114.0",
-        "交手2次：主队1胜0平1负"
-      ],
-      "signals": {
-        "line_desc": "降盘 1.0->2.0（主队走弱）",
-        "water_desc": "主队升水 1.88->2.0",
-        "line_first": 1.0,
-        "line_last": 2.0,
-        "home_water_first": 1.88,
-        "home_water_last": 2.0,
-        "away_water_first": 2.04,
-        "away_water_last": 1.9,
-        "conflict": false
-      },
-      "history": [
-        {
-          "ts": "2026-12-23T07:37:51.879723+00:00",
-          "handicap_line": -0.5,
-          "handicap_home": 1.85,
-          "handicap_away": 1.96
-        },
-        {
-          "ts": "2026-12-23T07:43:20.385716+00:00",
-          "handicap_line": -0.5,
-          "handicap_home": 1.85,
-          "handicap_away": 1.96
-        },
-        {
-          "ts": "2026-12-23T09:40:55.507861+00:00",
-          "handicap_line": -1.5,
-          "handicap_home": 1.92,
-          "handicap_away": 1.83
-        },
-        {
-          "ts": "2026-12-23T15:18:05.800043+00:00",
-          "handicap_line": -1.5,
-          "handicap_home": 1.95,
-          "handicap_away": 1.85
-        },
-        {
-          "ts": "2026-12-23T15:18:05.800043+00:00",
-          "handicap_line": 1.0,
-          "handicap_home": 1.88,
-          "handicap_away": 2.04
-        },
-        {
-          "ts": "2026-12-23T15:30:22.851534+00:00",
-          "handicap_line": -1.5,
-          "handicap_home": 1.95,
-          "handicap_away": 1.85
-        },
-        {
-          "ts": "2026-12-23T15:30:22.851534+00:00",
-          "handicap_line": 1.0,
-          "handicap_home": 1.88,
-          "handicap_away": 2.04
-        },
-        {
-          "ts": "2026-12-23T17:15:10.177009+00:00",
-          "handicap_line": -1.5,
-          "handicap_home": 1.95,
-          "handicap_away": 1.85
-        },
-        {
-          "ts": "2026-12-23T17:15:10.177009+00:00",
-          "handicap_line": 1.0,
-          "handicap_home": 1.88,
-          "handicap_away": 2.03
-        },
-        {
-          "ts": "2026-12-23T20:50:16.921540+00:00",
-          "handicap_line": 2.5,
-          "handicap_home": 1.85,
-          "handicap_away": 1.96
-        },
-        {
-          "ts": "2026-12-23T20:50:16.921540+00:00",
-          "handicap_line": 2.0,
-          "handicap_home": 1.97,
-          "handicap_away": 1.93
-        },
-        {
-          "ts": "2026-12-23T20:53:50.260103+00:00",
-          "handicap_line": 2.5,
-          "handicap_home": 1.85,
-          "handicap_away": 1.96
-        },
-        {
-          "ts": "2026-12-23T20:53:50.260103+00:00",
-          "handicap_line": 2.0,
-          "handicap_home": 1.97,
-          "handicap_away": 1.93
-        },
-        {
-          "ts": "2026-12-23T22:00:38.372724+00:00",
-          "handicap_line": 2.5,
-          "handicap_home": 1.85,
-          "handicap_away": 1.96
-        },
-        {
-          "ts": "2026-12-23T22:00:38.372724+00:00",
-          "handicap_line": 2.0,
-          "handicap_home": 2.0,
-          "handicap_away": 1.9
-        },
-        {
-          "ts": "2026-12-24T01:00:42.472114+00:00",
-          "handicap_line": 2.5,
-          "handicap_home": 1.87,
-          "handicap_away": 1.94
-        },
-        {
-          "ts": "2026-12-24T01:00:42.472114+00:00",
-          "handicap_line": 2.0,
-          "handicap_home": 2.0,
-          "handicap_away": 1.9
-        }
-      ],
-      "reliability": 1.0,
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "lead_hours": 0.1548688572222222,
-      "prematch": true,
-      "result": {
-        "settled": false
-      }
-    },
-    {
       "fixture_key": "nba|washingtonwizards|clevelandcavaliers|2026-12-24",
       "competition": "nba",
       "home": "Washington Wizards",
@@ -576,13 +432,25 @@
           "handicap_line": 8.5,
           "handicap_home": 1.89,
           "handicap_away": 1.89
+        },
+        {
+          "ts": "2026-12-24T01:10:11.553264+00:00",
+          "handicap_line": 9.5,
+          "handicap_home": 1.91,
+          "handicap_away": 1.82
+        },
+        {
+          "ts": "2026-12-24T01:10:11.553264+00:00",
+          "handicap_line": 10.5,
+          "handicap_home": 1.93,
+          "handicap_away": 1.96
         }
       ],
       "reliability": 1.0,
       "competition_name": "NBA 美国职业篮球联赛",
       "competition_class": "league",
       "sport": "basketball",
-      "lead_hours": -0.8284644761111112,
+      "lead_hours": -0.9865425733333334,
       "prematch": false,
       "result": {
         "settled": false
