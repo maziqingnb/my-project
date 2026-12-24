@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-24T02:40:18.025818+00:00",
+  "generated_at": "2026-12-24T07:19:00.341189+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 1,
+  "total": 0,
   "stats": {
     "overall": {
       "counts": {
-        "win": 111,
+        "win": 112,
         "half_win": 9,
         "push": 10,
         "half_loss": 8,
         "loss": 49
       },
-      "settled": 177,
-      "hit": 120,
-      "rate": 67.8
+      "settled": 178,
+      "hit": 121,
+      "rate": 68.0
     },
     "by_market": {
       "handicap": {
         "counts": {
-          "win": 46,
+          "win": 47,
           "half_win": 4,
           "push": 5,
           "half_loss": 3,
           "loss": 18
         },
-        "settled": 71,
-        "hit": 50,
-        "rate": 70.4
+        "settled": 72,
+        "hit": 51,
+        "rate": 70.8
       },
       "totals": {
         "counts": {
@@ -199,6 +199,18 @@
         "hit": 0,
         "rate": 0.0
       },
+      "nba": {
+        "counts": {
+          "win": 1,
+          "half_win": 0,
+          "push": 0,
+          "half_loss": 0,
+          "loss": 0
+        },
+        "settled": 1,
+        "hit": 1,
+        "rate": 100.0
+      },
       "poland": {
         "counts": {
           "win": 6,
@@ -285,6 +297,18 @@
       }
     },
     "by_sport": {
+      "basketball": {
+        "counts": {
+          "win": 1,
+          "half_win": 0,
+          "push": 0,
+          "half_loss": 0,
+          "loss": 0
+        },
+        "settled": 1,
+        "hit": 1,
+        "rate": 100.0
+      },
       "football": {
         "counts": {
           "win": 111,
@@ -299,168 +323,5 @@
       }
     }
   },
-  "recommendations": [
-    {
-      "fixture_key": "nba|washingtonwizards|clevelandcavaliers|2026-12-24",
-      "competition": "nba",
-      "home": "Washington Wizards",
-      "away": "Cleveland Cavaliers",
-      "kickoff": "2026-12-24T00:10:00Z",
-      "market": "handicap",
-      "pick": "客队（让 8.5）",
-      "side": "away",
-      "confidence": "strong",
-      "score": 70.4,
-      "line": 8.5,
-      "reasons": [
-        "亚盘 降盘 7.5->8.5（主队走弱）",
-        "主队升水 1.97->2.03",
-        "主队近5场 2胜0平3负，场均进107.2/失113.0",
-        "客队近5场 3胜0平2负，场均进115.6/失112.4",
-        "交手1次：主队0胜0平1负"
-      ],
-      "signals": {
-        "line_desc": "降盘 7.5->8.5（主队走弱）",
-        "water_desc": "主队升水 1.97->2.03",
-        "line_first": 7.5,
-        "line_last": 8.5,
-        "home_water_first": 1.97,
-        "home_water_last": 2.03,
-        "away_water_first": 1.93,
-        "away_water_last": 1.86,
-        "conflict": false
-      },
-      "history": [
-        {
-          "ts": "2026-12-23T07:37:51.879723+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.94,
-          "handicap_away": 1.87
-        },
-        {
-          "ts": "2026-12-23T07:43:20.385716+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.94,
-          "handicap_away": 1.87
-        },
-        {
-          "ts": "2026-12-23T09:40:55.507861+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.94,
-          "handicap_away": 1.87
-        },
-        {
-          "ts": "2026-12-23T15:18:05.800043+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.95,
-          "handicap_away": 1.86
-        },
-        {
-          "ts": "2026-12-23T15:18:05.800043+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.97,
-          "handicap_away": 1.93
-        },
-        {
-          "ts": "2026-12-23T15:30:22.851534+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.95,
-          "handicap_away": 1.86
-        },
-        {
-          "ts": "2026-12-23T15:30:22.851534+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.97,
-          "handicap_away": 1.93
-        },
-        {
-          "ts": "2026-12-23T17:15:10.177009+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.96,
-          "handicap_away": 1.85
-        },
-        {
-          "ts": "2026-12-23T17:15:10.177009+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.97,
-          "handicap_away": 1.93
-        },
-        {
-          "ts": "2026-12-23T20:50:16.921540+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 1.92,
-          "handicap_away": 1.89
-        },
-        {
-          "ts": "2026-12-23T20:50:16.921540+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 2.03,
-          "handicap_away": 1.86
-        },
-        {
-          "ts": "2026-12-23T20:53:50.260103+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 1.92,
-          "handicap_away": 1.89
-        },
-        {
-          "ts": "2026-12-23T20:53:50.260103+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 2.03,
-          "handicap_away": 1.86
-        },
-        {
-          "ts": "2026-12-23T22:00:38.372724+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 1.94,
-          "handicap_away": 1.86
-        },
-        {
-          "ts": "2026-12-23T22:00:38.372724+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 2.03,
-          "handicap_away": 1.86
-        },
-        {
-          "ts": "2026-12-24T01:00:42.472114+00:00",
-          "handicap_line": 7.5,
-          "handicap_home": 1.89,
-          "handicap_away": 1.84
-        },
-        {
-          "ts": "2026-12-24T01:00:42.472114+00:00",
-          "handicap_line": 8.5,
-          "handicap_home": 1.89,
-          "handicap_away": 1.89
-        },
-        {
-          "ts": "2026-12-24T01:10:11.553264+00:00",
-          "handicap_line": 9.5,
-          "handicap_home": 1.91,
-          "handicap_away": 1.82
-        },
-        {
-          "ts": "2026-12-24T01:10:11.553264+00:00",
-          "handicap_line": 10.5,
-          "handicap_home": 1.93,
-          "handicap_away": 1.96
-        },
-        {
-          "ts": "2026-12-24T02:40:11.226253+00:00",
-          "handicap_line": 12.5,
-          "handicap_home": 2.0,
-          "handicap_away": 1.74
-        }
-      ],
-      "reliability": 1.0,
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "lead_hours": -2.4864517369444448,
-      "prematch": false,
-      "result": {
-        "settled": false
-      }
-    }
-  ]
+  "recommendations": []
 }
