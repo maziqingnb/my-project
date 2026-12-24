@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-24T02:39:46.448271+00:00",
+  "generated_at": "2026-12-24T07:42:35.571623+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|losangeleslakers|denvernuggets|2026-12-24",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Los Angeles Lakers",
-      "away": "Denver Nuggets",
-      "kickoff": "2026-12-24T03:00:00"
-    },
-    {
-      "fixture_key": "nba|sacramentokings|dallasmavericks|2026-12-24",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Sacramento Kings",
-      "away": "Dallas Mavericks",
-      "kickoff": "2026-12-24T03:00:00"
-    },
-    {
-      "fixture_key": "nba|losangelesclippers|goldenstatewarriors|2026-12-24",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Los Angeles Clippers",
-      "away": "Golden State Warriors",
-      "kickoff": "2026-12-24T03:30:00"
-    },
     {
       "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
       "competition": "nba",
