@@ -223,5 +223,35 @@
     "total_line": 226.0,
     "over": 1.94,
     "under": 1.94
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|oklahomacitythunder|2026-12-24",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-24T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T01:00:42.472114+00:00",
+    "handicap_line": 2.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.94,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|oklahomacitythunder|2026-12-24",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-24T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T01:00:42.472114+00:00",
+    "handicap_line": 2.0,
+    "handicap_home": 2.0,
+    "handicap_away": 1.9,
+    "total_line": 226.0,
+    "over": 1.94,
+    "under": 1.94
   }
 ]

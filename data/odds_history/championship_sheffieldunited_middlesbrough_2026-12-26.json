@@ -283,5 +283,20 @@
     "total_line": 2.5,
     "over": 0.869565,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "championship|sheffieldunited|middlesbrough|2026-12-26",
+    "competition": "championship",
+    "home": "Sheffield United",
+    "away": "Middlesbrough",
+    "kickoff": "2026-12-26T12:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-24T00:59:59.486372+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.666667,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.869565,
+    "under": 0.909091
   }
 ]
