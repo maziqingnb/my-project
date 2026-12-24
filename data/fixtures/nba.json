@@ -478,5 +478,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "nba|minnesotatimberwolves|denvernuggets|2026-12-31",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-31T21:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

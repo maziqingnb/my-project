@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:48:03.252869+00:00",
+  "generated_at": "2026-12-24T22:09:32.105476+00:00",
   "matches": [
     {
       "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
@@ -1210,6 +1210,16 @@
       "home": "Indiana Pacers",
       "away": "Orlando Magic",
       "kickoff": "2026-12-31T20:00:00"
+    },
+    {
+      "fixture_key": "nba|minnesotatimberwolves|denvernuggets|2026-12-31",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Minnesota Timberwolves",
+      "away": "Denver Nuggets",
+      "kickoff": "2026-12-31T21:00:00"
     }
   ]
 }
