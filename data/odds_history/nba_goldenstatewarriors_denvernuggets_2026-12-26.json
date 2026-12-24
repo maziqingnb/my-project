@@ -3508,5 +3508,35 @@
     "total_line": 236.5,
     "over": 1.93,
     "under": 1.94
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|denvernuggets|2026-12-26",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-26T03:30:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-24T20:36:24.537636+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|denvernuggets|2026-12-26",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
+    "kickoff": "2026-12-26T03:30:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-24T20:36:24.537636+00:00",
+    "handicap_line": 3.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.94,
+    "total_line": 237.5,
+    "over": 1.94,
+    "under": 1.93
   }
 ]
