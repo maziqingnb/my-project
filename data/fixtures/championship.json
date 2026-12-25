@@ -348,5 +348,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "championship|burnley|sheffieldunited|2027-01-01",
+    "competition": "championship",
+    "home": "Burnley",
+    "away": "Sheffield United",
+    "kickoff": "2027-01-01T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
