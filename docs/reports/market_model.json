@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:12:00.338553+00:00",
+  "generated_at": "2026-12-25T20:16:55.147206+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -338,6 +338,146 @@
           "lose": 0.24305492653069616,
           "price": 0.91,
           "expected_return": 0.36189746118158006
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 128,
+        "all_matches": 160,
+        "validation_matches": 32,
+        "validation_brier": 0.2078,
+        "baseline_brier": 0.2172,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-21"
+      }
+    },
+    {
+      "fixture_key": "epl|hullcity|liverpool|2026-12-26",
+      "competition": "epl",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00",
+      "quote_ts": "2026-12-25T17:30:00+00:00",
+      "quote": {
+        "handicap_line": 1.0,
+        "handicap_home": 1.0,
+        "handicap_away": 0.88,
+        "total_line": 3.0,
+        "over": 0.94,
+        "under": 0.92
+      },
+      "forecast": {
+        "home": 0.36697936236158424,
+        "draw": 0.3361180589687927,
+        "away": 0.29690257866962305,
+        "expected_home_goals": 1.0199344387677125,
+        "expected_away_goals": 0.8885633454288011
+      },
+      "handicap": {
+        "line": 1.0,
+        "home": {
+          "win": 0.703097421330377,
+          "push": 0.19136537394388878,
+          "lose": 0.10553720472573422,
+          "price": 1.0,
+          "expected_return": 0.5975602166046428
+        },
+        "away": {
+          "win": 0.10553720472573422,
+          "push": 0.19136537394388878,
+          "lose": 0.703097421330377,
+          "price": 0.88,
+          "expected_return": -0.6102246811717309
+        }
+      },
+      "totals": {
+        "line": 3.0,
+        "over": {
+          "win": 0.12675431797784226,
+          "push": 0.1718199838760694,
+          "lose": 0.7014256981460882,
+          "price": 0.94,
+          "expected_return": -0.5822766392469165
+        },
+        "under": {
+          "win": 0.7014256981460882,
+          "push": 0.1718199838760694,
+          "lose": 0.12675431797784226,
+          "price": 0.92,
+          "expected_return": 0.5185573243165589
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 128,
+        "all_matches": 160,
+        "validation_matches": 32,
+        "validation_brier": 0.2078,
+        "baseline_brier": 0.2172,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-21"
+      }
+    },
+    {
+      "fixture_key": "epl|newcastleunited|manchestercity|2026-12-26",
+      "competition": "epl",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T20:00:00",
+      "quote_ts": "2026-12-25T20:00:00+00:00",
+      "quote": {
+        "handicap_line": 0.75,
+        "handicap_home": 0.87,
+        "handicap_away": 1.01,
+        "total_line": 3.25,
+        "over": 1.01,
+        "under": 0.85
+      },
+      "forecast": {
+        "home": 0.36788528033687806,
+        "draw": 0.24754868066815194,
+        "away": 0.38456603899497027,
+        "expected_home_goals": 1.6015912557071006,
+        "expected_away_goals": 1.64086932070875
+      },
+      "handicap": {
+        "line": 0.75,
+        "home": {
+          "win": 0.6154339610050302,
+          "push": 0.09347231118556576,
+          "lose": 0.2910937278094045,
+          "price": 0.87,
+          "expected_return": 0.24433381826497175
+        },
+        "away": {
+          "win": 0.2910937278094045,
+          "push": 0.09347231118556576,
+          "lose": 0.6154339610050302,
+          "price": 1.01,
+          "expected_return": -0.32142929591753167
+        }
+      },
+      "totals": {
+        "line": 3.25,
+        "over": {
+          "win": 0.40691913694343673,
+          "push": 0.11098397280005663,
+          "lose": 0.48209689025650687,
+          "price": 1.01,
+          "expected_return": -0.0711085619436358
+        },
+        "under": {
+          "win": 0.48209689025650687,
+          "push": 0.11098397280005663,
+          "lose": 0.40691913694343673,
+          "price": 0.85,
+          "expected_return": 0.0028632197745940835
         }
       },
       "audit": {
@@ -1318,6 +1458,216 @@
           "lose": 0.4115418733134176,
           "price": 1.1,
           "expected_return": 0.23576206604182304
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 108,
+        "all_matches": 135,
+        "validation_matches": 24,
+        "validation_brier": 0.2712,
+        "baseline_brier": 0.2378,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-20"
+      }
+    },
+    {
+      "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
+      "competition": "belgium",
+      "home": "OH Leuven",
+      "away": "KVC Westerlo",
+      "kickoff": "2026-12-26T17:15:00",
+      "quote_ts": "2026-12-25T17:10:46.548751+00:00",
+      "quote": {
+        "handicap_line": -0.5,
+        "handicap_home": 0.869565,
+        "handicap_away": 0.8,
+        "total_line": 3.5,
+        "over": 1.3,
+        "under": 0.555556
+      },
+      "forecast": {
+        "home": 0.4954281733565192,
+        "draw": 0.18654777940786613,
+        "away": 0.31802404723561484,
+        "expected_home_goals": 1.8556631051537686,
+        "expected_away_goals": 1.432527716820411
+      },
+      "handicap": {
+        "line": -0.5,
+        "home": {
+          "win": 0.4954281733565192,
+          "push": 0.0,
+          "lose": 0.504571826643481,
+          "price": 0.869565,
+          "expected_return": -0.0737648270787194
+        },
+        "away": {
+          "win": 0.504571826643481,
+          "push": 0.0,
+          "lose": 0.4954281733565192,
+          "price": 0.8,
+          "expected_return": -0.09177071204173437
+        }
+      },
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "win": 0.4170512387486835,
+          "push": 0.0,
+          "lose": 0.5829487612513166,
+          "price": 1.3,
+          "expected_return": -0.040782150878027945
+        },
+        "under": {
+          "win": 0.5829487612513166,
+          "push": 0.0,
+          "lose": 0.4170512387486835,
+          "price": 0.555556,
+          "expected_return": -0.09319055674294702
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 108,
+        "all_matches": 135,
+        "validation_matches": 24,
+        "validation_brier": 0.2712,
+        "baseline_brier": 0.2378,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-20"
+      }
+    },
+    {
+      "fixture_key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
+      "competition": "belgium",
+      "home": "RAAL La Louvière",
+      "away": "Waasland-Beveren",
+      "kickoff": "2026-12-26T19:45:00",
+      "quote_ts": "2026-12-25T17:10:46.548751+00:00",
+      "quote": {
+        "handicap_line": 0.5,
+        "handicap_home": 0.540541,
+        "handicap_away": 1.25,
+        "total_line": 2.5,
+        "over": 0.769231,
+        "under": 0.952381
+      },
+      "forecast": {
+        "home": 0.4301462618176476,
+        "draw": 0.20194397447544743,
+        "away": 0.3679097637069052,
+        "expected_home_goals": 1.5164811236983062,
+        "expected_away_goals": 1.3771327073937394
+      },
+      "handicap": {
+        "line": 0.5,
+        "home": {
+          "win": 0.632090236293095,
+          "push": 0.0,
+          "lose": 0.3679097637069052,
+          "price": 0.540541,
+          "expected_return": -0.026239075290799274
+        },
+        "away": {
+          "win": 0.3679097637069052,
+          "push": 0.0,
+          "lose": 0.632090236293095,
+          "price": 1.25,
+          "expected_return": -0.1722030316594635
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.5525577073397054,
+          "push": 0.0,
+          "lose": 0.4474422926602948,
+          "price": 0.769231,
+          "expected_return": -0.022397774885665855
+        },
+        "under": {
+          "win": 0.4474422926602948,
+          "push": 0.0,
+          "lose": 0.5525577073397054,
+          "price": 0.952381,
+          "expected_return": -0.12642216921360122
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 108,
+        "all_matches": 135,
+        "validation_matches": 24,
+        "validation_brier": 0.2712,
+        "baseline_brier": 0.2378,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-20"
+      }
+    },
+    {
+      "fixture_key": "belgium|standardliege|unionstgilloise|2026-12-26",
+      "competition": "belgium",
+      "home": "Standard Liege",
+      "away": "Union St.-Gilloise",
+      "kickoff": "2026-12-26T19:45:00",
+      "quote_ts": "2026-12-25T17:10:46.548751+00:00",
+      "quote": {
+        "handicap_line": 1.5,
+        "handicap_home": 0.512821,
+        "handicap_away": 1.35,
+        "total_line": 2.5,
+        "over": 0.606061,
+        "under": 1.15
+      },
+      "forecast": {
+        "home": 0.11903999575565606,
+        "draw": 0.12993905746173784,
+        "away": 0.751020946782606,
+        "expected_home_goals": 0.8349967863956846,
+        "expected_away_goals": 2.4981579539866954
+      },
+      "handicap": {
+        "line": 1.5,
+        "home": {
+          "win": 0.4842786673563854,
+          "push": 0.0,
+          "lose": 0.5157213326436144,
+          "price": 0.512821,
+          "expected_return": -0.2673730621712455
+        },
+        "away": {
+          "win": 0.5157213326436144,
+          "push": 0.0,
+          "lose": 0.4842786673563854,
+          "price": 1.35,
+          "expected_return": 0.21194513171249413
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.6471840339572958,
+          "push": 0.0,
+          "lose": 0.3528159660427041,
+          "price": 0.606061,
+          "expected_return": 0.039417036761488555
+        },
+        "under": {
+          "win": 0.3528159660427041,
+          "push": 0.0,
+          "lose": 0.6471840339572958,
+          "price": 1.15,
+          "expected_return": -0.24144567300818615
         }
       },
       "audit": {
