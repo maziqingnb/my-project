@@ -1,9 +1,31 @@
 {
-  "generated_at": "2026-12-24T17:06:50.294Z",
+  "generated_at": "2026-12-25T14:44:21.549Z",
   "days": [
     {
       "date": "2026-12-25",
-      "first": null,
+      "first": {
+        "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+        "home": "Club Brugge",
+        "away": "Royal Charleroi SC",
+        "kickoff": "2026-12-26T12:30:00",
+        "competition": "belgium",
+        "competition_name": "比利时甲级联赛",
+        "market": "totals",
+        "side": "over",
+        "pick": "大球（3.5）",
+        "score": 73.3,
+        "confidence": "strong",
+        "water": [
+          0.869565,
+          0.833333
+        ],
+        "quote_at": "2026-12-25T09:58:49.992Z",
+        "strong": false,
+        "review": "等待赛前复核",
+        "official": false,
+        "fresh": false,
+        "published_at": "2026-12-25T14:44:21.549Z"
+      },
       "first_strong": null
     },
     {

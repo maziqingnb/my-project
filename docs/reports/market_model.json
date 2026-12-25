@@ -1,7 +1,218 @@
 {
-  "generated_at": "2026-12-25T09:59:52.369422+00:00",
+  "generated_at": "2026-12-25T14:44:21.354648+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
-  "records": []
+  "records": [
+    {
+      "fixture_key": "championship|boltonwanderers|burnley|2026-12-26",
+      "competition": "championship",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "kickoff": "2026-12-26T12:30:00",
+      "quote_ts": "2026-12-25T09:58:49.992028+00:00",
+      "quote": {
+        "handicap_line": -0.5,
+        "handicap_home": 1.15,
+        "handicap_away": 0.606061,
+        "total_line": 2.5,
+        "over": 0.625,
+        "under": 1.25
+      },
+      "forecast": {
+        "home": 0.578710163131448,
+        "draw": 0.18768532697909432,
+        "away": 0.2336045098894578,
+        "expected_home_goals": 2.513076439177857,
+        "expected_away_goals": 1.5836767275511558
+      },
+      "handicap": {
+        "line": -0.5,
+        "home": {
+          "win": 0.578710163131448,
+          "push": 0.0,
+          "lose": 0.42128983686855204,
+          "price": 1.15,
+          "expected_return": 0.24422685073261308
+        },
+        "away": {
+          "win": 0.42128983686855204,
+          "push": 0.0,
+          "lose": 0.578710163131448,
+          "price": 0.606061,
+          "expected_return": -0.3233828233090565
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.7757303806199339,
+          "push": 0.0,
+          "lose": 0.224269619380066,
+          "price": 0.625,
+          "expected_return": 0.2605618685073927
+        },
+        "under": {
+          "win": 0.224269619380066,
+          "push": 0.0,
+          "lose": 0.7757303806199339,
+          "price": 1.25,
+          "expected_return": -0.49539335639485144
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 211,
+        "all_matches": 264,
+        "validation_matches": 53,
+        "validation_brier": 0.2343,
+        "baseline_brier": 0.2167,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-19"
+      }
+    },
+    {
+      "fixture_key": "championship|sheffieldunited|middlesbrough|2026-12-26",
+      "competition": "championship",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "kickoff": "2026-12-26T12:30:00",
+      "quote_ts": "2026-12-25T09:58:49.992028+00:00",
+      "quote": {
+        "handicap_line": 0.5,
+        "handicap_home": 0.666667,
+        "handicap_away": 1.1,
+        "total_line": 2.5,
+        "over": 0.869565,
+        "under": 0.909091
+      },
+      "forecast": {
+        "home": 0.35037521586817666,
+        "draw": 0.264454235374315,
+        "away": 0.38517054875750834,
+        "expected_home_goals": 1.278607359619166,
+        "expected_away_goals": 1.3532810085778801
+      },
+      "handicap": {
+        "line": 0.5,
+        "home": {
+          "win": 0.6148294512424918,
+          "push": 0.0,
+          "lose": 0.38517054875750834,
+          "price": 0.666667,
+          "expected_return": 0.024715957013969947
+        },
+        "away": {
+          "win": 0.38517054875750834,
+          "push": 0.0,
+          "lose": 0.6148294512424918,
+          "price": 1.1,
+          "expected_return": -0.19114184760923258
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.48954603191629503,
+          "push": 0.0,
+          "lose": 0.5104539680837049,
+          "price": 0.869565,
+          "expected_return": -0.08476187284041181
+        },
+        "under": {
+          "win": 0.5104539680837049,
+          "push": 0.0,
+          "lose": 0.48954603191629503,
+          "price": 0.909091,
+          "expected_return": -0.025496923617111644
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 211,
+        "all_matches": 264,
+        "validation_matches": 53,
+        "validation_brier": 0.2343,
+        "baseline_brier": 0.2167,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-19"
+      }
+    },
+    {
+      "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+      "competition": "belgium",
+      "home": "Club Brugge",
+      "away": "Royal Charleroi SC",
+      "kickoff": "2026-12-26T12:30:00",
+      "quote_ts": "2026-12-25T09:58:49.992028+00:00",
+      "quote": {
+        "handicap_line": -1.5,
+        "handicap_home": 0.833333,
+        "handicap_away": 0.833333,
+        "total_line": 3.5,
+        "over": 0.869565,
+        "under": 0.833333
+      },
+      "forecast": {
+        "home": 0.7078568987734856,
+        "draw": 0.1376350821773737,
+        "away": 0.15450801904914077,
+        "expected_home_goals": 2.6106645847348164,
+        "expected_away_goals": 1.1155129836452937
+      },
+      "handicap": {
+        "line": -1.5,
+        "home": {
+          "win": 0.48267621343949746,
+          "push": 0.0,
+          "lose": 0.5173237865605024,
+          "price": 0.833333,
+          "expected_return": -0.11509376958632567
+        },
+        "away": {
+          "win": 0.5173237865605024,
+          "push": 0.0,
+          "lose": 0.48267621343949746,
+          "price": 0.833333,
+          "expected_return": -0.05157323041367434
+        }
+      },
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "win": 0.5112875327492926,
+          "push": 0.0,
+          "lose": 0.4887124672507073,
+          "price": 0.869565,
+          "expected_return": -0.04411472383556869
+        },
+        "under": {
+          "win": 0.4887124672507073,
+          "push": 0.0,
+          "lose": 0.5112875327492926,
+          "price": 0.833333,
+          "expected_return": -0.10402730627785894
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 108,
+        "all_matches": 135,
+        "validation_matches": 24,
+        "validation_brier": 0.2712,
+        "baseline_brier": 0.2378,
+        "window_days": 365,
+        "cutoff": "2025-12-25",
+        "through": "2026-12-20"
+      }
+    }
+  ]
 }
