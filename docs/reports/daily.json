@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-25T14:44:21.549Z",
+  "generated_at": "2026-12-25T17:12:00.665Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "first": {
+        "fixture_key": "epl|fulham|brighton|2026-12-26",
+        "home": "Fulham",
+        "away": "Brighton",
+        "kickoff": "2026-12-26T15:00:00",
+        "competition": "epl",
+        "competition_name": "英格兰超级联赛",
+        "market": "handicap",
+        "side": "away",
+        "pick": "客队（让 0.5）",
+        "score": 62,
+        "confidence": "watch",
+        "water": [
+          1.04,
+          0.84
+        ],
+        "quote_at": "2026-12-25T17:11:40.314Z",
+        "strong": false,
+        "review": "等待赛前复核",
+        "official": false,
+        "fresh": true,
+        "published_at": "2026-12-25T17:12:00.665Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-25",
       "first": {

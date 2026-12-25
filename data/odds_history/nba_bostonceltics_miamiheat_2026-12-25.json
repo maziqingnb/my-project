@@ -3883,5 +3883,35 @@
     "total_line": 227.5,
     "over": 1.97,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|bostonceltics|miamiheat|2026-12-25",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Miami Heat",
+    "kickoff": "2026-12-25T19:30:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-25T17:11:37.513100+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.86,
+    "handicap_away": 1.95,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|miamiheat|2026-12-25",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Miami Heat",
+    "kickoff": "2026-12-25T19:30:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-25T17:11:37.513100+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.98,
+    "total_line": 227.5,
+    "over": 2.01,
+    "under": 1.88
   }
 ]

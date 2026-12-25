@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-25T15:28:56.337178+00:00",
+  "generated_at": "2026-12-25T17:11:04.859323+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "New York Knicks",
-      "away": "San Antonio Spurs",
-      "kickoff": "2026-12-25T17:00:00"
-    },
     {
       "fixture_key": "nba|bostonceltics|miamiheat|2026-12-25",
       "competition": "nba",
@@ -1370,6 +1360,16 @@
       "home": "Wrexham",
       "away": "Bolton Wanderers",
       "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "epl|leedsunited|everton|2027-01-01",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Leeds United",
+      "away": "Everton",
+      "kickoff": "2027-01-01T20:00:00"
     }
   ]
 }

@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
-    "competition": "nba",
-    "home": "New York Knicks",
-    "away": "San Antonio Spurs",
-    "kickoff": "2026-12-25T17:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|bostonceltics|miamiheat|2026-12-25",
     "competition": "nba",
     "home": "Boston Celtics",

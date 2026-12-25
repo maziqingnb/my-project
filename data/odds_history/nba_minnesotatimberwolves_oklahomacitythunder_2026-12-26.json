@@ -868,5 +868,35 @@
     "total_line": 223.5,
     "over": 1.93,
     "under": 1.95
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|oklahomacitythunder|2026-12-26",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-26T01:00:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-25T17:11:37.513100+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.9,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|minnesotatimberwolves|oklahomacitythunder|2026-12-26",
+    "competition": "nba",
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-26T01:00:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-25T17:11:37.513100+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.98,
+    "total_line": 223.5,
+    "over": 1.93,
+    "under": 1.95
   }
 ]

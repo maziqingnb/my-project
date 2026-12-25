@@ -3883,5 +3883,20 @@
     "total_line": 213.5,
     "over": 2.02,
     "under": 1.87
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-25T17:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-25T17:11:37.513100+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.91,
+    "handicap_away": 2.0,
+    "total_line": 211.5,
+    "over": 1.98,
+    "under": 1.91
   }
 ]
