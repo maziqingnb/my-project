@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:46:00.166565+00:00",
+  "generated_at": "2026-12-25T15:28:56.337178+00:00",
   "matches": [
     {
       "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
@@ -1270,6 +1270,106 @@
       "home": "Millwall",
       "away": "Wolverhampton Wanderers",
       "kickoff": "2027-01-01T12:30:00"
+    },
+    {
+      "fixture_key": "championship|birminghamcity|portsmouth|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Birmingham City",
+      "away": "Portsmouth",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|bristolcity|westhamunited|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|derbycounty|blackburnrovers|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Derby County",
+      "away": "Blackburn Rovers",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|middlesbrough|prestonnorthend|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Middlesbrough",
+      "away": "Preston North End",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|norwichcity|lincolncity|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Norwich City",
+      "away": "Lincoln City",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|southampton|cardiffcity|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Southampton",
+      "away": "Cardiff City",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|swanseacity|charltonathletic|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|watford|queensparkrangers|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Watford",
+      "away": "Queens Park Rangers",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|westbromwichalbion|stokecity|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "West Bromwich Albion",
+      "away": "Stoke City",
+      "kickoff": "2027-01-01T15:00:00"
+    },
+    {
+      "fixture_key": "championship|wrexham|boltonwanderers|2027-01-01",
+      "competition": "championship",
+      "competition_name": "英格兰冠军联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Wrexham",
+      "away": "Bolton Wanderers",
+      "kickoff": "2027-01-01T15:00:00"
     }
   ]
 }

@@ -248,5 +248,105 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "championship|birminghamcity|portsmouth|2027-01-01",
+    "competition": "championship",
+    "home": "Birmingham City",
+    "away": "Portsmouth",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|bristolcity|westhamunited|2027-01-01",
+    "competition": "championship",
+    "home": "Bristol City",
+    "away": "West Ham United",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|derbycounty|blackburnrovers|2027-01-01",
+    "competition": "championship",
+    "home": "Derby County",
+    "away": "Blackburn Rovers",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|middlesbrough|prestonnorthend|2027-01-01",
+    "competition": "championship",
+    "home": "Middlesbrough",
+    "away": "Preston North End",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|norwichcity|lincolncity|2027-01-01",
+    "competition": "championship",
+    "home": "Norwich City",
+    "away": "Lincoln City",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|southampton|cardiffcity|2027-01-01",
+    "competition": "championship",
+    "home": "Southampton",
+    "away": "Cardiff City",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|swanseacity|charltonathletic|2027-01-01",
+    "competition": "championship",
+    "home": "Swansea City",
+    "away": "Charlton Athletic",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|watford|queensparkrangers|2027-01-01",
+    "competition": "championship",
+    "home": "Watford",
+    "away": "Queens Park Rangers",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|westbromwichalbion|stokecity|2027-01-01",
+    "competition": "championship",
+    "home": "West Bromwich Albion",
+    "away": "Stoke City",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "championship|wrexham|boltonwanderers|2027-01-01",
+    "competition": "championship",
+    "home": "Wrexham",
+    "away": "Bolton Wanderers",
+    "kickoff": "2027-01-01T15:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
