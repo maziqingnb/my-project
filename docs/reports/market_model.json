@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:44:21.354648+00:00",
+  "generated_at": "2026-12-25T14:46:55.816724+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,7 +10,7 @@
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T09:58:49.992028+00:00",
+      "quote_ts": "2026-12-25T14:45:40.847991+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.15,
@@ -80,7 +80,7 @@
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T09:58:49.992028+00:00",
+      "quote_ts": "2026-12-25T14:45:40.847991+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.666667,
@@ -150,7 +150,7 @@
       "home": "Club Brugge",
       "away": "Royal Charleroi SC",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T09:58:49.992028+00:00",
+      "quote_ts": "2026-12-25T14:45:40.847991+00:00",
       "quote": {
         "handicap_line": -1.5,
         "handicap_home": 0.833333,

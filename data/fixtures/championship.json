@@ -238,5 +238,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "championship|millwall|wolverhamptonwanderers|2027-01-01",
+    "competition": "championship",
+    "home": "Millwall",
+    "away": "Wolverhampton Wanderers",
+    "kickoff": "2027-01-01T12:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
