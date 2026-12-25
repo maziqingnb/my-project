@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:49:46.540862+00:00",
+  "generated_at": "2026-12-25T20:52:05.994967+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,7 +10,7 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T20:49:29.170084+00:00",
+      "quote_ts": "2026-12-25T20:51:45.914234+00:00",
       "quote": {
         "handicap_line": -0.25,
         "handicap_home": 0.89,
@@ -80,7 +80,7 @@
       "home": "Everton",
       "away": "Sunderland",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:29.927571+00:00",
+      "quote_ts": "2026-12-25T20:51:46.173070+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.91,
@@ -150,7 +150,7 @@
       "home": "Fulham",
       "away": "Brighton",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:29.927678+00:00",
+      "quote_ts": "2026-12-25T20:51:46.484931+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 1.04,
@@ -220,7 +220,7 @@
       "home": "Ipswich Town",
       "away": "Brentford",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:29.927702+00:00",
+      "quote_ts": "2026-12-25T20:51:46.563246+00:00",
       "quote": {
         "handicap_line": 0.75,
         "handicap_home": 1.04,
@@ -290,7 +290,7 @@
       "home": "Tottenham Hotspur",
       "away": "Bournemouth",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:29.927725+00:00",
+      "quote_ts": "2026-12-25T20:51:47.282629+00:00",
       "quote": {
         "handicap_line": -0.25,
         "handicap_home": 0.94,
@@ -360,7 +360,7 @@
       "home": "Hull City",
       "away": "Liverpool",
       "kickoff": "2026-12-26T17:30:00",
-      "quote_ts": "2026-12-25T20:49:31.200287+00:00",
+      "quote_ts": "2026-12-25T20:51:47.539754+00:00",
       "quote": {
         "handicap_line": 1.25,
         "handicap_home": 0.8,
@@ -430,7 +430,7 @@
       "home": "Newcastle United",
       "away": "Manchester City",
       "kickoff": "2026-12-26T20:00:00",
-      "quote_ts": "2026-12-25T20:49:31.200341+00:00",
+      "quote_ts": "2026-12-25T20:51:47.851211+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 1.02,
@@ -500,13 +500,13 @@
       "home": "Blackburn Rovers",
       "away": "Birmingham City",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": 0.5,
-        "handicap_home": 0.714286,
+        "handicap_home": 0.740741,
         "handicap_away": 1.0,
         "total_line": 2.5,
-        "over": 0.833333,
+        "over": 0.8,
         "under": 0.952381
       },
       "forecast": {
@@ -522,8 +522,8 @@
           "win": 0.5634949235186252,
           "push": 0.0,
           "lose": 0.4365050764813746,
-          "price": 0.714286,
-          "expected_return": -0.0340085415409499
+          "price": 0.740741,
+          "expected_return": -0.019101283339264696
         },
         "away": {
           "win": 0.4365050764813746,
@@ -539,8 +539,8 @@
           "win": 0.5682874177508883,
           "push": 0.0,
           "lose": 0.4317125822491116,
-          "price": 0.833333,
-          "expected_return": 0.0418600764474894
+          "price": 0.8,
+          "expected_return": 0.022917351951599108
         },
         "under": {
           "win": 0.4317125822491116,
@@ -570,7 +570,7 @@
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.2,
@@ -640,7 +640,7 @@
       "home": "Cardiff City",
       "away": "Millwall",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.0,
@@ -710,13 +710,13 @@
       "home": "Charlton Athletic",
       "away": "Southampton",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.869565,
         "handicap_away": 0.833333,
         "total_line": 2.5,
-        "over": 0.689655,
+        "over": 0.666667,
         "under": 1.15
       },
       "forecast": {
@@ -749,8 +749,8 @@
           "win": 0.45374771305414363,
           "push": 0.0,
           "lose": 0.5462522869458564,
-          "price": 0.689655,
-          "expected_return": -0.23332290789950094
+          "price": 0.666667,
+          "expected_return": -0.2437536603271896
         },
         "under": {
           "win": 0.5462522869458564,
@@ -780,7 +780,7 @@
       "home": "Lincoln City",
       "away": "West Bromwich Albion",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.8,
@@ -850,11 +850,11 @@
       "home": "Portsmouth",
       "away": "Watford",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.869565,
-        "handicap_away": 0.833333,
+        "handicap_home": 0.833333,
+        "handicap_away": 0.869565,
         "total_line": 2.5,
         "over": 1.05,
         "under": 0.769231
@@ -872,15 +872,15 @@
           "win": 0.5499486441280617,
           "push": 0.0,
           "lose": 0.45005135587193845,
-          "price": 0.869565,
-          "expected_return": 0.028164736859279504
+          "price": 0.833333,
+          "expected_return": 0.008238997585231556
         },
         "away": {
           "win": 0.45005135587193845,
           "push": 0.0,
           "lose": 0.5499486441280617,
-          "price": 0.833333,
-          "expected_return": -0.17490599758523157
+          "price": 0.869565,
+          "expected_return": -0.15859973685927947
         }
       },
       "totals": {
@@ -920,14 +920,14 @@
       "home": "Preston North End",
       "away": "Derby County",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.4,
         "handicap_away": 0.5,
         "total_line": 2.5,
         "over": 0.909091,
-        "under": 0.833333
+        "under": 0.869565
       },
       "forecast": {
         "home": 0.4551984728506252,
@@ -966,8 +966,8 @@
           "win": 0.6110495599783768,
           "push": 0.0,
           "lose": 0.38895044002162316,
-          "price": 0.833333,
-          "expected_return": 0.12025732294383751
+          "price": 0.869565,
+          "expected_return": 0.14239687060097417
         }
       },
       "audit": {
@@ -990,7 +990,7 @@
       "home": "Queens Park Rangers",
       "away": "Bristol City",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.625,
@@ -1060,7 +1060,7 @@
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.666667,
@@ -1130,7 +1130,7 @@
       "home": "Stoke City",
       "away": "Wrexham",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.15,
@@ -1200,14 +1200,14 @@
       "home": "West Ham United",
       "away": "Norwich City",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.666667,
         "handicap_away": 1.05,
         "total_line": 2.5,
-        "over": 0.588235,
-        "under": 1.35
+        "over": 0.606061,
+        "under": 1.3
       },
       "forecast": {
         "home": 0.5631843151331435,
@@ -1239,15 +1239,15 @@
           "win": 0.7715974758718296,
           "push": 0.0,
           "lose": 0.22840252412817036,
-          "price": 0.588235,
-          "expected_return": 0.22547811709129528
+          "price": 0.606061,
+          "expected_return": 0.23923261369618654
         },
         "under": {
           "win": 0.22840252412817036,
           "push": 0.0,
           "lose": 0.7715974758718296,
-          "price": 1.35,
-          "expected_return": -0.46325406829879956
+          "price": 1.3,
+          "expected_return": -0.4746741945052081
         }
       },
       "audit": {
@@ -1270,11 +1270,11 @@
       "home": "Wolverhampton Wanderers",
       "away": "Swansea City",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -1.5,
-        "handicap_home": 1.3,
-        "handicap_away": 0.555556,
+        "handicap_home": 1.35,
+        "handicap_away": 0.526316,
         "total_line": 2.5,
         "over": 0.666667,
         "under": 1.15
@@ -1292,15 +1292,15 @@
           "win": 0.30494049436678644,
           "push": 0.0,
           "lose": 0.6950595056332136,
-          "price": 1.3,
-          "expected_return": -0.29863686295639125
+          "price": 1.35,
+          "expected_return": -0.2833898382380519
         },
         "away": {
           "win": 0.6950595056332136,
           "push": 0.0,
           "lose": 0.30494049436678644,
-          "price": 0.555556,
-          "expected_return": 0.08120398434477921
+          "price": 0.526316,
+          "expected_return": 0.060880444400064015
         }
       },
       "totals": {
@@ -1340,7 +1340,7 @@
       "home": "Club Brugge",
       "away": "Royal Charleroi SC",
       "kickoff": "2026-12-26T12:30:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -1.5,
         "handicap_home": 0.869565,
@@ -1410,11 +1410,11 @@
       "home": "KV Kortrijk",
       "away": "Cercle Brugge KSV",
       "kickoff": "2026-12-26T15:00:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 1.4,
-        "handicap_away": 0.5,
+        "handicap_home": 1.35,
+        "handicap_away": 0.487805,
         "total_line": 2.5,
         "over": 0.666667,
         "under": 1.1
@@ -1432,15 +1432,15 @@
           "win": 0.21736747914352586,
           "push": 0.0,
           "lose": 0.7826325208564741,
-          "price": 1.4,
-          "expected_return": -0.47831805005553785
+          "price": 1.35,
+          "expected_return": -0.4891864240127141
         },
         "away": {
           "win": 0.7826325208564741,
           "push": 0.0,
           "lose": 0.21736747914352586,
-          "price": 0.5,
-          "expected_return": 0.17394878128471117
+          "price": 0.487805,
+          "expected_return": 0.16440457769286645
         }
       },
       "totals": {
@@ -1480,7 +1480,7 @@
       "home": "OH Leuven",
       "away": "KVC Westerlo",
       "kickoff": "2026-12-26T17:15:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.869565,
@@ -1550,7 +1550,7 @@
       "home": "RAAL La Louvière",
       "away": "Waasland-Beveren",
       "kickoff": "2026-12-26T19:45:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.540541,
@@ -1620,7 +1620,7 @@
       "home": "Standard Liege",
       "away": "Union St.-Gilloise",
       "kickoff": "2026-12-26T19:45:00",
-      "quote_ts": "2026-12-25T20:49:24.930049+00:00",
+      "quote_ts": "2026-12-25T20:51:05.622979+00:00",
       "quote": {
         "handicap_line": 1.5,
         "handicap_home": 0.512821,
