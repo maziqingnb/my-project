@@ -488,5 +488,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "nba|sacramentokings|brooklynnets|2026-12-31",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-31T23:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

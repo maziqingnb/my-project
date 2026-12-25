@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:09:32.105476+00:00",
+  "generated_at": "2026-12-25T00:44:18.609822+00:00",
   "matches": [
     {
       "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
@@ -1220,6 +1220,16 @@
       "home": "Minnesota Timberwolves",
       "away": "Denver Nuggets",
       "kickoff": "2026-12-31T21:00:00"
+    },
+    {
+      "fixture_key": "nba|sacramentokings|brooklynnets|2026-12-31",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "kickoff": "2026-12-31T23:00:00"
     }
   ]
 }
