@@ -498,5 +498,35 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
+    "competition": "nba",
+    "home": "Oklahoma City Thunder",
+    "away": "Miami Heat",
+    "kickoff": "2027-01-01T01:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|neworleanspelicans|losangeleslakers|2027-01-01",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2027-01-01T01:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|phoenixsuns|newyorkknicks|2027-01-01",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "New York Knicks",
+    "kickoff": "2027-01-01T02:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

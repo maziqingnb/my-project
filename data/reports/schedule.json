@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:49:18.672707+00:00",
+  "generated_at": "2026-12-25T07:06:30.715351+00:00",
   "matches": [
     {
       "fixture_key": "nba|newyorkknicks|sanantoniospurs|2026-12-25",
@@ -1230,6 +1230,36 @@
       "home": "Sacramento Kings",
       "away": "Brooklyn Nets",
       "kickoff": "2026-12-31T23:00:00"
+    },
+    {
+      "fixture_key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Oklahoma City Thunder",
+      "away": "Miami Heat",
+      "kickoff": "2027-01-01T01:00:00"
+    },
+    {
+      "fixture_key": "nba|neworleanspelicans|losangeleslakers|2027-01-01",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "New Orleans Pelicans",
+      "away": "Los Angeles Lakers",
+      "kickoff": "2027-01-01T01:00:00"
+    },
+    {
+      "fixture_key": "nba|phoenixsuns|newyorkknicks|2027-01-01",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "kickoff": "2027-01-01T02:00:00"
     }
   ]
 }
