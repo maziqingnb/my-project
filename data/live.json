@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:38:27.258911+00:00",
+  "generated_at": "2026-12-26T22:05:28.443410+00:00",
   "matches": [
     {
       "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
@@ -19,7 +19,17 @@
       "kickoff": "2026-12-26T17:45:00",
       "status": "live",
       "home_goals": 0,
-      "away_goals": 1
+      "away_goals": 2
+    },
+    {
+      "fixture_key": "nba|atlantahawks|charlottehornets|2026-12-26",
+      "competition": "nba",
+      "home": "Atlanta Hawks",
+      "away": "Charlotte Hornets",
+      "kickoff": "2026-12-26T20:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
     }
   ]
 }

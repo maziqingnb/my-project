@@ -57,6 +57,17 @@
   {
     "competition": "epl",
     "cls": "league",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-12-26",
+    "handicap_line": 0.75,
+    "total_line": 3.25
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
     "home": "Tottenham Hotspur",
     "away": "Bournemouth",
     "home_goals": 1,

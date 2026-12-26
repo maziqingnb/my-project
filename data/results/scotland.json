@@ -35,6 +35,17 @@
   {
     "competition": "scotland",
     "cls": "league",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "home_goals": 1,
+    "away_goals": 4,
+    "date": "2026-12-26",
+    "handicap_line": 1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
     "home": "St Johnstone",
     "away": "Aberdeen",
     "home_goals": 2,
