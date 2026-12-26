@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:42:40.916863+00:00",
+  "generated_at": "2026-12-26T23:31:52.998776+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,7 +10,7 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "kickoff": "2026-12-27T14:00:00",
-      "quote_ts": "2026-12-26T22:42:18.306629+00:00",
+      "quote_ts": "2026-12-26T23:31:33.223802+00:00",
       "quote": {
         "handicap_line": 0.75,
         "handicap_home": 1.04,
@@ -80,11 +80,11 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "kickoff": "2026-12-27T16:30:00",
-      "quote_ts": "2026-12-26T22:42:19.044932+00:00",
+      "quote_ts": "2026-12-26T23:31:33.527145+00:00",
       "quote": {
         "handicap_line": -0.25,
-        "handicap_home": 0.85,
-        "handicap_away": 1.03,
+        "handicap_home": 0.8,
+        "handicap_away": 1.08,
         "total_line": 3.0,
         "over": 1.03,
         "under": 0.85
@@ -102,15 +102,15 @@
           "win": 0.3119946820919353,
           "push": 0.13405630537082705,
           "lose": 0.5539490125372377,
-          "price": 0.85,
-          "expected_return": -0.2887535327590927
+          "price": 0.8,
+          "expected_return": -0.30435326686368946
         },
         "away": {
           "win": 0.5539490125372377,
           "push": 0.13405630537082705,
           "lose": 0.3119946820919353,
-          "price": 1.03,
-          "expected_return": 0.2585728008214196
+          "price": 1.08,
+          "expected_return": 0.2862702514482815
         }
       },
       "totals": {
@@ -150,11 +150,11 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "kickoff": "2026-12-27T19:00:00",
-      "quote_ts": "2026-12-26T22:42:19.441894+00:00",
+      "quote_ts": "2026-12-26T23:31:33.706299+00:00",
       "quote": {
         "handicap_line": 1.25,
-        "handicap_home": 1.01,
-        "handicap_away": 0.87,
+        "handicap_home": 1.02,
+        "handicap_away": 0.86,
         "total_line": 3.0,
         "over": 0.99,
         "under": 0.89
@@ -172,15 +172,15 @@
           "win": 0.327896862632697,
           "push": 0.09560558368226088,
           "lose": 0.5764975536850422,
-          "price": 1.01,
-          "expected_return": -0.24532172242601819
+          "price": 1.02,
+          "expected_return": -0.2420427537996912
         },
         "away": {
           "win": 0.5764975536850422,
           "push": 0.09560558368226088,
           "lose": 0.327896862632697,
-          "price": 0.87,
-          "expected_return": 0.1736560090732897
+          "price": 0.86,
+          "expected_return": 0.16789103353643925
         }
       },
       "totals": {
@@ -220,14 +220,14 @@
       "home": "圣克拉拉",
       "away": "阿马多拉",
       "kickoff": "2026-12-27T15:30:00",
-      "quote_ts": "2026-12-26T22:42:18.584985+00:00",
+      "quote_ts": "2026-12-26T23:31:33.838440+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.87,
         "handicap_away": 1.01,
         "total_line": 2.25,
-        "over": 0.82,
-        "under": 1.04
+        "over": 0.86,
+        "under": 1.0
       },
       "forecast": {
         "home": 0.5759809040821626,
@@ -259,15 +259,15 @@
           "win": 0.46041400977368213,
           "push": 0.1307861468221335,
           "lose": 0.4087998434041845,
-          "price": 0.82,
-          "expected_return": -0.03126035538976518
+          "price": 0.86,
+          "expected_return": -0.012843794998817881
         },
         "under": {
           "win": 0.4087998434041845,
           "push": 0.1307861468221335,
           "lose": 0.46041400977368213,
-          "price": 1.04,
-          "expected_return": -0.0352621726333302
+          "price": 1.0,
+          "expected_return": -0.051614166369497616
         }
       },
       "audit": {
@@ -290,7 +290,7 @@
       "home": "Anderlecht",
       "away": "Sint-Truidense",
       "kickoff": "2026-12-27T12:30:00",
-      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
+      "quote_ts": "2026-12-26T23:30:59.849037+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.769231,
@@ -360,13 +360,13 @@
       "home": "KAA Gent",
       "away": "Antwerp",
       "kickoff": "2026-12-27T17:30:00",
-      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
+      "quote_ts": "2026-12-26T23:30:59.849037+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.571429,
-        "handicap_away": 1.25,
+        "handicap_home": 0.555556,
+        "handicap_away": 1.2,
         "total_line": 2.5,
-        "over": 0.689655,
+        "over": 0.666667,
         "under": 1.1
       },
       "forecast": {
@@ -382,15 +382,15 @@
           "win": 0.6991683338774596,
           "push": 0.0,
           "lose": 0.30083166612254025,
-          "price": 0.571429,
-          "expected_return": 0.09869339573672259
+          "price": 0.555556,
+          "expected_return": 0.0875954967730857
         },
         "away": {
           "win": 0.30083166612254025,
           "push": 0.0,
           "lose": 0.6991683338774596,
-          "price": 1.25,
-          "expected_return": -0.32312875122428425
+          "price": 1.2,
+          "expected_return": -0.3381703345304113
         }
       },
       "totals": {
@@ -399,8 +399,8 @@
           "win": 0.5957609813960931,
           "push": 0.0,
           "lose": 0.40423901860390676,
-          "price": 0.689655,
-          "expected_return": 0.006630521020815849
+          "price": 0.666667,
+          "expected_return": -0.007064832419517553
         },
         "under": {
           "win": 0.40423901860390676,
@@ -430,14 +430,14 @@
       "home": "KV Mechelen",
       "away": "Zulte-Waregem",
       "kickoff": "2026-12-27T18:15:00",
-      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
+      "quote_ts": "2026-12-26T23:30:59.849037+00:00",
       "quote": {
         "handicap_line": 0.5,
-        "handicap_home": 0.571429,
-        "handicap_away": 1.25,
+        "handicap_home": 0.555556,
+        "handicap_away": 1.2,
         "total_line": 2.5,
-        "over": 0.769231,
-        "under": 1.0
+        "over": 0.740741,
+        "under": 0.952381
       },
       "forecast": {
         "home": 0.31063285496888127,
@@ -452,15 +452,15 @@
           "win": 0.4951188798763185,
           "push": 0.0,
           "lose": 0.5048811201236816,
-          "price": 0.571429,
-          "expected_return": -0.2219558337148368
+          "price": 0.555556,
+          "expected_return": -0.22981485569511356
         },
         "away": {
           "win": 0.5048811201236816,
           "push": 0.0,
           "lose": 0.4951188798763185,
-          "price": 1.25,
-          "expected_return": 0.13598252027828356
+          "price": 1.2,
+          "expected_return": 0.11073846427209938
         }
       },
       "totals": {
@@ -469,15 +469,15 @@
           "win": 0.6482291164589624,
           "push": 0.0,
           "lose": 0.35177088354103747,
-          "price": 0.769231,
-          "expected_return": 0.14686704794180666
+          "price": 0.740741,
+          "expected_return": 0.1283990004138908
         },
         "under": {
           "win": 0.35177088354103747,
           "push": 0.0,
           "lose": 0.6482291164589624,
-          "price": 1.0,
-          "expected_return": -0.29645823291792495
+          "price": 0.952381,
+          "expected_return": -0.3132092106212656
         }
       },
       "audit": {
@@ -500,11 +500,11 @@
       "home": "Racing Genk",
       "away": "Lommel SK",
       "kickoff": "2026-12-27T15:00:00",
-      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
+      "quote_ts": "2026-12-26T23:30:59.849037+00:00",
       "quote": {
         "handicap_line": -1.5,
         "handicap_home": 0.909091,
-        "handicap_away": 0.8,
+        "handicap_away": 0.769231,
         "total_line": 3.5,
         "over": 1.0,
         "under": 0.740741
@@ -529,8 +529,8 @@
           "win": 0.6846707854552725,
           "push": 0.0,
           "lose": 0.3153292145447274,
-          "price": 0.8,
-          "expected_return": 0.2324074138194906
+          "price": 0.769231,
+          "expected_return": 0.2113407784218173
         }
       },
       "totals": {

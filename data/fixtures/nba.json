@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|brooklynnets|neworleanspelicans|2026-12-26",
-    "competition": "nba",
-    "home": "Brooklyn Nets",
-    "away": "New Orleans Pelicans",
-    "kickoff": "2026-12-26T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|orlandomagic|torontoraptors|2026-12-27",
     "competition": "nba",
     "home": "Orlando Magic",

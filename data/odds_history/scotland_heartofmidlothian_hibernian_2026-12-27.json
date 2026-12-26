@@ -868,5 +868,20 @@
     "total_line": 2.5,
     "over": 0.606061,
     "under": 1.25
+  },
+  {
+    "fixture_key": "scotland|heartofmidlothian|hibernian|2026-12-27",
+    "competition": "scotland",
+    "home": "Heart of Midlothian",
+    "away": "Hibernian",
+    "kickoff": "2026-12-27T12:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T23:30:59.849037+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.555556,
+    "handicap_away": 1.3,
+    "total_line": 2.5,
+    "over": 0.588235,
+    "under": 1.3
   }
 ]
