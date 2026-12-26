@@ -703,5 +703,20 @@
     "total_line": 2.5,
     "over": 1.2,
     "under": 0.666667
+  },
+  {
+    "fixture_key": "championship|lincolncity|westbromwichalbion|2026-12-26",
+    "competition": "championship",
+    "home": "Lincoln City",
+    "away": "West Bromwich Albion",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T06:58:38.161471+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.833333,
+    "handicap_away": 0.869565,
+    "total_line": 2.5,
+    "over": 1.2,
+    "under": 0.666667
   }
 ]
