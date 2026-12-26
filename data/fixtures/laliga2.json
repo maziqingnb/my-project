@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "key": "laliga2|eibar|realsociedadii|2027-01-02",
+    "competition": "laliga2",
+    "home": "Eibar",
+    "away": "Real Sociedad II",
+    "kickoff": "2027-01-02T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

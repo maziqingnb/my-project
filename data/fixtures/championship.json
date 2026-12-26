@@ -1,25 +1,5 @@
 [
   {
-    "key": "championship|boltonwanderers|burnley|2026-12-26",
-    "competition": "championship",
-    "home": "Bolton Wanderers",
-    "away": "Burnley",
-    "kickoff": "2026-12-26T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "championship|sheffieldunited|middlesbrough|2026-12-26",
-    "competition": "championship",
-    "home": "Sheffield United",
-    "away": "Middlesbrough",
-    "kickoff": "2026-12-26T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "championship|blackburnrovers|birminghamcity|2026-12-26",
     "competition": "championship",
     "home": "Blackburn Rovers",

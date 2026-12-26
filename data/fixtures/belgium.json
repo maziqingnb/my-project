@@ -1,15 +1,5 @@
 [
   {
-    "key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
-    "competition": "belgium",
-    "home": "Club Brugge",
-    "away": "Royal Charleroi SC",
-    "kickoff": "2026-12-26T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "belgium|kvkortrijk|cerclebruggeksv|2026-12-26",
     "competition": "belgium",
     "home": "KV Kortrijk",

@@ -1,15 +1,5 @@
 [
   {
-    "key": "epl|astonvilla|leedsunited|2026-12-26",
-    "competition": "epl",
-    "home": "Aston Villa",
-    "away": "Leeds United",
-    "kickoff": "2026-12-26T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|everton|sunderland|2026-12-26",
     "competition": "epl",
     "home": "Everton",
