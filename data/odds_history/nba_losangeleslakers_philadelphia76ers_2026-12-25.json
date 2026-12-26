@@ -3943,5 +3943,20 @@
     "total_line": 218.5,
     "over": 1.93,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|philadelphia76ers|2026-12-25",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-25T22:14:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-26T00:18:29.335598+00:00",
+    "handicap_line": 5.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.88,
+    "total_line": 235.5,
+    "over": 1.89,
+    "under": 1.95
   }
 ]

@@ -120,6 +120,16 @@
     "away_goals": null
   },
   {
+    "key": "nba|sacramentokings|utahjazz|2026-12-27",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-27T23:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
     "key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
     "competition": "nba",
     "home": "Cleveland Cavaliers",
@@ -144,16 +154,6 @@
     "competition": "nba",
     "home": "Miami Heat",
     "away": "Charlotte Hornets",
-    "kickoff": "2026-12-27T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|sacramentokings|utahjazz|2026-12-27",
-    "competition": "nba",
-    "home": "Sacramento Kings",
-    "away": "Utah Jazz",
     "kickoff": "2026-12-27T23:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -200,20 +200,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|losangeleslakers|memphisgrizzlies|2026-12-28",
+    "key": "nba|losangelesclippers|philadelphia76ers|2026-12-28",
     "competition": "nba",
-    "home": "Los Angeles Lakers",
-    "away": "Memphis Grizzlies",
+    "home": "Los Angeles Clippers",
+    "away": "Philadelphia 76ers",
     "kickoff": "2026-12-28T02:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|losangelesclippers|philadelphia76ers|2026-12-28",
+    "key": "nba|losangeleslakers|memphisgrizzlies|2026-12-28",
     "competition": "nba",
-    "home": "Los Angeles Clippers",
-    "away": "Philadelphia 76ers",
+    "home": "Los Angeles Lakers",
+    "away": "Memphis Grizzlies",
     "kickoff": "2026-12-28T02:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -270,20 +270,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|charlottehornets|orlandomagic|2026-12-30",
+    "key": "nba|atlantahawks|chicagobulls|2026-12-30",
     "competition": "nba",
-    "home": "Charlotte Hornets",
-    "away": "Orlando Magic",
+    "home": "Atlanta Hawks",
+    "away": "Chicago Bulls",
     "kickoff": "2026-12-30T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|atlantahawks|chicagobulls|2026-12-30",
+    "key": "nba|charlottehornets|orlandomagic|2026-12-30",
     "competition": "nba",
-    "home": "Atlanta Hawks",
-    "away": "Chicago Bulls",
+    "home": "Charlotte Hornets",
+    "away": "Orlando Magic",
     "kickoff": "2026-12-30T00:00:00",
     "status": "upcoming",
     "home_goals": null,

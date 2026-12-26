@@ -643,5 +643,20 @@
     "total_line": 2.5,
     "over": 0.714286,
     "under": 1.05
+  },
+  {
+    "fixture_key": "scotland|stjohnstone|aberdeen|2026-12-26",
+    "competition": "scotland",
+    "home": "St Johnstone",
+    "away": "Aberdeen",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T00:17:53.634010+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.3,
+    "handicap_away": 0.555556,
+    "total_line": 2.5,
+    "over": 0.714286,
+    "under": 1.05
   }
 ]

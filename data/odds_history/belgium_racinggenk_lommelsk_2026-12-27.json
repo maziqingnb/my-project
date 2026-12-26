@@ -643,5 +643,20 @@
     "total_line": 3.5,
     "over": 1.0,
     "under": 0.740741
+  },
+  {
+    "fixture_key": "belgium|racinggenk|lommelsk|2026-12-27",
+    "competition": "belgium",
+    "home": "Racing Genk",
+    "away": "Lommel SK",
+    "kickoff": "2026-12-27T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T00:17:53.634010+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.909091,
+    "handicap_away": 0.769231,
+    "total_line": 3.5,
+    "over": 1.0,
+    "under": 0.740741
   }
 ]
