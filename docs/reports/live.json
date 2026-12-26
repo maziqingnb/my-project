@@ -1,45 +1,25 @@
 {
-  "generated_at": "2026-12-26T18:21:16.405032+00:00",
+  "generated_at": "2026-12-26T19:38:27.258911+00:00",
   "matches": [
     {
-      "fixture_key": "epl|hullcity|liverpool|2026-12-26",
-      "competition": "epl",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "kickoff": "2026-12-26T17:30:00",
+      "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
+      "competition": "belgium",
+      "home": "OH Leuven",
+      "away": "KVC Westerlo",
+      "kickoff": "2026-12-26T17:15:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "scotland|kilmarnock|rangers|2026-12-26",
+      "competition": "scotland",
+      "home": "Kilmarnock",
+      "away": "Rangers",
+      "kickoff": "2026-12-26T17:45:00",
       "status": "live",
       "home_goals": 0,
       "away_goals": 1
-    },
-    {
-      "fixture_key": "championship|boltonwanderers|burnley|2026-12-26",
-      "competition": "championship",
-      "home": "Bolton Wanderers",
-      "away": "Burnley",
-      "kickoff": "2026-12-26T12:30:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "championship|sheffieldunited|middlesbrough|2026-12-26",
-      "competition": "championship",
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
-      "kickoff": "2026-12-26T12:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
-      "competition": "belgium",
-      "home": "Club Brugge",
-      "away": "Royal Charleroi SC",
-      "kickoff": "2026-12-26T12:30:00",
-      "status": "live",
-      "home_goals": 1,
-      "away_goals": 0
     }
   ]
 }
