@@ -1,196 +1,6 @@
 {
-  "generated_at": "2026-12-26T14:02:04.972173+00:00",
+  "generated_at": "2026-12-26T15:52:54.806605+00:00",
   "matches": [
-    {
-      "fixture_key": "epl|everton|sunderland|2026-12-26",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Everton",
-      "away": "Sunderland",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "epl|fulham|brighton|2026-12-26",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Fulham",
-      "away": "Brighton",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "epl|ipswichtown|brentford|2026-12-26",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "epl|tottenhamhotspur|bournemouth|2026-12-26",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Tottenham Hotspur",
-      "away": "Bournemouth",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|blackburnrovers|birminghamcity|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Blackburn Rovers",
-      "away": "Birmingham City",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|cardiffcity|millwall|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Cardiff City",
-      "away": "Millwall",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|charltonathletic|southampton|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Charlton Athletic",
-      "away": "Southampton",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|lincolncity|westbromwichalbion|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Lincoln City",
-      "away": "West Bromwich Albion",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|portsmouth|watford|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|prestonnorthend|derbycounty|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Preston North End",
-      "away": "Derby County",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|queensparkrangers|bristolcity|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Queens Park Rangers",
-      "away": "Bristol City",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|stokecity|wrexham|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Stoke City",
-      "away": "Wrexham",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|westhamunited|norwichcity|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "West Ham United",
-      "away": "Norwich City",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "championship|wolverhamptonwanderers|swanseacity|2026-12-26",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Wolverhampton Wanderers",
-      "away": "Swansea City",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "belgium|kvkortrijk|cerclebruggeksv|2026-12-26",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "KV Kortrijk",
-      "away": "Cercle Brugge KSV",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "scotland|celtic|motherwell|2026-12-26",
-      "competition": "scotland",
-      "competition_name": "苏格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Celtic",
-      "away": "Motherwell",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "scotland|dundee|stmirren|2026-12-26",
-      "competition": "scotland",
-      "competition_name": "苏格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Dundee",
-      "away": "St Mirren",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "scotland|falkirk|dundeeunited|2026-12-26",
-      "competition": "scotland",
-      "competition_name": "苏格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Falkirk",
-      "away": "Dundee United",
-      "kickoff": "2026-12-26T15:00:00"
-    },
-    {
-      "fixture_key": "scotland|stjohnstone|aberdeen|2026-12-26",
-      "competition": "scotland",
-      "competition_name": "苏格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "St Johnstone",
-      "away": "Aberdeen",
-      "kickoff": "2026-12-26T15:00:00"
-    },
     {
       "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
       "competition": "belgium",
@@ -1380,6 +1190,46 @@
       "home": "Eibar",
       "away": "Real Sociedad II",
       "kickoff": "2027-01-02T13:00:00"
+    },
+    {
+      "fixture_key": "scotland|falkirk|hibernian|2027-01-02",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Falkirk",
+      "away": "Hibernian",
+      "kickoff": "2027-01-02T15:00:00"
+    },
+    {
+      "fixture_key": "scotland|heartofmidlothian|kilmarnock|2027-01-02",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Heart of Midlothian",
+      "away": "Kilmarnock",
+      "kickoff": "2027-01-02T15:00:00"
+    },
+    {
+      "fixture_key": "scotland|motherwell|stjohnstone|2027-01-02",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Motherwell",
+      "away": "St Johnstone",
+      "kickoff": "2027-01-02T15:00:00"
+    },
+    {
+      "fixture_key": "laliga2|girona|cdsabadell|2027-01-02",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Girona",
+      "away": "CD Sabadell",
+      "kickoff": "2027-01-02T15:15:00"
     }
   ]
 }

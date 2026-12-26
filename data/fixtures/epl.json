@@ -1,45 +1,5 @@
 [
   {
-    "key": "epl|everton|sunderland|2026-12-26",
-    "competition": "epl",
-    "home": "Everton",
-    "away": "Sunderland",
-    "kickoff": "2026-12-26T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|fulham|brighton|2026-12-26",
-    "competition": "epl",
-    "home": "Fulham",
-    "away": "Brighton",
-    "kickoff": "2026-12-26T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|ipswichtown|brentford|2026-12-26",
-    "competition": "epl",
-    "home": "Ipswich Town",
-    "away": "Brentford",
-    "kickoff": "2026-12-26T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|tottenhamhotspur|bournemouth|2026-12-26",
-    "competition": "epl",
-    "home": "Tottenham Hotspur",
-    "away": "Bournemouth",
-    "kickoff": "2026-12-26T15:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|hullcity|liverpool|2026-12-26",
     "competition": "epl",
     "home": "Hull City",
