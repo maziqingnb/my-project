@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "key": "laliga|rayovallecano|atleticomadrid|2027-01-02",
+    "competition": "laliga",
+    "home": "Rayo Vallecano",
+    "away": "Atletico Madrid",
+    "kickoff": "2027-01-02T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|levante|valencia|2027-01-02",
+    "competition": "laliga",
+    "home": "Levante",
+    "away": "Valencia",
+    "kickoff": "2027-01-02T15:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|realsociedad|osasuna|2027-01-02",
+    "competition": "laliga",
+    "home": "Real Sociedad",
+    "away": "Osasuna",
+    "kickoff": "2027-01-02T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|espanyol|barcelona|2027-01-02",
+    "competition": "laliga",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "kickoff": "2027-01-02T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

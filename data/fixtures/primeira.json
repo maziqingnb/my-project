@@ -68,5 +68,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "primeira|葡萄牙体育|圣克拉拉|2027-01-02",
+    "competition": "primeira",
+    "home": "葡萄牙体育",
+    "away": "圣克拉拉",
+    "kickoff": "2027-01-02T20:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T19:00:42.519361+00:00",
+  "generated_at": "2026-12-26T19:07:03.155114+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
-  "total": 0,
+  "total": 2,
   "stats": {
     "overall": {
       "counts": {
@@ -323,5 +323,1078 @@
       }
     }
   },
-  "recommendations": []
+  "recommendations": [
+    {
+      "fixture_key": "belgium|standardliege|unionstgilloise|2026-12-26",
+      "competition": "belgium",
+      "home": "Standard Liege",
+      "away": "Union St.-Gilloise",
+      "kickoff": "2026-12-26T19:45:00",
+      "market": "handicap",
+      "pick": "客队（让 1.5）",
+      "side": "away",
+      "confidence": "strong",
+      "score": 73.0,
+      "line": 1.5,
+      "reasons": [
+        "[deepseek] 客队近5场4胜1平且场均攻入2.2球仅失0.6球，状态明显强于主队，让球1.5盘口有充分优势，看好客队。",
+        "[kimi] 圣吉罗斯近5场4胜1平、场均仅失0.6球，受让1.5且客队水位下调，输两球以上才全输的盘口有保护价值。",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "handicap",
+            "side": "away",
+            "line": 1.5,
+            "score": 82,
+            "confidence": "strong",
+            "reason": "客队近5场4胜1平且场均攻入2.2球仅失0.6球，状态明显强于主队，让球1.5盘口有充分优势，看好客队。"
+          },
+          "kimi": {
+            "market": "handicap",
+            "side": "away",
+            "line": 1.5,
+            "score": 64,
+            "confidence": "watch",
+            "reason": "圣吉罗斯近5场4胜1平、场均仅失0.6球，受让1.5且客队水位下调，输两球以上才全输的盘口有保护价值。"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-22T14:20:23.241384+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-22T15:13:40.167702+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-22T15:15:22.192180+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-22T16:47:30.744155+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-22T20:58:06.867003+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-22T20:59:41.508391+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-22T21:59:23.425276+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T01:08:31.243309+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T01:10:11.918889+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T02:21:48.480424+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T07:37:48.632553+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T07:42:30.470985+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T09:40:20.127323+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T15:17:11.367315+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T15:30:19.799040+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T17:05:25.030064+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T20:49:40.342697+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T20:53:48.584944+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-23T22:00:09.752471+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.5,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T00:59:59.486372+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T01:10:08.957852+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T02:39:31.844052+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T07:42:30.318588+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T07:44:13.354282+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T09:56:23.050909+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T15:08:17.921650+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T15:25:52.222493+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T17:05:57.170544+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T20:35:44.580944+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T20:47:59.227141+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-24T22:09:18.433470+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T00:44:07.767248+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T01:04:33.764790+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T02:45:03.374855+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T07:06:14.477289+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T07:54:40.298423+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T09:58:49.992028+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T14:45:40.847991+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T15:28:49.918672+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T17:10:46.548751+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T20:49:24.930049+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.625,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T20:51:05.622979+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.625,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-25T22:06:07.678996+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.625,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T00:17:53.634010+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T00:54:01.402990+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T02:32:53.439718+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T06:16:44.691826+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T06:58:38.161471+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T09:31:04.292708+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.4,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T13:29:50.523825+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.588235,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.625,
+          "under": 1.2
+        },
+        {
+          "ts": "2026-12-26T14:01:53.968792+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.4,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T15:52:35.432124+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.512821,
+          "handicap_away": 1.4,
+          "total_line": 2.5,
+          "over": 0.645161,
+          "under": 1.15
+        },
+        {
+          "ts": "2026-12-26T19:00:27.404417+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.588235,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.625,
+          "under": 1.2
+        },
+        {
+          "ts": "2026-12-26T19:01:58.773208+00:00",
+          "handicap_line": 1.5,
+          "handicap_home": 0.606061,
+          "handicap_away": 1.2,
+          "total_line": 2.5,
+          "over": 0.625,
+          "under": 1.2
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 0.7170074422222222,
+      "prematch": true,
+      "result": {
+        "settled": false
+      }
+    },
+    {
+      "fixture_key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
+      "competition": "belgium",
+      "home": "RAAL La Louvière",
+      "away": "Waasland-Beveren",
+      "kickoff": "2026-12-26T19:45:00",
+      "market": "totals",
+      "pick": "小球（2.5）",
+      "side": "under",
+      "confidence": "strong",
+      "score": 62.5,
+      "line": 2.5,
+      "reasons": [
+        "[deepseek] 主队近况场均总进球3.2偏大，但客队近5场场均仅1.8且客场赢盘率71%，且大球水位未有实质下降，倾向小球。",
+        "[kimi] 客队近5场场均总进球仅1.8且防守稳固，大球降水更像诱盘，倾向小球方向但主队比赛偏大故只作观察。",
+        "双模型共识（2/2 个模型同向）"
+      ],
+      "signals": {
+        "source": "llm",
+        "models": {
+          "deepseek": {
+            "market": "totals",
+            "side": "under",
+            "line": 2.5,
+            "score": 63,
+            "confidence": "watch",
+            "reason": "主队近况场均总进球3.2偏大，但客队近5场场均仅1.8且客场赢盘率71%，且大球水位未有实质下降，倾向小球。"
+          },
+          "kimi": {
+            "market": "totals",
+            "side": "under",
+            "line": 2.5,
+            "score": 62,
+            "confidence": "watch",
+            "reason": "客队近5场场均总进球仅1.8且防守稳固，大球降水更像诱盘，倾向小球方向但主队比赛偏大故只作观察。"
+          }
+        }
+      },
+      "history": [
+        {
+          "ts": "2026-12-22T14:20:23.241384+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-22T15:13:40.167702+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-22T15:15:22.192180+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-22T16:47:30.744155+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-22T20:58:06.867003+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-22T20:59:41.508391+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-22T21:59:23.425276+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T01:08:31.243309+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T01:10:11.918889+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T02:21:48.480424+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T07:37:48.632553+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T07:42:30.470985+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T09:40:20.127323+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T15:17:11.367315+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T15:30:19.799040+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T17:05:25.030064+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T20:49:40.342697+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T20:53:48.584944+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-23T22:00:09.752471+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.740741,
+          "under": 0.909091
+        },
+        {
+          "ts": "2026-12-24T00:59:59.486372+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T01:10:08.957852+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T02:39:31.844052+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T07:42:30.318588+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T07:44:13.354282+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T09:56:23.050909+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T15:08:17.921650+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T15:25:52.222493+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T17:05:57.170544+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T20:35:44.580944+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T20:47:59.227141+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-24T22:09:18.433470+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T00:44:07.767248+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T01:04:33.764790+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T02:45:03.374855+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T07:06:14.477289+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T07:54:40.298423+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T09:58:49.992028+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T14:45:40.847991+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T15:28:49.918672+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T17:10:46.548751+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T20:49:24.930049+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T20:51:05.622979+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-25T22:06:07.678996+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.540541,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T00:17:53.634010+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.555556,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T00:54:01.402990+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.555556,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T02:32:53.439718+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.555556,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T06:16:44.691826+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.555556,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T06:58:38.161471+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.555556,
+          "handicap_away": 1.3,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T09:31:04.292708+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T13:29:50.523825+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.571429,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.714286,
+          "under": 1.05
+        },
+        {
+          "ts": "2026-12-26T14:01:53.968792+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T15:52:35.432124+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.526316,
+          "handicap_away": 1.35,
+          "total_line": 2.5,
+          "over": 0.769231,
+          "under": 0.952381
+        },
+        {
+          "ts": "2026-12-26T19:00:27.404417+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.571429,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.714286,
+          "under": 1.05
+        },
+        {
+          "ts": "2026-12-26T19:01:58.773208+00:00",
+          "handicap_line": 0.5,
+          "handicap_home": 0.571429,
+          "handicap_away": 1.25,
+          "total_line": 2.5,
+          "over": 0.714286,
+          "under": 1.05
+        }
+      ],
+      "reliability": 1.0,
+      "competition_name": "比利时甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "lead_hours": 0.7170074422222222,
+      "prematch": true,
+      "result": {
+        "settled": false
+      }
+    }
+  ]
 }

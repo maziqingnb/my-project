@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "key": "ligue1|brest|marseille|2027-01-02",
+    "competition": "ligue1",
+    "home": "Brest",
+    "away": "Marseille",
+    "kickoff": "2027-01-02T16:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|lorient|auxerre|2027-01-02",
+    "competition": "ligue1",
+    "home": "Lorient",
+    "away": "Auxerre",
+    "kickoff": "2027-01-02T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|monaco|nice|2027-01-02",
+    "competition": "ligue1",
+    "home": "Monaco",
+    "away": "Nice",
+    "kickoff": "2027-01-02T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|toulouse|angers|2027-01-02",
+    "competition": "ligue1",
+    "home": "Toulouse",
+    "away": "Angers",
+    "kickoff": "2027-01-02T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|troyes|rennes|2027-01-02",
+    "competition": "ligue1",
+    "home": "Troyes",
+    "away": "Rennes",
+    "kickoff": "2027-01-02T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

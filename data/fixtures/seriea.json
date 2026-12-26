@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "key": "seriea|cagliari|genoa|2027-01-02",
+    "competition": "seriea",
+    "home": "Cagliari",
+    "away": "Genoa",
+    "kickoff": "2027-01-02T11:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|fiorentina|lazio|2027-01-02",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Lazio",
+    "kickoff": "2027-01-02T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|torino|venezia|2027-01-02",
+    "competition": "seriea",
+    "home": "Torino",
+    "away": "Venezia",
+    "kickoff": "2027-01-02T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|roma|frosinone|2027-01-02",
+    "competition": "seriea",
+    "home": "Roma",
+    "away": "Frosinone",
+    "kickoff": "2027-01-02T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|monza|acmilan|2027-01-02",
+    "competition": "seriea",
+    "home": "Monza",
+    "away": "AC Milan",
+    "kickoff": "2027-01-02T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]
