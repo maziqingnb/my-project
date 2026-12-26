@@ -748,5 +748,20 @@
     "total_line": 2.5,
     "over": 0.869565,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "championship|blackburnrovers|birminghamcity|2026-12-26",
+    "competition": "championship",
+    "home": "Blackburn Rovers",
+    "away": "Birmingham City",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T14:01:53.968792+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.689655,
+    "handicap_away": 1.05,
+    "total_line": 2.5,
+    "over": 0.869565,
+    "under": 0.909091
   }
 ]

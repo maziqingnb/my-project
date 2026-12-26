@@ -748,5 +748,20 @@
     "total_line": 2.5,
     "over": 1.1,
     "under": 0.740741
+  },
+  {
+    "fixture_key": "championship|prestonnorthend|derbycounty|2026-12-26",
+    "competition": "championship",
+    "home": "Preston North End",
+    "away": "Derby County",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T14:01:53.968792+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.47619,
+    "handicap_away": 1.5,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.769231
   }
 ]
