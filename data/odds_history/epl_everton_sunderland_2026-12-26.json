@@ -111,6 +111,21 @@
     "away": "Sunderland",
     "kickoff": "2026-12-26T15:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-25T15:00:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 2.25,
+    "over": 0.84,
+    "under": 1.02
+  },
+  {
+    "fixture_key": "epl|everton|sunderland|2026-12-26",
+    "competition": "epl",
+    "home": "Everton",
+    "away": "Sunderland",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-25T17:11:40.292200+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.91,
@@ -208,5 +223,20 @@
     "total_line": 2.25,
     "over": 0.92,
     "under": 0.96
+  },
+  {
+    "fixture_key": "epl|everton|sunderland|2026-12-26",
+    "competition": "epl",
+    "home": "Everton",
+    "away": "Sunderland",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-26T06:17:35.967226+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.96,
+    "handicap_away": 0.93,
+    "total_line": 2.25,
+    "over": 0.99,
+    "under": 0.89
   }
 ]
