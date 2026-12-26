@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-26T20:55:05.246474+00:00",
+  "generated_at": "2026-12-26T22:07:14.261104+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|utahjazz|indianapacers|2026-12-26",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Utah Jazz",
-      "away": "Indiana Pacers",
-      "kickoff": "2026-12-26T22:00:00"
-    },
     {
       "fixture_key": "nba|brooklynnets|neworleanspelicans|2026-12-26",
       "competition": "nba",
@@ -1460,6 +1450,16 @@
       "home": "葡萄牙体育",
       "away": "圣克拉拉",
       "kickoff": "2027-01-02T20:30:00"
+    },
+    {
+      "fixture_key": "nba|denvernuggets|newyorkknicks|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks",
+      "kickoff": "2027-01-02T22:00:00"
     }
   ]
 }

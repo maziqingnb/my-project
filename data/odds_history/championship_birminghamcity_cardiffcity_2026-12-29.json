@@ -13,5 +13,20 @@
     "total_line": 3.5,
     "over": 1.1,
     "under": 0.689655
+  },
+  {
+    "fixture_key": "championship|birminghamcity|cardiffcity|2026-12-29",
+    "competition": "championship",
+    "home": "Birmingham City",
+    "away": "Cardiff City",
+    "kickoff": "2026-12-29T20:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T22:07:01.058393+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.740741,
+    "handicap_away": 0.952381,
+    "total_line": 3.5,
+    "over": 1.1,
+    "under": 0.689655
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|utahjazz|indianapacers|2026-12-26",
-    "competition": "nba",
-    "home": "Utah Jazz",
-    "away": "Indiana Pacers",
-    "kickoff": "2026-12-26T22:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|brooklynnets|neworleanspelicans|2026-12-26",
     "competition": "nba",
     "home": "Brooklyn Nets",
@@ -525,6 +515,16 @@
     "home": "Charlotte Hornets",
     "away": "Cleveland Cavaliers",
     "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|denvernuggets|newyorkknicks|2027-01-02",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "New York Knicks",
+    "kickoff": "2027-01-02T22:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
