@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:08:01.766193+00:00",
+  "generated_at": "2026-12-26T22:42:40.916863+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,7 +10,7 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "kickoff": "2026-12-27T14:00:00",
-      "quote_ts": "2026-12-26T22:07:41.179869+00:00",
+      "quote_ts": "2026-12-26T22:42:18.306629+00:00",
       "quote": {
         "handicap_line": 0.75,
         "handicap_home": 1.04,
@@ -80,7 +80,7 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "kickoff": "2026-12-27T16:30:00",
-      "quote_ts": "2026-12-26T22:07:41.179936+00:00",
+      "quote_ts": "2026-12-26T22:42:19.044932+00:00",
       "quote": {
         "handicap_line": -0.25,
         "handicap_home": 0.85,
@@ -150,7 +150,7 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "kickoff": "2026-12-27T19:00:00",
-      "quote_ts": "2026-12-26T22:07:41.318295+00:00",
+      "quote_ts": "2026-12-26T22:42:19.441894+00:00",
       "quote": {
         "handicap_line": 1.25,
         "handicap_home": 1.01,
@@ -220,7 +220,7 @@
       "home": "圣克拉拉",
       "away": "阿马多拉",
       "kickoff": "2026-12-27T15:30:00",
-      "quote_ts": "2026-12-26T22:07:41.547127+00:00",
+      "quote_ts": "2026-12-26T22:42:18.584985+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.87,
@@ -290,7 +290,7 @@
       "home": "Anderlecht",
       "away": "Sint-Truidense",
       "kickoff": "2026-12-27T12:30:00",
-      "quote_ts": "2026-12-26T22:07:01.058393+00:00",
+      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.769231,
@@ -360,7 +360,7 @@
       "home": "KAA Gent",
       "away": "Antwerp",
       "kickoff": "2026-12-27T17:30:00",
-      "quote_ts": "2026-12-26T22:07:01.058393+00:00",
+      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.571429,
@@ -430,7 +430,7 @@
       "home": "KV Mechelen",
       "away": "Zulte-Waregem",
       "kickoff": "2026-12-27T18:15:00",
-      "quote_ts": "2026-12-26T22:07:01.058393+00:00",
+      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.571429,
@@ -500,7 +500,7 @@
       "home": "Racing Genk",
       "away": "Lommel SK",
       "kickoff": "2026-12-27T15:00:00",
-      "quote_ts": "2026-12-26T22:07:01.058393+00:00",
+      "quote_ts": "2026-12-26T22:42:14.672663+00:00",
       "quote": {
         "handicap_line": -1.5,
         "handicap_home": 0.909091,
