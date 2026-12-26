@@ -1,10 +1,1235 @@
 {
-  "generated_at": "2026-12-26T06:17:50.719631+00:00",
-  "matches": [],
+  "generated_at": "2026-12-26T09:34:11.619889+00:00",
+  "matches": [
+    {
+      "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+      "competition_name": "比利时甲级联赛",
+      "market": "totals",
+      "home": "Club Brugge",
+      "away": "Royal Charleroi SC",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3.5）",
+        "side": "over",
+        "line": 3.5,
+        "confidence": "strong",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球水位平稳",
+          "主队近5场场均总进球 3.8",
+          "客队近5场场均总进球 3.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "大球（3.5）",
+        "side": "over",
+        "line": 3.5,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。布鲁日主场胜率占优且临场降水，但胜率不能说明净胜两球的能力，缺少穿盘数据，不追主让1.5。",
+          "[deepseek] 两队近期场均总进球分别为3.8和3.6，布鲁日主场攻击力强，大小球盘口3.5虽高但主队降水对进球预期有支撑。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          3.5,
+          0.909091,
+          0.769231
+        ],
+        "last": [
+          3.5,
+          0.909091,
+          0.833333
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "championship|boltonwanderers|burnley|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 0.625->0.588235",
+          "主队近5场场均总进球 3.8",
+          "客队近5场场均总进球 2.8"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 0.5）",
+        "side": "home",
+        "line": -0.5,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。博尔顿近五场四胜，但让半球不变且主队升水；两队近期场均总进球虽都高于2.5，大球水位已降至0.588235，现价缺乏吸引力。",
+          "[deepseek] 博尔顿近5场4胜且主场攻击力强，客队平局偏多，但主队升水稍显不稳，仍可谨慎看好主队让半球。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          0.625,
+          1.2
+        ],
+        "last": [
+          2.5,
+          0.588235,
+          1.35
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "championship|sheffieldunited|middlesbrough|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "handicap",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（让 0.5）",
+        "side": "away",
+        "line": 0.5,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队升水 0.645161->0.689655",
+          "主队近5场 1胜3平1负，场均进1.4/失1.2",
+          "客队近5场 3胜1平1负，场均进1.4/失0.8"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          0.5,
+          0.645161,
+          1.05
+        ],
+        "last": [
+          0.5,
+          0.689655,
+          1.05
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "epl|astonvilla|leedsunited|2026-12-26",
+      "competition_name": "英格兰超级联赛",
+      "market": "handicap",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（让 0.25）",
+        "side": "home",
+        "line": -0.25,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队降水 0.97->0.85",
+          "主队近5场 3胜2平0负，场均进3.0/失1.2",
+          "客队近5场 3胜1平1负，场均进1.6/失0.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 0.25）",
+        "side": "home",
+        "line": -0.25,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。维拉让0.25球降水但未升盘，两队近五场同为三胜，而大小球升至2.75后大球水位也上调，两个市场均无明确价值。",
+          "[deepseek] 主队近期状态稳定且场均进球高达3.0，盘口虽浅但主队水位从0.97降至0.85，机构明显提防主胜，值得支持维拉。",
+          "[kimi] 维拉近5场不败且场均进3球，盘口维持主让0.25但主队水位由0.97降至0.85，资金支持主队方向。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-25T12:30:00+00:00",
+        "last_at": "2026-12-26T09:32:27.995061+00:00",
+        "first": [
+          -0.25,
+          0.97,
+          0.91
+        ],
+        "last": [
+          -0.25,
+          0.85,
+          1.04
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:02:27.995061+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "belgium|kvkortrijk|cerclebruggeksv|2026-12-26",
+      "competition_name": "比利时甲级联赛",
+      "market": "handicap",
+      "home": "KV Kortrijk",
+      "away": "Cercle Brugge KSV",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "strong",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队升水 1.3->1.45",
+          "主队近5场 0胜2平3负，场均进0.8/失2.0",
+          "客队近5场 3胜1平1负，场均进1.6/失1.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 科特赖克近5场不胜且主场表现差，色格拉布鲁日状态明显更好，客队受让半球且客胜水位极低，可关注客队。",
+          "[kimi] 科特赖克近5场0胜且主场胜率仅14.3%，色格拉布鲁日3胜1平1负，主队水位升至1.45，客队受让方向更有价值。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          -0.5,
+          1.3,
+          0.5
+        ],
+        "last": [
+          -0.5,
+          1.45,
+          0.487805
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|blackburnrovers|birminghamcity|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Blackburn Rovers",
+      "away": "Birmingham City",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 0.769231->0.833333",
+          "主队近5场场均总进球 3.0",
+          "客队近5场场均总进球 3.6"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          0.769231,
+          1.0
+        ],
+        "last": [
+          2.5,
+          0.833333,
+          0.952381
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "championship|cardiffcity|millwall|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（3.5）",
+        "side": "over",
+        "line": 3.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 1.05->1.0",
+          "主队近5场场均总进球 4.0",
+          "客队近5场场均总进球 2.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "大球（3.5）",
+        "side": "over",
+        "line": 3.5,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。主队和大球虽小幅降水，但两条盘口均未调整，双方各仅有五场近期样本且缺少交锋数据，暂未见明确投注价值。",
+          "[deepseek] 卡迪夫近期场均总进球高达4.0，主场攻击力强，大球水位下降且盘口保持3.5，存在一定大球倾向。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          3.5,
+          1.05,
+          0.714286
+        ],
+        "last": [
+          3.5,
+          1.0,
+          0.769231
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "championship|charltonathletic|southampton|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "handicap",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（让 0.5）",
+        "side": "away",
+        "line": 0.5,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队升水 0.8->0.869565",
+          "主队近5场 1胜2平2负，场均进0.8/失1.2",
+          "客队近5场 2胜1平2负，场均进1.6/失2.2"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[kimi] 南安普顿近5场场均总进球3.8且防守漏洞明显，大球持续降水，倾向总进球超过2.5。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          0.5,
+          0.8,
+          0.833333
+        ],
+        "last": [
+          0.5,
+          0.869565,
+          0.833333
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|lincolncity|westbromwichalbion|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 1.1->1.25",
+          "主队近5场场均总进球 2.6",
+          "客队近5场场均总进球 1.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（让 0.5）",
+        "side": "away",
+        "line": 0.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 西布朗客场防守稳固且状态更好，林肯城主场胜率偏低，客队受让半球有一定价值。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          1.1,
+          0.666667
+        ],
+        "last": [
+          2.5,
+          1.25,
+          0.625
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|portsmouth|watford|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 1.0->1.05",
+          "主队近5场场均总进球 1.2",
+          "客队近5场场均总进球 3.8"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          1.0,
+          0.740741
+        ],
+        "last": [
+          2.5,
+          1.05,
+          0.769231
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|prestonnorthend|derbycounty|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "handicap",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "strong",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队升水 1.25->1.45",
+          "主队近5场 0胜3平2负，场均进0.8/失1.4",
+          "客队近5场 2胜3平0负，场均进1.2/失0.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 德比郡近5场不败且防守出色，普雷斯顿主场难求一胜，主队升水明显，客队受让可关注。",
+          "[kimi] 普雷斯顿近5场不胜且主场胜率仅18.2%，德比郡近5场不败仅失2球，主队大幅升水显示让球乏力，支持德比郡受让。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          -0.5,
+          1.25,
+          0.540541
+        ],
+        "last": [
+          -0.5,
+          1.45,
+          0.47619
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|queensparkrangers|bristolcity|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Queens Park Rangers",
+      "away": "Bristol City",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 0.666667->0.714286",
+          "主队近5场场均总进球 2.4",
+          "客队近5场场均总进球 3.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 0.5）",
+        "side": "home",
+        "line": -0.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 布里斯托城近5场全败且防守崩溃，QPR虽状态一般但主场让半球较低，主队水位略有下降，可小博。",
+          "[kimi] 布里斯托城近5场全败且场均失2.8球，QPR维持主让0.5低水，主队赢盘面相对更高。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          0.666667,
+          1.1
+        ],
+        "last": [
+          2.5,
+          0.714286,
+          1.1
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|stokecity|wrexham|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 1.35->1.45",
+          "主队近5场场均总进球 2.2",
+          "客队近5场场均总进球 1.8"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[kimi] 斯托克城与雷克瑟姆近期场均总进球分别仅2.2和1.8，小球持续低水，支持总进球不超过2球。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          1.35,
+          0.555556
+        ],
+        "last": [
+          2.5,
+          1.45,
+          0.540541
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|westhamunited|norwichcity|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": null,
+      "ai": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 西汉姆主场防守出色且近期场均总进球仅1.8，诺维奇虽然攻击不错但盘口稳定在2.5且小球水位偏低，机构偏防守。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          0.571429,
+          1.3
+        ],
+        "last": [
+          2.5,
+          0.606061,
+          1.3
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "championship|wolverhamptonwanderers|swanseacity|2026-12-26",
+      "competition_name": "英格兰冠军联赛",
+      "market": "totals",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 0.666667->0.606061",
+          "主队近5场场均总进球 2.4",
+          "客队近5场场均总进球 3.2"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          0.666667,
+          1.15
+        ],
+        "last": [
+          2.5,
+          0.606061,
+          1.3
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "epl|everton|sunderland|2026-12-26",
+      "competition_name": "英格兰超级联赛",
+      "market": "handicap",
+      "home": "Everton",
+      "away": "Sunderland",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": null,
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "watch",
+        "reasons": [
+          "仅 New API 给出方向，缺少已有模型的确认。",
+          "[New API · gpt-6.2-sol] 看桑德兰受让半球，埃弗顿近5场未胜且升盘后主队水位同步上调，而桑德兰近况和所给客场胜率均占优。",
+          "单模型判断"
+        ],
+        "models": [
+          "New API · gpt-6.2-sol"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-25T15:00:00+00:00",
+        "last_at": "2026-12-26T09:32:28.101478+00:00",
+        "first": [
+          -0.25,
+          0.85,
+          1.03
+        ],
+        "last": [
+          -0.5,
+          0.95,
+          0.94
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "原推荐或 AI 未给出有效方向，不合成推荐。",
+      "expires_at": "2026-12-26T11:02:28.101478+00:00",
+      "extra_status": "voted"
+    },
+    {
+      "fixture_key": "epl|fulham|brighton|2026-12-26",
+      "competition_name": "英格兰超级联赛",
+      "market": "totals",
+      "home": "Fulham",
+      "away": "Brighton",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 降盘 2.75->2.5（看小）",
+          "大球降水 1.03->0.84",
+          "主队近5场场均总进球 2.8",
+          "客队近5场场均总进球 1.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "小球（2.5）",
+        "side": "under",
+        "line": 2.5,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。布莱顿近5场仅失2球，但富勒姆同期场均总进球达2.8，大小球已从2.75降至2.5，现价下小球优势不够明确。",
+          "[deepseek] 富勒姆进攻疲软，布莱顿客场防守出色且场均总进球仅1.6，盘口从2.75降至2.5且大球降水，走势偏向小球。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-25T15:00:00+00:00",
+        "last_at": "2026-12-26T09:32:28.693148+00:00",
+        "first": [
+          2.75,
+          1.03,
+          0.83
+        ],
+        "last": [
+          2.5,
+          0.84,
+          1.05
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:02:28.693148+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "epl|ipswichtown|brentford|2026-12-26",
+      "competition_name": "英格兰超级联赛",
+      "market": "handicap",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（让 0.75）",
+        "side": "away",
+        "line": 0.75,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 降盘 0.5->0.75（主队走弱）",
+          "主队降水 1.04->0.98",
+          "主队近5场 0胜1平4负，场均进0.6/失2.6",
+          "客队近5场 2胜2平1负，场均进1.8/失1.2"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（让 0.75）",
+        "side": "away",
+        "line": 0.75,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。布伦特福德近况占优，但客让已从半球加深至半一，且客场胜率仅约14%，当前报价下未见明确价值。",
+          "[deepseek] 伊普斯维奇近5场1平4负且防守漏洞大，布伦特福德状态明显占优，客队受让0.75水位配合合理，可看客队。",
+          "[kimi] 伊普斯维奇近5场0胜1平4负、场均失2.6球，布伦特福德状态更稳且客让方向升至0.75，客队价值明确。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-25T15:00:00+00:00",
+        "last_at": "2026-12-26T09:32:29.347928+00:00",
+        "first": [
+          0.5,
+          1.04,
+          0.84
+        ],
+        "last": [
+          0.75,
+          0.98,
+          0.91
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:02:29.347928+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "epl|tottenhamhotspur|bournemouth|2026-12-26",
+      "competition_name": "英格兰超级联赛",
+      "market": "totals",
+      "home": "Tottenham Hotspur",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（2.75）",
+        "side": "under",
+        "line": 2.75,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球降水 1.01->0.93",
+          "主队近5场场均总进球 2.2",
+          "客队近5场场均总进球 2.4"
+        ],
+        "models": []
+      },
+      "ai": null,
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2026-12-25T15:00:00+00:00",
+        "last_at": "2026-12-26T09:32:30.445384+00:00",
+        "first": [
+          2.75,
+          1.01,
+          0.85
+        ],
+        "last": [
+          2.75,
+          0.93,
+          0.96
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2026-12-26T11:02:30.445384+00:00",
+      "extra_status": "pass"
+    },
+    {
+      "fixture_key": "scotland|celtic|motherwell|2026-12-26",
+      "competition_name": "苏格兰超级联赛",
+      "market": "handicap",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（让 2.5）",
+        "side": "home",
+        "line": -2.5,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 升盘 -1.5->-2.5（主队走强）",
+          "主队升水 0.588235->1.25",
+          "主队近5场 4胜0平1负，场均进3.2/失1.2",
+          "客队近5场 2胜1平2负，场均进1.2/失1.0"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（让 2.5）",
+        "side": "home",
+        "line": -2.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 凯尔特人主场统治力强且近期场均进球3.2，盘口从-1.5直升-2.5，机构强烈看好主队大胜，可支持。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          -1.5,
+          0.588235,
+          1.1
+        ],
+        "last": [
+          -2.5,
+          1.25,
+          0.588235
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "scotland|dundee|stmirren|2026-12-26",
+      "competition_name": "苏格兰超级联赛",
+      "market": "handicap",
+      "home": "Dundee",
+      "away": "St Mirren",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "strong",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队升水 1.15->1.4",
+          "主队近5场 1胜0平4负，场均进0.6/失2.0",
+          "客队近5场 2胜1平2负，场均进1.8/失2.4"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（受让 0.5）",
+        "side": "away",
+        "line": -0.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[kimi] 邓迪近5场1胜4负且场均仅进0.6球，圣米伦进攻更好，主队水位由1.15升至1.4，支持圣米伦受让。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          -0.5,
+          1.15,
+          0.571429
+        ],
+        "last": [
+          -0.5,
+          1.4,
+          0.512821
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "scotland|falkirk|dundeeunited|2026-12-26",
+      "competition_name": "苏格兰超级联赛",
+      "market": "totals",
+      "home": "Falkirk",
+      "away": "Dundee United",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": {
+        "market": "totals",
+        "pick": "小球（3.5）",
+        "side": "under",
+        "line": 3.5,
+        "confidence": "watch",
+        "reasons": [
+          "大小球 盘口不变",
+          "大球升水 1.25->1.3",
+          "主队近5场场均总进球 2.0",
+          "客队近5场场均总进球 3.6"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "totals",
+        "pick": "小球（3.5）",
+        "side": "under",
+        "line": 3.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[kimi] 福尔柯克近5场场均总进球仅2.0且进攻乏力，3.5球盘口偏高，小球处于低水，支持小于3.5球。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          3.5,
+          1.25,
+          0.540541
+        ],
+        "last": [
+          3.5,
+          1.3,
+          0.571429
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    },
+    {
+      "fixture_key": "scotland|stjohnstone|aberdeen|2026-12-26",
+      "competition_name": "苏格兰超级联赛",
+      "market": "totals",
+      "home": "St Johnstone",
+      "away": "Aberdeen",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "rule": null,
+      "ai": {
+        "market": "totals",
+        "pick": "大球（2.5）",
+        "side": "over",
+        "line": 2.5,
+        "confidence": "pass",
+        "reasons": [
+          "本场未纳入 New API 本轮复核，仅展示已有模型的判断。",
+          "[deepseek] 圣约翰斯通近期比赛进球数畸高，场均总进球5.4，虽然阿伯丁偏防守，但大球水位略有上升仍具参考意义。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "deepseek"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-22T14:20:23.241384+00:00",
+        "last_at": "2026-12-26T09:31:04.292708+00:00",
+        "first": [
+          2.5,
+          0.666667,
+          1.05
+        ],
+        "last": [
+          2.5,
+          0.714286,
+          1.05
+        ]
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
+      "expires_at": "2026-12-26T11:01:04.292708+00:00",
+      "extra_status": "outside_batch"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 10,
+    "picks": 1,
+    "abstentions": 9,
+    "reviewed": 10,
+    "errors": {},
+    "batches": 4,
+    "retries": 0,
+    "attempts": 4
   }
 }

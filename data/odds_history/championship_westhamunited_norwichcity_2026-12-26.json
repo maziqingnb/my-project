@@ -718,5 +718,20 @@
     "total_line": 2.5,
     "over": 0.588235,
     "under": 1.35
+  },
+  {
+    "fixture_key": "championship|westhamunited|norwichcity|2026-12-26",
+    "competition": "championship",
+    "home": "West Ham United",
+    "away": "Norwich City",
+    "kickoff": "2026-12-26T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T09:31:04.292708+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.666667,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.606061,
+    "under": 1.3
   }
 ]

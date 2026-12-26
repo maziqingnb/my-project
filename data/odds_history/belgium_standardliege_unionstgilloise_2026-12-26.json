@@ -718,5 +718,20 @@
     "total_line": 2.5,
     "over": 0.645161,
     "under": 1.15
+  },
+  {
+    "fixture_key": "belgium|standardliege|unionstgilloise|2026-12-26",
+    "competition": "belgium",
+    "home": "Standard Liege",
+    "away": "Union St.-Gilloise",
+    "kickoff": "2026-12-26T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-26T09:31:04.292708+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 0.512821,
+    "handicap_away": 1.4,
+    "total_line": 2.5,
+    "over": 0.645161,
+    "under": 1.15
   }
 ]
