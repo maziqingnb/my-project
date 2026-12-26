@@ -1,15 +1,5 @@
 [
   {
-    "key": "scotland|kilmarnock|rangers|2026-12-26",
-    "competition": "scotland",
-    "home": "Kilmarnock",
-    "away": "Rangers",
-    "kickoff": "2026-12-26T17:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "scotland|heartofmidlothian|hibernian|2026-12-27",
     "competition": "scotland",
     "home": "Heart of Midlothian",

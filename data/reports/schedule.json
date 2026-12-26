@@ -1,46 +1,6 @@
 {
-  "generated_at": "2026-12-26T15:52:54.806605+00:00",
+  "generated_at": "2026-12-26T19:00:35.862048+00:00",
   "matches": [
-    {
-      "fixture_key": "belgium|ohleuven|kvcwesterlo|2026-12-26",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "OH Leuven",
-      "away": "KVC Westerlo",
-      "kickoff": "2026-12-26T17:15:00"
-    },
-    {
-      "fixture_key": "epl|hullcity|liverpool|2026-12-26",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "kickoff": "2026-12-26T17:30:00"
-    },
-    {
-      "fixture_key": "scotland|kilmarnock|rangers|2026-12-26",
-      "competition": "scotland",
-      "competition_name": "苏格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Kilmarnock",
-      "away": "Rangers",
-      "kickoff": "2026-12-26T17:45:00"
-    },
-    {
-      "fixture_key": "nba|washingtonwizards|portlandtrailblazers|2026-12-26",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Washington Wizards",
-      "away": "Portland Trail Blazers",
-      "kickoff": "2026-12-26T18:00:00"
-    },
     {
       "fixture_key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
       "competition": "belgium",
@@ -1230,6 +1190,76 @@
       "home": "Girona",
       "away": "CD Sabadell",
       "kickoff": "2027-01-02T15:15:00"
+    },
+    {
+      "fixture_key": "laliga2|realvalladolid|burgos|2027-01-02",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Real Valladolid",
+      "away": "Burgos",
+      "kickoff": "2027-01-02T17:30:00"
+    },
+    {
+      "fixture_key": "ligue2|clermontfoot|pau|2027-01-02",
+      "competition": "ligue2",
+      "competition_name": "法国乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Clermont Foot",
+      "away": "Pau",
+      "kickoff": "2027-01-02T18:00:00"
+    },
+    {
+      "fixture_key": "ligue2|dijonfco|nantes|2027-01-02",
+      "competition": "ligue2",
+      "competition_name": "法国乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Dijon FCO",
+      "away": "Nantes",
+      "kickoff": "2027-01-02T18:00:00"
+    },
+    {
+      "fixture_key": "ligue2|dunkerque|boulogne|2027-01-02",
+      "competition": "ligue2",
+      "competition_name": "法国乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Dunkerque",
+      "away": "Boulogne",
+      "kickoff": "2027-01-02T18:00:00"
+    },
+    {
+      "fixture_key": "ligue2|grenoble|sochaux|2027-01-02",
+      "competition": "ligue2",
+      "competition_name": "法国乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Grenoble",
+      "away": "Sochaux",
+      "kickoff": "2027-01-02T18:00:00"
+    },
+    {
+      "fixture_key": "ligue2|montpellier|guingamp|2027-01-02",
+      "competition": "ligue2",
+      "competition_name": "法国乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Montpellier",
+      "away": "Guingamp",
+      "kickoff": "2027-01-02T18:00:00"
+    },
+    {
+      "fixture_key": "ligue2|rodezaveyron|redstarfc93|2027-01-02",
+      "competition": "ligue2",
+      "competition_name": "法国乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Rodez Aveyron",
+      "away": "Red Star FC 93",
+      "kickoff": "2027-01-02T18:00:00"
     }
   ]
 }

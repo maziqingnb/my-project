@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "key": "ligue2|clermontfoot|pau|2027-01-02",
+    "competition": "ligue2",
+    "home": "Clermont Foot",
+    "away": "Pau",
+    "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|dijonfco|nantes|2027-01-02",
+    "competition": "ligue2",
+    "home": "Dijon FCO",
+    "away": "Nantes",
+    "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|dunkerque|boulogne|2027-01-02",
+    "competition": "ligue2",
+    "home": "Dunkerque",
+    "away": "Boulogne",
+    "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|grenoble|sochaux|2027-01-02",
+    "competition": "ligue2",
+    "home": "Grenoble",
+    "away": "Sochaux",
+    "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|montpellier|guingamp|2027-01-02",
+    "competition": "ligue2",
+    "home": "Montpellier",
+    "away": "Guingamp",
+    "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|rodezaveyron|redstarfc93|2027-01-02",
+    "competition": "ligue2",
+    "home": "Rodez Aveyron",
+    "away": "Red Star FC 93",
+    "kickoff": "2027-01-02T18:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

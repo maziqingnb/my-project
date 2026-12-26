@@ -18,5 +18,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga2|realvalladolid|burgos|2027-01-02",
+    "competition": "laliga2",
+    "home": "Real Valladolid",
+    "away": "Burgos",
+    "kickoff": "2027-01-02T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
