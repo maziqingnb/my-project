@@ -2,6 +2,28 @@
   {
     "competition": "nba",
     "cls": "league",
+    "home": "Boston Celtics",
+    "away": "Miami Heat",
+    "home_goals": 131,
+    "away_goals": 85,
+    "date": "2026-12-25",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "home_goals": 91,
+    "away_goals": 93,
+    "date": "2026-12-25",
+    "handicap_line": null,
+    "total_line": null
+  },
+  {
+    "competition": "nba",
+    "cls": "league",
     "home": "Atlanta Hawks",
     "away": "Detroit Pistons",
     "home_goals": 129,
