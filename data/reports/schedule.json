@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-26T19:06:11.234242+00:00",
+  "generated_at": "2026-12-26T19:59:39.654630+00:00",
   "matches": [
-    {
-      "fixture_key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "RAAL La Louvière",
-      "away": "Waasland-Beveren",
-      "kickoff": "2026-12-26T19:45:00"
-    },
-    {
-      "fixture_key": "belgium|standardliege|unionstgilloise|2026-12-26",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Standard Liege",
-      "away": "Union St.-Gilloise",
-      "kickoff": "2026-12-26T19:45:00"
-    },
     {
       "fixture_key": "nba|atlantahawks|charlottehornets|2026-12-26",
       "competition": "nba",
@@ -1399,6 +1379,16 @@
       "sport": "football",
       "home": "Rodez Aveyron",
       "away": "Red Star FC 93",
+      "kickoff": "2027-01-02T18:00:00"
+    },
+    {
+      "fixture_key": "nba|charlottehornets|clevelandcavaliers|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers",
       "kickoff": "2027-01-02T18:00:00"
     },
     {

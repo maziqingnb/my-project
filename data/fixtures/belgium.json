@@ -1,25 +1,5 @@
 [
   {
-    "key": "belgium|raallalouvire|waaslandbeveren|2026-12-26",
-    "competition": "belgium",
-    "home": "RAAL La Louvière",
-    "away": "Waasland-Beveren",
-    "kickoff": "2026-12-26T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "belgium|standardliege|unionstgilloise|2026-12-26",
-    "competition": "belgium",
-    "home": "Standard Liege",
-    "away": "Union St.-Gilloise",
-    "kickoff": "2026-12-26T19:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "belgium|anderlecht|sinttruidense|2026-12-27",
     "competition": "belgium",
     "home": "Anderlecht",
