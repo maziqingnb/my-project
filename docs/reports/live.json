@@ -1,14 +1,44 @@
 {
-  "generated_at": "2026-12-26T13:27:55.601837+00:00",
+  "generated_at": "2026-12-26T18:21:16.405032+00:00",
   "matches": [
     {
-      "fixture_key": "epl|astonvilla|leedsunited|2026-12-26",
+      "fixture_key": "epl|hullcity|liverpool|2026-12-26",
       "competition": "epl",
-      "home": "Aston Villa",
-      "away": "Leeds United",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00",
+      "status": "live",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "fixture_key": "championship|boltonwanderers|burnley|2026-12-26",
+      "competition": "championship",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
       "kickoff": "2026-12-26T12:30:00",
       "status": "live",
-      "home_goals": 2,
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "championship|sheffieldunited|middlesbrough|2026-12-26",
+      "competition": "championship",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "kickoff": "2026-12-26T12:30:00",
+      "status": "live",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "belgium|clubbrugge|royalcharleroisc|2026-12-26",
+      "competition": "belgium",
+      "home": "Club Brugge",
+      "away": "Royal Charleroi SC",
+      "kickoff": "2026-12-26T12:30:00",
+      "status": "live",
+      "home_goals": 1,
       "away_goals": 0
     }
   ]

@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-26T06:58:59.494Z",
+  "generated_at": "2026-12-26T18:21:37.563Z",
   "days": [
+    {
+      "date": "2026-12-27",
+      "first": {
+        "fixture_key": "epl|newcastleunited|manchestercity|2026-12-26",
+        "home": "Newcastle United",
+        "away": "Manchester City",
+        "kickoff": "2026-12-26T20:00:00",
+        "competition": "epl",
+        "competition_name": "英格兰超级联赛",
+        "market": "handicap",
+        "side": "home",
+        "pick": "主队（受让 0.5）",
+        "score": 68.8,
+        "confidence": "watch",
+        "water": [
+          0.86,
+          1.03
+        ],
+        "quote_at": "2026-12-26T15:53:32.384Z",
+        "strong": false,
+        "review": "综合复核已过期",
+        "official": false,
+        "fresh": false,
+        "published_at": "2026-12-26T18:21:37.563Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-26",
       "first": {

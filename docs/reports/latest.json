@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-26T15:56:35.720896+00:00",
+  "generated_at": "2026-12-26T18:21:27.683415+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
   "total": 0,
   "stats": {
     "overall": {
       "counts": {
-        "win": 113,
+        "win": 114,
         "half_win": 9,
         "push": 10,
         "half_loss": 8,
         "loss": 49
       },
-      "settled": 179,
-      "hit": 122,
-      "rate": 68.2
+      "settled": 180,
+      "hit": 123,
+      "rate": 68.3
     },
     "by_market": {
       "handicap": {
@@ -31,15 +31,15 @@
       },
       "totals": {
         "counts": {
-          "win": 65,
+          "win": 66,
           "half_win": 5,
           "push": 5,
           "half_loss": 5,
           "loss": 31
         },
-        "settled": 106,
-        "hit": 70,
-        "rate": 66.0
+        "settled": 107,
+        "hit": 71,
+        "rate": 66.4
       }
     },
     "by_competition": {
@@ -117,15 +117,15 @@
       },
       "epl": {
         "counts": {
-          "win": 10,
+          "win": 11,
           "half_win": 0,
           "push": 0,
           "half_loss": 1,
           "loss": 1
         },
-        "settled": 12,
-        "hit": 10,
-        "rate": 83.3
+        "settled": 13,
+        "hit": 11,
+        "rate": 84.6
       },
       "europa_league": {
         "counts": {
@@ -311,15 +311,15 @@
       },
       "football": {
         "counts": {
-          "win": 112,
+          "win": 113,
           "half_win": 9,
           "push": 10,
           "half_loss": 8,
           "loss": 49
         },
-        "settled": 178,
-        "hit": 121,
-        "rate": 68.0
+        "settled": 179,
+        "hit": 122,
+        "rate": 68.2
       }
     }
   },
