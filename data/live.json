@@ -1,4 +1,15 @@
 {
-  "generated_at": "2026-12-26T06:15:07.027192+00:00",
-  "matches": []
+  "generated_at": "2026-12-26T13:27:55.601837+00:00",
+  "matches": [
+    {
+      "fixture_key": "epl|astonvilla|leedsunited|2026-12-26",
+      "competition": "epl",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "kickoff": "2026-12-26T12:30:00",
+      "status": "live",
+      "home_goals": 2,
+      "away_goals": 0
+    }
+  ]
 }
