@@ -1,15 +1,4 @@
 {
-  "generated_at": "2026-12-26T00:16:22.627002+00:00",
-  "matches": [
-    {
-      "fixture_key": "nba|losangeleslakers|philadelphia76ers|2026-12-25",
-      "competition": "nba",
-      "home": "Los Angeles Lakers",
-      "away": "Philadelphia 76ers",
-      "kickoff": "2026-12-25T22:00:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    }
-  ]
+  "generated_at": "2026-12-26T06:15:07.027192+00:00",
+  "matches": []
 }
