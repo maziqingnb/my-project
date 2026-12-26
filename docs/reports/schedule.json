@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:54:09.713219+00:00",
+  "generated_at": "2026-12-26T02:33:02.780722+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|minnesotatimberwolves|oklahomacitythunder|2026-12-26",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Minnesota Timberwolves",
-      "away": "Oklahoma City Thunder",
-      "kickoff": "2026-12-26T01:00:00"
-    },
     {
       "fixture_key": "nba|goldenstatewarriors|denvernuggets|2026-12-26",
       "competition": "nba",
@@ -1370,6 +1360,56 @@
       "home": "Washington Wizards",
       "away": "San Antonio Spurs",
       "kickoff": "2027-01-01T22:00:00"
+    },
+    {
+      "fixture_key": "nba|torontoraptors|losangelesclippers|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Toronto Raptors",
+      "away": "Los Angeles Clippers",
+      "kickoff": "2027-01-02T00:30:00"
+    },
+    {
+      "fixture_key": "nba|detroitpistons|orlandomagic|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "kickoff": "2027-01-02T00:30:00"
+    },
+    {
+      "fixture_key": "nba|milwaukeebucks|philadelphia76ers|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "kickoff": "2027-01-02T01:00:00"
+    },
+    {
+      "fixture_key": "nba|houstonrockets|dallasmavericks|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks",
+      "kickoff": "2027-01-02T01:30:00"
+    },
+    {
+      "fixture_key": "nba|utahjazz|bostonceltics|2027-01-02",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "kickoff": "2027-01-02T02:30:00"
     }
   ]
 }
