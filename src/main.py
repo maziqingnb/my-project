@@ -203,12 +203,13 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
 
     report = render_report(cfg, all_recs, results_by_comp, demo=demo)
     if with_llm and not fast and not demo:
-        from src.analysis.joint import combine_ai_reviews, publish_joint_report
+        from src.analysis.joint import combine_ai_reviews, matched_rule_candidates, publish_joint_report
         from src.analysis.llm import recommend_openai_review
         try:
             audit = {}
+            joint_rules, targets = matched_rule_candidates(cfg, rule_recs, llm_recs, results_by_comp, odds_by_comp)
             try:
-                extra = recommend_openai_review(cfg, results_by_comp, odds_by_comp, audit)
+                extra = recommend_openai_review(cfg, results_by_comp, odds_by_comp, audit, targets=targets)
             except Exception as exc:
                 # Publish the current legacy opinions even if the optional provider fails.
                 print(f"[New API] 复核异常：{type(exc).__name__}")
@@ -216,7 +217,7 @@ def do_analyze(cfg: dict, demo: bool = False, fast: bool = False,
                          "status": "error", "errors": {"internal": 1}}
                 extra = []
             combined = combine_ai_reviews(llm_recs, extra, audit)
-            publish_joint_report(cfg, rule_recs, combined, odds_by_comp, audit)
+            publish_joint_report(cfg, joint_rules, combined, odds_by_comp, audit)
         except Exception as exc:
             # The original report and notification flow must survive review failures.
             print(f"[综合推荐] 生成失败：{type(exc).__name__}")

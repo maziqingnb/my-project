@@ -16,6 +16,7 @@ from src.analysis.joint import combine_ai_reviews, publish_joint_report
 class Resilience(unittest.TestCase):
     def setUp(self):
         self.cfg = config.load_config()
+        self.cfg["joint_openai"]["max_matches"] = 10  # keep the explicit batching regression below
         now = datetime.now(timezone.utc)
         self.snap = OddsSnapshot('id', 'epl', 'A', 'B', (now+timedelta(hours=1)).isoformat(),
                                  'book', now.isoformat(), 0.5, 0.9, 0.85, 3.0, 0.98, 0.87)

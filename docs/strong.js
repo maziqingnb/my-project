@@ -108,9 +108,7 @@
           raw.result?.settled ||
           time(raw.kickoff) !== item.ko ||
           changed ||
-          raw.market !== r.market ||
-          raw.side !== r.rule.side ||
-          raw.line !== r.rule.line
+          (raw.market === r.market && (raw.side !== r.rule.side || raw.line !== r.rule.line))
         )
           fixtures.set(r.fixture_key, null);
       }

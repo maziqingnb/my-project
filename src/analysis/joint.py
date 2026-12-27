@@ -132,6 +132,50 @@ def combine_ai_reviews(existing, openai, audit=None):
     return output
 
 
+def matched_rule_candidates(cfg, rules, reviews, results, odds, now=None):
+    """If the legacy shortlist chose the other market, test the AI market independently.
+
+    Keep only eligible rule/AI pairs as priority targets for the third reviewer.
+    Neither the original rating nor a dissenting AI opinion is overridden.
+    """
+    from .recommender import market_candidates
+
+    now = now or datetime.now(timezone.utc)
+    window = timedelta(hours=float(cfg["analysis"].get("publish_hours", 6)))
+    comps = {c.key: c for c in cfg["competitions"] if c.sport == "football"}
+    initial = {(r.competition, r.fixture_key): r for r in rules}
+    by_fixture = {}
+    for key in comps:
+        for snap in odds.get(key, ()):
+            by_fixture.setdefault((key, snap.fixture_key), []).append(snap)
+    targets = {}
+    for ai in reviews:
+        ko = _ts(ai.kickoff)
+        if (ai.competition not in comps or ai.confidence != "strong" or ai.market not in MARKETS
+                or ai.side not in SIDES[ai.market] or not ko or not now < ko <= now + window):
+            continue
+        key = (ai.competition, ai.fixture_key)
+        snaps = by_fixture.get(key, [])
+        quote = _quote_history(snaps, ai.market, now)
+        if (not quote or quote["first_at"] == quote["last_at"] or quote["last"][0] != ai.line
+                or _ts(quote["last_at"]) + timedelta(minutes=90) <= now):
+            continue
+        if any(v.get("market") == ai.market and v.get("side") in SIDES[ai.market]
+               and v["side"] != ai.side for v in ai.signals.get("models", {}).values()):
+            continue
+        rule = initial.get(key)
+        if not rule or rule.market != ai.market:
+            rule = next((p for p in market_candidates(comps[ai.competition], cfg, results.get(ai.competition, []),
+                                                     sorted(snaps, key=lambda s:s.ts)) if p.market == ai.market), None)
+        if (rule is None or rule.confidence != "strong" or rule.side != ai.side or rule.line != ai.line
+                or _ts(rule.kickoff) != ko or rule.signals.get("conflict")):
+            continue
+        # Market and line are given to the reviewer, but not the desired answer.
+        targets[ai.fixture_key] = {"market": ai.market, "line": ai.line}
+        initial[key] = rule
+    return list(initial.values()), targets
+
+
 def build_joint_report(cfg, rules, reviews, odds_by_comp, now=None):
     """Only name a direction when both engines and a recent quote agree."""
     now = now or datetime.now(timezone.utc)

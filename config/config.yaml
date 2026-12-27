@@ -230,7 +230,7 @@ llm:
 joint_openai:
   provider: ddaigpt
   model: gpt-6.2-sol
-  max_matches: 10
+  max_matches: 15              # 优先复核规则和已有模型同向的盘口
 
 # ------------------------------------------------------------
 # 数据源选择
