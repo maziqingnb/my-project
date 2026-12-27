@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:48:45.907408+00:00",
+  "generated_at": "2026-12-27T20:55:42.674939+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|houstonrockets|oklahomacitythunder|2026-12-27",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Houston Rockets",
-      "away": "Oklahoma City Thunder",
-      "kickoff": "2026-12-27T20:30:00"
-    },
     {
       "fixture_key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
       "competition": "nba",
@@ -1619,6 +1609,16 @@
       "sport": "football",
       "home": "Celta Vigo",
       "away": "Deportivo La Coruna",
+      "kickoff": "2027-01-03T20:00:00"
+    },
+    {
+      "fixture_key": "laliga2|mallorca|sportinggijn|2027-01-03",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Mallorca",
+      "away": "Sporting Gijón",
       "kickoff": "2027-01-03T20:00:00"
     },
     {

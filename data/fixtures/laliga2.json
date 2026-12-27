@@ -78,5 +78,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga2|mallorca|sportinggijn|2027-01-03",
+    "competition": "laliga2",
+    "home": "Mallorca",
+    "away": "Sporting Gijón",
+    "kickoff": "2027-01-03T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
