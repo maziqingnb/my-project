@@ -13,6 +13,28 @@
   {
     "competition": "belgium",
     "cls": "league",
+    "home": "KAA Gent",
+    "away": "Antwerp",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-12-27",
+    "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "belgium",
+    "cls": "league",
+    "home": "Racing Genk",
+    "away": "Lommel SK",
+    "home_goals": 0,
+    "away_goals": 1,
+    "date": "2026-12-27",
+    "handicap_line": -1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "belgium",
+    "cls": "league",
     "home": "Club Brugge",
     "away": "Royal Charleroi SC",
     "home_goals": 2,
