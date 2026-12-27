@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:43:49.029832+00:00",
+  "generated_at": "2026-12-27T09:12:40.516459+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
   "total": 1,
@@ -732,13 +732,19 @@
           "total_line": 2.5,
           "over": 0.606061,
           "under": 1.25
+        },
+        {
+          "ts": "2026-12-27T09:12:22.234946+00:00",
+          "total_line": 2.5,
+          "over": 0.606061,
+          "under": 1.25
         }
       ],
       "reliability": 1.0,
       "competition_name": "苏格兰超级联赛",
       "competition_class": "league",
       "sport": "football",
-      "lead_hours": 4.729014525833333,
+      "lead_hours": 2.793823626111111,
       "prematch": false,
       "result": {
         "settled": false
