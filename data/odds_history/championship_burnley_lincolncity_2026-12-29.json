@@ -73,5 +73,20 @@
     "total_line": 2.5,
     "over": 0.869565,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "championship|burnley|lincolncity|2026-12-29",
+    "competition": "championship",
+    "home": "Burnley",
+    "away": "Lincoln City",
+    "kickoff": "2026-12-29T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-27T02:16:59.236870+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.15,
+    "handicap_away": 0.625,
+    "total_line": 2.5,
+    "over": 0.869565,
+    "under": 0.909091
   }
 ]
