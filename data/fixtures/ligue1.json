@@ -48,5 +48,45 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "ligue1|lemans|lyon|2027-01-03",
+    "competition": "ligue1",
+    "home": "Le Mans",
+    "away": "Lyon",
+    "kickoff": "2027-01-03T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|lille|strasbourg|2027-01-03",
+    "competition": "ligue1",
+    "home": "Lille",
+    "away": "Strasbourg",
+    "kickoff": "2027-01-03T16:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|parisfc|lehavre|2027-01-03",
+    "competition": "ligue1",
+    "home": "Paris FC",
+    "away": "Le Havre",
+    "kickoff": "2027-01-03T16:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue1|lens|parissaintgermain|2027-01-03",
+    "competition": "ligue1",
+    "home": "Lens",
+    "away": "Paris Saint-Germain",
+    "kickoff": "2027-01-03T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

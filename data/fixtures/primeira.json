@@ -68,5 +68,25 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "primeira|摩里伦斯|维塞乌|2027-01-03",
+    "competition": "primeira",
+    "home": "摩里伦斯",
+    "away": "维塞乌",
+    "kickoff": "2027-01-03T15:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "primeira|吉马良斯|里奥阿维|2027-01-03",
+    "competition": "primeira",
+    "home": "吉马良斯",
+    "away": "里奥阿维",
+    "kickoff": "2027-01-03T20:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

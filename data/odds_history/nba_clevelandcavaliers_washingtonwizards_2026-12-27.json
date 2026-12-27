@@ -238,5 +238,35 @@
     "total_line": 228.5,
     "over": 1.88,
     "under": 2.0
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Washington Wizards",
+    "kickoff": "2026-12-27T23:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T16:51:59.412978+00:00",
+    "handicap_line": -11.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Washington Wizards",
+    "kickoff": "2026-12-27T23:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T16:51:59.412978+00:00",
+    "handicap_line": -11.0,
+    "handicap_home": 1.94,
+    "handicap_away": 1.94,
+    "total_line": 228.5,
+    "over": 1.88,
+    "under": 2.0
   }
 ]

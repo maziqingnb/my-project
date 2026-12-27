@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-27T16:28:45.929709+00:00",
+  "generated_at": "2026-12-27T16:51:31.108603+00:00",
   "matches": [
-    {
-      "fixture_key": "epl|manchesterunited|nottinghamforest|2026-12-27",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "kickoff": "2026-12-27T16:30:00"
-    },
     {
       "fixture_key": "belgium|kaagent|antwerp|2026-12-27",
       "competition": "belgium",
@@ -30,16 +20,6 @@
       "home": "KV Mechelen",
       "away": "Zulte-Waregem",
       "kickoff": "2026-12-27T18:15:00"
-    },
-    {
-      "fixture_key": "epl|crystalpalace|arsenal|2026-12-27",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "kickoff": "2026-12-27T19:00:00"
     },
     {
       "fixture_key": "nba|houstonrockets|oklahomacitythunder|2026-12-27",
@@ -1432,6 +1412,16 @@
       "kickoff": "2027-01-03T03:00:00"
     },
     {
+      "fixture_key": "seriea|intermilan|sassuolo|2027-01-03",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Inter Milan",
+      "away": "Sassuolo",
+      "kickoff": "2027-01-03T11:30:00"
+    },
+    {
       "fixture_key": "scotland|rangers|celtic|2027-01-03",
       "competition": "scotland",
       "competition_name": "苏格兰超级联赛",
@@ -1440,6 +1430,16 @@
       "home": "Rangers",
       "away": "Celtic",
       "kickoff": "2027-01-03T12:00:00"
+    },
+    {
+      "fixture_key": "laliga|villarreal|sevilla|2027-01-03",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "kickoff": "2027-01-03T13:00:00"
     },
     {
       "fixture_key": "laliga2|crdoba|fcandorra|2027-01-03",
@@ -1452,6 +1452,46 @@
       "kickoff": "2027-01-03T13:00:00"
     },
     {
+      "fixture_key": "epl|chelsea|newcastleunited|2027-01-03",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "kickoff": "2027-01-03T14:00:00"
+    },
+    {
+      "fixture_key": "seriea|como|lecce|2027-01-03",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Como",
+      "away": "Lecce",
+      "kickoff": "2027-01-03T14:00:00"
+    },
+    {
+      "fixture_key": "seriea|udinese|atalanta|2027-01-03",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "kickoff": "2027-01-03T14:00:00"
+    },
+    {
+      "fixture_key": "ligue1|lemans|lyon|2027-01-03",
+      "competition": "ligue1",
+      "competition_name": "法国甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Le Mans",
+      "away": "Lyon",
+      "kickoff": "2027-01-03T14:00:00"
+    },
+    {
       "fixture_key": "scotland|stmirren|aberdeen|2027-01-03",
       "competition": "scotland",
       "competition_name": "苏格兰超级联赛",
@@ -1462,6 +1502,16 @@
       "kickoff": "2027-01-03T14:30:00"
     },
     {
+      "fixture_key": "laliga|realmadrid|getafe|2027-01-03",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "kickoff": "2027-01-03T15:15:00"
+    },
+    {
       "fixture_key": "laliga2|cdiz|albacete|2027-01-03",
       "competition": "laliga2",
       "competition_name": "西班牙乙级联赛",
@@ -1470,6 +1520,116 @@
       "home": "Cádiz",
       "away": "Albacete",
       "kickoff": "2027-01-03T15:15:00"
+    },
+    {
+      "fixture_key": "primeira|摩里伦斯|维塞乌|2027-01-03",
+      "competition": "primeira",
+      "competition_name": "葡萄牙超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "摩里伦斯",
+      "away": "维塞乌",
+      "kickoff": "2027-01-03T15:30:00"
+    },
+    {
+      "fixture_key": "ligue1|lille|strasbourg|2027-01-03",
+      "competition": "ligue1",
+      "competition_name": "法国甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Lille",
+      "away": "Strasbourg",
+      "kickoff": "2027-01-03T16:15:00"
+    },
+    {
+      "fixture_key": "ligue1|parisfc|lehavre|2027-01-03",
+      "competition": "ligue1",
+      "competition_name": "法国甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "kickoff": "2027-01-03T16:15:00"
+    },
+    {
+      "fixture_key": "epl|manchestercity|tottenhamhotspur|2027-01-03",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2027-01-03T16:30:00"
+    },
+    {
+      "fixture_key": "seriea|parma|napoli|2027-01-03",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Parma",
+      "away": "Napoli",
+      "kickoff": "2027-01-03T17:00:00"
+    },
+    {
+      "fixture_key": "laliga|malaga|elche|2027-01-03",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Malaga",
+      "away": "Elche",
+      "kickoff": "2027-01-03T17:30:00"
+    },
+    {
+      "fixture_key": "laliga|racingsantander|athleticbilbao|2027-01-03",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Racing Santander",
+      "away": "Athletic Bilbao",
+      "kickoff": "2027-01-03T17:30:00"
+    },
+    {
+      "fixture_key": "seriea|bologna|juventus|2027-01-03",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Bologna",
+      "away": "Juventus",
+      "kickoff": "2027-01-03T19:45:00"
+    },
+    {
+      "fixture_key": "ligue1|lens|parissaintgermain|2027-01-03",
+      "competition": "ligue1",
+      "competition_name": "法国甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Lens",
+      "away": "Paris Saint-Germain",
+      "kickoff": "2027-01-03T19:45:00"
+    },
+    {
+      "fixture_key": "laliga|celtavigo|deportivolacoruna|2027-01-03",
+      "competition": "laliga",
+      "competition_name": "西班牙甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Celta Vigo",
+      "away": "Deportivo La Coruna",
+      "kickoff": "2027-01-03T20:00:00"
+    },
+    {
+      "fixture_key": "primeira|吉马良斯|里奥阿维|2027-01-03",
+      "competition": "primeira",
+      "competition_name": "葡萄牙超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "吉马良斯",
+      "away": "里奥阿维",
+      "kickoff": "2027-01-03T20:30:00"
     }
   ]
 }

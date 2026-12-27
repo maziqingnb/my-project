@@ -48,5 +48,55 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "seriea|intermilan|sassuolo|2027-01-03",
+    "competition": "seriea",
+    "home": "Inter Milan",
+    "away": "Sassuolo",
+    "kickoff": "2027-01-03T11:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|como|lecce|2027-01-03",
+    "competition": "seriea",
+    "home": "Como",
+    "away": "Lecce",
+    "kickoff": "2027-01-03T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|udinese|atalanta|2027-01-03",
+    "competition": "seriea",
+    "home": "Udinese",
+    "away": "Atalanta",
+    "kickoff": "2027-01-03T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|parma|napoli|2027-01-03",
+    "competition": "seriea",
+    "home": "Parma",
+    "away": "Napoli",
+    "kickoff": "2027-01-03T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|bologna|juventus|2027-01-03",
+    "competition": "seriea",
+    "home": "Bologna",
+    "away": "Juventus",
+    "kickoff": "2027-01-03T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

@@ -38,5 +38,55 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga|villarreal|sevilla|2027-01-03",
+    "competition": "laliga",
+    "home": "Villarreal",
+    "away": "Sevilla",
+    "kickoff": "2027-01-03T13:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|realmadrid|getafe|2027-01-03",
+    "competition": "laliga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "kickoff": "2027-01-03T15:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|malaga|elche|2027-01-03",
+    "competition": "laliga",
+    "home": "Malaga",
+    "away": "Elche",
+    "kickoff": "2027-01-03T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|racingsantander|athleticbilbao|2027-01-03",
+    "competition": "laliga",
+    "home": "Racing Santander",
+    "away": "Athletic Bilbao",
+    "kickoff": "2027-01-03T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga|celtavigo|deportivolacoruna|2027-01-03",
+    "competition": "laliga",
+    "home": "Celta Vigo",
+    "away": "Deportivo La Coruna",
+    "kickoff": "2027-01-03T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
