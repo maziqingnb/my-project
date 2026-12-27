@@ -27,6 +27,7 @@
   <noscript>请开启 JavaScript 后再查看本页。</noscript>
 </main>
 <footer class="wrap"><span>所有时间均为北京时间（UTC+8）</span><span>数据仅供研究参考，历史表现不代表未来结果。</span></footer>
+<script src="./team-zh.js?v=55bdb142f48e"></script>
 <script src="./daily.js?v=1b439a213ed7"></script>
 <script src="./strong.js?v=1d8745e0517a"></script>
 <script src="./scores.js?v=5017ad67a5f1"></script>
@@ -181,7 +182,7 @@ const upcoming = (a) =>
     .filter((m) => ts(m.kickoff) > Date.now())
     .sort((a, b) => ts(a.kickoff) - ts(b.kickoff));
 const football = (r) => r.sport !== "basketball" && r.competition !== "nba";
-const team = (name) => (Object.hasOwn(NBA_CN, name) ? NBA_CN[name] : String(name || "待定"));
+const team = (name) => (Object.hasOwn(NBA_CN, name) ? NBA_CN[name] : (window.FootballTeamZh?.(name) || String(name || "待定")));
 const leagueKey = (r) => r.competition || r.fixture_key?.split("|")[0] || "";
 const comp = (r) => COMP[leagueKey(r)] || r.competition_name || leagueKey(r) || "其他";
 const market = (r, kind = r.market) =>
