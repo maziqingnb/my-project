@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=9ad0f2d6e935">
+<link rel="stylesheet" href="./board.css?v=9fbb60780348">
 
 </head>
 <body>
@@ -27,7 +27,7 @@
   <noscript>请开启 JavaScript 后再查看本页。</noscript>
 </main>
 <footer class="wrap"><span>所有时间均为北京时间（UTC+8）</span><span>数据仅供研究参考，历史表现不代表未来结果。</span></footer>
-<script src="./daily.js?v=13a92258e458"></script>
+<script src="./daily.js?v=1b439a213ed7"></script>
 <script src="./scores.js?v=5017ad67a5f1"></script>
 <script>
 "use strict";
@@ -150,7 +150,7 @@ const data = Object.create(null),
 const views = Object.fromEntries(
   Object.keys(nav).map((key) => [
     key,
-    { q: "", league: "", market: "", sport: key === "history" ? "football" : "all", day: "", page: 1 },
+    { q: "", league: "", market: "", grade: "", sport: key === "history" ? "football" : "all", day: "", page: 1 },
   ]),
 );
 let tab = "",
@@ -277,16 +277,17 @@ function toolbar() {
   const search = `<label class="field">${icon("search")}<input id="search" autocomplete="off" type="search" aria-label="搜索球队或赛事" placeholder="${tab === "team" ? "搜索中英文队名" : "搜索球队或赛事"}" value="${safe(v.q)}"></label>`;
   const leagues = `<select data-filter="league" aria-label="联赛和杯赛"><option value="">全部赛事</option>${leagueOptions(rows)}</select>`;
   const markets = `<select data-filter="market" aria-label="盘口"><option value="">全部盘口</option><option value="handicap" ${v.market === "handicap" ? "selected" : ""}>亚盘 / 让分</option><option value="totals" ${v.market === "totals" ? "selected" : ""}>大小球 / 总分</option></select>`;
+  const grades = `<select data-filter="grade" aria-label="推荐分类"><option value="">全部推荐分类</option><option value="strong" ${v.grade === "strong" ? "selected" : ""}>只看原始强推</option><option value="consensus" ${v.grade === "consensus" ? "selected" : ""}>只看综合推荐</option><option value="watch" ${v.grade === "watch" ? "selected" : ""}>关注与观望</option></select>`;
   const dates = sch ? [...new Set(upcoming(rows).map((m) => dateOf(m.kickoff)))] : [];
   const daySelect = `<select data-filter="day" aria-label="比赛日期"><option value="">全部日期</option>${dates.map((day) => `<option ${v.day === day ? "selected" : ""} value="${day}">${day.slice(5).replace("-", "/")}</option>`).join("")}</select>`;
   let fields = search;
   if (rec)
     fields +=
       `<button class="btn ${extraFilters || v.league || v.market ? "on" : ""}" data-action="filters" aria-expanded="${extraFilters}">${icon("sliders")}筛选${v.league || v.market ? " · " + [v.league, v.market].filter(Boolean).length : ""}</button>` +
-      (extraFilters ? leagues + markets : "");
+      (extraFilters ? leagues + markets : "") + grades;
   if (sch) fields += leagues + daySelect + sports();
   if (hist) fields = sub === "records" ? search + leagues + markets + sports(false) : "";
-  if (fields && (v.league || v.market || v.day))
+  if (fields && (v.league || v.market || v.day || v.grade))
     fields += '<button class="link" data-action="reset">重置</button>';
   const wrap = `<div class="barwrap">${
     hist
@@ -338,6 +339,19 @@ function bookmakerName(name) {
   if (!name) return "机构未记录";
   return name === "espn:100" ? "DraftKings（ESPN）" : name === "crown" ? "皇冠（球探）" : name;
 }
+function quoteKind(q) {
+  if (q?.line_type === "alternate") return "备选盘";
+  // ESPN adapter reads its standard pointSpread/total, not any alternative odds market.
+  if (q?.line_type === "main" || /^espn:\d+$/.test(q?.bookmaker || "")) return "主盘（来源）";
+  return q?.bookmaker ? "采集盘口" : "盘口来源未记录";
+}
+const quoteTag = q => tag(quoteKind(q), "blue");
+const assessmentTag = (source, grade, label) => tag(`${source} · ${label || conf[grade] || "未评级"}`, grade);
+function jointStatus(r) {
+  if (!r.quote || ts(r.expires_at) <= Date.now() || !["recommend", "watch"].includes(r.status)
+      || (r.status === "recommend" && !r.pick)) return "pass";
+  return r.status;
+}
 function quotePanel(r, market = r.market, q = r.quote) {
   if (!q?.first || !q?.last) return '<p class="muted note">没有可对比的同机构双边水位。</p>';
   const labels =
@@ -355,7 +369,7 @@ function quotePanel(r, market = r.market, q = r.quote) {
       return `<div class="price"><div class="spread">${label}<span class="delta ${delta > 0 ? "up" : delta < 0 ? "down" : ""}">${single ? "" : change}</span></div><div class="row num"><span>${single ? "" : fmt(a)}</span>${single ? "" : icon("arrow")}<b>${fmt(b)}</b></div></div>`;
     })
     .join("");
-  return `<div class="quotes"><div class="head"><h3>${icon("pulse")}${market === "totals" ? "大小球盘口" : "让球盘口"}</h3><span class="muted">${safe(bookmakerName(q.bookmaker))} · 港赔水位 · ${single ? "单次快照" : "最早记录 → 本轮快照"} ${when(q.last_at)}</span></div><div class="prices">${values}</div></div>`;
+  return `<div class="quotes"><div class="head"><h3>${icon("pulse")}${market === "totals" ? "大小球盘口" : "让球盘口"} ${quoteTag(q)}</h3><span class="muted">${safe(bookmakerName(q.bookmaker))} · 港赔水位 · ${single ? "单次快照" : "最早记录 → 本轮快照"} ${when(q.last_at)}</span></div><div class="prices">${values}</div></div>`;
 }
 const reviewIssues = {
   timeout: "接口响应超时", network: "网关连接异常", authentication: "令牌验证失败，请检查密钥",
@@ -393,11 +407,8 @@ const providers = (r) => {
 };
 function jointCard(r) {
   const expired = !!r.quote && !(ts(r.expires_at) > Date.now());
-  const status =
-    expired || !r.quote || !["recommend", "watch"].includes(r.status) || (!r.pick && r.status === "recommend")
-      ? "pass"
-      : r.status;
-  const state = { pass: "观望", recommend: "推荐", watch: "关注" }[status];
+  const status = jointStatus(r);
+  const state = { pass: "综合 · 观望", recommend: "综合 · 推荐", watch: "综合 · 可关注" }[status];
   const verdict =
     status === "recommend"
       ? r.pick
@@ -418,10 +429,10 @@ function jointCard(r) {
       r.reason ||
       "暂无一致方向。";
   const review = (name, op, reasons) =>
-    `<div class="info"><h4 class="row">${name} ${op ? badge(op) : ""}${op?.market ? `<span class="muted">${op.market === "totals" ? "大小球" : "让球"}</span>` : ""}${op?.pick ? safe(op.pick) : ""}</h4>${list(reasons)}</div>`;
+    `<div class="info"><h4 class="row">${name} ${op ? assessmentTag("单侧", op.confidence) : ""}${op?.market ? `<span class="muted">${op.market === "totals" ? "大小球" : "让球"}</span>` : ""}${op?.pick ? safe(op.pick) : ""}</h4>${list(reasons)}</div>`;
   const alternate = r.ai?.market && r.ai.market !== r.market ? r.ai.market : null;
   const alternateQuote = alternate && r.quotes?.[alternate];
-  const distinction = alternate ? `<p class="muted note">规则与 AI 分析的是不同盘口，不作同向比较。</p>` : "";
+  const distinction = alternate ? `<p class="muted note">规则与 AI 分析的是不同市场，不作同向比较；不同市场不等于备选盘。</p>` : "";
   return `<article class="panel match">${stadium(r)}<div class="pad"><div class="decision"><span class="tag ${status}">${icon(status === "recommend" ? "check" : "eye")}${state}</span><div><h3>${safe(verdict)}</h3><p>${safe(note)}</p></div></div>${distinction}${quotePanel(r)}<details class="opinions" data-key="joint:${safe(r.fixture_key)}"><summary><span class="row">${icon("stack")}分析依据<span class="models">${safe(providers(r).join(" · "))}</span></span><span class="right"><span class="showmore">查看详情</span><span class="showless">收起详情</span>${icon("chevron", "chev")}</span></summary>${review("原规则", r.rule, rule)}${review("AI 复核", r.ai, ai)}${alternateQuote ? quotePanel(r, alternate, alternateQuote) : ""}${r.quote ? `<p class="muted note">最早记录 ${when(r.quote.first_at)} · 本轮快照 ${when(r.quote.last_at)} · ${expired ? "已失效" : hm(r.expires_at) + " 前有效"}</p>` : ""}</details></div></article>`;
 }
 function ring(s) {
@@ -473,7 +484,7 @@ function pickBody(r) {
   const source = quote && quote[field] === r.line
     ? `<span class="muted">${safe(bookmakerName(quote.bookmaker))} · 港赔水位 ${quote[priceField(r)].toFixed(2)} · ${when(quote.ts)} 快照</span>`
     : "";
-  return `<div class="pick wrapline">${vs(r)}<div class="row miniline muted">${safe(comp(r))} · ${when(r.kickoff)} · ${market(r)} ${badge(r)}</div><div class="row"><strong>${safe(r.pick)}</strong><span class="muted">系数 ${safe(r.score)}</span>${spark(r)}${source}<span class="push-right"></span>${result(r)}</div>${details("pick:" + r.fixture_key, "推荐理由", list(r.reasons))}</div>`;
+  return `<div class="pick wrapline">${vs(r)}<div class="row miniline muted">${safe(comp(r))} · ${when(r.kickoff)} · ${market(r)} ${quoteTag(quote)} ${assessmentTag("原始", r.confidence)}${r.prematch ? " " + tag("临场", "blue") : ""}</div><div class="row"><strong>${safe(r.pick)}</strong><span class="muted">系数 ${safe(r.score)}</span>${spark(r)}${source}<span class="push-right"></span>${result(r)}</div>${details("pick:" + r.fixture_key, "推荐理由", list(r.reasons))}</div>`;
 }
 // Keep live changes out of the filters and open analysis panels.
 const liveSource = window.ScoreStream?.create({fetcher:window.fetch.bind(window),notify:drawScores});
@@ -527,12 +538,12 @@ function dailySpotlight() {
   if (!m) {
     if (!data.team_analysis && !failures.has("team_analysis")) return "";
     const text = failures.has("team_analysis") ? "球队数据暂时不可用，等待重新同步。" : "未来 24 小时暂无符合条件的足球场次，等待新盘口。";
-    return `<section class="panel pad daily" id="daily"><div class="spread"><h2>每日强推榜</h2>${link('schedule','查看赛程')}</div><p class="muted note">${text}</p></section>`;
+    return `<section class="panel pad daily" id="daily"><div class="spread"><h2>每日首选</h2>${link('schedule','查看赛程')}</div><p class="muted note">${text}</p></section>`;
   }
   if (!matchesFilters(m)) return "";
   const price = m.water.map(v=>v.toFixed(2));
   const labels = m.market === "totals" ? ["大球", "小球"] : ["主队", "客队"];
-  const stage = m.strong ? "达标强推" : "每日候选";
+  const stage = m.strong ? "原始强推达标" : "每日候选（非强推）";
   const simulation = m.model
     ? `${m.model.method} v${m.model.version} · 模型结算占比：赢 ${Math.round(m.model.win*100)}% / 走 ${Math.round(m.model.push*100)}% / 输 ${Math.round(m.model.lose*100)}% · 单位期望收益 ${m.model.expected_return>0?'+':''}${(m.model.expected_return*100).toFixed(1)}% · 留出样本 Brier ${Number(m.model.brier).toFixed(3)} vs 联赛基线 ${Number(m.model.baseline).toFixed(3)}（${m.model.samples}场）${m.model.validated?' · 仅作排序参考，非盘口胜率校准':' · 未胜过基线，不参与排名'}。不修改原评级。`
     : 'Penaltyblog：当前盘口快照或盘口线不一致，暂未匹配到模型概率。';
@@ -540,11 +551,11 @@ function dailySpotlight() {
   const note = m.strong ? "原始强推已达标" : !m.fresh ? "水位为历史快照，等待更新" : m.ko-Date.now()>21600000 ? "赛前预览，暂未进入 6 小时推荐窗口" : "仅供关注，不计入强推统计";
   const source = m.official ? "原推荐" : "规则";
   const action=`<button class="link" data-action="fixture" data-team="${safe(m.home)}">球队分析 ${icon('right')}</button>`;
-  return `<section class="panel pad daily" id="daily" aria-label="每日强推榜" data-leader="${safe(m.fixture_key)}">
-    <div class="head"><h2>${icon('cup')}每日强推榜 ${tag(stage,m.strong?'good':'watch')}</h2>${action}</div>
+  return `<section class="panel pad daily" id="daily" aria-label="每日首选" data-leader="${safe(m.fixture_key)}">
+    <div class="head"><h2>${icon('cup')}每日首选 ${tag(stage,m.strong?'good':'watch')}</h2>${action}</div>
     <div class="daily-meta">${safe(comp(m))} · 北京时间 ${when(m.kickoff)} 开赛 · 未来 24 小时 · ${result.count} 场中排第 1</div>
-    <div class="daily-main">${vs(m)}<div class="daily-direction"><strong>${safe(m.pick)}</strong><span>${source}评分 ${m.score.toFixed(1)} · ${rating}</span></div></div>
-    <div class="daily-price">${labels[0]} ${price[0]}<span> / </span>${labels[1]} ${price[1]}<span> · </span>${when(m.at)} 快照</div>
+    <div class="daily-main">${vs(m)}<div class="daily-direction"><strong>${safe(m.pick)}</strong><span>${source}评分 ${m.score.toFixed(1)} · 原等级：${rating}</span></div></div>
+    <div class="daily-price">${quoteTag(m)} ${m.bookmaker ? `${safe(bookmakerName(m.bookmaker))} · ` : ""}港赔 · ${labels[0]} ${price[0]}<span> / </span>${labels[1]} ${price[1]}<span> · </span>${when(m.at)} 快照</div>
     <p class="daily-note">${safe(m.review)} · ${note}</p>
     <p class="daily-model">${safe(simulation)}</p>
     ${details('daily:'+m.fixture_key, '查看选择依据',list(m.reasons)+`<p class="muted note">日榜按有效强推、综合复核、水位时效和评分排序。候选不计入强推，评分不是胜率。</p>`)}
@@ -574,10 +585,12 @@ function dailyArchive(history=false) {
 }
 function board(ball = false) {
   const v = view(),
-    active = v.q || v.league || v.market;
-  const joint = upcoming(data.joint?.matches).filter(matchesFilters);
+    active = v.q || v.league || v.market || (!ball && v.grade);
+  const grade = ball ? "" : v.grade;
+  const joint = upcoming(data.joint?.matches).filter(matchesFilters).filter(r =>
+    grade === "strong" ? false : grade === "consensus" ? jointStatus(r) === "recommend" : grade === "watch" ? jointStatus(r) !== "recommend" : true);
   const strong = array(data.latest?.recommendations).filter(
-    (x) => football(x) !== ball && x.confidence === "strong" && matchesFilters(x),
+    (x) => football(x) !== ball && x.confidence === "strong" && (!grade || grade === "strong") && matchesFilters(x),
   );
   const rows = (isCup) =>
     strong
@@ -611,9 +624,13 @@ function board(ball = false) {
       : `<p class="muted">${active ? "当前条件下没有强推。" : "本期暂无强推。可关注与观望不计入命中率。"}</p>`
   }</section>`;
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
-  const daily = ball ? "" : dailySpotlight();
+  const daily = ball || grade ? "" : dailySpotlight();
+  const legend = ball ? "" : `<section class="panel pad market-legend" aria-label="盘口与推荐说明">
+    <p>${tag("主盘（来源）", "blue")} ${tag("备选盘", "blue")} <span>指同一机构的报价口径；未确认类型则只标「采集盘口」。</span></p>
+    <p>${assessmentTag("原始", "strong")} ${assessmentTag("综合", "recommend", "推荐")} ${assessmentTag("综合", "pass")} <span>指分析等级，不等于主盘。只对卡片写明的机构、市场与线位有效。</span></p>
+  </section>`;
   const hasLeader = daily.includes('data-leader=');
-  return `<div class="grid"><div class="stack">${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${strong.length || (!ball && cards) ? original : !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "查看足球分析工具与历史回测")}</div>`}</aside></div>`;
+  return `<div class="grid"><div class="stack">${legend}${strong.length ? original : ""}${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${!strong.length && !cards && !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "查看足球分析工具与历史回测")}</div>`}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -634,7 +651,8 @@ function schedule() {
 }
 function marketBox(m, k) {
   const r = m[k];
-  return `<div class="inset"><h3>${market(m, k)}</h3>${r ? `<div class="row">${badge(r)}<b>${safe(r.pick)}</b><span class="muted">系数 ${safe(r.score)}</span>${spark(r)}</div>${list(r.reasons)}` : '<p class="muted">暂无盘口数据</p>'}</div>`;
+  const q = array(r?.history).at(-1);
+  return `<div class="inset"><h3>${market(m, k)}</h3>${r ? `<div class="row">${quoteTag(q)} ${assessmentTag("规则", r.confidence)}<b>${safe(r.pick)}</b><span class="muted">系数 ${safe(r.score)}</span>${spark(r)}</div>${q?.bookmaker ? `<div class="muted">${safe(bookmakerName(q.bookmaker))} · ${when(q.ts)} 港赔快照</div>` : ""}${list(r.reasons)}` : '<p class="muted">暂无盘口数据</p>'}</div>`;
 }
 function teams() {
   const v = view();
@@ -933,7 +951,7 @@ $("toolbar").addEventListener("input", (e) => {
 });
 $("toolbar").addEventListener("change", (e) => {
   const name = e.target.dataset.filter;
-  if (!["league", "market", "day"].includes(name)) return;
+  if (!["league", "market", "day", "grade"].includes(name)) return;
   view()[name] = e.target.value;
   view().page = 1;
   paint();
@@ -975,6 +993,7 @@ $("content").addEventListener("click", (e) => {
       q: "",
       league: "",
       market: "",
+      grade: "",
       day: "",
       page: 1,
       sport: tab === "history" ? "football" : "all",
