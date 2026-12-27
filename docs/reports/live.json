@@ -1,25 +1,4 @@
 {
-  "generated_at": "2026-12-27T01:28:41.674212+00:00",
-  "matches": [
-    {
-      "fixture_key": "nba|brooklynnets|neworleanspelicans|2026-12-26",
-      "competition": "nba",
-      "home": "Brooklyn Nets",
-      "away": "New Orleans Pelicans",
-      "kickoff": "2026-12-26T23:00:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "fixture_key": "nba|orlandomagic|torontoraptors|2026-12-27",
-      "competition": "nba",
-      "home": "Orlando Magic",
-      "away": "Toronto Raptors",
-      "kickoff": "2026-12-27T00:00:00",
-      "status": "live",
-      "home_goals": 0,
-      "away_goals": 0
-    }
-  ]
+  "generated_at": "2026-12-27T07:43:36.440463+00:00",
+  "matches": []
 }
