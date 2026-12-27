@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|orlandomagic|milwaukeebucks|2026-12-27",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-27T23:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T02:15:24.615781+00:00",
+    "handicap_line": -7.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]

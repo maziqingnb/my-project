@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:29:00.870904+00:00",
+  "generated_at": "2026-12-27T02:15:48.742431+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,7 +10,7 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "kickoff": "2026-12-27T14:00:00",
-      "quote_ts": "2026-12-27T00:50:52.890581+00:00",
+      "quote_ts": "2026-12-27T02:15:26.797321+00:00",
       "quote": {
         "handicap_line": 0.75,
         "handicap_home": 1.04,
@@ -80,14 +80,14 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "kickoff": "2026-12-27T16:30:00",
-      "quote_ts": "2026-12-27T00:50:53.231881+00:00",
+      "quote_ts": "2026-12-27T02:15:26.797364+00:00",
       "quote": {
         "handicap_line": -0.25,
         "handicap_home": 0.8,
         "handicap_away": 1.08,
         "total_line": 3.0,
-        "over": 1.03,
-        "under": 0.85
+        "over": 1.0,
+        "under": 0.88
       },
       "forecast": {
         "home": 0.3048057045811447,
@@ -119,15 +119,15 @@
           "win": 0.32192902740194385,
           "push": 0.22331152122369458,
           "lose": 0.45475945137436163,
-          "price": 1.03,
-          "expected_return": -0.12317255315035947
+          "price": 1.0,
+          "expected_return": -0.1328304239724178
         },
         "under": {
           "win": 0.45475945137436163,
           "push": 0.22331152122369458,
           "lose": 0.32192902740194385,
-          "price": 0.85,
-          "expected_return": 0.06461650626626353
+          "price": 0.88,
+          "expected_return": 0.07825928980749441
         }
       },
       "audit": {
@@ -150,7 +150,7 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "kickoff": "2026-12-27T19:00:00",
-      "quote_ts": "2026-12-27T00:50:53.420280+00:00",
+      "quote_ts": "2026-12-27T02:15:27.407973+00:00",
       "quote": {
         "handicap_line": 1.25,
         "handicap_home": 1.02,
@@ -220,7 +220,7 @@
       "home": "圣克拉拉",
       "away": "阿马多拉",
       "kickoff": "2026-12-27T15:30:00",
-      "quote_ts": "2026-12-27T00:50:53.495753+00:00",
+      "quote_ts": "2026-12-27T02:15:26.790685+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.87,
@@ -290,7 +290,7 @@
       "home": "Anderlecht",
       "away": "Sint-Truidense",
       "kickoff": "2026-12-27T12:30:00",
-      "quote_ts": "2026-12-27T00:50:09.640498+00:00",
+      "quote_ts": "2026-12-27T02:15:22.123780+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.769231,
@@ -360,7 +360,7 @@
       "home": "KAA Gent",
       "away": "Antwerp",
       "kickoff": "2026-12-27T17:30:00",
-      "quote_ts": "2026-12-27T00:50:09.640498+00:00",
+      "quote_ts": "2026-12-27T02:15:22.123780+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.571429,
@@ -430,7 +430,7 @@
       "home": "KV Mechelen",
       "away": "Zulte-Waregem",
       "kickoff": "2026-12-27T18:15:00",
-      "quote_ts": "2026-12-27T00:50:09.640498+00:00",
+      "quote_ts": "2026-12-27T02:15:22.123780+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.571429,
@@ -500,7 +500,7 @@
       "home": "Racing Genk",
       "away": "Lommel SK",
       "kickoff": "2026-12-27T15:00:00",
-      "quote_ts": "2026-12-27T00:50:09.640498+00:00",
+      "quote_ts": "2026-12-27T02:15:22.123780+00:00",
       "quote": {
         "handicap_line": -1.5,
         "handicap_home": 0.909091,

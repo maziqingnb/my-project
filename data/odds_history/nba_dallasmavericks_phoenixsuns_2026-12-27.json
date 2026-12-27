@@ -433,5 +433,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|dallasmavericks|phoenixsuns|2026-12-27",
+    "competition": "nba",
+    "home": "Dallas Mavericks",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-27T01:10:28Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T02:15:24.615781+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.91,
+    "handicap_away": 1.94,
+    "total_line": 215.0,
+    "over": 1.93,
+    "under": 1.93
+  },
+  {
+    "fixture_key": "nba|dallasmavericks|phoenixsuns|2026-12-27",
+    "competition": "nba",
+    "home": "Dallas Mavericks",
+    "away": "Phoenix Suns",
+    "kickoff": "2026-12-27T01:10:28Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T02:15:24.615781+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.87,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

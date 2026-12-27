@@ -433,5 +433,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|memphisgrizzlies|2026-12-27",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-27T03:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T02:15:24.615781+00:00",
+    "handicap_line": 9.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.98,
+    "total_line": 222.5,
+    "over": 2.0,
+    "under": 1.88
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|memphisgrizzlies|2026-12-27",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-27T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T02:15:24.615781+00:00",
+    "handicap_line": 9.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.94,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

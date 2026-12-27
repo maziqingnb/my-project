@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-27T00:50:23.326062+00:00",
+  "generated_at": "2026-12-27T02:15:33.706003+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|chicagobulls|detroitpistons|2026-12-27",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Chicago Bulls",
-      "away": "Detroit Pistons",
-      "kickoff": "2026-12-27T01:00:00"
-    },
-    {
-      "fixture_key": "nba|dallasmavericks|phoenixsuns|2026-12-27",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Dallas Mavericks",
-      "away": "Phoenix Suns",
-      "kickoff": "2026-12-27T01:00:00"
-    },
     {
       "fixture_key": "nba|losangelesclippers|memphisgrizzlies|2026-12-27",
       "competition": "nba",
