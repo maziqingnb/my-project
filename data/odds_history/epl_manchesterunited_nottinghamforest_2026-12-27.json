@@ -156,6 +156,21 @@
     "away": "Nottingham Forest",
     "kickoff": "2026-12-27T16:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-26T16:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.85,
+    "handicap_away": 1.03,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "epl|manchesterunited|nottinghamforest|2026-12-27",
+    "competition": "epl",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "kickoff": "2026-12-27T16:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-26T19:00:31.094913+00:00",
     "handicap_line": -0.25,
     "handicap_home": 0.85,
@@ -298,5 +313,20 @@
     "total_line": 3.0,
     "over": 1.0,
     "under": 0.88
+  },
+  {
+    "fixture_key": "epl|manchesterunited|nottinghamforest|2026-12-27",
+    "competition": "epl",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "kickoff": "2026-12-27T16:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-27T07:17:03.963807+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.8,
+    "handicap_away": 1.09,
+    "total_line": 3.0,
+    "over": 1.04,
+    "under": 0.84
   }
 ]
