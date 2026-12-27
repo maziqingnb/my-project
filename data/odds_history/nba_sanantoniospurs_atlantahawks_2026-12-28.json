@@ -58,5 +58,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|sanantoniospurs|atlantahawks|2026-12-28",
+    "competition": "nba",
+    "home": "San Antonio Spurs",
+    "away": "Atlanta Hawks",
+    "kickoff": "2026-12-28T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T09:15:40.861820+00:00",
+    "handicap_line": -6.0,
+    "handicap_home": 1.95,
+    "handicap_away": 1.93,
+    "total_line": 220.0,
+    "over": 1.92,
+    "under": 1.95
+  },
+  {
+    "fixture_key": "nba|sanantoniospurs|atlantahawks|2026-12-28",
+    "competition": "nba",
+    "home": "San Antonio Spurs",
+    "away": "Atlanta Hawks",
+    "kickoff": "2026-12-28T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T09:15:40.861820+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

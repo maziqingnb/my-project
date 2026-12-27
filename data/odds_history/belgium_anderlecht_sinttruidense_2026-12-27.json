@@ -958,5 +958,20 @@
     "total_line": 3.5,
     "over": 1.3,
     "under": 0.588235
+  },
+  {
+    "fixture_key": "belgium|anderlecht|sinttruidense|2026-12-27",
+    "competition": "belgium",
+    "home": "Anderlecht",
+    "away": "Sint-Truidense",
+    "kickoff": "2026-12-27T12:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-27T09:13:51.167886+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.740741,
+    "handicap_away": 0.952381,
+    "total_line": 3.5,
+    "over": 1.3,
+    "under": 0.588235
   }
 ]

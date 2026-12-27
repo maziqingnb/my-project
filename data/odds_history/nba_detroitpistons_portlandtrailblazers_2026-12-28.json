@@ -28,5 +28,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|portlandtrailblazers|2026-12-28",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-28T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T09:15:40.861820+00:00",
+    "handicap_line": -3.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

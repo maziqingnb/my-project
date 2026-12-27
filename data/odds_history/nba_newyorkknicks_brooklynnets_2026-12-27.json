@@ -88,5 +88,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|newyorkknicks|brooklynnets|2026-12-27",
+    "competition": "nba",
+    "home": "New York Knicks",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-27T23:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T09:15:40.861820+00:00",
+    "handicap_line": -10.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
