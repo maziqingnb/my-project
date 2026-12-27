@@ -182,7 +182,7 @@ def _match_context(comp, cfg: dict, results: list, snaps: list) -> dict:
 
 
 def _collect_matches(cfg: dict, results_by_comp: dict, odds_by_comp: dict,
-                     llm_cfg: dict) -> list[dict]:
+                     llm_cfg: dict, targets=None) -> list[dict]:
     """挑出「开赛前 publish_hours 内 + 有赔率」的场次，按开赛时间升序，上限 max_matches。"""
     publish_hours = float(llm_cfg.get("publish_hours",
                                       cfg["analysis"].get("publish_hours", 6)))
@@ -216,7 +216,12 @@ def _collect_matches(cfg: dict, results_by_comp: dict, odds_by_comp: dict,
             entries.append({"comp": comp, "snaps": snaps,
                             "ctx": _match_context(comp, cfg, results, snaps)})
 
-    entries.sort(key=lambda e: e["snaps"][-1].kickoff or "")
+    targets = targets or {}
+    for entry in entries:
+        target = targets.get(entry["ctx"]["fixture"])
+        if target and quoted_line(entry, target["market"]) == target["line"]:
+            entry["ctx"]["review_target"] = target
+    entries.sort(key=lambda e: ("review_target" not in e["ctx"], e["snaps"][-1].kickoff or ""))
     return entries[:max_matches]
 
 
@@ -409,13 +414,13 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
 # ---------------------------------------------------------------- 入口
 
 def recommend_openai_review(cfg: dict, results_by_comp: dict, odds_by_comp: dict,
-                            audit: Optional[dict] = None) -> Optional[list[Recommendation]]:
+                            audit: Optional[dict] = None, *, targets=None) -> Optional[list[Recommendation]]:
     """Return only additional votes, never replace the existing model panel."""
     config = cfg.get("joint_openai") or {}
     provider = config.get("provider", "official")
     if provider == "ddaigpt":
         from .newapi import review
-        return review(cfg, results_by_comp, odds_by_comp, audit if audit is not None else {})
+        return review(cfg, results_by_comp, odds_by_comp, audit if audit is not None else {}, targets=targets)
     if provider != "official":
         raise ValueError("Unknown review provider")
     if not config.get("model") or not os.getenv("OPENAI_API_KEY", "").strip():

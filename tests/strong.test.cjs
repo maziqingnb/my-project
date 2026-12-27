@@ -103,3 +103,11 @@ test("same list sorted by kickoff and the selected side receives the correct wat
     [1.04, 0.85],
   );
 });
+
+test("a different market in the raw feed does not veto an explicitly verified market", () => {
+  const r=confirmed(); const d=feed(r);
+  d.latest.recommendations=[{...r, market:'handicap', side:'home', line:-1, history:[{ts:at(-3),bookmaker:'espn:100',handicap_line:-1,handicap_home:.85,handicap_away:.94}]}];
+  assert.equal(select(d,now).length,1);
+  d.latest.recommendations[0].history[0].total_line=3;
+  assert.equal(select(d,now).length,0);
+});

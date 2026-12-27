@@ -285,6 +285,12 @@ def _effective_score(r: Recommendation) -> float:
     return r.score
 
 
+def market_candidates(comp, cfg, results, snaps):
+    """Apply the same scoring independently; leave choice of a single market to callers."""
+    return [r for maker in (recommend_handicap, recommend_totals)
+            if (r := maker(comp, cfg, results, snaps)) is not None and r.confidence != "pass"]
+
+
 def recommend_competition(comp, cfg: dict, results: list[Result],
                           odds_by_fixture: dict) -> list[Recommendation]:
     """对某联赛/杯赛的所有场次出推荐（联赛与杯赛各自独立调用、独立口径）。
@@ -295,11 +301,7 @@ def recommend_competition(comp, cfg: dict, results: list[Result],
     recs: list[Recommendation] = []
     for fk, snaps in odds_by_fixture.items():
         snaps = sorted(snaps, key=lambda s: s.ts)
-        candidates = []
-        for maker in (recommend_handicap, recommend_totals):
-            r = maker(comp, cfg, results, snaps)
-            if r and r.confidence != "pass":
-                candidates.append(r)
+        candidates = market_candidates(comp, cfg, results, snaps)
         if not candidates:
             continue
         # 亚盘 / 大小球二选一：取有效分最高者（大小球可靠性低会被打折）；
