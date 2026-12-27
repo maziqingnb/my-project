@@ -2,6 +2,17 @@
   {
     "competition": "scotland",
     "cls": "league",
+    "home": "Heart of Midlothian",
+    "away": "Hibernian",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-27",
+    "handicap_line": -1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
     "home": "Celtic",
     "away": "Motherwell",
     "home_goals": 1,

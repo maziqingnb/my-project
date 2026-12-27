@@ -1,15 +1,5 @@
 [
   {
-    "key": "belgium|anderlecht|sinttruidense|2026-12-27",
-    "competition": "belgium",
-    "home": "Anderlecht",
-    "away": "Sint-Truidense",
-    "kickoff": "2026-12-27T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "belgium|racinggenk|lommelsk|2026-12-27",
     "competition": "belgium",
     "home": "Racing Genk",

@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-27T09:14:42.782588+00:00",
+  "generated_at": "2026-12-27T14:39:28.681095+00:00",
   "matches": [
-    {
-      "fixture_key": "scotland|heartofmidlothian|hibernian|2026-12-27",
-      "competition": "scotland",
-      "competition_name": "苏格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Heart of Midlothian",
-      "away": "Hibernian",
-      "kickoff": "2026-12-27T12:00:00"
-    },
-    {
-      "fixture_key": "belgium|anderlecht|sinttruidense|2026-12-27",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Anderlecht",
-      "away": "Sint-Truidense",
-      "kickoff": "2026-12-27T12:30:00"
-    },
-    {
-      "fixture_key": "epl|coventrycity|chelsea|2026-12-27",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00"
-    },
     {
       "fixture_key": "belgium|racinggenk|lommelsk|2026-12-27",
       "competition": "belgium",
@@ -1490,6 +1460,36 @@
       "home": "Portland Trail Blazers",
       "away": "Boston Celtics",
       "kickoff": "2027-01-03T03:00:00"
+    },
+    {
+      "fixture_key": "scotland|rangers|celtic|2027-01-03",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Rangers",
+      "away": "Celtic",
+      "kickoff": "2027-01-03T12:00:00"
+    },
+    {
+      "fixture_key": "laliga2|crdoba|fcandorra|2027-01-03",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Córdoba",
+      "away": "FC Andorra",
+      "kickoff": "2027-01-03T13:00:00"
+    },
+    {
+      "fixture_key": "scotland|stmirren|aberdeen|2027-01-03",
+      "competition": "scotland",
+      "competition_name": "苏格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "St Mirren",
+      "away": "Aberdeen",
+      "kickoff": "2027-01-03T14:30:00"
     }
   ]
 }

@@ -2,6 +2,17 @@
   {
     "competition": "belgium",
     "cls": "league",
+    "home": "Anderlecht",
+    "away": "Sint-Truidense",
+    "home_goals": 2,
+    "away_goals": 2,
+    "date": "2026-12-27",
+    "handicap_line": -0.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "belgium",
+    "cls": "league",
     "home": "Club Brugge",
     "away": "Royal Charleroi SC",
     "home_goals": 2,
