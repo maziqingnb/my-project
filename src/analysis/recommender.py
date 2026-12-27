@@ -45,6 +45,7 @@ def _confidence(score: float, thresholds: dict) -> str:
 
 def recommend_handicap(comp, cfg: dict, results: list[Result],
                        snaps: list[OddsSnapshot]) -> Optional[Recommendation]:
+    snaps = F.market_snaps(snaps, "handicap")
     sig = F.handicap_signals(snaps)
     if not sig:
         return None
@@ -131,7 +132,7 @@ def recommend_handicap(comp, cfg: dict, results: list[Result],
         reasons.append("升盘后仍买主队，让球线已深，注意诱盘风险")
 
     history = [
-        {"ts": s.ts, "handicap_line": s.handicap_line,
+        {"ts": s.ts, "bookmaker": s.bookmaker, "handicap_line": s.handicap_line,
          "handicap_home": s.handicap_home, "handicap_away": s.handicap_away}
         for s in sorted(snaps, key=lambda x: x.ts)
     ]
@@ -152,6 +153,7 @@ def recommend_handicap(comp, cfg: dict, results: list[Result],
 
 def recommend_totals(comp, cfg: dict, results: list[Result],
                      snaps: list[OddsSnapshot]) -> Optional[Recommendation]:
+    snaps = F.market_snaps(snaps, "totals")
     sig = F.totals_signals(snaps)
     if not sig:
         return None
@@ -254,7 +256,7 @@ def recommend_totals(comp, cfg: dict, results: list[Result],
         reasons.append("缺少大小球水位，可靠性降低")
 
     history = [
-        {"ts": s.ts, "total_line": s.total_line, "over": s.over, "under": s.under}
+        {"ts": s.ts, "bookmaker": s.bookmaker, "total_line": s.total_line, "over": s.over, "under": s.under}
         for s in sorted(snaps, key=lambda x: x.ts)
     ]
 

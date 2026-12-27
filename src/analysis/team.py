@@ -49,10 +49,10 @@ def _rec_compact(rec) -> dict | None:
     if rec is None:
         return None
     if rec.market == "handicap":
-        hist = [{"ts": h["ts"], "handicap_home": h.get("handicap_home"),
+        hist = [{"ts": h["ts"], "bookmaker": h.get("bookmaker"), "handicap_home": h.get("handicap_home"),
                  "handicap_away": h.get("handicap_away")} for h in rec.history]
     else:
-        hist = [{"ts": h["ts"], "over": h.get("over"), "under": h.get("under")}
+        hist = [{"ts": h["ts"], "bookmaker": h.get("bookmaker"), "over": h.get("over"), "under": h.get("under")}
                 for h in rec.history]
     return {
         "market": rec.market,
