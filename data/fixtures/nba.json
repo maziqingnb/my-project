@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|orlandomagic|torontoraptors|2026-12-27",
-    "competition": "nba",
-    "home": "Orlando Magic",
-    "away": "Toronto Raptors",
-    "kickoff": "2026-12-27T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|chicagobulls|detroitpistons|2026-12-27",
     "competition": "nba",
     "home": "Chicago Bulls",
@@ -515,6 +505,36 @@
     "home": "Denver Nuggets",
     "away": "New York Knicks",
     "kickoff": "2027-01-02T22:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|indianapacers|minnesotatimberwolves|2027-01-03",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2027-01-03T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|neworleanspelicans|miamiheat|2027-01-03",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Miami Heat",
+    "kickoff": "2027-01-03T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|atlantahawks|dallasmavericks|2027-01-03",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Dallas Mavericks",
+    "kickoff": "2027-01-03T00:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
