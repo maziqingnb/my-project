@@ -2,6 +2,17 @@
   {
     "competition": "afc_cl",
     "cls": "cup",
+    "home": "利雅得胜利",
+    "away": "迪拜青年国民",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-12-27",
+    "handicap_line": -1.5,
+    "total_line": 3.25
+  },
+  {
+    "competition": "afc_cl",
+    "cls": "cup",
     "home": "加拉法",
     "away": "利雅得胜利",
     "home_goals": 1,

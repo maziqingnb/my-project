@@ -1,217 +1,147 @@
 {
-  "generated_at": "2026-12-27T16:52:35.862702+00:00",
+  "generated_at": "2026-12-27T19:18:29.308751+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
   "records": [
     {
-      "fixture_key": "epl|crystalpalace|arsenal|2026-12-27",
-      "competition": "epl",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "kickoff": "2026-12-27T19:00:00",
-      "quote_ts": "2026-12-27T15:50:32.496809+00:00",
+      "fixture_key": "primeira|马里迪莫|布拉加|2026-12-28",
+      "competition": "primeira",
+      "home": "马里迪莫",
+      "away": "布拉加",
+      "kickoff": "2026-12-28T18:00:00",
+      "quote_ts": "2026-12-27T18:00:00+00:00",
       "quote": {
-        "handicap_line": 1.25,
-        "handicap_home": 1.01,
-        "handicap_away": 0.88,
-        "total_line": 3.0,
-        "over": 1.04,
-        "under": 0.85
+        "handicap_line": 0.75,
+        "handicap_home": 0.97,
+        "handicap_away": 0.91,
+        "total_line": 2.5,
+        "over": 0.98,
+        "under": 0.88
       },
       "forecast": {
-        "home": 0.08864337772914503,
-        "draw": 0.14665034920372086,
-        "away": 0.7647062730671342,
-        "expected_home_goals": 0.9529440422084355,
-        "expected_away_goals": 2.8963880449061823
+        "home": 0.15032220529856397,
+        "draw": 0.20153088749435585,
+        "away": 0.64814690720708,
+        "expected_home_goals": 0.9771048874205202,
+        "expected_away_goals": 2.2067892269875213
       },
       "handicap": {
-        "line": 1.25,
+        "line": 0.75,
         "home": {
-          "win": 0.3306612571012675,
-          "push": 0.0953675301684016,
-          "lose": 0.573971212730331,
-          "price": 1.01,
-          "expected_return": -0.24000334305805088
+          "win": 0.3518530927929198,
+          "push": 0.11389602521381569,
+          "lose": 0.5342508819932644,
+          "price": 0.97,
+          "expected_return": -0.1929533819841322
         },
         "away": {
-          "win": 0.573971212730331,
-          "push": 0.0953675301684016,
-          "lose": 0.3306612571012675,
+          "win": 0.5342508819932644,
+          "push": 0.11389602521381569,
+          "lose": 0.3518530927929198,
+          "price": 0.91,
+          "expected_return": 0.1343152098209508
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.616723366866538,
+          "push": 0.0,
+          "lose": 0.38327663313346205,
+          "price": 0.98,
+          "expected_return": 0.2211122663957451
+        },
+        "under": {
+          "win": 0.38327663313346205,
+          "push": 0.0,
+          "lose": 0.616723366866538,
           "price": 0.88,
-          "expected_return": 0.17443341010142388
-        }
-      },
-      "totals": {
-        "line": 3.0,
-        "over": {
-          "win": 0.536531016021423,
-          "push": 0.20243403855548286,
-          "lose": 0.2610349454230943,
-          "price": 1.04,
-          "expected_return": 0.2969573112391856
-        },
-        "under": {
-          "win": 0.2610349454230943,
-          "push": 0.20243403855548286,
-          "lose": 0.536531016021423,
-          "price": 0.85,
-          "expected_return": -0.3146513124117928
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": true,
-        "train_matches": 133,
-        "all_matches": 167,
-        "validation_matches": 34,
-        "validation_brier": 0.2037,
-        "baseline_brier": 0.2165,
-        "window_days": 365,
-        "cutoff": "2025-12-27",
-        "through": "2026-12-26"
-      }
-    },
-    {
-      "fixture_key": "belgium|kaagent|antwerp|2026-12-27",
-      "competition": "belgium",
-      "home": "KAA Gent",
-      "away": "Antwerp",
-      "kickoff": "2026-12-27T17:30:00",
-      "quote_ts": "2026-12-27T16:51:15.251839+00:00",
-      "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 0.588235,
-        "handicap_away": 1.25,
-        "total_line": 2.5,
-        "over": 0.689655,
-        "under": 1.1
-      },
-      "forecast": {
-        "home": 0.6972229130905093,
-        "draw": 0.15444952301622053,
-        "away": 0.14832756389327004,
-        "expected_home_goals": 2.258965268775211,
-        "expected_away_goals": 0.8911051935456313
-      },
-      "handicap": {
-        "line": -0.5,
-        "home": {
-          "win": 0.6972229130905093,
-          "push": 0.0,
-          "lose": 0.30277708690949057,
-          "price": 0.588235,
-          "expected_return": 0.10735383337230514
-        },
-        "away": {
-          "win": 0.30277708690949057,
-          "push": 0.0,
-          "lose": 0.6972229130905093,
-          "price": 1.25,
-          "expected_return": -0.3187515544536461
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.6095767249964634,
-          "push": 0.0,
-          "lose": 0.3904232750035367,
-          "price": 0.689655,
-          "expected_return": 0.029974361273899297
-        },
-        "under": {
-          "win": 0.3904232750035367,
-          "push": 0.0,
-          "lose": 0.6095767249964634,
-          "price": 1.1,
-          "expected_return": -0.18011112249257305
+          "expected_return": -0.2794399297090913
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
         "validated": false,
-        "train_matches": 112,
-        "all_matches": 140,
-        "validation_matches": 22,
-        "validation_brier": 0.2353,
-        "baseline_brier": 0.2299,
+        "train_matches": 128,
+        "all_matches": 161,
+        "validation_matches": 33,
+        "validation_brier": 0.2409,
+        "baseline_brier": 0.2257,
         "window_days": 365,
         "cutoff": "2025-12-27",
-        "through": "2026-12-26"
+        "through": "2026-12-22"
       }
     },
     {
-      "fixture_key": "belgium|kvmechelen|zultewaregem|2026-12-27",
-      "competition": "belgium",
-      "home": "KV Mechelen",
-      "away": "Zulte-Waregem",
-      "kickoff": "2026-12-27T18:15:00",
-      "quote_ts": "2026-12-27T16:51:15.251839+00:00",
+      "fixture_key": "primeira|吉维森特|阿罗卡|2026-12-28",
+      "competition": "primeira",
+      "home": "吉维森特",
+      "away": "阿罗卡",
+      "kickoff": "2026-12-28T18:45:00",
+      "quote_ts": "2026-12-27T18:45:00+00:00",
       "quote": {
-        "handicap_line": 0.5,
-        "handicap_home": 0.571429,
-        "handicap_away": 1.25,
-        "total_line": 2.5,
-        "over": 0.833333,
-        "under": 0.909091
+        "handicap_line": -0.25,
+        "handicap_home": 0.82,
+        "handicap_away": 1.06,
+        "total_line": 2.25,
+        "over": 0.86,
+        "under": 1.0
       },
       "forecast": {
-        "home": 0.30181072923134666,
-        "draw": 0.18758705271882714,
-        "away": 0.5106022180498262,
-        "expected_home_goals": 1.4457898168242322,
-        "expected_away_goals": 1.9526437652578932
+        "home": 0.30672661839491483,
+        "draw": 0.39882450924877744,
+        "away": 0.29444887235630773,
+        "expected_home_goals": 0.7005734557575342,
+        "expected_away_goals": 0.6802650885961019
       },
       "handicap": {
-        "line": 0.5,
+        "line": -0.25,
         "home": {
-          "win": 0.48939778195017375,
-          "push": 0.0,
-          "lose": 0.5106022180498262,
-          "price": 0.571429,
-          "expected_return": -0.2309461329078204
+          "win": 0.30672661839491483,
+          "push": 0.19941225462438872,
+          "lose": 0.4938611269806965,
+          "price": 0.82,
+          "expected_return": -0.24234529989686637
         },
         "away": {
-          "win": 0.5106022180498262,
-          "push": 0.0,
-          "lose": 0.48939778195017375,
-          "price": 1.25,
-          "expected_return": 0.148854990612109
+          "win": 0.4938611269806965,
+          "push": 0.19941225462438872,
+          "lose": 0.30672661839491483,
+          "price": 1.06,
+          "expected_return": 0.21676617620462352
         }
       },
       "totals": {
-        "line": 2.5,
+        "line": 2.25,
         "over": {
-          "win": 0.659957477156716,
-          "push": 0.0,
-          "lose": 0.34004252284328407,
-          "price": 0.833333,
-          "expected_return": 0.20992182146815352
+          "win": 0.16189085918893584,
+          "push": 0.12297399699848739,
+          "lose": 0.7151351438125768,
+          "price": 0.86,
+          "expected_return": -0.575909004910092
         },
         "under": {
-          "win": 0.34004252284328407,
-          "push": 0.0,
-          "lose": 0.659957477156716,
-          "price": 0.909091,
-          "expected_return": -0.3508278800225921
+          "win": 0.7151351438125768,
+          "push": 0.12297399699848739,
+          "lose": 0.16189085918893584,
+          "price": 1.0,
+          "expected_return": 0.553244284623641
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
         "validated": false,
-        "train_matches": 112,
-        "all_matches": 140,
-        "validation_matches": 22,
-        "validation_brier": 0.2353,
-        "baseline_brier": 0.2299,
+        "train_matches": 128,
+        "all_matches": 161,
+        "validation_matches": 33,
+        "validation_brier": 0.2409,
+        "baseline_brier": 0.2257,
         "window_days": 365,
         "cutoff": "2025-12-27",
-        "through": "2026-12-26"
+        "through": "2026-12-22"
       }
     }
   ]

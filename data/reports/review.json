@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-27T16:52:28.687599+00:00",
-  "total_missed": 70,
+  "generated_at": "2026-12-27T19:18:21.888597+00:00",
+  "total_missed": 71,
   "days": [
+    {
+      "date": "2026-12-28",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "afc_cl",
+          "home": "利雅得胜利",
+          "away": "迪拜青年国民",
+          "kickoff": "2026-12-27T16:00:00",
+          "market": "totals",
+          "sport": "football",
+          "pick": "大球（3.5）",
+          "side": "over",
+          "line": 3.5,
+          "score": 66.0,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 2,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终总进球 3，相对盘口 3.5 偏小",
+            "当时无大小球水位，只靠盘口/近况猜方向，可靠性低，应改走方向"
+          ],
+          "note": "大球（3.5） · 最终 1-2（总进球 3），未打出",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "totals",
+                "side": "over",
+                "line": 3.5,
+                "score": 66,
+                "confidence": "watch",
+                "reason": "两队近期进攻端产出高且客队防守差，总进球预期偏高，大球水位降至0.9有资金支持，但让球大幅降盘存在冷门不确定性，只博总进球。"
+              },
+              "kimi": {
+                "market": "totals",
+                "side": "over",
+                "line": 3.5,
+                "score": 66,
+                "confidence": "watch",
+                "reason": "双方近况场均总进球分别达3.8和4.8，客队防守漏洞明显，大球水位由0.99降至0.90显示资金支持，但3.5线偏高仅作观察。"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 两队近期进攻端产出高且客队防守差，总进球预期偏高，大球水位降至0.9有资金支持，但让球大幅降盘存在冷门不确定性，只博总进球。",
+            "[kimi] 双方近况场均总进球分别达3.8和4.8，客队防守漏洞明显，大球水位由0.99降至0.90显示资金支持，但3.5线偏高仅作观察。",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "missed": 1,
