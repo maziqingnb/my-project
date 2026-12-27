@@ -358,5 +358,35 @@
     "total_line": 234.5,
     "over": 1.94,
     "under": 1.94
+  },
+  {
+    "fixture_key": "nba|sacramentokings|utahjazz|2026-12-27",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-27T23:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T23:55:46.210278+00:00",
+    "handicap_line": 11.5,
+    "handicap_home": 1.82,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|sacramentokings|utahjazz|2026-12-27",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Utah Jazz",
+    "kickoff": "2026-12-27T23:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T23:55:46.210278+00:00",
+    "handicap_line": 10.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.9,
+    "total_line": 250.5,
+    "over": 1.93,
+    "under": 1.92
   }
 ]
