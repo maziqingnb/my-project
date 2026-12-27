@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-27T14:39:28.681095+00:00",
+  "generated_at": "2026-12-27T15:49:39.753544+00:00",
   "matches": [
-    {
-      "fixture_key": "belgium|racinggenk|lommelsk|2026-12-27",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Racing Genk",
-      "away": "Lommel SK",
-      "kickoff": "2026-12-27T15:00:00"
-    },
-    {
-      "fixture_key": "primeira|圣克拉拉|阿马多拉|2026-12-27",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "圣克拉拉",
-      "away": "阿马多拉",
-      "kickoff": "2026-12-27T15:30:00"
-    },
     {
       "fixture_key": "afc_cl|利雅得胜利|迪拜青年国民|2026-12-27",
       "competition": "afc_cl",
@@ -1490,6 +1470,16 @@
       "home": "St Mirren",
       "away": "Aberdeen",
       "kickoff": "2027-01-03T14:30:00"
+    },
+    {
+      "fixture_key": "laliga2|cdiz|albacete|2027-01-03",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Cádiz",
+      "away": "Albacete",
+      "kickoff": "2027-01-03T15:15:00"
     }
   ]
 }

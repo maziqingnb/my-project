@@ -48,5 +48,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga2|cdiz|albacete|2027-01-03",
+    "competition": "laliga2",
+    "home": "Cádiz",
+    "away": "Albacete",
+    "kickoff": "2027-01-03T15:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
