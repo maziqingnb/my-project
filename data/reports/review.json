@@ -1,11 +1,60 @@
 {
-  "generated_at": "2026-12-27T20:55:56.144761+00:00",
-  "total_missed": 71,
+  "generated_at": "2026-12-27T20:58:01.197727+00:00",
+  "total_missed": 72,
   "days": [
     {
       "date": "2026-12-28",
-      "missed": 1,
+      "missed": 2,
       "items": [
+        {
+          "competition": "epl",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "kickoff": "2026-12-27T19:00:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "客队（让 1.25）",
+          "side": "away",
+          "line": 1.25,
+          "score": 59.0,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 1,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终 1-1，推荐侧相对盘口 -1.25 球（未打穿）"
+          ],
+          "note": "客队（让 1.25） · 最终 1-1（客队净胜 0），未打穿",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "handicap",
+                "side": "away",
+                "line": 1.25,
+                "score": 55,
+                "confidence": "watch",
+                "reason": "阿森纳客场让1.25且客水下降，主队升水，枪手近况与实力占优，可谨慎支持客队赢盘。"
+              },
+              "kimi": {
+                "market": "handicap",
+                "side": "away",
+                "line": 1.25,
+                "score": 63,
+                "confidence": "watch",
+                "reason": "阿森纳近5场不败且场均进2.2球，受让方水位由0.85升至1.01显示主队支持减弱，倾向客队让球方向但需防赢球输盘。"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 阿森纳客场让1.25且客水下降，主队升水，枪手近况与实力占优，可谨慎支持客队赢盘。",
+            "[kimi] 阿森纳近5场不败且场均进2.2球，受让方水位由0.85升至1.01显示主队支持减弱，倾向客队让球方向但需防赢球输盘。",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        },
         {
           "competition": "afc_cl",
           "home": "利雅得胜利",

@@ -268,5 +268,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|denvernuggets|indianapacers|2026-12-28",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Indiana Pacers",
+    "kickoff": "2026-12-28T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T20:57:51.774789+00:00",
+    "handicap_line": -12.0,
+    "handicap_home": 1.98,
+    "handicap_away": 1.92,
+    "total_line": 232.0,
+    "over": 1.95,
+    "under": 1.93
+  },
+  {
+    "fixture_key": "nba|denvernuggets|indianapacers|2026-12-28",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Indiana Pacers",
+    "kickoff": "2026-12-28T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T20:57:51.774789+00:00",
+    "handicap_line": -12.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|houstonrockets|oklahomacitythunder|2026-12-27",
-    "competition": "nba",
-    "home": "Houston Rockets",
-    "away": "Oklahoma City Thunder",
-    "kickoff": "2026-12-27T20:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
     "competition": "nba",
     "home": "Cleveland Cavaliers",

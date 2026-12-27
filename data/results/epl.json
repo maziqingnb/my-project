@@ -13,6 +13,17 @@
   {
     "competition": "epl",
     "cls": "league",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-27",
+    "handicap_line": 1.25,
+    "total_line": 3.0
+  },
+  {
+    "competition": "epl",
+    "cls": "league",
     "home": "Manchester United",
     "away": "Nottingham Forest",
     "home_goals": 2,

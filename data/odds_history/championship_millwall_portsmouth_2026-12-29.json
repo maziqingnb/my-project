@@ -223,5 +223,20 @@
     "total_line": 2.5,
     "over": 1.0,
     "under": 0.769231
+  },
+  {
+    "fixture_key": "championship|millwall|portsmouth|2026-12-29",
+    "competition": "championship",
+    "home": "Millwall",
+    "away": "Portsmouth",
+    "kickoff": "2026-12-29T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-27T20:57:13.900040+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.740741,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.769231
   }
 ]
