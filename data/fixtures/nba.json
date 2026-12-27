@@ -1,55 +1,5 @@
 [
   {
-    "key": "nba|clevelandcavaliers|washingtonwizards|2026-12-27",
-    "competition": "nba",
-    "home": "Cleveland Cavaliers",
-    "away": "Washington Wizards",
-    "kickoff": "2026-12-27T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|newyorkknicks|brooklynnets|2026-12-27",
-    "competition": "nba",
-    "home": "New York Knicks",
-    "away": "Brooklyn Nets",
-    "kickoff": "2026-12-27T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|miamiheat|charlottehornets|2026-12-27",
-    "competition": "nba",
-    "home": "Miami Heat",
-    "away": "Charlotte Hornets",
-    "kickoff": "2026-12-27T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|orlandomagic|milwaukeebucks|2026-12-27",
-    "competition": "nba",
-    "home": "Orlando Magic",
-    "away": "Milwaukee Bucks",
-    "kickoff": "2026-12-27T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|sacramentokings|utahjazz|2026-12-27",
-    "competition": "nba",
-    "home": "Sacramento Kings",
-    "away": "Utah Jazz",
-    "kickoff": "2026-12-27T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|detroitpistons|portlandtrailblazers|2026-12-28",
     "competition": "nba",
     "home": "Detroit Pistons",
@@ -545,6 +495,36 @@
     "home": "Portland Trail Blazers",
     "away": "Boston Celtics",
     "kickoff": "2027-01-03T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|denvernuggets|detroitpistons|2027-01-03",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Detroit Pistons",
+    "kickoff": "2027-01-03T22:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|milwaukeebucks|charlottehornets|2027-01-03",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Charlotte Hornets",
+    "kickoff": "2027-01-03T22:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|orlandomagic|memphisgrizzlies|2027-01-03",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2027-01-03T23:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

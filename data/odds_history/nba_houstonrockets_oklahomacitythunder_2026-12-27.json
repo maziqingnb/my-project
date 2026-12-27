@@ -418,5 +418,35 @@
     "total_line": 224.5,
     "over": 1.93,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|houstonrockets|oklahomacitythunder|2026-12-27",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-27T20:41:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T23:03:03.125027+00:00",
+    "handicap_line": 17.5,
+    "handicap_home": 1.3,
+    "handicap_away": 3.3,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|houstonrockets|oklahomacitythunder|2026-12-27",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2026-12-27T20:41:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T23:03:03.125027+00:00",
+    "handicap_line": 10.0,
+    "handicap_home": 1.92,
+    "handicap_away": 1.9,
+    "total_line": 217.5,
+    "over": 1.98,
+    "under": 1.83
   }
 ]
