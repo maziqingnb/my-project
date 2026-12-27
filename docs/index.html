@@ -8,7 +8,7 @@
 <title>足球水位分析看板</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230b423d'/%3E%3Cpath d='M6 22H13L18 12L23 29L28 19H34' stroke='%23beff89' fill='none' stroke-width='3'/%3E%3C/svg%3E">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('board.theme')||'auto'}catch{}</script>
-<link rel="stylesheet" href="./board.css?v=9fbb60780348">
+<link rel="stylesheet" href="./board.css?v=8f650ffa99bb">
 
 </head>
 <body>
@@ -28,6 +28,7 @@
 </main>
 <footer class="wrap"><span>所有时间均为北京时间（UTC+8）</span><span>数据仅供研究参考，历史表现不代表未来结果。</span></footer>
 <script src="./daily.js?v=1b439a213ed7"></script>
+<script src="./strong.js?v=b669556136f8"></script>
 <script src="./scores.js?v=5017ad67a5f1"></script>
 <script>
 "use strict";
@@ -40,6 +41,7 @@ const safe = (value) =>
   );
 const array = (x) => (Array.isArray(x) ? x : []);
 const glyphs = {
+  star: "M12 2l3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1z",
   home: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z",
   calendar:
     "M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M7 3v4M17 3v4M3 10h18M7 14h2m4 0h3m-9 3h2",
@@ -130,6 +132,7 @@ const COMP = {
 };
 const nav = {
   rec: ["home", "推荐看板", "综合推荐"],
+  strong: ["star", "强推", "最终强推"],
   schedule: ["calendar", "赛程", "赛事日历"],
   team: ["chart", "球队分析", "球队分析"],
   bball: ["basketball", "篮球", "篮球推荐"],
@@ -265,6 +268,11 @@ const sports = (all = true) =>
     view().sport,
   );
 function toolbar() {
+  if (tab === "strong") {
+    $("toolbar").replaceChildren();
+    delete $("toolbar").dataset.markup;
+    return;
+  }
   const v = view(),
     rec = tab === "rec",
     hist = tab === "history",
@@ -277,7 +285,7 @@ function toolbar() {
   const search = `<label class="field">${icon("search")}<input id="search" autocomplete="off" type="search" aria-label="搜索球队或赛事" placeholder="${tab === "team" ? "搜索中英文队名" : "搜索球队或赛事"}" value="${safe(v.q)}"></label>`;
   const leagues = `<select data-filter="league" aria-label="联赛和杯赛"><option value="">全部赛事</option>${leagueOptions(rows)}</select>`;
   const markets = `<select data-filter="market" aria-label="盘口"><option value="">全部盘口</option><option value="handicap" ${v.market === "handicap" ? "selected" : ""}>亚盘 / 让分</option><option value="totals" ${v.market === "totals" ? "selected" : ""}>大小球 / 总分</option></select>`;
-  const grades = `<select data-filter="grade" aria-label="推荐分类"><option value="">全部推荐分类</option><option value="strong" ${v.grade === "strong" ? "selected" : ""}>只看原始强推</option><option value="consensus" ${v.grade === "consensus" ? "selected" : ""}>只看综合推荐</option><option value="watch" ${v.grade === "watch" ? "selected" : ""}>关注与观望</option></select>`;
+  const grades = `<select data-filter="grade" aria-label="推荐分类"><option value="">全部推荐分类</option><option value="strong" ${v.grade === "strong" ? "selected" : ""}>仅原始信号（非最终）</option><option value="consensus" ${v.grade === "consensus" ? "selected" : ""}>只看综合推荐</option><option value="watch" ${v.grade === "watch" ? "selected" : ""}>关注与观望</option></select>`;
   const dates = sch ? [...new Set(upcoming(rows).map((m) => dateOf(m.kickoff)))] : [];
   const daySelect = `<select data-filter="day" aria-label="比赛日期"><option value="">全部日期</option>${dates.map((day) => `<option ${v.day === day ? "selected" : ""} value="${day}">${day.slice(5).replace("-", "/")}</option>`).join("")}</select>`;
   let fields = search;
@@ -488,18 +496,18 @@ function pickBody(r) {
 }
 // Keep live changes out of the filters and open analysis panels.
 const liveSource = window.ScoreStream?.create({fetcher:window.fetch.bind(window),notify:drawScores});
-const liveTab = () => ['rec','bball','schedule'].includes(tab);
+const liveTab = () => ['rec','strong','bball','schedule'].includes(tab);
 const clockText = t => beijing(t).slice(11,19);
 function liveTick(force=false){
   if(document.hidden || !liveTab()) {liveSource?.pause();return;}
-  liveSource?.update({football:tab==='rec'||(tab==='schedule'&&view().sport!=='basketball'),
+  liveSource?.update({football:tab==='rec'||tab==='strong'||(tab==='schedule'&&view().sport!=='basketball'),
     basketball:tab==='bball'||(tab==='schedule'&&view().sport!=='football'),
     schedule:data.schedule?.matches,picks:data.latest?.recommendations,snapshot:data.live},force);
   drawScores();
 }
 function drawScores(){
   const box=$('live-panel');
-  if(!liveTab()){box.hidden=true;return;}
+  if(!liveTab() || tab==='strong'){box.hidden=true;return;}
   box.hidden=false;
   const now=Date.now();
   const fallback=(now-ts(data.live?.generated_at)<300000?array(data.live?.matches):[]).map(m=>({...m,source:'看板快照',seen:ts(data.live?.generated_at),phase:'快照',old:true}));
@@ -543,12 +551,12 @@ function dailySpotlight() {
   if (!matchesFilters(m)) return "";
   const price = m.water.map(v=>v.toFixed(2));
   const labels = m.market === "totals" ? ["大球", "小球"] : ["主队", "客队"];
-  const stage = m.strong ? "原始强推达标" : "每日候选（非强推）";
+  const stage = m.strong ? "原始评级 · 强推" : "每日候选（非强推）";
   const simulation = m.model
     ? `${m.model.method} v${m.model.version} · 模型结算占比：赢 ${Math.round(m.model.win*100)}% / 走 ${Math.round(m.model.push*100)}% / 输 ${Math.round(m.model.lose*100)}% · 单位期望收益 ${m.model.expected_return>0?'+':''}${(m.model.expected_return*100).toFixed(1)}% · 留出样本 Brier ${Number(m.model.brier).toFixed(3)} vs 联赛基线 ${Number(m.model.baseline).toFixed(3)}（${m.model.samples}场）${m.model.validated?' · 仅作排序参考，非盘口胜率校准':' · 未胜过基线，不参与排名'}。不修改原评级。`
     : 'Penaltyblog：当前盘口快照或盘口线不一致，暂未匹配到模型概率。';
   const rating = m.confidence === "strong" ? "强推" : "可关注";
-  const note = m.strong ? "原始强推已达标" : !m.fresh ? "水位为历史快照，等待更新" : m.ko-Date.now()>21600000 ? "赛前预览，暂未进入 6 小时推荐窗口" : "仅供关注，不计入强推统计";
+  const note = m.strong ? "最终结论请看强推页" : !m.fresh ? "水位为历史快照，等待更新" : m.ko-Date.now()>21600000 ? "赛前预览，暂未进入 6 小时推荐窗口" : "仅供关注，不计入强推统计";
   const source = m.official ? "原推荐" : "规则";
   const action=`<button class="link" data-action="fixture" data-team="${safe(m.home)}">球队分析 ${icon('right')}</button>`;
   return `<section class="panel pad daily" id="daily" aria-label="每日首选" data-leader="${safe(m.fixture_key)}">
@@ -583,6 +591,34 @@ function dailyArchive(history=false) {
   const heading = history?'每日首选记录 · 近 30 天':(days[0].date===today?'今日上榜记录':'最近上榜记录');
   return `<section class="panel pad frozen-panel">${details('daily-record-'+(history?'history':'rec'),heading,body+(history?'':link('history','查看近 30 天记录')))}</section>`;
 }
+// Deliberately one list: no daily candidates, raw signals, watchlist or archive here.
+function finalRows() {
+  if (!window.FinalFootball || !data.joint || !data.latest || !data.live ||
+      ["joint", "latest", "live"].some(name => failures.has(name))) return [];
+  return window.FinalFootball.select(data, Date.now(), liveSource?.read().rows);
+}
+function strongCard({row: r, price, at, expires, ko}) {
+  const token = r.rule.side;
+  const chosen = token === "home" ? team(r.home) : token === "away" ? team(r.away) : "";
+  const line = token === "away" ? -r.rule.line : r.rule.line;
+  const direction = chosen ? `${chosen} ${line===0?"平手":(line>0?"+":"")+line}` : `${token==="over"?"大":"小"} ${line} 球`;
+  return `<article class="strong-item" data-final-id="${safe(r.fixture_key)}">
+    <div class="strong-ko"><span>${safe(comp(r))} · ${dayLabel(ko)}</span><b class="num">${hm(ko)}</b></div>
+    <div class="strong-name">${vs(r)}<div class="row">${tag("最终强推", "good")}${quoteTag(r.quote)}<span class="muted">${market(r)}</span></div></div>
+    <div class="strong-line"><strong>${safe(direction)}</strong><span>港赔水位 ${price.toFixed(2)}</span></div>
+    <div class="strong-book"><span>${safe(bookmakerName(r.quote.bookmaker))} · ${when(at)} 快照</span><span>${when(expires)} 前有效</span></div>
+  </article>`;
+}
+function strongPage() {
+  const missing = !window.FinalFootball || required().some(n => failures.has(n));
+  const loading = !missing && required().some(n=>!data[n]);
+  if (missing || loading) return `<div class="panel">${blank(loading ? "正在核对最新盘口…" : "暂时无法核对强推", loading ? "" : "请稍后刷新。未核对的场次不会显示。")}</div>`;
+  const rows = finalRows();
+  return `<section id="final-list" class="panel" aria-label="最终强推名单">
+    <div class="strong-head"><b>${icon("star")} 赛前强推 ${tag(`${rows.length} 场`, "good")}</b><span>规则与 AI 同向 · 同一线位 · 北京时间</span></div>
+    ${rows.length ? rows.map(strongCard).join("") : blank("暂无符合条件的强推", "通过综合复核且盘口有效的比赛会自动显示在这里。")}
+  </section>`;
+}
 function board(ball = false) {
   const v = view(),
     active = v.q || v.league || v.market || (!ball && v.grade);
@@ -608,10 +644,10 @@ function board(ball = false) {
         `<a class="btn" style="width:fit-content" href="#schedule">查看赛程 ${icon("right")}</a>`,
       );
   const next =
-    first && !active && !strong.length
+    first && !active && (!ball || !strong.length)
       ? `<article class="panel match">${stadium(first)}<div class="pad no-match"><h3>下一场${ball ? "篮球" : "足球"}赛事</h3><div class="muted">${ts(first.kickoff) - Date.now() > 21600000 ? "尚未进入赛前 6 小时分析窗口。" : "暂无有效推荐，请以最新报告为准。"}</div></div></article>`
       : "";
-  const original = `<section class="panel pad">${title("list", ball ? "篮球强推" : "原始强推", tag(strong.length + " 场"))}${
+  const original = `<section class="panel pad">${title("list", ball ? "篮球强推" : "原始信号（非最终名单）", tag(strong.length + " 场"))}${
     strong.length
       ? ball
         ? rows(false)
@@ -626,11 +662,13 @@ function board(ball = false) {
   const reviewer = ball ? "" : auditLine(data.joint?.reviewer);
   const daily = ball || grade ? "" : dailySpotlight();
   const legend = ball ? "" : `<section class="panel pad market-legend" aria-label="盘口与推荐说明">
+    <div class="spread final-link"><b>${icon('star')} 最终强推</b>${link('strong','查看强推名单')}</div>
     <p>${tag("主盘（来源）", "blue")} ${tag("备选盘", "blue")} <span>指同一机构的报价口径；未确认类型则只标「采集盘口」。</span></p>
     <p>${assessmentTag("原始", "strong")} ${assessmentTag("综合", "recommend", "推荐")} ${assessmentTag("综合", "pass")} <span>指分析等级，不等于主盘。只对卡片写明的机构、市场与线位有效。</span></p>
   </section>`;
   const hasLeader = daily.includes('data-leader=');
-  return `<div class="grid"><div class="stack">${legend}${strong.length ? original : ""}${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${!strong.length && !cards && !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "查看足球分析工具与历史回测")}</div>`}</aside></div>`;
+  const showOriginal = (ball || grade === "strong") && strong.length > 0;
+  return `<div class="grid"><div class="stack">${legend}${showOriginal ? original : ""}${daily}${reviewer}${ball || active ? "" : dailyArchive()}${!ball && cards ? `<div class="stack">${cards}</div>` : hasLeader ? "" : next}${!showOriginal && !cards && !next && !daily ? `<div class="panel pad">${empty}</div>` : ""}</div><aside class="stack aside">${performance(ball ? data.history?.stats : data.latest?.stats, ball)}${nextGames(ball)}${ball ? "" : `<div class="panel pad">${link("history/stats", "查看足球分析工具与历史回测")}</div>`}</aside></div>`;
 }
 function schedule() {
   const v = view();
@@ -787,6 +825,8 @@ const sources = {
 };
 function required() {
   switch (tab) {
+    case "strong":
+      return ["joint", "latest", "live"];
     case "history":
       return sub === "review" ? ["review"] : sub === "records" ? ["history", "daily"] : ["history", "plugin_report"];
     case "team":
@@ -864,7 +904,7 @@ function stamp() {
   const old = timestamp > 0 && Date.now() - timestamp > 90 * 60000;
   el.className = "muted stamp" + (old || failures.has(name) ? " stale" : "");
   el.textContent = timestamp
-    ? `${liveTab()?"报告":"北京"} ${when(timestamp)} ${old && tab === "rec" ? "· 等待新报告" : "更新"}`
+    ? `${liveTab()?"报告":"北京"} ${when(timestamp)} ${old && (tab === "rec" || tab === "strong") ? "· 等待新报告" : "更新"}`
     : failures.has(name)
       ? "数据暂不可用"
       : "同步中…";
@@ -883,7 +923,7 @@ function paint(updateToolbar = true) {
     $("main").innerHTML = '<div class="panel empty">正在加载' + sources[names[0]] + "…</div>";
     return;
   }
-  const makers = { rec: () => board(), bball: () => board(true), schedule, history: historyView, team: teams };
+  const makers = { strong: strongPage, rec: () => board(), bball: () => board(true), schedule, history: historyView, team: teams };
   const archive = tab === "history" && sub === "records" && view().sport === "football" ? dailyArchive(true) : "";
   $("main").innerHTML = archive ? `<div class="stack">${archive}${makers[tab]()}</div>` : makers[tab]();
   document.querySelectorAll("#main details[data-key]").forEach((el) => {
@@ -891,7 +931,8 @@ function paint(updateToolbar = true) {
   });
   const now = Date.now();
   const events =
-    tab === "rec" ? array(data.joint?.matches).flatMap((x) => [ts(x.expires_at), ts(x.kickoff)]) : [];
+    ["rec", "strong"].includes(tab) ? array(data.joint?.matches).flatMap((x) =>
+      [ts(x.expires_at), ts(x.kickoff), ts(x.kickoff) - 6*3600000, ts(x.quote?.last_at)+90*60000]) : [];
   if (["rec", "schedule", "bball"].includes(tab))
     events.push(...array(data.schedule?.matches).map((x) => ts(x.kickoff)));
   if (tab === "rec" || tab === "history") for (const day of array(data.daily?.days)) {
@@ -1018,6 +1059,11 @@ function tick() {
   });
   stamp();
   liveTick();
+  if (tab === "strong" && $("final-list")) {
+    const ids = [...document.querySelectorAll("[data-final-id]")].map(el=>el.dataset.finalId);
+    const rows = finalRows();
+    if (ids.length !== rows.length || rows.some((m, i)=>ids[i] !== m.row.fixture_key)) paint(false);
+  }
   const currentLeader = $('daily')?.dataset.leader;
   if(tab==='rec' && currentLeader && liveSource?.read().rows.some(m=>m.fixture_key===currentLeader))paint(false);
   // A delayed feed must not block the other polls or rebuild the whole page every second.
@@ -1025,7 +1071,7 @@ function tick() {
     if(requests.has(n)||Date.now()<(nextCheck[n]||0)) continue;
     fetchFeed(n,false).then(changed=>{
       if(!changed||document.hidden||!required().includes(n))return;
-      if(n==='live'&&!failures.has(n)&&!$('notice').textContent){
+      if(n==='live'&&tab!=='strong'&&!failures.has(n)&&!$('notice').textContent){
         liveTick();
         if(tab==='rec' && array(data.live?.matches).some(m=>m.fixture_key && m.fixture_key===$('daily')?.dataset.leader))paint(false);
       }else paint();
