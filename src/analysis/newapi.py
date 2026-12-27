@@ -11,7 +11,7 @@ import time
 import requests
 
 from .llm import (SYSTEM_PROMPT, _build_user_prompt, _collect_matches,
-                  _extract_json, _merge)
+                  _extract_json, _merge, quoted_line)
 
 ENDPOINT = "https://api.ddaigpt.cn/v1/chat/completions"
 REVIEW_PROMPT = SYSTEM_PROMPT + """
@@ -28,7 +28,7 @@ def _answers(text, matches):
         items = [items]
     if not isinstance(items, list):
         return {}, {}
-    fixtures = {m["ctx"]["fixture"]: m["snaps"][-1] for m in matches}
+    fixtures = {m["ctx"]["fixture"]: m for m in matches}
     answers, passes, seen = {}, {}, set()
     for item in items:
         if not isinstance(item, dict):
@@ -48,9 +48,9 @@ def _answers(text, matches):
             passes[fk] = reason
             continue
         if market == "handicap" and side in ("home", "away"):
-            expected = fixtures[fk].handicap_line
+            expected = quoted_line(fixtures[fk], "handicap")
         elif market == "totals" and side in ("over", "under"):
-            expected = fixtures[fk].total_line
+            expected = quoted_line(fixtures[fk], "totals")
         else:
             continue
         line, score = item.get("line"), item.get("score")

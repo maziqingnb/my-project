@@ -19,6 +19,7 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from math import isfinite
 from typing import Optional
 
 import requests
@@ -240,6 +241,7 @@ SYSTEM_PROMPT = """你是资深体育盘口分析师，熟悉亚盘（让球）�
 - totals 的 line 是总进球线（正数）；side=over 看大球、under 看小球。
 - confidence 只在方向很明确时给 "strong"，否则 "watch"；score 越高代表信心越足（0-100）。
 - 宁缺毋滥：市场高效的场次（盘口水位无明显变动、近况交手样本太少）优先 pass。
+- 必须使用对应市场的 line_last 原值，不得换成其他盘口。
 - 每个 fixture 至多输出一个对象。"""
 
 
@@ -318,6 +320,13 @@ def _num(x, default=0.0):
         return default
 
 
+def quoted_line(match, market):
+    selected = F.market_snaps(match["snaps"], market)
+    if not selected:
+        return None
+    return getattr(selected[-1], F.MARKET_FIELDS[market][0])
+
+
 def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
            votes: dict, n_models: int) -> list[Recommendation]:
     """按共识规则把多个模型的投票合并成标准 Recommendation。"""
@@ -332,12 +341,22 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
         comp, snaps = m["comp"], m["snaps"]
         sport = getattr(comp, "sport", "football")
 
-        # 多数票：按 (market, side) 分组，取票数最多的方向
+        # No inferred or rounded line: the vote must name the exact quote it evaluated.
         by_key: dict[tuple, list] = {}
+        seen = set()
         for name, p in vs:
-            by_key.setdefault((p.get("market"), p.get("side")), []).append((name, p))
+            market, side, line = p.get("market"), p.get("side"), p.get("line")
+            sides = {"totals": ("over", "under"), "handicap": ("home", "away")}
+            if (name in seen or side not in sides.get(market, ()) or type(line) not in (int, float)
+                    or not isfinite(line) or line != quoted_line(m, market)):
+                continue
+            seen.add(name)
+            by_key.setdefault((market, side, line), []).append((name, p))
+        if not by_key:
+            continue
         best_key, best_votes = max(by_key.items(), key=lambda kv: len(kv[1]))
-        market, side = best_key
+        market, side, line = best_key
+        snaps = F.market_snaps(snaps, market)
         n_agree = len(best_votes)
 
         # 共识优先：两个模型同方向即「强推」——两个独立模型指向同一方向本身是最强信号
@@ -349,14 +368,9 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
             all_strong = all(p.get("confidence") == "strong" for _, p in best_votes)
             confidence = "strong" if all_strong else "watch"
 
-        # 分数取均值、line 取最高分那一票的值（共识时各票 line 应一致）
+        # 分数取均值；线位已与所引盘口核对。
         scores = [_num(p.get("score"), 50) for _, p in best_votes]
         score = round(sum(scores) / len(scores), 1)
-        top = max(best_votes, key=lambda np: _num(np[1].get("score"), 0))[1]
-        line = _num(top.get("line"),
-                    (snaps[-1].handicap_line if market == "handicap"
-                     else snaps[-1].total_line) or 0.0)
-
         reasons = []
         for name, p in best_votes:
             r = (p.get("reason") or "").strip()
@@ -370,7 +384,7 @@ def _merge(cfg: dict, llm_cfg: dict, matches: list[dict],
             reasons.append("单模型判断")
 
         history = [
-            {"ts": s.ts, "handicap_line": s.handicap_line,
+            {"ts": s.ts, "bookmaker": s.bookmaker, "handicap_line": s.handicap_line,
              "handicap_home": s.handicap_home, "handicap_away": s.handicap_away,
              "total_line": s.total_line, "over": s.over, "under": s.under}
             for s in sorted(snaps, key=lambda x: x.ts)

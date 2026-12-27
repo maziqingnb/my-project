@@ -5,6 +5,7 @@ from math import isfinite
 
 from .. import config as C
 from ..storage import write_json
+from .features import market_snaps
 
 MARKETS = {
     "handicap": ("handicap_line", "handicap_home", "handicap_away"),
@@ -26,13 +27,11 @@ def _valid_number(value):
 
 
 def _quote_history(snaps, market, now):
-    """Compare the newest credible quote with an earlier quote from the same book."""
+    """Compare snapshots of the same market and provider as the analysis."""
     fields = MARKETS[market]
-    series = []
-    for snap in snaps:
-        timestamp = _ts(snap.ts)
-        if timestamp and timestamp <= now:
-            series.append((timestamp, snap, tuple(getattr(snap, f) for f in fields)))
+    available = [s for s in snaps if (ts := _ts(s.ts)) and ts <= now]
+    series = [(_ts(s.ts), s, tuple(getattr(s, f) for f in fields))
+              for s in market_snaps(available, market)]
     if not series:
         return None
     series.sort(key=lambda item: item[0])
@@ -46,7 +45,7 @@ def _quote_history(snaps, market, now):
     first = next((item for item in series if item[0] < last_ts
                   and item[1].bookmaker == last.bookmaker and complete(item[2])), None)
     if not first:
-        return None
+        first = series[-1]  # A single observation is not an opening line.
     return {"bookmaker": last.bookmaker, "first_at": first[0].isoformat(),
             "last_at": last_ts.isoformat(), "first": first[2], "last": current}
 
@@ -155,6 +154,8 @@ def build_joint_report(cfg, rules, reviews, odds_by_comp, now=None):
             continue
         quote = (_quote_history(snapshots.get(key, []), base.market, now)
                  if base.market in MARKETS else None)
+        quotes = {market: value for market in MARKETS
+                  if (value := _quote_history(snapshots.get(key, []), market, now))}
         expires = min(ko, _ts(quote["last_at"]) + freshness) if quote else now
         status, pick = "pass", None
         if not rule or not ai:
@@ -164,8 +165,8 @@ def build_joint_report(cfg, rules, reviews, odds_by_comp, now=None):
             detail = "原推荐与 AI 的市场、方向或开赛时间不一致。"
         elif ai.signals.get("review_disagreement"):
             detail = ai.signals["review_disagreement_detail"]
-        elif not quote or expires <= now:
-            detail = "缺少同一机构的初盘和最新双边水位，或水位快照已过期。"
+        elif not quote or quote["first_at"] == quote["last_at"] or expires <= now:
+            detail = "缺少同一机构的双边水位对照，或水位快照已过期。"
         elif not (_valid_number(rule.line) and _valid_number(ai.line)
                   and rule.line == ai.line == quote["last"][0]):
             detail = "原推荐、AI 或最新盘口的线位不一致。"
@@ -189,7 +190,7 @@ def build_joint_report(cfg, rules, reviews, odds_by_comp, now=None):
         items.append({"fixture_key": key[1], "competition_name": comp.name,
                       "market": base.market, "home": base.home, "away": base.away,
                       "kickoff": ko.isoformat(), "rule": _view(rule), "ai": _view(ai),
-                      "quote": quote, "status": status, "pick": pick, "reason": detail,
+                      "quote": quote, "quotes": quotes, "status": status, "pick": pick, "reason": detail,
                       "expires_at": expires.isoformat()})
     items.sort(key=lambda row: (row["status"] != "recommend", row["kickoff"], row["fixture_key"]))
     return {"generated_at": now.isoformat(), "matches": items}

@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 from typing import Optional
+from math import isfinite
 
 from ..models import OddsSnapshot, Result, norm_team
 
@@ -31,6 +32,25 @@ def _primary_snaps(snaps: list) -> list:
     if "pinnacle" in by_book:
         return sorted(by_book["pinnacle"], key=lambda s: s.ts)
     return sorted(max(by_book.values(), key=len), key=lambda s: s.ts)
+
+
+MARKET_FIELDS = {
+    "handicap": ("handicap_line", "handicap_home", "handicap_away"),
+    "totals": ("total_line", "over", "under"),
+}
+
+
+def market_snaps(snaps, market):
+    """One provider and one complete pair of prices, for this market only."""
+    fields = MARKET_FIELDS.get(market)
+    if fields is None:
+        return []
+    ready = []
+    for snap in snaps:
+        line, left, right = (getattr(snap, f) for f in fields)
+        if all(type(v) in (int, float) and isfinite(v) for v in (line, left, right)) and left > 0 and right > 0:
+            ready.append(snap)
+    return _primary_snaps(ready)
 
 
 # ---------------------------------------------------------------- 历史战绩
@@ -178,7 +198,7 @@ def handicap_signals(snaps: list[OddsSnapshot]) -> Optional[dict]:
     避免「升盘 0.25」和「升盘 1.0」被当成同样强。line_signal / water_signal 同号
     （正=主队被看好）时彼此印证；异号则 conflict=True。
     """
-    h = [s for s in _primary_snaps(snaps) if s.handicap_line is not None]
+    h = market_snaps(snaps, "handicap")
     if not h:
         return None
     first, last = h[0], h[-1]
@@ -219,7 +239,7 @@ def totals_signals(snaps: list[OddsSnapshot]) -> Optional[dict]:
     水位变化对大小球尤其噪声大（复盘里多次「大球降水→反而小球」），
     因此这里额外返回 conflict（盘口方向与水位方向背离）供推荐层降权/改走方向。
     """
-    t = [s for s in _primary_snaps(snaps) if s.total_line is not None]
+    t = market_snaps(snaps, "totals")
     if not t:
         return None
     first, last = t[0], t[-1]
