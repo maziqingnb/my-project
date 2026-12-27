@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:18:29.308751+00:00",
+  "generated_at": "2026-12-27T19:54:29.963970+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,14 +10,14 @@
       "home": "马里迪莫",
       "away": "布拉加",
       "kickoff": "2026-12-28T18:00:00",
-      "quote_ts": "2026-12-27T18:00:00+00:00",
+      "quote_ts": "2026-12-27T19:54:11.035121+00:00",
       "quote": {
         "handicap_line": 0.75,
-        "handicap_home": 0.97,
-        "handicap_away": 0.91,
+        "handicap_home": 0.89,
+        "handicap_away": 0.99,
         "total_line": 2.5,
-        "over": 0.98,
-        "under": 0.88
+        "over": 0.87,
+        "under": 0.99
       },
       "forecast": {
         "home": 0.15032220529856397,
@@ -32,15 +32,15 @@
           "win": 0.3518530927929198,
           "push": 0.11389602521381569,
           "lose": 0.5342508819932644,
-          "price": 0.97,
-          "expected_return": -0.1929533819841322
+          "price": 0.89,
+          "expected_return": -0.22110162940756578
         },
         "away": {
           "win": 0.5342508819932644,
           "push": 0.11389602521381569,
           "lose": 0.3518530927929198,
-          "price": 0.91,
-          "expected_return": 0.1343152098209508
+          "price": 0.99,
+          "expected_return": 0.1770552803804119
         }
       },
       "totals": {
@@ -49,15 +49,15 @@
           "win": 0.616723366866538,
           "push": 0.0,
           "lose": 0.38327663313346205,
-          "price": 0.98,
-          "expected_return": 0.2211122663957451
+          "price": 0.87,
+          "expected_return": 0.15327269604042593
         },
         "under": {
           "win": 0.38327663313346205,
           "push": 0.0,
           "lose": 0.616723366866538,
-          "price": 0.88,
-          "expected_return": -0.2794399297090913
+          "price": 0.99,
+          "expected_return": -0.2372795000644105
         }
       },
       "audit": {
@@ -80,7 +80,7 @@
       "home": "吉维森特",
       "away": "阿罗卡",
       "kickoff": "2026-12-28T18:45:00",
-      "quote_ts": "2026-12-27T18:45:00+00:00",
+      "quote_ts": "2026-12-27T19:54:11.381918+00:00",
       "quote": {
         "handicap_line": -0.25,
         "handicap_home": 0.82,

@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-27T16:51:31.108603+00:00",
+  "generated_at": "2026-12-27T19:48:45.907408+00:00",
   "matches": [
-    {
-      "fixture_key": "belgium|kaagent|antwerp|2026-12-27",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "KAA Gent",
-      "away": "Antwerp",
-      "kickoff": "2026-12-27T17:30:00"
-    },
-    {
-      "fixture_key": "belgium|kvmechelen|zultewaregem|2026-12-27",
-      "competition": "belgium",
-      "competition_name": "比利时甲级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "KV Mechelen",
-      "away": "Zulte-Waregem",
-      "kickoff": "2026-12-27T18:15:00"
-    },
     {
       "fixture_key": "nba|houstonrockets|oklahomacitythunder|2026-12-27",
       "competition": "nba",
@@ -1589,6 +1569,26 @@
       "sport": "football",
       "home": "Racing Santander",
       "away": "Athletic Bilbao",
+      "kickoff": "2027-01-03T17:30:00"
+    },
+    {
+      "fixture_key": "laliga2|laspalmas|tenerife|2027-01-03",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Las Palmas",
+      "away": "Tenerife",
+      "kickoff": "2027-01-03T17:30:00"
+    },
+    {
+      "fixture_key": "laliga2|realoviedo|castelln|2027-01-03",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Real Oviedo",
+      "away": "Castellón",
       "kickoff": "2027-01-03T17:30:00"
     },
     {

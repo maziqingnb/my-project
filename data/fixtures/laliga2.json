@@ -58,5 +58,25 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga2|laspalmas|tenerife|2027-01-03",
+    "competition": "laliga2",
+    "home": "Las Palmas",
+    "away": "Tenerife",
+    "kickoff": "2027-01-03T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "laliga2|realoviedo|castelln|2027-01-03",
+    "competition": "laliga2",
+    "home": "Real Oviedo",
+    "away": "Castellón",
+    "kickoff": "2027-01-03T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
