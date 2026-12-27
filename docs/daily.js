@@ -18,7 +18,7 @@
     if (!at || at > now || now - at >= 24 * hour) return null;
     const water = pair.map((k) => latest[k]);
     if (!water.every((x) => Number.isFinite(x) && x > 0)) return null;
-    return { at, water };
+    return { at, water, bookmaker: latest.bookmaker || null, line_type: latest.line_type || null };
   }
   function modelEstimate(record, pick, quote, at) {
     if (!record?.audit || !quote || Math.abs(time(record.quote_ts) - at) > 2000) return null;
