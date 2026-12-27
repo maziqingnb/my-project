@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-26T18:21:37.563Z",
+  "generated_at": "2026-12-27T16:29:08.637Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "first": {
+        "fixture_key": "epl|crystalpalace|arsenal|2026-12-27",
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "kickoff": "2026-12-27T19:00:00",
+        "competition": "epl",
+        "competition_name": "英格兰超级联赛",
+        "market": "totals",
+        "side": "over",
+        "pick": "大球（3）",
+        "score": 73.5,
+        "confidence": "strong",
+        "water": [
+          1.04,
+          0.85
+        ],
+        "quote_at": "2026-12-27T15:50:32.496Z",
+        "strong": false,
+        "review": "综合复核观望",
+        "official": true,
+        "fresh": true,
+        "published_at": "2026-12-27T16:29:08.637Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-27",
       "first": {

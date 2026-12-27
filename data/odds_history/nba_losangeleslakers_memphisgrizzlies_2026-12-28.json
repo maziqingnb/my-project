@@ -103,5 +103,35 @@
     "total_line": 221.5,
     "over": 1.98,
     "under": 1.9
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|memphisgrizzlies|2026-12-28",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-28T02:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-27T16:28:42.281199+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|memphisgrizzlies|2026-12-28",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Memphis Grizzlies",
+    "kickoff": "2026-12-28T02:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-27T16:28:42.281199+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.93,
+    "total_line": 221.5,
+    "over": 1.98,
+    "under": 1.9
   }
 ]
