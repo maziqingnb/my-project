@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:35:35.041370+00:00",
+  "generated_at": "2026-12-28T07:44:12.833534+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,11 +10,11 @@
       "home": "马里迪莫",
       "away": "布拉加",
       "kickoff": "2026-12-28T18:00:00",
-      "quote_ts": "2026-12-28T06:35:05.895972+00:00",
+      "quote_ts": "2026-12-28T07:43:43.994450+00:00",
       "quote": {
         "handicap_line": 0.75,
-        "handicap_home": 1.01,
-        "handicap_away": 0.88,
+        "handicap_home": 1.03,
+        "handicap_away": 0.86,
         "total_line": 2.5,
         "over": 0.84,
         "under": 1.02
@@ -32,15 +32,15 @@
           "win": 0.3609938487574853,
           "push": 0.11531131637464842,
           "lose": 0.5236948348678663,
-          "price": 1.01,
-          "expected_return": -0.15909104762280613
+          "price": 1.03,
+          "expected_return": -0.15187117064765643
         },
         "away": {
           "win": 0.5236948348678663,
           "push": 0.11531131637464842,
           "lose": 0.3609938487574853,
-          "price": 0.88,
-          "expected_return": 0.09985760592623705
+          "price": 0.86,
+          "expected_return": 0.08938370922887967
         }
       },
       "totals": {
@@ -80,7 +80,7 @@
       "home": "吉维森特",
       "away": "阿罗卡",
       "kickoff": "2026-12-28T18:45:00",
-      "quote_ts": "2026-12-28T06:35:07.069669+00:00",
+      "quote_ts": "2026-12-28T07:43:44.184846+00:00",
       "quote": {
         "handicap_line": -0.25,
         "handicap_home": 0.81,
@@ -150,11 +150,11 @@
       "home": "波尔图",
       "away": "葡萄牙国民",
       "kickoff": "2026-12-28T20:45:00",
-      "quote_ts": "2026-12-28T06:35:07.069736+00:00",
+      "quote_ts": "2026-12-28T07:43:44.903463+00:00",
       "quote": {
         "handicap_line": -2.5,
-        "handicap_home": 0.93,
-        "handicap_away": 0.95,
+        "handicap_home": 0.91,
+        "handicap_away": 0.97,
         "total_line": 3.5,
         "over": 0.87,
         "under": 0.99
@@ -172,15 +172,15 @@
           "win": 0.47150865906277173,
           "push": 0.0,
           "lose": 0.5284913409372283,
-          "price": 0.93,
-          "expected_return": -0.08998828800885056
+          "price": 0.91,
+          "expected_return": -0.099418461190106
         },
         "away": {
           "win": 0.5284913409372283,
           "push": 0.0,
           "lose": 0.47150865906277173,
-          "price": 0.95,
-          "expected_return": 0.030558114827595073
+          "price": 0.97,
+          "expected_return": 0.041127941646339705
         }
       },
       "totals": {
