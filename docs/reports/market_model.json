@@ -1,79 +1,9 @@
 {
-  "generated_at": "2026-12-28T17:50:57.771349+00:00",
+  "generated_at": "2026-12-28T18:33:34.565421+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
   "records": [
-    {
-      "fixture_key": "primeira|马里迪莫|布拉加|2026-12-28",
-      "competition": "primeira",
-      "home": "马里迪莫",
-      "away": "布拉加",
-      "kickoff": "2026-12-28T18:00:00",
-      "quote_ts": "2026-12-28T10:40:51.698601+00:00",
-      "quote": {
-        "handicap_line": 1.0,
-        "handicap_home": 0.83,
-        "handicap_away": 1.06,
-        "total_line": 2.75,
-        "over": 1.01,
-        "under": 0.85
-      },
-      "forecast": {
-        "home": 0.1566257366825059,
-        "draw": 0.20436811207495167,
-        "away": 0.6390061512425425,
-        "expected_home_goals": 0.9777314870601443,
-        "expected_away_goals": 2.1560378891568384
-      },
-      "handicap": {
-        "line": 1.0,
-        "home": {
-          "win": 0.3609938487574576,
-          "push": 0.23062263274930728,
-          "lose": 0.40838351849323523,
-          "price": 0.83,
-          "expected_return": -0.10875862402454545
-        },
-        "away": {
-          "win": 0.40838351849323523,
-          "push": 0.23062263274930728,
-          "lose": 0.3609938487574576,
-          "price": 1.06,
-          "expected_return": 0.07189268084537176
-        }
-      },
-      "totals": {
-        "line": 2.75,
-        "over": {
-          "win": 0.49440434359084234,
-          "push": 0.11169722140200807,
-          "lose": 0.3938984350071496,
-          "price": 1.01,
-          "expected_return": 0.10544995201960117
-        },
-        "under": {
-          "win": 0.3938984350071496,
-          "push": 0.11169722140200807,
-          "lose": 0.49440434359084234,
-          "price": 0.85,
-          "expected_return": -0.15959067383476516
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": true,
-        "train_matches": 130,
-        "all_matches": 163,
-        "validation_matches": 33,
-        "validation_brier": 0.1986,
-        "baseline_brier": 0.224,
-        "window_days": 365,
-        "cutoff": "2025-12-28",
-        "through": "2026-12-27"
-      }
-    },
     {
       "fixture_key": "primeira|吉维森特|阿罗卡|2026-12-28",
       "competition": "primeira",
@@ -212,6 +142,76 @@
         "window_days": 365,
         "cutoff": "2025-12-28",
         "through": "2026-12-27"
+      }
+    },
+    {
+      "fixture_key": "championship|wrexham|blackburnrovers|2026-12-29",
+      "competition": "championship",
+      "home": "Wrexham",
+      "away": "Blackburn Rovers",
+      "kickoff": "2026-12-29T18:00:00",
+      "quote_ts": "2026-12-28T18:33:12.535980+00:00",
+      "quote": {
+        "handicap_line": -0.5,
+        "handicap_home": 0.740741,
+        "handicap_away": 1.0,
+        "total_line": 2.5,
+        "over": 1.0,
+        "under": 0.769231
+      },
+      "forecast": {
+        "home": 0.5285994190602544,
+        "draw": 0.25921813896568474,
+        "away": 0.21218244197406064,
+        "expected_home_goals": 1.5474403261886056,
+        "expected_away_goals": 0.8790230268985778
+      },
+      "handicap": {
+        "line": -0.5,
+        "home": {
+          "win": 0.5285994190602544,
+          "push": 0.0,
+          "lose": 0.4714005809397454,
+          "price": 0.740741,
+          "expected_return": -0.07984531866563349
+        },
+        "away": {
+          "win": 0.4714005809397454,
+          "push": 0.0,
+          "lose": 0.5285994190602544,
+          "price": 1.0,
+          "expected_return": -0.05719883812050902
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.4371897166402045,
+          "push": 0.0,
+          "lose": 0.5628102833597954,
+          "price": 1.0,
+          "expected_return": -0.12562056671959093
+        },
+        "under": {
+          "win": 0.5628102833597954,
+          "push": 0.0,
+          "lose": 0.4371897166402045,
+          "price": 0.769231,
+          "expected_return": -0.0042585995610657235
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 220,
+        "all_matches": 276,
+        "validation_matches": 56,
+        "validation_brier": 0.2579,
+        "baseline_brier": 0.225,
+        "window_days": 365,
+        "cutoff": "2025-12-28",
+        "through": "2026-12-26"
       }
     }
   ]
