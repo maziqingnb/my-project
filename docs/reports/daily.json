@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-27T16:29:08.637Z",
+  "generated_at": "2026-12-28T17:50:57.996Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "first": {
+        "fixture_key": "primeira|马里迪莫|布拉加|2026-12-28",
+        "home": "马里迪莫",
+        "away": "布拉加",
+        "kickoff": "2026-12-28T18:00:00",
+        "competition": "primeira",
+        "competition_name": "葡萄牙超级联赛",
+        "market": "totals",
+        "side": "over",
+        "pick": "大球（2.75）",
+        "score": 61.5,
+        "confidence": "watch",
+        "water": [
+          1.01,
+          0.85
+        ],
+        "quote_at": "2026-12-28T10:40:51.698Z",
+        "strong": false,
+        "review": "综合复核已过期",
+        "official": false,
+        "fresh": false,
+        "published_at": "2026-12-28T17:50:57.996Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-28",
       "first": {

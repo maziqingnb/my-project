@@ -88,5 +88,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga|realbetis|alaves|2027-01-04",
+    "competition": "laliga",
+    "home": "Real Betis",
+    "away": "Alaves",
+    "kickoff": "2027-01-04T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
