@@ -283,5 +283,20 @@
     "total_line": 3.5,
     "over": 0.740741,
     "under": 0.952381
+  },
+  {
+    "fixture_key": "scotland|rangers|dundee|2026-12-30",
+    "competition": "scotland",
+    "home": "Rangers",
+    "away": "Dundee",
+    "kickoff": "2026-12-30T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-28T08:48:07.010808+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 0.909091,
+    "handicap_away": 0.769231,
+    "total_line": 3.5,
+    "over": 0.740741,
+    "under": 0.952381
   }
 ]

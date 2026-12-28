@@ -358,5 +358,20 @@
     "total_line": 3.5,
     "over": 1.1,
     "under": 0.740741
+  },
+  {
+    "fixture_key": "championship|middlesbrough|boltonwanderers|2026-12-29",
+    "competition": "championship",
+    "home": "Middlesbrough",
+    "away": "Bolton Wanderers",
+    "kickoff": "2026-12-29T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-28T08:48:07.010808+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.909091,
+    "handicap_away": 0.769231,
+    "total_line": 3.5,
+    "over": 1.1,
+    "under": 0.740741
   }
 ]
