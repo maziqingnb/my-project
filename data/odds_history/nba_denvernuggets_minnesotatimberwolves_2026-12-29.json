@@ -223,5 +223,35 @@
     "total_line": 230.5,
     "over": 1.93,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|denvernuggets|minnesotatimberwolves|2026-12-29",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-29T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T21:08:43.914599+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|denvernuggets|minnesotatimberwolves|2026-12-29",
+    "competition": "nba",
+    "home": "Denver Nuggets",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-29T03:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-28T21:08:43.914599+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.88,
+    "handicap_away": 2.03,
+    "total_line": 229.5,
+    "over": 1.94,
+    "under": 1.94
   }
 ]

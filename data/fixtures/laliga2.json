@@ -98,5 +98,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga2|eldense|ceuta|2027-01-04",
+    "competition": "laliga2",
+    "home": "Eldense",
+    "away": "Ceuta",
+    "kickoff": "2027-01-04T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
