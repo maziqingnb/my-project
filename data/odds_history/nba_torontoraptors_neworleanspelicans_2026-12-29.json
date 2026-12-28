@@ -28,5 +28,35 @@
     "total_line": 223.5,
     "over": 1.93,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|torontoraptors|neworleanspelicans|2026-12-29",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "New Orleans Pelicans",
+    "kickoff": "2026-12-29T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T06:35:03.877080+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.87,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|torontoraptors|neworleanspelicans|2026-12-29",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "New Orleans Pelicans",
+    "kickoff": "2026-12-29T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-28T06:35:03.877080+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 2.02,
+    "handicap_away": 1.87,
+    "total_line": 223.5,
+    "over": 1.95,
+    "under": 1.92
   }
 ]

@@ -186,6 +186,21 @@
     "away": "布拉加",
     "kickoff": "2026-12-28T18:00:00",
     "bookmaker": "crown",
+    "ts": "2026-12-27T18:00:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 0.97,
+    "handicap_away": 0.91,
+    "total_line": 2.5,
+    "over": 0.98,
+    "under": 0.88
+  },
+  {
+    "fixture_key": "primeira|马里迪莫|布拉加|2026-12-28",
+    "competition": "primeira",
+    "home": "马里迪莫",
+    "away": "布拉加",
+    "kickoff": "2026-12-28T18:00:00",
+    "bookmaker": "crown",
     "ts": "2026-12-27T19:54:11.035121+00:00",
     "handicap_line": 0.75,
     "handicap_home": 0.89,
@@ -298,5 +313,20 @@
     "total_line": 2.5,
     "over": 0.87,
     "under": 0.99
+  },
+  {
+    "fixture_key": "primeira|马里迪莫|布拉加|2026-12-28",
+    "competition": "primeira",
+    "home": "马里迪莫",
+    "away": "布拉加",
+    "kickoff": "2026-12-28T18:00:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-28T06:35:05.895972+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 1.01,
+    "handicap_away": 0.88,
+    "total_line": 2.5,
+    "over": 0.84,
+    "under": 1.02
   }
 ]
