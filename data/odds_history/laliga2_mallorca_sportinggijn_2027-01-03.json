@@ -58,5 +58,20 @@
     "total_line": 2.5,
     "over": 1.1,
     "under": 0.645161
+  },
+  {
+    "fixture_key": "laliga2|mallorca|sportinggijn|2027-01-03",
+    "competition": "laliga2",
+    "home": "Mallorca",
+    "away": "Sporting Gijón",
+    "kickoff": "2027-01-03T20:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-28T00:34:58.987575+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.740741,
+    "handicap_away": 0.909091,
+    "total_line": 2.5,
+    "over": 1.1,
+    "under": 0.645161
   }
 ]

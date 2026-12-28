@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-27T23:55:21.796237+00:00",
+  "generated_at": "2026-12-28T00:35:04.624442+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|detroitpistons|portlandtrailblazers|2026-12-28",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Detroit Pistons",
-      "away": "Portland Trail Blazers",
-      "kickoff": "2026-12-28T00:00:00"
-    },
-    {
-      "fixture_key": "nba|sanantoniospurs|atlantahawks|2026-12-28",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "San Antonio Spurs",
-      "away": "Atlanta Hawks",
-      "kickoff": "2026-12-28T00:00:00"
-    },
     {
       "fixture_key": "nba|denvernuggets|indianapacers|2026-12-28",
       "competition": "nba",

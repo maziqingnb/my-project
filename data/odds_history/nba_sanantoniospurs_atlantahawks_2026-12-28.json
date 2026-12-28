@@ -358,5 +358,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|sanantoniospurs|atlantahawks|2026-12-28",
+    "competition": "nba",
+    "home": "San Antonio Spurs",
+    "away": "Atlanta Hawks",
+    "kickoff": "2026-12-28T00:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T00:35:02.285312+00:00",
+    "handicap_line": -7.5,
+    "handicap_home": 1.82,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
