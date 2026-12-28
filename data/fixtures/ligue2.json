@@ -58,5 +58,35 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "ligue2|annecy|sainttienne|2027-01-04",
+    "competition": "ligue2",
+    "home": "Annecy",
+    "away": "Saint-Étienne",
+    "kickoff": "2027-01-04T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|metz|asnancylorraine|2027-01-04",
+    "competition": "ligue2",
+    "home": "Metz",
+    "away": "AS Nancy Lorraine",
+    "kickoff": "2027-01-04T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "ligue2|stadedereims|stadelaval|2027-01-04",
+    "competition": "ligue2",
+    "home": "Stade de Reims",
+    "away": "Stade Laval",
+    "kickoff": "2027-01-04T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
