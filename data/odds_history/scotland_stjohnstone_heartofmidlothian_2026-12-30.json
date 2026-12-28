@@ -163,5 +163,20 @@
     "total_line": 3.5,
     "over": 1.25,
     "under": 0.555556
+  },
+  {
+    "fixture_key": "scotland|stjohnstone|heartofmidlothian|2026-12-30",
+    "competition": "scotland",
+    "home": "St Johnstone",
+    "away": "Heart of Midlothian",
+    "kickoff": "2026-12-30T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-28T10:32:02.967247+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.3,
+    "handicap_away": 0.526316,
+    "total_line": 3.5,
+    "over": 1.25,
+    "under": 0.555556
   }
 ]

@@ -448,5 +448,20 @@
     "total_line": 2.5,
     "over": 1.1,
     "under": 0.625
+  },
+  {
+    "fixture_key": "laliga2|girona|cdsabadell|2027-01-02",
+    "competition": "laliga2",
+    "home": "Girona",
+    "away": "CD Sabadell",
+    "kickoff": "2027-01-02T15:15:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-28T10:32:02.967247+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.8,
+    "handicap_away": 0.8,
+    "total_line": 2.5,
+    "over": 1.1,
+    "under": 0.625
   }
 ]
