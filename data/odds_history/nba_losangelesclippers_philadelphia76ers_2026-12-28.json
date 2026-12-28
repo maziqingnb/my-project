@@ -373,5 +373,35 @@
     "total_line": 221.0,
     "over": 1.95,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|philadelphia76ers|2026-12-28",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-28T02:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T02:49:45.553815+00:00",
+    "handicap_line": 10.5,
+    "handicap_home": 1.81,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|losangelesclippers|philadelphia76ers|2026-12-28",
+    "competition": "nba",
+    "home": "Los Angeles Clippers",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2026-12-28T02:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-28T02:49:45.553815+00:00",
+    "handicap_line": 10.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.87,
+    "total_line": 233.5,
+    "over": 1.89,
+    "under": 1.89
   }
 ]

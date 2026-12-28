@@ -448,5 +448,35 @@
     "total_line": 229.5,
     "over": 1.98,
     "under": 1.91
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|minnesotatimberwolves|2026-12-28",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-28T01:44:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T02:49:45.553815+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.82,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|minnesotatimberwolves|2026-12-28",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2026-12-28T01:44:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-28T02:49:45.553815+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.98,
+    "handicap_away": 1.91,
+    "total_line": 221.0,
+    "over": 1.94,
+    "under": 1.94
   }
 ]
