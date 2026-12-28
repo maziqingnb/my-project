@@ -343,5 +343,35 @@
     "total_line": 215.5,
     "over": 1.88,
     "under": 1.9
+  },
+  {
+    "fixture_key": "nba|detroitpistons|portlandtrailblazers|2026-12-28",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-28T00:12:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T01:35:53.389386+00:00",
+    "handicap_line": -18.5,
+    "handicap_home": 1.83,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|portlandtrailblazers|2026-12-28",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Portland Trail Blazers",
+    "kickoff": "2026-12-28T00:12:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-28T01:35:53.389386+00:00",
+    "handicap_line": -21.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.95,
+    "total_line": 212.5,
+    "over": 1.95,
+    "under": 1.93
   }
 ]

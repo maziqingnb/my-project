@@ -418,5 +418,35 @@
     "total_line": 214.5,
     "over": 1.88,
     "under": 1.91
+  },
+  {
+    "fixture_key": "nba|orlandomagic|milwaukeebucks|2026-12-27",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-27T23:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-28T01:35:53.389386+00:00",
+    "handicap_line": -21.5,
+    "handicap_home": 2.38,
+    "handicap_away": 1.54,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|orlandomagic|milwaukeebucks|2026-12-27",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-27T23:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-28T01:35:53.389386+00:00",
+    "handicap_line": -18.5,
+    "handicap_home": 1.84,
+    "handicap_away": 1.9,
+    "total_line": 203.0,
+    "over": 1.89,
+    "under": 1.84
   }
 ]
