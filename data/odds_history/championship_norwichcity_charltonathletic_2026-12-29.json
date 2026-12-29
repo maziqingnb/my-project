@@ -538,5 +538,20 @@
     "total_line": 2.5,
     "over": 0.625,
     "under": 1.25
+  },
+  {
+    "fixture_key": "championship|norwichcity|charltonathletic|2026-12-29",
+    "competition": "championship",
+    "home": "Norwich City",
+    "away": "Charlton Athletic",
+    "kickoff": "2026-12-29T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T11:46:51.190707+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.512821,
+    "handicap_away": 1.4,
+    "total_line": 2.5,
+    "over": 0.625,
+    "under": 1.25
   }
 ]
