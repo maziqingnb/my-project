@@ -313,5 +313,35 @@
     "total_line": 226.0,
     "over": 1.89,
     "under": 1.89
+  },
+  {
+    "fixture_key": "nba|bostonceltics|clevelandcavaliers|2026-12-29",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Cleveland Cavaliers",
+    "kickoff": "2026-12-29T01:13:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T03:43:27.142051+00:00",
+    "handicap_line": -14.5,
+    "handicap_home": 2.38,
+    "handicap_away": 1.53,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|bostonceltics|clevelandcavaliers|2026-12-29",
+    "competition": "nba",
+    "home": "Boston Celtics",
+    "away": "Cleveland Cavaliers",
+    "kickoff": "2026-12-29T01:13:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T03:43:27.142051+00:00",
+    "handicap_line": -16.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.89,
+    "total_line": 251.0,
+    "over": 1.96,
+    "under": 1.85
   }
 ]

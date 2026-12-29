@@ -283,5 +283,35 @@
     "total_line": 219.5,
     "over": 1.92,
     "under": 1.97
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|goldenstatewarriors|2026-12-29",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-29T02:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T03:43:27.142051+00:00",
+    "handicap_line": -16.5,
+    "handicap_home": 1.82,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|goldenstatewarriors|2026-12-29",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-29T02:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T03:43:27.142051+00:00",
+    "handicap_line": -14.5,
+    "handicap_home": 1.98,
+    "handicap_away": 1.9,
+    "total_line": 220.0,
+    "over": 1.97,
+    "under": 1.91
   }
 ]

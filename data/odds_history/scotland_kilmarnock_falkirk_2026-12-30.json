@@ -403,5 +403,20 @@
     "total_line": 2.5,
     "over": 0.625,
     "under": 1.15
+  },
+  {
+    "fixture_key": "scotland|kilmarnock|falkirk|2026-12-30",
+    "competition": "scotland",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "kickoff": "2026-12-30T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T03:42:31.099744+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.689655,
+    "total_line": 2.5,
+    "over": 0.625,
+    "under": 1.15
   }
 ]
