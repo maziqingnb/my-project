@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-29T19:16:08.143079+00:00",
+  "generated_at": "2026-12-29T21:58:45.634998+00:00",
   "matches": [
     {
-      "fixture_key": "primeira|casapia|fcfamalicao|2026-12-29",
-      "competition": "primeira",
-      "home": "Casa Pia",
-      "away": "FC Famalicao",
-      "kickoff": "2026-12-29T18:45:00",
+      "fixture_key": "epl|everton|manchestercity|2026-12-29",
+      "competition": "epl",
+      "home": "Everton",
+      "away": "Manchester City",
+      "kickoff": "2026-12-29T20:15:00",
       "status": "live",
-      "home_goals": 1,
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "fixture_key": "primeira|benfica|葡萄牙体育|2026-12-29",
+      "competition": "primeira",
+      "home": "Benfica",
+      "away": "葡萄牙体育",
+      "kickoff": "2026-12-29T20:45:00",
+      "status": "live",
+      "home_goals": 2,
       "away_goals": 1
     },
     {
