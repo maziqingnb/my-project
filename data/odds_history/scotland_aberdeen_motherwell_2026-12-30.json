@@ -523,5 +523,20 @@
     "total_line": 2.5,
     "over": 0.645161,
     "under": 1.1
+  },
+  {
+    "fixture_key": "scotland|aberdeen|motherwell|2026-12-30",
+    "competition": "scotland",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "kickoff": "2026-12-30T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T10:32:29.821117+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.1,
+    "handicap_away": 0.625,
+    "total_line": 2.5,
+    "over": 0.645161,
+    "under": 1.1
   }
 ]

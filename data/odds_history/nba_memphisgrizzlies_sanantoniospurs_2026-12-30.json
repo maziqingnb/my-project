@@ -118,5 +118,35 @@
     "total_line": 218.0,
     "over": 2.0,
     "under": 1.88
+  },
+  {
+    "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-30",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-30T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T10:33:35.950714+00:00",
+    "handicap_line": 4.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-30",
+    "competition": "nba",
+    "home": "Memphis Grizzlies",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-30T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T10:33:35.950714+00:00",
+    "handicap_line": 5.0,
+    "handicap_home": 1.9,
+    "handicap_away": 1.99,
+    "total_line": 218.0,
+    "over": 2.01,
+    "under": 1.86
   }
 ]

@@ -118,5 +118,35 @@
     "total_line": 233.0,
     "over": 1.91,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|atlantahawks|chicagobulls|2026-12-30",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Chicago Bulls",
+    "kickoff": "2026-12-30T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T10:33:35.950714+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.93,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|atlantahawks|chicagobulls|2026-12-30",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Chicago Bulls",
+    "kickoff": "2026-12-30T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T10:33:35.950714+00:00",
+    "handicap_line": -5.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.91,
+    "total_line": 233.0,
+    "over": 1.91,
+    "under": 1.96
   }
 ]
