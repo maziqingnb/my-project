@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:47:47.343207+00:00",
+  "generated_at": "2026-12-29T19:16:34.052469+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -212,76 +212,6 @@
         "window_days": 365,
         "cutoff": "2025-12-29",
         "through": "2026-12-27"
-      }
-    },
-    {
-      "fixture_key": "primeira|卡萨比亚|法马利康|2026-12-29",
-      "competition": "primeira",
-      "home": "卡萨比亚",
-      "away": "法马利康",
-      "kickoff": "2026-12-29T18:45:00",
-      "quote_ts": "2026-12-29T11:47:30.011318+00:00",
-      "quote": {
-        "handicap_line": 0.0,
-        "handicap_home": 1.07,
-        "handicap_away": 0.82,
-        "total_line": 2.25,
-        "over": 0.95,
-        "under": 0.91
-      },
-      "forecast": {
-        "home": 0.17564220853355025,
-        "draw": 0.24186006112903422,
-        "away": 0.5824977303374158,
-        "expected_home_goals": 0.915223681454083,
-        "expected_away_goals": 1.8369800611421485
-      },
-      "handicap": {
-        "line": 0.0,
-        "home": {
-          "win": 0.17564220853355025,
-          "push": 0.24186006112903422,
-          "lose": 0.5824977303374158,
-          "price": 1.07,
-          "expected_return": -0.394560567206517
-        },
-        "away": {
-          "win": 0.5824977303374158,
-          "push": 0.24186006112903422,
-          "lose": 0.17564220853355025,
-          "price": 0.82,
-          "expected_return": 0.3020059303431307
-        }
-      },
-      "totals": {
-        "line": 2.25,
-        "over": {
-          "win": 0.5190755650427963,
-          "push": 0.12488806423747519,
-          "lose": 0.35603637071972866,
-          "price": 0.95,
-          "expected_return": 0.13708541607092778
-        },
-        "under": {
-          "win": 0.35603637071972866,
-          "push": 0.12488806423747519,
-          "lose": 0.5190755650427963,
-          "price": 0.91,
-          "expected_return": -0.1950824676878432
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": true,
-        "train_matches": 135,
-        "all_matches": 169,
-        "validation_matches": 34,
-        "validation_brier": 0.176,
-        "baseline_brier": 0.2306,
-        "window_days": 365,
-        "cutoff": "2025-12-29",
-        "through": "2026-12-28"
       }
     },
     {
@@ -1108,76 +1038,6 @@
           "lose": 0.4382983867253067,
           "price": 1.1,
           "expected_return": 0.17957338787685612
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 220,
-        "all_matches": 276,
-        "validation_matches": 56,
-        "validation_brier": 0.2579,
-        "baseline_brier": 0.225,
-        "window_days": 365,
-        "cutoff": "2025-12-29",
-        "through": "2026-12-26"
-      }
-    },
-    {
-      "fixture_key": "championship|wrexham|blackburnrovers|2026-12-29",
-      "competition": "championship",
-      "home": "Wrexham",
-      "away": "Blackburn Rovers",
-      "kickoff": "2026-12-29T18:00:00",
-      "quote_ts": "2026-12-29T17:45:20.278428+00:00",
-      "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 0.714286,
-        "handicap_away": 1.0,
-        "total_line": 2.5,
-        "over": 1.15,
-        "under": 0.689655
-      },
-      "forecast": {
-        "home": 0.5285994190604258,
-        "draw": 0.2592181389657089,
-        "away": 0.21218244197386513,
-        "expected_home_goals": 1.5474403261905787,
-        "expected_away_goals": 0.879023026899407
-      },
-      "handicap": {
-        "line": -0.5,
-        "home": {
-          "win": 0.5285994190604258,
-          "push": 0.0,
-          "lose": 0.471400580939574,
-          "price": 0.714286,
-          "expected_return": -0.09382941629657865
-        },
-        "away": {
-          "win": 0.471400580939574,
-          "push": 0.0,
-          "lose": 0.5285994190604258,
-          "price": 1.0,
-          "expected_return": -0.05719883812085186
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.43718971664093326,
-          "push": 0.0,
-          "lose": 0.5628102833590667,
-          "price": 1.15,
-          "expected_return": -0.06004210922199349
-        },
-        "under": {
-          "win": 0.5628102833590667,
-          "push": 0.0,
-          "lose": 0.43718971664093326,
-          "price": 0.689655,
-          "expected_return": -0.04904479067093609
         }
       },
       "audit": {
