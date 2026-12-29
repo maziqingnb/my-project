@@ -1,25 +1,5 @@
 [
   {
-    "key": "primeira|卡萨比亚|法马利康|2026-12-29",
-    "competition": "primeira",
-    "home": "卡萨比亚",
-    "away": "法马利康",
-    "kickoff": "2026-12-29T18:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "primeira|本菲卡|葡萄牙体育|2026-12-29",
-    "competition": "primeira",
-    "home": "本菲卡",
-    "away": "葡萄牙体育",
-    "kickoff": "2026-12-29T20:45:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "primeira|埃斯托里尔|艾华卡|2026-12-30",
     "competition": "primeira",
     "home": "埃斯托里尔",

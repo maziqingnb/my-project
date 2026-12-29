@@ -98,5 +98,35 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "seriea|genoa|monza|2027-01-05",
+    "competition": "seriea",
+    "home": "Genoa",
+    "away": "Monza",
+    "kickoff": "2027-01-05T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|venezia|roma|2027-01-05",
+    "competition": "seriea",
+    "home": "Venezia",
+    "away": "Roma",
+    "kickoff": "2027-01-05T17:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|acmilan|fiorentina|2027-01-05",
+    "competition": "seriea",
+    "home": "AC Milan",
+    "away": "Fiorentina",
+    "kickoff": "2027-01-05T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

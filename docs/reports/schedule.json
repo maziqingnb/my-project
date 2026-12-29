@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:43:33.240484+00:00",
+  "generated_at": "2026-12-29T17:45:37.964510+00:00",
   "matches": [
     {
       "fixture_key": "championship|wrexham|blackburnrovers|2026-12-29",
@@ -10,36 +10,6 @@
       "home": "Wrexham",
       "away": "Blackburn Rovers",
       "kickoff": "2026-12-29T18:00:00"
-    },
-    {
-      "fixture_key": "primeira|卡萨比亚|法马利康|2026-12-29",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "卡萨比亚",
-      "away": "法马利康",
-      "kickoff": "2026-12-29T18:45:00"
-    },
-    {
-      "fixture_key": "epl|hullcity|leedsunited|2026-12-29",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "kickoff": "2026-12-29T19:30:00"
-    },
-    {
-      "fixture_key": "epl|tottenhamhotspur|brighton|2026-12-29",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton",
-      "kickoff": "2026-12-29T19:30:00"
     },
     {
       "fixture_key": "championship|bristolcity|stokecity|2026-12-29",
@@ -142,16 +112,6 @@
       "kickoff": "2026-12-29T20:00:00"
     },
     {
-      "fixture_key": "epl|everton|manchestercity|2026-12-29",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Everton",
-      "away": "Manchester City",
-      "kickoff": "2026-12-29T20:15:00"
-    },
-    {
       "fixture_key": "championship|southampton|westhamunited|2026-12-29",
       "competition": "championship",
       "competition_name": "英格兰冠军联赛",
@@ -160,16 +120,6 @@
       "home": "Southampton",
       "away": "West Ham United",
       "kickoff": "2026-12-29T20:15:00"
-    },
-    {
-      "fixture_key": "primeira|本菲卡|葡萄牙体育|2026-12-29",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "本菲卡",
-      "away": "葡萄牙体育",
-      "kickoff": "2026-12-29T20:45:00"
     },
     {
       "fixture_key": "nba|atlantahawks|chicagobulls|2026-12-30",
@@ -1660,6 +1610,86 @@
       "home": "Portland Trail Blazers",
       "away": "New York Knicks",
       "kickoff": "2027-01-05T03:00:00"
+    },
+    {
+      "fixture_key": "seriea|genoa|monza|2027-01-05",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Genoa",
+      "away": "Monza",
+      "kickoff": "2027-01-05T17:30:00"
+    },
+    {
+      "fixture_key": "seriea|venezia|roma|2027-01-05",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Venezia",
+      "away": "Roma",
+      "kickoff": "2027-01-05T17:30:00"
+    },
+    {
+      "fixture_key": "epl|arsenal|brentford|2027-01-05",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Arsenal",
+      "away": "Brentford",
+      "kickoff": "2027-01-05T19:30:00"
+    },
+    {
+      "fixture_key": "epl|brighton|bournemouth|2027-01-05",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Brighton",
+      "away": "Bournemouth",
+      "kickoff": "2027-01-05T19:30:00"
+    },
+    {
+      "fixture_key": "epl|everton|astonvilla|2027-01-05",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Everton",
+      "away": "Aston Villa",
+      "kickoff": "2027-01-05T19:30:00"
+    },
+    {
+      "fixture_key": "epl|nottinghamforest|hullcity|2027-01-05",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Nottingham Forest",
+      "away": "Hull City",
+      "kickoff": "2027-01-05T19:30:00"
+    },
+    {
+      "fixture_key": "seriea|acmilan|fiorentina|2027-01-05",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "AC Milan",
+      "away": "Fiorentina",
+      "kickoff": "2027-01-05T19:45:00"
+    },
+    {
+      "fixture_key": "epl|sunderland|liverpool|2027-01-05",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "kickoff": "2027-01-05T20:15:00"
     }
   ]
 }

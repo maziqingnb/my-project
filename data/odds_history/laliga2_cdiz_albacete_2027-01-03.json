@@ -418,5 +418,20 @@
     "total_line": 2.5,
     "over": 0.8,
     "under": 0.869565
+  },
+  {
+    "fixture_key": "laliga2|cdiz|albacete|2027-01-03",
+    "competition": "laliga2",
+    "home": "Cádiz",
+    "away": "Albacete",
+    "kickoff": "2027-01-03T15:15:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T17:45:20.278428+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.35,
+    "handicap_away": 0.487805,
+    "total_line": 2.5,
+    "over": 0.8,
+    "under": 0.869565
   }
 ]

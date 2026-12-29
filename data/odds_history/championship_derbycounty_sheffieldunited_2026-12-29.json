@@ -568,5 +568,20 @@
     "total_line": 2.5,
     "over": 1.05,
     "under": 0.740741
+  },
+  {
+    "fixture_key": "championship|derbycounty|sheffieldunited|2026-12-29",
+    "competition": "championship",
+    "home": "Derby County",
+    "away": "Sheffield United",
+    "kickoff": "2026-12-29T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T17:45:20.278428+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.666667,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 1.05,
+    "under": 0.740741
   }
 ]

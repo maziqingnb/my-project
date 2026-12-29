@@ -1,35 +1,5 @@
 [
   {
-    "key": "epl|hullcity|leedsunited|2026-12-29",
-    "competition": "epl",
-    "home": "Hull City",
-    "away": "Leeds United",
-    "kickoff": "2026-12-29T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|tottenhamhotspur|brighton|2026-12-29",
-    "competition": "epl",
-    "home": "Tottenham Hotspur",
-    "away": "Brighton",
-    "kickoff": "2026-12-29T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|everton|manchestercity|2026-12-29",
-    "competition": "epl",
-    "home": "Everton",
-    "away": "Manchester City",
-    "kickoff": "2026-12-29T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|coventrycity|brentford|2026-12-30",
     "competition": "epl",
     "home": "Coventry City",
@@ -195,6 +165,56 @@
     "home": "Manchester City",
     "away": "Tottenham Hotspur",
     "kickoff": "2027-01-03T16:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|arsenal|brentford|2027-01-05",
+    "competition": "epl",
+    "home": "Arsenal",
+    "away": "Brentford",
+    "kickoff": "2027-01-05T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|brighton|bournemouth|2027-01-05",
+    "competition": "epl",
+    "home": "Brighton",
+    "away": "Bournemouth",
+    "kickoff": "2027-01-05T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|everton|astonvilla|2027-01-05",
+    "competition": "epl",
+    "home": "Everton",
+    "away": "Aston Villa",
+    "kickoff": "2027-01-05T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|nottinghamforest|hullcity|2027-01-05",
+    "competition": "epl",
+    "home": "Nottingham Forest",
+    "away": "Hull City",
+    "kickoff": "2027-01-05T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|sunderland|liverpool|2027-01-05",
+    "competition": "epl",
+    "home": "Sunderland",
+    "away": "Liverpool",
+    "kickoff": "2027-01-05T20:15:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
