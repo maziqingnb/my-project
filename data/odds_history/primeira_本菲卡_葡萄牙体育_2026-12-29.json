@@ -156,6 +156,21 @@
     "away": "葡萄牙体育",
     "kickoff": "2026-12-29T20:45:00",
     "bookmaker": "crown",
+    "ts": "2026-12-28T20:45:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.9,
+    "handicap_away": 0.98,
+    "total_line": 3.25,
+    "over": 0.96,
+    "under": 0.9
+  },
+  {
+    "fixture_key": "primeira|本菲卡|葡萄牙体育|2026-12-29",
+    "competition": "primeira",
+    "home": "本菲卡",
+    "away": "葡萄牙体育",
+    "kickoff": "2026-12-29T20:45:00",
+    "bookmaker": "crown",
     "ts": "2026-12-28T21:08:46.800242+00:00",
     "handicap_line": -1.0,
     "handicap_home": 1.01,
@@ -208,5 +223,20 @@
     "total_line": 3.0,
     "over": 0.82,
     "under": 1.04
+  },
+  {
+    "fixture_key": "primeira|本菲卡|葡萄牙体育|2026-12-29",
+    "competition": "primeira",
+    "home": "本菲卡",
+    "away": "葡萄牙体育",
+    "kickoff": "2026-12-29T20:45:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-29T09:37:49.541050+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.92,
+    "handicap_away": 0.96,
+    "total_line": 3.0,
+    "over": 0.99,
+    "under": 0.87
   }
 ]
