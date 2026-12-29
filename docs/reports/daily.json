@@ -1,6 +1,55 @@
 {
-  "generated_at": "2026-12-28T17:50:57.996Z",
+  "generated_at": "2026-12-29T17:43:58.830Z",
   "days": [
+    {
+      "date": "2026-12-30",
+      "first": {
+        "fixture_key": "championship|burnley|lincolncity|2026-12-29",
+        "home": "Burnley",
+        "away": "Lincoln City",
+        "kickoff": "2026-12-29T19:45:00",
+        "competition": "championship",
+        "competition_name": "英格兰冠军联赛",
+        "market": "handicap",
+        "side": "away",
+        "pick": "客队（受让 0.5）",
+        "score": 80.6,
+        "confidence": "strong",
+        "water": [
+          1.3,
+          0.540541
+        ],
+        "quote_at": "2026-12-29T17:43:24.559Z",
+        "strong": true,
+        "review": "暂无综合复核",
+        "official": true,
+        "fresh": true,
+        "published_at": "2026-12-29T17:43:58.830Z"
+      },
+      "first_strong": {
+        "fixture_key": "championship|burnley|lincolncity|2026-12-29",
+        "home": "Burnley",
+        "away": "Lincoln City",
+        "kickoff": "2026-12-29T19:45:00",
+        "competition": "championship",
+        "competition_name": "英格兰冠军联赛",
+        "market": "handicap",
+        "side": "away",
+        "pick": "客队（受让 0.5）",
+        "score": 80.6,
+        "confidence": "strong",
+        "water": [
+          1.3,
+          0.540541
+        ],
+        "quote_at": "2026-12-29T17:43:24.559Z",
+        "strong": true,
+        "review": "暂无综合复核",
+        "official": true,
+        "fresh": true,
+        "published_at": "2026-12-29T17:43:58.830Z"
+      }
+    },
     {
       "date": "2026-12-29",
       "first": {
