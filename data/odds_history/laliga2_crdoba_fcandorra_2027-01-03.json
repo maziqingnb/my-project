@@ -313,5 +313,20 @@
     "total_line": 3.5,
     "over": 1.15,
     "under": 0.588235
+  },
+  {
+    "fixture_key": "laliga2|crdoba|fcandorra|2027-01-03",
+    "competition": "laliga2",
+    "home": "Córdoba",
+    "away": "FC Andorra",
+    "kickoff": "2027-01-03T13:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T01:55:24.594378+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.689655,
+    "handicap_away": 0.952381,
+    "total_line": 3.5,
+    "over": 1.15,
+    "under": 0.588235
   }
 ]

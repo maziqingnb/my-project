@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:09:04.095098+00:00",
+  "generated_at": "2026-12-29T02:01:26.685724+00:00",
   "season": "2627",
   "source": "Football-Data.co.uk",
   "plugins": {
@@ -12,23 +12,23 @@
     {
       "key": "epl",
       "label": "英超",
-      "finished_matches": 160,
-      "valid_1x2": 160,
+      "finished_matches": 170,
+      "valid_1x2": 170,
       "model": "evaluated",
       "latest": {
-        "date": "2026-12-21",
-        "game": "2026-12-21 Chelsea-Aston Villa",
+        "date": "2026-12-27",
+        "game": "2026-12-27 Crystal Palace-Arsenal",
         "shin": [
-          0.47884,
-          0.24532,
-          0.27583
+          0.12939,
+          0.19614,
+          0.67447
         ]
       },
-      "train": 120,
-      "test": 40,
-      "split": "2026-12-01",
-      "shin_brier": 0.20306,
-      "calibration_brier": 0.20551,
+      "train": 121,
+      "test": 49,
+      "split": "2026-12-02",
+      "shin_brier": 0.20546,
+      "calibration_brier": 0.2066,
       "beats_baseline": false,
       "status": "ok"
     },
@@ -127,23 +127,23 @@
     {
       "key": "primeira",
       "label": "葡超",
-      "finished_matches": 134,
-      "valid_1x2": 134,
+      "finished_matches": 138,
+      "valid_1x2": 138,
       "model": "evaluated",
       "latest": {
-        "date": "2026-12-22",
-        "game": "2026-12-22 Sp Lisbon-Estoril",
+        "date": "2026-12-28",
+        "game": "2026-12-28 Porto-Nacional",
         "shin": [
-          0.82896,
-          0.11695,
-          0.05409
+          0.89324,
+          0.07146,
+          0.03529
         ]
       },
-      "train": 99,
+      "train": 103,
       "test": 35,
-      "split": "2026-11-28",
-      "shin_brier": 0.17407,
-      "calibration_brier": 0.19628,
+      "split": "2026-11-29",
+      "shin_brier": 0.15852,
+      "calibration_brier": 0.1881,
       "beats_baseline": false,
       "status": "ok"
     }

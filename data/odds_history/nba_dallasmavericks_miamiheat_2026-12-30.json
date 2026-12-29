@@ -1,0 +1,17 @@
+[
+  {
+    "fixture_key": "nba|dallasmavericks|miamiheat|2026-12-30",
+    "competition": "nba",
+    "home": "Dallas Mavericks",
+    "away": "Miami Heat",
+    "kickoff": "2026-12-30T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T02:00:59.200948+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.87,
+    "total_line": null,
+    "over": null,
+    "under": null
+  }
+]
