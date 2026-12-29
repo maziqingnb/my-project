@@ -1,15 +1,5 @@
 [
   {
-    "key": "championship|wrexham|blackburnrovers|2026-12-29",
-    "competition": "championship",
-    "home": "Wrexham",
-    "away": "Blackburn Rovers",
-    "kickoff": "2026-12-29T18:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "championship|bristolcity|stokecity|2026-12-29",
     "competition": "championship",
     "home": "Bristol City",

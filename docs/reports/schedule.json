@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:45:37.964510+00:00",
+  "generated_at": "2026-12-29T19:18:06.091733+00:00",
   "matches": [
-    {
-      "fixture_key": "championship|wrexham|blackburnrovers|2026-12-29",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Wrexham",
-      "away": "Blackburn Rovers",
-      "kickoff": "2026-12-29T18:00:00"
-    },
     {
       "fixture_key": "championship|bristolcity|stokecity|2026-12-29",
       "competition": "championship",

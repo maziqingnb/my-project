@@ -208,5 +208,35 @@
     "total_line": 225.0,
     "over": 1.98,
     "under": 1.89
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|houstonrockets|2026-12-30",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-30T03:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T19:18:26.468072+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|losangeleslakers|houstonrockets|2026-12-30",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-30T03:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T19:18:26.468072+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.95,
+    "total_line": 225.0,
+    "over": 1.93,
+    "under": 1.93
   }
 ]

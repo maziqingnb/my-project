@@ -238,5 +238,35 @@
     "total_line": 223.0,
     "over": 1.91,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|indianapacers|losangelesclippers|2026-12-30",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2026-12-30T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T19:18:26.468072+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|indianapacers|losangelesclippers|2026-12-30",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2026-12-30T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T19:18:26.468072+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.96,
+    "total_line": 222.0,
+    "over": 1.96,
+    "under": 1.91
   }
 ]

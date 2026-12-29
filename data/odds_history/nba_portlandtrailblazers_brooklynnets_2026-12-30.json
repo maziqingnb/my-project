@@ -208,5 +208,35 @@
     "total_line": 223.0,
     "over": 1.91,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|brooklynnets|2026-12-30",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-30T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T19:18:26.468072+00:00",
+    "handicap_line": -8.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.96,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|brooklynnets|2026-12-30",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-30T03:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-29T19:18:26.468072+00:00",
+    "handicap_line": -9.0,
+    "handicap_home": 1.89,
+    "handicap_away": 2.0,
+    "total_line": 223.0,
+    "over": 1.91,
+    "under": 1.96
   }
 ]
