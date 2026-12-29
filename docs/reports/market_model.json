@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:09:03.662032+00:00",
+  "generated_at": "2026-12-29T00:17:52.416576+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -70,7 +70,7 @@
         "validation_brier": 0.2131,
         "baseline_brier": 0.2223,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-27"
       }
     },
@@ -140,7 +140,7 @@
         "validation_brier": 0.2131,
         "baseline_brier": 0.2223,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-27"
       }
     },
@@ -210,7 +210,7 @@
         "validation_brier": 0.2131,
         "baseline_brier": 0.2223,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-27"
       }
     },
@@ -230,58 +230,58 @@
         "under": 1.02
       },
       "forecast": {
-        "home": 0.17904735857932463,
-        "draw": 0.23391542669332938,
-        "away": 0.587037214727346,
-        "expected_home_goals": 0.9165075699607994,
-        "expected_away_goals": 1.841977508361826
+        "home": 0.1756422085334288,
+        "draw": 0.24186006112898317,
+        "away": 0.582497730337588,
+        "expected_home_goals": 0.9152236814537064,
+        "expected_away_goals": 1.83698006114248
       },
       "handicap": {
         "line": 0.0,
         "home": {
-          "win": 0.17904735857932463,
-          "push": 0.23391542669332938,
-          "lose": 0.587037214727346,
+          "win": 0.1756422085334288,
+          "push": 0.24186006112898317,
+          "lose": 0.582497730337588,
           "price": 1.06,
-          "expected_return": -0.39724701463326195
+          "expected_return": -0.3963169892921535
         },
         "away": {
-          "win": 0.587037214727346,
-          "push": 0.23391542669332938,
-          "lose": 0.17904735857932463,
+          "win": 0.582497730337588,
+          "push": 0.24186006112898317,
+          "lose": 0.1756422085334288,
           "price": 0.82,
-          "expected_return": 0.3023231574970991
+          "expected_return": 0.3020059303433933
         }
       },
       "totals": {
         "line": 2.25,
         "over": {
-          "win": 0.5205917102790844,
-          "push": 0.12281448189981142,
-          "lose": 0.3565938078211043,
+          "win": 0.5190755650427853,
+          "push": 0.12488806423747445,
+          "lose": 0.35603637071974026,
           "price": 0.84,
-          "expected_return": 0.08070322881332653
+          "expected_return": 0.0799871039161994
         },
         "under": {
-          "win": 0.3565938078211043,
-          "push": 0.12281448189981142,
-          "lose": 0.5205917102790844,
+          "win": 0.35603637071974026,
+          "push": 0.12488806423747445,
+          "lose": 0.5190755650427853,
           "price": 1.02,
-          "expected_return": -0.156866026301558
+          "expected_return": -0.15591846690865024
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
         "validated": true,
-        "train_matches": 130,
-        "all_matches": 163,
-        "validation_matches": 33,
-        "validation_brier": 0.1986,
-        "baseline_brier": 0.224,
+        "train_matches": 135,
+        "all_matches": 169,
+        "validation_matches": 34,
+        "validation_brier": 0.176,
+        "baseline_brier": 0.2306,
         "window_days": 365,
-        "cutoff": "2025-12-28",
-        "through": "2026-12-27"
+        "cutoff": "2025-12-29",
+        "through": "2026-12-28"
       }
     },
     {
@@ -300,58 +300,58 @@
         "under": 1.04
       },
       "forecast": {
-        "home": 0.5977565044164203,
-        "draw": 0.19227609439972518,
-        "away": 0.20996740118385465,
-        "expected_home_goals": 2.467676795496735,
-        "expected_away_goals": 1.4387069670871329
+        "home": 0.5988951922350401,
+        "draw": 0.1951162224557132,
+        "away": 0.20598858530924674,
+        "expected_home_goals": 2.5009891572239136,
+        "expected_away_goals": 1.4516374735663533
       },
       "handicap": {
         "line": -1.0,
         "home": {
-          "win": 0.39234784307332593,
-          "push": 0.20540866134309427,
-          "lose": 0.40224349558357986,
+          "win": 0.39700770854802514,
+          "push": 0.20188748368701498,
+          "lose": 0.40110480776496,
           "price": 1.01,
-          "expected_return": -0.005972174079520665
+          "expected_return": -0.00012702213145460162
         },
         "away": {
-          "win": 0.40224349558357986,
-          "push": 0.20540866134309427,
-          "lose": 0.39234784307332593,
+          "win": 0.40110480776496,
+          "push": 0.20188748368701498,
+          "lose": 0.39700770854802514,
           "price": 0.87,
-          "expected_return": -0.042396001915611436
+          "expected_return": -0.04804652579250995
         }
       },
       "totals": {
         "line": 3.0,
         "over": {
-          "win": 0.5480247908984422,
-          "push": 0.19982848438152762,
-          "lose": 0.2521467247200302,
+          "win": 0.5572147097326287,
+          "push": 0.19765495469134656,
+          "lose": 0.24513033557602484,
           "price": 0.82,
-          "expected_return": 0.19723360381669242
+          "expected_return": 0.21178572640473062
         },
         "under": {
-          "win": 0.2521467247200302,
-          "push": 0.19982848438152762,
-          "lose": 0.5480247908984422,
+          "win": 0.24513033557602484,
+          "push": 0.19765495469134656,
+          "lose": 0.5572147097326287,
           "price": 1.04,
-          "expected_return": -0.28579219718961085
+          "expected_return": -0.3022791607335628
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
         "validated": true,
-        "train_matches": 130,
-        "all_matches": 163,
-        "validation_matches": 33,
-        "validation_brier": 0.1986,
-        "baseline_brier": 0.224,
+        "train_matches": 135,
+        "all_matches": 169,
+        "validation_matches": 34,
+        "validation_brier": 0.176,
+        "baseline_brier": 0.2306,
         "window_days": 365,
-        "cutoff": "2025-12-28",
-        "through": "2026-12-27"
+        "cutoff": "2025-12-29",
+        "through": "2026-12-28"
       }
     },
     {
@@ -420,7 +420,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -490,7 +490,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -560,7 +560,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -630,7 +630,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -700,7 +700,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -770,7 +770,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -840,7 +840,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -910,7 +910,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -980,7 +980,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -1050,7 +1050,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -1120,7 +1120,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     },
@@ -1190,7 +1190,7 @@
         "validation_brier": 0.2579,
         "baseline_brier": 0.225,
         "window_days": 365,
-        "cutoff": "2025-12-28",
+        "cutoff": "2025-12-29",
         "through": "2026-12-26"
       }
     }
