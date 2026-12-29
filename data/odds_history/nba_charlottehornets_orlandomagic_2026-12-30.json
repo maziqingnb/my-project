@@ -13,5 +13,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|charlottehornets|orlandomagic|2026-12-30",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-30T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-29T02:09:43.612290+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.87,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

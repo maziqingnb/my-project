@@ -463,5 +463,20 @@
     "total_line": 2.5,
     "over": 1.05,
     "under": 0.769231
+  },
+  {
+    "fixture_key": "championship|bristolcity|stokecity|2026-12-29",
+    "competition": "championship",
+    "home": "Bristol City",
+    "away": "Stoke City",
+    "kickoff": "2026-12-29T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-29T02:09:41.134935+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.606061,
+    "handicap_away": 1.2,
+    "total_line": 2.5,
+    "over": 1.05,
+    "under": 0.769231
   }
 ]
