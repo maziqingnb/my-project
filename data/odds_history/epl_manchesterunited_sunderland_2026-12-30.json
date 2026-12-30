@@ -231,6 +231,21 @@
     "away": "Sunderland",
     "kickoff": "2026-12-30T19:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-29T19:30:00+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 0.89,
+    "handicap_away": 0.99,
+    "total_line": 2.75,
+    "over": 1.0,
+    "under": 0.86
+  },
+  {
+    "fixture_key": "epl|manchesterunited|sunderland|2026-12-30",
+    "competition": "epl",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "kickoff": "2026-12-30T19:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-29T23:05:25.531702+00:00",
     "handicap_line": -1.0,
     "handicap_home": 1.01,
@@ -357,6 +372,21 @@
     "handicap_away": 0.93,
     "total_line": 2.75,
     "over": 0.96,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "epl|manchesterunited|sunderland|2026-12-30",
+    "competition": "epl",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "kickoff": "2026-12-30T19:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-30T15:01:17.551591+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 2.75,
+    "over": 0.97,
     "under": 0.92
   }
 ]

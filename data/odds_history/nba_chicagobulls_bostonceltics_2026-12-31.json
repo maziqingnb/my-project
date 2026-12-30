@@ -88,5 +88,35 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|chicagobulls|bostonceltics|2026-12-31",
+    "competition": "nba",
+    "home": "Chicago Bulls",
+    "away": "Boston Celtics",
+    "kickoff": "2026-12-31T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-30T15:01:14.608438+00:00",
+    "handicap_line": 11.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|chicagobulls|bostonceltics|2026-12-31",
+    "competition": "nba",
+    "home": "Chicago Bulls",
+    "away": "Boston Celtics",
+    "kickoff": "2026-12-31T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-30T15:01:14.608438+00:00",
+    "handicap_line": 12.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.95,
+    "total_line": 225.5,
+    "over": 1.88,
+    "under": 1.99
   }
 ]

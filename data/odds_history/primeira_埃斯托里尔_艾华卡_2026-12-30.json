@@ -231,6 +231,21 @@
     "away": "艾华卡",
     "kickoff": "2026-12-30T20:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-29T20:15:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.82,
+    "handicap_away": 1.06,
+    "total_line": 2.5,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "primeira|埃斯托里尔|艾华卡|2026-12-30",
+    "competition": "primeira",
+    "home": "埃斯托里尔",
+    "away": "艾华卡",
+    "kickoff": "2026-12-30T20:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-29T23:05:23.953648+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.86,
@@ -358,5 +373,20 @@
     "total_line": 2.5,
     "over": 0.9,
     "under": 0.96
+  },
+  {
+    "fixture_key": "primeira|埃斯托里尔|艾华卡|2026-12-30",
+    "competition": "primeira",
+    "home": "埃斯托里尔",
+    "away": "艾华卡",
+    "kickoff": "2026-12-30T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-30T15:01:19.097556+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 2.5,
+    "over": 0.93,
+    "under": 0.93
   }
 ]
