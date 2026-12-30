@@ -223,5 +223,20 @@
     "total_line": 2.5,
     "over": 0.666667,
     "under": 1.0
+  },
+  {
+    "fixture_key": "ligue2|annecy|sainttienne|2027-01-04",
+    "competition": "ligue2",
+    "home": "Annecy",
+    "away": "Saint-Étienne",
+    "kickoff": "2027-01-04T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-30T03:38:46.907622+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.05,
+    "handicap_away": 0.606061,
+    "total_line": 2.5,
+    "over": 0.666667,
+    "under": 1.0
   }
 ]

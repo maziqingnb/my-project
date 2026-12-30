@@ -1,66 +1,6 @@
 {
-  "generated_at": "2026-12-30T00:16:42.912387+00:00",
+  "generated_at": "2026-12-30T03:38:55.582100+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|oklahomacitythunder|milwaukeebucks|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Oklahoma City Thunder",
-      "away": "Milwaukee Bucks",
-      "kickoff": "2026-12-30T01:00:00"
-    },
-    {
-      "fixture_key": "nba|dallasmavericks|miamiheat|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Dallas Mavericks",
-      "away": "Miami Heat",
-      "kickoff": "2026-12-30T01:00:00"
-    },
-    {
-      "fixture_key": "nba|memphisgrizzlies|sanantoniospurs|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Memphis Grizzlies",
-      "away": "San Antonio Spurs",
-      "kickoff": "2026-12-30T01:00:00"
-    },
-    {
-      "fixture_key": "nba|sacramentokings|philadelphia76ers|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Sacramento Kings",
-      "away": "Philadelphia 76ers",
-      "kickoff": "2026-12-30T03:00:00"
-    },
-    {
-      "fixture_key": "nba|portlandtrailblazers|brooklynnets|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Portland Trail Blazers",
-      "away": "Brooklyn Nets",
-      "kickoff": "2026-12-30T03:00:00"
-    },
-    {
-      "fixture_key": "nba|losangeleslakers|houstonrockets|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Los Angeles Lakers",
-      "away": "Houston Rockets",
-      "kickoff": "2026-12-30T03:30:00"
-    },
     {
       "fixture_key": "epl|coventrycity|brentford|2026-12-30",
       "competition": "epl",
