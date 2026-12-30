@@ -1,56 +1,6 @@
 {
-  "generated_at": "2026-12-30T19:01:37.728568+00:00",
+  "generated_at": "2026-12-30T19:03:37.591746+00:00",
   "matches": [
-    {
-      "fixture_key": "epl|coventrycity|brentford|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "kickoff": "2026-12-30T19:30:00"
-    },
-    {
-      "fixture_key": "epl|crystalpalace|bournemouth|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "kickoff": "2026-12-30T19:30:00"
-    },
-    {
-      "fixture_key": "epl|fulham|arsenal|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "kickoff": "2026-12-30T19:30:00"
-    },
-    {
-      "fixture_key": "epl|manchesterunited|sunderland|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "kickoff": "2026-12-30T19:30:00"
-    },
-    {
-      "fixture_key": "epl|newcastleunited|nottinghamforest|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "kickoff": "2026-12-30T19:30:00"
-    },
     {
       "fixture_key": "scotland|aberdeen|motherwell|2026-12-30",
       "competition": "scotland",
@@ -110,36 +60,6 @@
       "home": "St Johnstone",
       "away": "Heart of Midlothian",
       "kickoff": "2026-12-30T19:45:00"
-    },
-    {
-      "fixture_key": "epl|astonvilla|liverpool|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "kickoff": "2026-12-30T20:15:00"
-    },
-    {
-      "fixture_key": "epl|ipswichtown|chelsea|2026-12-30",
-      "competition": "epl",
-      "competition_name": "英格兰超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "kickoff": "2026-12-30T20:15:00"
-    },
-    {
-      "fixture_key": "primeira|埃斯托里尔|艾华卡|2026-12-30",
-      "competition": "primeira",
-      "competition_name": "葡萄牙超级联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "埃斯托里尔",
-      "away": "艾华卡",
-      "kickoff": "2026-12-30T20:15:00"
     },
     {
       "fixture_key": "nba|detroitpistons|neworleanspelicans|2026-12-31",
@@ -1570,6 +1490,96 @@
       "home": "Sacramento Kings",
       "away": "Detroit Pistons",
       "kickoff": "2027-01-06T03:00:00"
+    },
+    {
+      "fixture_key": "seriea|juventus|torino|2027-01-06",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Juventus",
+      "away": "Torino",
+      "kickoff": "2027-01-06T11:30:00"
+    },
+    {
+      "fixture_key": "seriea|frosinone|bologna|2027-01-06",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Frosinone",
+      "away": "Bologna",
+      "kickoff": "2027-01-06T14:00:00"
+    },
+    {
+      "fixture_key": "seriea|lecce|parma|2027-01-06",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Lecce",
+      "away": "Parma",
+      "kickoff": "2027-01-06T14:00:00"
+    },
+    {
+      "fixture_key": "seriea|atalanta|como|2027-01-06",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Atalanta",
+      "away": "Como",
+      "kickoff": "2027-01-06T17:00:00"
+    },
+    {
+      "fixture_key": "epl|crystalpalace|chelsea|2027-01-06",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "kickoff": "2027-01-06T19:30:00"
+    },
+    {
+      "fixture_key": "epl|fulham|tottenhamhotspur|2027-01-06",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Fulham",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2027-01-06T19:30:00"
+    },
+    {
+      "fixture_key": "epl|ipswichtown|coventrycity|2027-01-06",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "kickoff": "2027-01-06T19:30:00"
+    },
+    {
+      "fixture_key": "seriea|lazio|intermilan|2027-01-06",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Lazio",
+      "away": "Inter Milan",
+      "kickoff": "2027-01-06T19:45:00"
+    },
+    {
+      "fixture_key": "epl|leedsunited|manchestercity|2027-01-06",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Leeds United",
+      "away": "Manchester City",
+      "kickoff": "2027-01-06T20:15:00"
     }
   ]
 }

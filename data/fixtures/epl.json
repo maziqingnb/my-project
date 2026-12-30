@@ -1,75 +1,5 @@
 [
   {
-    "key": "epl|coventrycity|brentford|2026-12-30",
-    "competition": "epl",
-    "home": "Coventry City",
-    "away": "Brentford",
-    "kickoff": "2026-12-30T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|crystalpalace|bournemouth|2026-12-30",
-    "competition": "epl",
-    "home": "Crystal Palace",
-    "away": "Bournemouth",
-    "kickoff": "2026-12-30T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|fulham|arsenal|2026-12-30",
-    "competition": "epl",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "kickoff": "2026-12-30T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|manchesterunited|sunderland|2026-12-30",
-    "competition": "epl",
-    "home": "Manchester United",
-    "away": "Sunderland",
-    "kickoff": "2026-12-30T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|newcastleunited|nottinghamforest|2026-12-30",
-    "competition": "epl",
-    "home": "Newcastle United",
-    "away": "Nottingham Forest",
-    "kickoff": "2026-12-30T19:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|astonvilla|liverpool|2026-12-30",
-    "competition": "epl",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "kickoff": "2026-12-30T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "epl|ipswichtown|chelsea|2026-12-30",
-    "competition": "epl",
-    "home": "Ipswich Town",
-    "away": "Chelsea",
-    "kickoff": "2026-12-30T20:15:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|leedsunited|everton|2027-01-01",
     "competition": "epl",
     "home": "Leeds United",
@@ -215,6 +145,46 @@
     "home": "Sunderland",
     "away": "Liverpool",
     "kickoff": "2027-01-05T20:15:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|crystalpalace|chelsea|2027-01-06",
+    "competition": "epl",
+    "home": "Crystal Palace",
+    "away": "Chelsea",
+    "kickoff": "2027-01-06T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|fulham|tottenhamhotspur|2027-01-06",
+    "competition": "epl",
+    "home": "Fulham",
+    "away": "Tottenham Hotspur",
+    "kickoff": "2027-01-06T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|ipswichtown|coventrycity|2027-01-06",
+    "competition": "epl",
+    "home": "Ipswich Town",
+    "away": "Coventry City",
+    "kickoff": "2027-01-06T19:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "epl|leedsunited|manchestercity|2027-01-06",
+    "competition": "epl",
+    "home": "Leeds United",
+    "away": "Manchester City",
+    "kickoff": "2027-01-06T20:15:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

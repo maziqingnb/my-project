@@ -128,5 +128,55 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "seriea|juventus|torino|2027-01-06",
+    "competition": "seriea",
+    "home": "Juventus",
+    "away": "Torino",
+    "kickoff": "2027-01-06T11:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|frosinone|bologna|2027-01-06",
+    "competition": "seriea",
+    "home": "Frosinone",
+    "away": "Bologna",
+    "kickoff": "2027-01-06T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|lecce|parma|2027-01-06",
+    "competition": "seriea",
+    "home": "Lecce",
+    "away": "Parma",
+    "kickoff": "2027-01-06T14:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|atalanta|como|2027-01-06",
+    "competition": "seriea",
+    "home": "Atalanta",
+    "away": "Como",
+    "kickoff": "2027-01-06T17:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "seriea|lazio|intermilan|2027-01-06",
+    "competition": "seriea",
+    "home": "Lazio",
+    "away": "Inter Milan",
+    "kickoff": "2027-01-06T19:45:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
