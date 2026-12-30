@@ -328,5 +328,35 @@
     "total_line": 226.5,
     "over": 1.93,
     "under": 1.96
+  },
+  {
+    "fixture_key": "nba|oklahomacitythunder|milwaukeebucks|2026-12-30",
+    "competition": "nba",
+    "home": "Oklahoma City Thunder",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-30T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-30T00:17:08.844325+00:00",
+    "handicap_line": -12.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.93,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|oklahomacitythunder|milwaukeebucks|2026-12-30",
+    "competition": "nba",
+    "home": "Oklahoma City Thunder",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-30T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-30T00:17:08.844325+00:00",
+    "handicap_line": -12.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.94,
+    "total_line": 226.5,
+    "over": 1.94,
+    "under": 1.94
   }
 ]

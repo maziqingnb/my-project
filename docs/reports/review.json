@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-29T23:07:59.977564+00:00",
-  "total_missed": 72,
+  "generated_at": "2026-12-30T00:17:25.819080+00:00",
+  "total_missed": 73,
   "days": [
+    {
+      "date": "2026-12-30",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "championship",
+          "home": "Wrexham",
+          "away": "Blackburn Rovers",
+          "kickoff": "2026-12-29T18:00:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "主队（让 0.5）",
+          "side": "home",
+          "line": -0.5,
+          "score": 78.0,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 0,
+          "away_goals": 1,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终 0-1，推荐侧相对盘口 -1.50 球（未打穿）"
+          ],
+          "note": "主队（让 0.5） · 最终 0-1（主队净胜 -1），未打穿",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "handicap",
+                "side": "home",
+                "line": -0.5,
+                "score": 78,
+                "confidence": "strong",
+                "reason": "主队近期状态明显优于客队，主场让半球且临场主水下调，机构支持主胜方向，可博雷克瑟姆赢盘。"
+              },
+              "kimi": {
+                "market": "handicap",
+                "side": "home",
+                "line": -0.5,
+                "score": 78,
+                "confidence": "strong",
+                "reason": "雷克瑟姆近5场3胜1平1负且主场胜率54.5%，布莱克本近5场0胜4负场均失2.2球，主让半球水位还由0.74降至0.71，支持主队赢盘。"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 主队近期状态明显优于客队，主场让半球且临场主水下调，机构支持主胜方向，可博雷克瑟姆赢盘。",
+            "[kimi] 雷克瑟姆近5场3胜1平1负且主场胜率54.5%，布莱克本近5场0胜4负场均失2.2球，主让半球水位还由0.74降至0.71，支持主队赢盘。",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "missed": 2,

@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-29T23:07:26.024999+00:00",
+  "generated_at": "2026-12-30T00:16:42.912387+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|atlantahawks|chicagobulls|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Atlanta Hawks",
-      "away": "Chicago Bulls",
-      "kickoff": "2026-12-30T00:00:00"
-    },
-    {
-      "fixture_key": "nba|charlottehornets|orlandomagic|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Charlotte Hornets",
-      "away": "Orlando Magic",
-      "kickoff": "2026-12-30T00:00:00"
-    },
-    {
-      "fixture_key": "nba|indianapacers|losangelesclippers|2026-12-30",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Indiana Pacers",
-      "away": "Los Angeles Clippers",
-      "kickoff": "2026-12-30T00:00:00"
-    },
     {
       "fixture_key": "nba|oklahomacitythunder|milwaukeebucks|2026-12-30",
       "competition": "nba",
