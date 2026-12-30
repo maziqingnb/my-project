@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-30T21:15:10.419529+00:00",
-  "total_missed": 73,
+  "generated_at": "2026-12-30T21:37:19.738786+00:00",
+  "total_missed": 74,
   "days": [
+    {
+      "date": "2026-12-31",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "scotland",
+          "home": "Hibernian",
+          "away": "St Mirren",
+          "kickoff": "2026-12-30T19:45:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "客队（受让 0.5）",
+          "side": "away",
+          "line": -0.5,
+          "score": 72.4,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 0,
+          "book": "盘口 主让0.5 → 主让0.5，水位 主0.59/1.10 → 主0.71/1.00",
+          "diagnosis": [
+            "盘口 主让0.5 → 主让0.5，水位 主0.59/1.10 → 主0.71/1.00",
+            "最终 1-0，推荐侧相对盘口 -0.50 球（未打穿）"
+          ],
+          "note": "客队（受让 0.5） · 最终 1-0（客队净胜 -1），未打穿",
+          "signals": {
+            "line_desc": "盘口不变",
+            "water_desc": "主队升水 0.588235->0.714286",
+            "line_first": -0.5,
+            "line_last": -0.5,
+            "home_water_first": 0.588235,
+            "home_water_last": 0.714286,
+            "away_water_first": 1.1,
+            "away_water_last": 1.0,
+            "conflict": false
+          },
+          "reasons": [
+            "亚盘 盘口不变",
+            "主队升水 0.588235->0.714286",
+            "主队近5场 1胜1平3负，场均进1.0/失1.8",
+            "客队近5场 2胜1平2负，场均进2.0/失2.2",
+            "交手1次：主队0胜1平0负",
+            "历史交锋盘口覆盖：主队0次打穿/客队1次打穿（均线 +0.50）"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "missed": 1,

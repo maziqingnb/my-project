@@ -2,6 +2,17 @@
   {
     "competition": "scotland",
     "cls": "league",
+    "home": "Hibernian",
+    "away": "St Mirren",
+    "home_goals": 1,
+    "away_goals": 0,
+    "date": "2026-12-30",
+    "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
     "home": "Heart of Midlothian",
     "away": "Hibernian",
     "home_goals": 1,
