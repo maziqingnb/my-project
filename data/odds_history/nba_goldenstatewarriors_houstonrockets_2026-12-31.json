@@ -28,5 +28,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|houstonrockets|2026-12-31",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-31T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-30T11:33:31.808468+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.91,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]

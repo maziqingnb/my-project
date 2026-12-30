@@ -201,6 +201,21 @@
     "away": "Arsenal",
     "kickoff": "2026-12-30T19:30:00",
     "bookmaker": "crown",
+    "ts": "2026-12-29T19:30:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 1.07,
+    "handicap_away": 0.81,
+    "total_line": 2.75,
+    "over": 0.99,
+    "under": 0.87
+  },
+  {
+    "fixture_key": "epl|fulham|arsenal|2026-12-30",
+    "competition": "epl",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "kickoff": "2026-12-30T19:30:00",
+    "bookmaker": "crown",
     "ts": "2026-12-29T23:05:24.984873+00:00",
     "handicap_line": 1.0,
     "handicap_home": 1.03,
@@ -298,5 +313,20 @@
     "total_line": 2.5,
     "over": 0.95,
     "under": 0.93
+  },
+  {
+    "fixture_key": "epl|fulham|arsenal|2026-12-30",
+    "competition": "epl",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "kickoff": "2026-12-30T19:30:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-30T11:33:34.455630+00:00",
+    "handicap_line": 1.0,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 2.5,
+    "over": 0.94,
+    "under": 0.94
   }
 ]
