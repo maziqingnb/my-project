@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:44:46.299174+00:00",
+  "generated_at": "2026-12-30T06:27:51.662394+00:00",
   "matches": [
     {
       "fixture_key": "epl|coventrycity|brentford|2026-12-30",
@@ -172,16 +172,6 @@
       "kickoff": "2026-12-31T01:00:00"
     },
     {
-      "fixture_key": "nba|phoenixsuns|philadelphia76ers|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Phoenix Suns",
-      "away": "Philadelphia 76ers",
-      "kickoff": "2026-12-31T02:00:00"
-    },
-    {
       "fixture_key": "nba|utahjazz|newyorkknicks|2026-12-31",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
@@ -189,6 +179,16 @@
       "sport": "basketball",
       "home": "Utah Jazz",
       "away": "New York Knicks",
+      "kickoff": "2026-12-31T02:00:00"
+    },
+    {
+      "fixture_key": "nba|phoenixsuns|philadelphia76ers|2026-12-31",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Phoenix Suns",
+      "away": "Philadelphia 76ers",
       "kickoff": "2026-12-31T02:00:00"
     },
     {
@@ -222,16 +222,6 @@
       "kickoff": "2026-12-31T20:00:00"
     },
     {
-      "fixture_key": "nba|indianapacers|orlandomagic|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Indiana Pacers",
-      "away": "Orlando Magic",
-      "kickoff": "2026-12-31T20:00:00"
-    },
-    {
       "fixture_key": "nba|atlantahawks|milwaukeebucks|2026-12-31",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
@@ -239,6 +229,16 @@
       "sport": "basketball",
       "home": "Atlanta Hawks",
       "away": "Milwaukee Bucks",
+      "kickoff": "2026-12-31T20:00:00"
+    },
+    {
+      "fixture_key": "nba|indianapacers|orlandomagic|2026-12-31",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Indiana Pacers",
+      "away": "Orlando Magic",
       "kickoff": "2026-12-31T20:00:00"
     },
     {
@@ -1232,16 +1232,6 @@
       "kickoff": "2027-01-04T00:00:00"
     },
     {
-      "fixture_key": "nba|houstonrockets|clevelandcavaliers|2027-01-04",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Houston Rockets",
-      "away": "Cleveland Cavaliers",
-      "kickoff": "2027-01-04T00:00:00"
-    },
-    {
       "fixture_key": "nba|washingtonwizards|losangelesclippers|2027-01-04",
       "competition": "nba",
       "competition_name": "NBA 美国职业篮球联赛",
@@ -1259,6 +1249,16 @@
       "sport": "basketball",
       "home": "Toronto Raptors",
       "away": "Los Angeles Lakers",
+      "kickoff": "2027-01-04T00:00:00"
+    },
+    {
+      "fixture_key": "nba|houstonrockets|clevelandcavaliers|2027-01-04",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Houston Rockets",
+      "away": "Cleveland Cavaliers",
       "kickoff": "2027-01-04T00:00:00"
     },
     {
@@ -1480,6 +1480,96 @@
       "home": "Sunderland",
       "away": "Liverpool",
       "kickoff": "2027-01-05T20:15:00"
+    },
+    {
+      "fixture_key": "nba|charlottehornets|atlantahawks|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Charlotte Hornets",
+      "away": "Atlanta Hawks",
+      "kickoff": "2027-01-06T00:00:00"
+    },
+    {
+      "fixture_key": "nba|washingtonwizards|losangeleslakers|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Washington Wizards",
+      "away": "Los Angeles Lakers",
+      "kickoff": "2027-01-06T00:00:00"
+    },
+    {
+      "fixture_key": "nba|clevelandcavaliers|torontoraptors|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Cleveland Cavaliers",
+      "away": "Toronto Raptors",
+      "kickoff": "2027-01-06T00:00:00"
+    },
+    {
+      "fixture_key": "nba|orlandomagic|losangelesclippers|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Orlando Magic",
+      "away": "Los Angeles Clippers",
+      "kickoff": "2027-01-06T00:00:00"
+    },
+    {
+      "fixture_key": "nba|miamiheat|memphisgrizzlies|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Miami Heat",
+      "away": "Memphis Grizzlies",
+      "kickoff": "2027-01-06T00:30:00"
+    },
+    {
+      "fixture_key": "nba|chicagobulls|milwaukeebucks|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Chicago Bulls",
+      "away": "Milwaukee Bucks",
+      "kickoff": "2027-01-06T01:00:00"
+    },
+    {
+      "fixture_key": "nba|houstonrockets|minnesotatimberwolves|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Houston Rockets",
+      "away": "Minnesota Timberwolves",
+      "kickoff": "2027-01-06T01:00:00"
+    },
+    {
+      "fixture_key": "nba|denvernuggets|phoenixsuns|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Denver Nuggets",
+      "away": "Phoenix Suns",
+      "kickoff": "2027-01-06T03:00:00"
+    },
+    {
+      "fixture_key": "nba|sacramentokings|detroitpistons|2027-01-06",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Sacramento Kings",
+      "away": "Detroit Pistons",
+      "kickoff": "2027-01-06T03:00:00"
     }
   ]
 }

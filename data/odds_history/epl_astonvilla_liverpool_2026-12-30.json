@@ -171,6 +171,21 @@
     "away": "Liverpool",
     "kickoff": "2026-12-30T20:15:00",
     "bookmaker": "crown",
+    "ts": "2026-12-29T20:15:00+00:00",
+    "handicap_line": 0.25,
+    "handicap_home": 0.82,
+    "handicap_away": 1.06,
+    "total_line": 3.25,
+    "over": 0.86,
+    "under": 1.0
+  },
+  {
+    "fixture_key": "epl|astonvilla|liverpool|2026-12-30",
+    "competition": "epl",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "kickoff": "2026-12-30T20:15:00",
+    "bookmaker": "crown",
     "ts": "2026-12-29T23:05:26.454569+00:00",
     "handicap_line": 0.0,
     "handicap_home": 0.92,
@@ -238,5 +253,20 @@
     "total_line": 3.25,
     "over": 0.91,
     "under": 0.97
+  },
+  {
+    "fixture_key": "epl|astonvilla|liverpool|2026-12-30",
+    "competition": "epl",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "kickoff": "2026-12-30T20:15:00",
+    "bookmaker": "crown",
+    "ts": "2026-12-30T06:32:26.629411+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 0.92,
+    "handicap_away": 0.97,
+    "total_line": 3.25,
+    "over": 0.93,
+    "under": 0.95
   }
 ]
