@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-29T17:43:58.830Z",
+  "generated_at": "2026-12-30T19:01:58.241Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "first": {
+        "fixture_key": "epl|ipswichtown|chelsea|2026-12-30",
+        "home": "Ipswich Town",
+        "away": "Chelsea",
+        "kickoff": "2026-12-30T20:15:00",
+        "competition": "epl",
+        "competition_name": "英格兰超级联赛",
+        "market": "handicap",
+        "side": "away",
+        "pick": "客队（让 0.75）",
+        "score": 63.6,
+        "confidence": "watch",
+        "water": [
+          0.99,
+          0.9
+        ],
+        "quote_at": "2026-12-30T15:01:19.729Z",
+        "strong": false,
+        "review": "综合复核已过期",
+        "official": false,
+        "fresh": false,
+        "published_at": "2026-12-30T19:01:58.241Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-30",
       "first": {

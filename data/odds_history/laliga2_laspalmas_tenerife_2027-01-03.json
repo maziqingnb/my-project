@@ -553,5 +553,20 @@
     "total_line": 2.5,
     "over": 1.0,
     "under": 0.666667
+  },
+  {
+    "fixture_key": "laliga2|laspalmas|tenerife|2027-01-03",
+    "competition": "laliga2",
+    "home": "Las Palmas",
+    "away": "Tenerife",
+    "kickoff": "2027-01-03T17:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-30T19:01:33.876680+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.0,
+    "handicap_away": 0.666667,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.666667
   }
 ]
