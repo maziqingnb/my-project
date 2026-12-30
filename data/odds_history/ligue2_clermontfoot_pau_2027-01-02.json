@@ -838,5 +838,20 @@
     "total_line": 2.5,
     "over": 0.952381,
     "under": 0.714286
+  },
+  {
+    "fixture_key": "ligue2|clermontfoot|pau|2027-01-02",
+    "competition": "ligue2",
+    "home": "Clermont Foot",
+    "away": "Pau",
+    "kickoff": "2027-01-02T18:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-30T21:14:25.519210+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.606061,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.952381,
+    "under": 0.714286
   }
 ]

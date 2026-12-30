@@ -283,5 +283,35 @@
     "total_line": 217.5,
     "over": 1.91,
     "under": 1.98
+  },
+  {
+    "fixture_key": "nba|detroitpistons|neworleanspelicans|2026-12-31",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "New Orleans Pelicans",
+    "kickoff": "2026-12-31T00:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-30T21:14:55.306497+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.86,
+    "handicap_away": 1.94,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|neworleanspelicans|2026-12-31",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "New Orleans Pelicans",
+    "kickoff": "2026-12-31T00:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-30T21:14:55.306497+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.96,
+    "total_line": 217.5,
+    "over": 1.9,
+    "under": 1.97
   }
 ]

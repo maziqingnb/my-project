@@ -148,5 +148,35 @@
     "total_line": 222.5,
     "over": 1.97,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|houstonrockets|2026-12-31",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-31T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-30T21:14:55.306497+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|houstonrockets|2026-12-31",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Houston Rockets",
+    "kickoff": "2026-12-31T03:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-30T21:14:55.306497+00:00",
+    "handicap_line": 8.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.97,
+    "total_line": 221.0,
+    "over": 1.9,
+    "under": 1.99
   }
 ]
