@@ -253,5 +253,35 @@
     "total_line": 212.5,
     "over": 2.01,
     "under": 1.86
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|newyorkknicks|2027-01-01",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "New York Knicks",
+    "kickoff": "2027-01-01T02:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-31T22:53:07.782957+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|phoenixsuns|newyorkknicks|2027-01-01",
+    "competition": "nba",
+    "home": "Phoenix Suns",
+    "away": "New York Knicks",
+    "kickoff": "2027-01-01T02:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-31T22:53:07.782957+00:00",
+    "handicap_line": -2.0,
+    "handicap_home": 1.95,
+    "handicap_away": 1.93,
+    "total_line": 212.5,
+    "over": 2.0,
+    "under": 1.87
   }
 ]

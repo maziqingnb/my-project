@@ -50,20 +50,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|torontoraptors|losangelesclippers|2027-01-02",
+    "key": "nba|detroitpistons|orlandomagic|2027-01-02",
     "competition": "nba",
-    "home": "Toronto Raptors",
-    "away": "Los Angeles Clippers",
+    "home": "Detroit Pistons",
+    "away": "Orlando Magic",
     "kickoff": "2027-01-02T00:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|detroitpistons|orlandomagic|2027-01-02",
+    "key": "nba|torontoraptors|losangelesclippers|2027-01-02",
     "competition": "nba",
-    "home": "Detroit Pistons",
-    "away": "Orlando Magic",
+    "home": "Toronto Raptors",
+    "away": "Los Angeles Clippers",
     "kickoff": "2027-01-02T00:30:00",
     "status": "upcoming",
     "home_goals": null,
@@ -240,20 +240,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|minnesotatimberwolves|sanantoniospurs|2027-01-04",
+    "key": "nba|torontoraptors|losangeleslakers|2027-01-04",
     "competition": "nba",
-    "home": "Minnesota Timberwolves",
-    "away": "San Antonio Spurs",
+    "home": "Toronto Raptors",
+    "away": "Los Angeles Lakers",
     "kickoff": "2027-01-04T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|torontoraptors|losangeleslakers|2027-01-04",
+    "key": "nba|minnesotatimberwolves|sanantoniospurs|2027-01-04",
     "competition": "nba",
-    "home": "Toronto Raptors",
-    "away": "Los Angeles Lakers",
+    "home": "Minnesota Timberwolves",
+    "away": "San Antonio Spurs",
     "kickoff": "2027-01-04T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -340,26 +340,6 @@
     "away_goals": null
   },
   {
-    "key": "nba|washingtonwizards|losangeleslakers|2027-01-06",
-    "competition": "nba",
-    "home": "Washington Wizards",
-    "away": "Los Angeles Lakers",
-    "kickoff": "2027-01-06T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|orlandomagic|losangelesclippers|2027-01-06",
-    "competition": "nba",
-    "home": "Orlando Magic",
-    "away": "Los Angeles Clippers",
-    "kickoff": "2027-01-06T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|charlottehornets|atlantahawks|2027-01-06",
     "competition": "nba",
     "home": "Charlotte Hornets",
@@ -374,6 +354,26 @@
     "competition": "nba",
     "home": "Cleveland Cavaliers",
     "away": "Toronto Raptors",
+    "kickoff": "2027-01-06T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|washingtonwizards|losangeleslakers|2027-01-06",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2027-01-06T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|orlandomagic|losangelesclippers|2027-01-06",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Los Angeles Clippers",
     "kickoff": "2027-01-06T00:00:00",
     "status": "upcoming",
     "home_goals": null,
