@@ -178,5 +178,35 @@
     "total_line": 228.5,
     "over": 1.88,
     "under": 1.99
+  },
+  {
+    "fixture_key": "nba|atlantahawks|milwaukeebucks|2026-12-31",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-31T20:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-31T15:58:34.980786+00:00",
+    "handicap_line": -10.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.96,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|atlantahawks|milwaukeebucks|2026-12-31",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-31T20:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-31T15:58:34.980786+00:00",
+    "handicap_line": -10.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.96,
+    "total_line": 228.5,
+    "over": 1.91,
+    "under": 1.98
   }
 ]

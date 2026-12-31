@@ -223,5 +223,20 @@
     "total_line": 2.5,
     "over": 0.714286,
     "under": 1.1
+  },
+  {
+    "fixture_key": "championship|norwichcity|lincolncity|2027-01-01",
+    "competition": "championship",
+    "home": "Norwich City",
+    "away": "Lincoln City",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T15:58:32.545396+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.588235,
+    "handicap_away": 1.2,
+    "total_line": 2.5,
+    "over": 0.740741,
+    "under": 1.05
   }
 ]
