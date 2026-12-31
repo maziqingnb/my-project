@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-31T00:37:00.183828+00:00",
+  "generated_at": "2026-12-31T01:52:39.923256+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|chicagobulls|bostonceltics|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Chicago Bulls",
-      "away": "Boston Celtics",
-      "kickoff": "2026-12-31T01:00:00"
-    },
     {
       "fixture_key": "nba|utahjazz|newyorkknicks|2026-12-31",
       "competition": "nba",
@@ -1520,6 +1510,26 @@
       "home": "Philadelphia 76ers",
       "away": "Oklahoma City Thunder",
       "kickoff": "2027-01-07T00:30:00"
+    },
+    {
+      "fixture_key": "nba|sanantoniospurs|indianapacers|2027-01-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "San Antonio Spurs",
+      "away": "Indiana Pacers",
+      "kickoff": "2027-01-07T01:00:00"
+    },
+    {
+      "fixture_key": "nba|neworleanspelicans|portlandtrailblazers|2027-01-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "New Orleans Pelicans",
+      "away": "Portland Trail Blazers",
+      "kickoff": "2027-01-07T01:00:00"
     }
   ]
 }
