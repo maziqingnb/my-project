@@ -73,5 +73,20 @@
     "total_line": 2.5,
     "over": 0.740741,
     "under": 1.0
+  },
+  {
+    "fixture_key": "scotland|falkirk|hibernian|2027-01-02",
+    "competition": "scotland",
+    "home": "Falkirk",
+    "away": "Hibernian",
+    "kickoff": "2027-01-02T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T18:46:12.487596+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.606061,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.740741,
+    "under": 1.0
   }
 ]

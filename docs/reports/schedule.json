@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-31T17:08:17.744234+00:00",
+  "generated_at": "2026-12-31T18:46:26.964752+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|charlottehornets|sanantoniospurs|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Charlotte Hornets",
-      "away": "San Antonio Spurs",
-      "kickoff": "2026-12-31T18:00:00"
-    },
     {
       "fixture_key": "nba|clevelandcavaliers|losangelesclippers|2026-12-31",
       "competition": "nba",
