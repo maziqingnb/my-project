@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:35:00.787544+00:00",
+  "generated_at": "2026-12-31T00:37:00.183828+00:00",
   "matches": [
     {
       "fixture_key": "nba|chicagobulls|bostonceltics|2026-12-31",
@@ -1500,6 +1500,26 @@
       "home": "Leeds United",
       "away": "Manchester City",
       "kickoff": "2027-01-06T20:15:00"
+    },
+    {
+      "fixture_key": "nba|brooklynnets|utahjazz|2027-01-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Brooklyn Nets",
+      "away": "Utah Jazz",
+      "kickoff": "2027-01-07T00:30:00"
+    },
+    {
+      "fixture_key": "nba|philadelphia76ers|oklahomacitythunder|2027-01-07",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Philadelphia 76ers",
+      "away": "Oklahoma City Thunder",
+      "kickoff": "2027-01-07T00:30:00"
     }
   ]
 }

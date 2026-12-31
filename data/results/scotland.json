@@ -2,12 +2,67 @@
   {
     "competition": "scotland",
     "cls": "league",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "home_goals": 1,
+    "away_goals": 1,
+    "date": "2026-12-30",
+    "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "home_goals": 1,
+    "away_goals": 2,
+    "date": "2026-12-30",
+    "handicap_line": 1.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
     "home": "Hibernian",
     "away": "St Mirren",
     "home_goals": 1,
     "away_goals": 0,
     "date": "2026-12-30",
     "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "home_goals": 2,
+    "away_goals": 1,
+    "date": "2026-12-30",
+    "handicap_line": -0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
+    "home": "Rangers",
+    "away": "Dundee",
+    "home_goals": 3,
+    "away_goals": 0,
+    "date": "2026-12-30",
+    "handicap_line": -2.5,
+    "total_line": 3.5
+  },
+  {
+    "competition": "scotland",
+    "cls": "league",
+    "home": "St Johnstone",
+    "away": "Heart of Midlothian",
+    "home_goals": 0,
+    "away_goals": 0,
+    "date": "2026-12-30",
+    "handicap_line": 0.5,
     "total_line": 2.5
   },
   {

@@ -1,25 +1,5 @@
 [
   {
-    "key": "nba|detroitpistons|neworleanspelicans|2026-12-31",
-    "competition": "nba",
-    "home": "Detroit Pistons",
-    "away": "New Orleans Pelicans",
-    "kickoff": "2026-12-31T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|torontoraptors|washingtonwizards|2026-12-31",
-    "competition": "nba",
-    "home": "Toronto Raptors",
-    "away": "Washington Wizards",
-    "kickoff": "2026-12-31T00:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|chicagobulls|bostonceltics|2026-12-31",
     "competition": "nba",
     "home": "Chicago Bulls",
@@ -535,6 +515,26 @@
     "home": "Sacramento Kings",
     "away": "Detroit Pistons",
     "kickoff": "2027-01-06T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|brooklynnets|utahjazz|2027-01-07",
+    "competition": "nba",
+    "home": "Brooklyn Nets",
+    "away": "Utah Jazz",
+    "kickoff": "2027-01-07T00:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|philadelphia76ers|oklahomacitythunder|2027-01-07",
+    "competition": "nba",
+    "home": "Philadelphia 76ers",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2027-01-07T00:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
