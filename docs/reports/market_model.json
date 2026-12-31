@@ -1,9 +1,79 @@
 {
-  "generated_at": "2026-12-31T18:47:09.776311+00:00",
+  "generated_at": "2026-12-31T21:31:10.749794+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
   "records": [
+    {
+      "fixture_key": "epl|leedsunited|everton|2027-01-01",
+      "competition": "epl",
+      "home": "Leeds United",
+      "away": "Everton",
+      "kickoff": "2027-01-01T20:00:00",
+      "quote_ts": "2026-12-31T20:00:00+00:00",
+      "quote": {
+        "handicap_line": -0.5,
+        "handicap_home": 0.9,
+        "handicap_away": 0.98,
+        "total_line": 2.25,
+        "over": 0.89,
+        "under": 0.97
+      },
+      "forecast": {
+        "home": 0.6306313034693449,
+        "draw": 0.2735475427933541,
+        "away": 0.09582115373730095,
+        "expected_home_goals": 1.5547949288629417,
+        "expected_away_goals": 0.4684359333106549
+      },
+      "handicap": {
+        "line": -0.5,
+        "home": {
+          "win": 0.6306313034693449,
+          "push": 0.0,
+          "lose": 0.36936869653065507,
+          "price": 0.9,
+          "expected_return": 0.1981994765917554
+        },
+        "away": {
+          "win": 0.36936869653065507,
+          "push": 0.0,
+          "lose": 0.6306313034693449,
+          "price": 0.98,
+          "expected_return": -0.268649980869303
+        }
+      },
+      "totals": {
+        "line": 2.25,
+        "over": {
+          "win": 0.32961114637238725,
+          "push": 0.14181594872590056,
+          "lose": 0.528572904901712,
+          "price": 0.89,
+          "expected_return": -0.2352189846302874
+        },
+        "under": {
+          "win": 0.528572904901712,
+          "push": 0.14181594872590056,
+          "lose": 0.32961114637238725,
+          "price": 0.97,
+          "expected_return": 0.18310457138227337
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2025-12-31",
+        "through": "2026-12-30"
+      }
+    },
     {
       "fixture_key": "championship|birminghamcity|portsmouth|2027-01-01",
       "competition": "championship",
