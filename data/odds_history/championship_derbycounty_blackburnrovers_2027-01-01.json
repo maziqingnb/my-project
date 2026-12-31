@@ -178,5 +178,20 @@
     "total_line": 2.5,
     "over": 0.869565,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "championship|derbycounty|blackburnrovers|2027-01-01",
+    "competition": "championship",
+    "home": "Derby County",
+    "away": "Blackburn Rovers",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T07:43:00.557539+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.2,
+    "handicap_away": 0.606061,
+    "total_line": 2.5,
+    "over": 0.869565,
+    "under": 0.909091
   }
 ]

@@ -178,5 +178,20 @@
     "total_line": 3.5,
     "over": 0.769231,
     "under": 1.0
+  },
+  {
+    "fixture_key": "championship|southampton|cardiffcity|2027-01-01",
+    "competition": "championship",
+    "home": "Southampton",
+    "away": "Cardiff City",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T07:43:00.557539+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.909091,
+    "handicap_away": 0.8,
+    "total_line": 3.5,
+    "over": 0.769231,
+    "under": 1.0
   }
 ]

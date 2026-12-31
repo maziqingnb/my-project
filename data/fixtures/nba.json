@@ -1,35 +1,5 @@
 [
   {
-    "key": "nba|utahjazz|newyorkknicks|2026-12-31",
-    "competition": "nba",
-    "home": "Utah Jazz",
-    "away": "New York Knicks",
-    "kickoff": "2026-12-31T02:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|phoenixsuns|philadelphia76ers|2026-12-31",
-    "competition": "nba",
-    "home": "Phoenix Suns",
-    "away": "Philadelphia 76ers",
-    "kickoff": "2026-12-31T02:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
-    "key": "nba|goldenstatewarriors|houstonrockets|2026-12-31",
-    "competition": "nba",
-    "home": "Golden State Warriors",
-    "away": "Houston Rockets",
-    "kickoff": "2026-12-31T03:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|charlottehornets|sanantoniospurs|2026-12-31",
     "competition": "nba",
     "home": "Charlotte Hornets",
@@ -90,20 +60,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|neworleanspelicans|losangeleslakers|2027-01-01",
+    "key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
     "competition": "nba",
-    "home": "New Orleans Pelicans",
-    "away": "Los Angeles Lakers",
+    "home": "Oklahoma City Thunder",
+    "away": "Miami Heat",
     "kickoff": "2027-01-01T01:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
+    "key": "nba|neworleanspelicans|losangeleslakers|2027-01-01",
     "competition": "nba",
-    "home": "Oklahoma City Thunder",
-    "away": "Miami Heat",
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers",
     "kickoff": "2027-01-01T01:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -200,20 +170,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|neworleanspelicans|miamiheat|2027-01-03",
+    "key": "nba|indianapacers|minnesotatimberwolves|2027-01-03",
     "competition": "nba",
-    "home": "New Orleans Pelicans",
-    "away": "Miami Heat",
+    "home": "Indiana Pacers",
+    "away": "Minnesota Timberwolves",
     "kickoff": "2027-01-03T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|indianapacers|minnesotatimberwolves|2027-01-03",
+    "key": "nba|neworleanspelicans|miamiheat|2027-01-03",
     "competition": "nba",
-    "home": "Indiana Pacers",
-    "away": "Minnesota Timberwolves",
+    "home": "New Orleans Pelicans",
+    "away": "Miami Heat",
     "kickoff": "2027-01-03T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -230,20 +200,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|oklahomacitythunder|utahjazz|2027-01-03",
+    "key": "nba|chicagobulls|losangeleslakers|2027-01-03",
     "competition": "nba",
-    "home": "Oklahoma City Thunder",
-    "away": "Utah Jazz",
+    "home": "Chicago Bulls",
+    "away": "Los Angeles Lakers",
     "kickoff": "2027-01-03T01:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|chicagobulls|losangeleslakers|2027-01-03",
+    "key": "nba|oklahomacitythunder|utahjazz|2027-01-03",
     "competition": "nba",
-    "home": "Chicago Bulls",
-    "away": "Los Angeles Lakers",
+    "home": "Oklahoma City Thunder",
+    "away": "Utah Jazz",
     "kickoff": "2027-01-03T01:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -310,20 +280,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|minnesotatimberwolves|sanantoniospurs|2027-01-04",
+    "key": "nba|washingtonwizards|losangelesclippers|2027-01-04",
     "competition": "nba",
-    "home": "Minnesota Timberwolves",
-    "away": "San Antonio Spurs",
+    "home": "Washington Wizards",
+    "away": "Los Angeles Clippers",
     "kickoff": "2027-01-04T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|washingtonwizards|losangelesclippers|2027-01-04",
+    "key": "nba|minnesotatimberwolves|sanantoniospurs|2027-01-04",
     "competition": "nba",
-    "home": "Washington Wizards",
-    "away": "Los Angeles Clippers",
+    "home": "Minnesota Timberwolves",
+    "away": "San Antonio Spurs",
     "kickoff": "2027-01-04T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -360,20 +330,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|philadelphia76ers|atlantahawks|2027-01-05",
+    "key": "nba|indianapacers|chicagobulls|2027-01-05",
     "competition": "nba",
-    "home": "Philadelphia 76ers",
-    "away": "Atlanta Hawks",
+    "home": "Indiana Pacers",
+    "away": "Chicago Bulls",
     "kickoff": "2027-01-05T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|indianapacers|chicagobulls|2027-01-05",
+    "key": "nba|philadelphia76ers|atlantahawks|2027-01-05",
     "competition": "nba",
-    "home": "Indiana Pacers",
-    "away": "Chicago Bulls",
+    "home": "Philadelphia 76ers",
+    "away": "Atlanta Hawks",
     "kickoff": "2027-01-05T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -390,20 +360,20 @@
     "away_goals": null
   },
   {
-    "key": "nba|phoenixsuns|bostonceltics|2027-01-05",
+    "key": "nba|utahjazz|brooklynnets|2027-01-05",
     "competition": "nba",
-    "home": "Phoenix Suns",
-    "away": "Boston Celtics",
+    "home": "Utah Jazz",
+    "away": "Brooklyn Nets",
     "kickoff": "2027-01-05T02:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|utahjazz|brooklynnets|2027-01-05",
+    "key": "nba|phoenixsuns|bostonceltics|2027-01-05",
     "competition": "nba",
-    "home": "Utah Jazz",
-    "away": "Brooklyn Nets",
+    "home": "Phoenix Suns",
+    "away": "Boston Celtics",
     "kickoff": "2027-01-05T02:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -420,16 +390,6 @@
     "away_goals": null
   },
   {
-    "key": "nba|charlottehornets|atlantahawks|2027-01-06",
-    "competition": "nba",
-    "home": "Charlotte Hornets",
-    "away": "Atlanta Hawks",
-    "kickoff": "2027-01-06T00:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|washingtonwizards|losangeleslakers|2027-01-06",
     "competition": "nba",
     "home": "Washington Wizards",
@@ -440,20 +400,30 @@
     "away_goals": null
   },
   {
-    "key": "nba|clevelandcavaliers|torontoraptors|2027-01-06",
+    "key": "nba|orlandomagic|losangelesclippers|2027-01-06",
     "competition": "nba",
-    "home": "Cleveland Cavaliers",
-    "away": "Toronto Raptors",
+    "home": "Orlando Magic",
+    "away": "Los Angeles Clippers",
     "kickoff": "2027-01-06T00:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
   },
   {
-    "key": "nba|orlandomagic|losangelesclippers|2027-01-06",
+    "key": "nba|charlottehornets|atlantahawks|2027-01-06",
     "competition": "nba",
-    "home": "Orlando Magic",
-    "away": "Los Angeles Clippers",
+    "home": "Charlotte Hornets",
+    "away": "Atlanta Hawks",
+    "kickoff": "2027-01-06T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|clevelandcavaliers|torontoraptors|2027-01-06",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Toronto Raptors",
     "kickoff": "2027-01-06T00:00:00",
     "status": "upcoming",
     "home_goals": null,
@@ -545,6 +515,16 @@
     "home": "New Orleans Pelicans",
     "away": "Portland Trail Blazers",
     "kickoff": "2027-01-07T01:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|goldenstatewarriors|newyorkknicks|2027-01-07",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "New York Knicks",
+    "kickoff": "2027-01-07T03:00:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
