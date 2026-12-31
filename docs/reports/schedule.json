@@ -1,46 +1,6 @@
 {
-  "generated_at": "2026-12-31T18:46:26.964752+00:00",
+  "generated_at": "2026-12-31T21:47:03.859615+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|clevelandcavaliers|losangelesclippers|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Cleveland Cavaliers",
-      "away": "Los Angeles Clippers",
-      "kickoff": "2026-12-31T20:00:00"
-    },
-    {
-      "fixture_key": "nba|atlantahawks|milwaukeebucks|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks",
-      "kickoff": "2026-12-31T20:00:00"
-    },
-    {
-      "fixture_key": "nba|indianapacers|orlandomagic|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Indiana Pacers",
-      "away": "Orlando Magic",
-      "kickoff": "2026-12-31T20:00:00"
-    },
-    {
-      "fixture_key": "nba|minnesotatimberwolves|denvernuggets|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Minnesota Timberwolves",
-      "away": "Denver Nuggets",
-      "kickoff": "2026-12-31T21:00:00"
-    },
     {
       "fixture_key": "nba|sacramentokings|brooklynnets|2026-12-31",
       "competition": "nba",

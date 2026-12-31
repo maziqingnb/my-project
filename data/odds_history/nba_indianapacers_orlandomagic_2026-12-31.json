@@ -268,5 +268,35 @@
     "total_line": 216.5,
     "over": 1.88,
     "under": 2.0
+  },
+  {
+    "fixture_key": "nba|indianapacers|orlandomagic|2026-12-31",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-31T20:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-31T21:47:00.565436+00:00",
+    "handicap_line": 18.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.81,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|indianapacers|orlandomagic|2026-12-31",
+    "competition": "nba",
+    "home": "Indiana Pacers",
+    "away": "Orlando Magic",
+    "kickoff": "2026-12-31T20:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-31T21:47:00.565436+00:00",
+    "handicap_line": 18.0,
+    "handicap_home": 1.92,
+    "handicap_away": 1.93,
+    "total_line": 220.0,
+    "over": 1.95,
+    "under": 1.89
   }
 ]

@@ -298,5 +298,20 @@
     "total_line": 228.5,
     "over": 1.95,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|atlantahawks|milwaukeebucks|2026-12-31",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Milwaukee Bucks",
+    "kickoff": "2026-12-31T20:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-31T21:47:00.565436+00:00",
+    "handicap_line": -14.5,
+    "handicap_home": 1.88,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
