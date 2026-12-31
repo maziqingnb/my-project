@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:14:37.469572+00:00",
+  "generated_at": "2026-12-31T00:35:00.787544+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|detroitpistons|neworleanspelicans|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Detroit Pistons",
-      "away": "New Orleans Pelicans",
-      "kickoff": "2026-12-31T00:00:00"
-    },
-    {
-      "fixture_key": "nba|torontoraptors|washingtonwizards|2026-12-31",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Toronto Raptors",
-      "away": "Washington Wizards",
-      "kickoff": "2026-12-31T00:30:00"
-    },
     {
       "fixture_key": "nba|chicagobulls|bostonceltics|2026-12-31",
       "competition": "nba",
