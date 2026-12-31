@@ -328,5 +328,35 @@
     "total_line": 238.5,
     "over": 1.94,
     "under": 1.9
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|losangelesclippers|2026-12-31",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2026-12-31T20:12:00Z",
+    "bookmaker": "unibet",
+    "ts": "2026-12-31T21:49:13.864414+00:00",
+    "handicap_line": -15.5,
+    "handicap_home": 1.9,
+    "handicap_away": 1.83,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|clevelandcavaliers|losangelesclippers|2026-12-31",
+    "competition": "nba",
+    "home": "Cleveland Cavaliers",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2026-12-31T20:12:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2026-12-31T21:49:13.864414+00:00",
+    "handicap_line": -15.0,
+    "handicap_home": 1.89,
+    "handicap_away": 1.96,
+    "total_line": 238.5,
+    "over": 1.94,
+    "under": 1.9
   }
 ]
