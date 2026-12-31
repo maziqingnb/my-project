@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-30T19:01:58.241Z",
+  "generated_at": "2026-12-31T16:01:23.367Z",
   "days": [
+    {
+      "date": "2027-01-01",
+      "first": {
+        "fixture_key": "championship|watford|queensparkrangers|2027-01-01",
+        "home": "Watford",
+        "away": "Queens Park Rangers",
+        "kickoff": "2027-01-01T15:00:00",
+        "competition": "championship",
+        "competition_name": "英格兰冠军联赛",
+        "market": "totals",
+        "side": "over",
+        "pick": "大球（2.5）",
+        "score": 86.1,
+        "confidence": "strong",
+        "water": [
+          0.8,
+          1
+        ],
+        "quote_at": "2026-12-31T16:00:10.108Z",
+        "strong": false,
+        "review": "等待赛前复核",
+        "official": false,
+        "fresh": true,
+        "published_at": "2026-12-31T16:01:23.367Z"
+      },
+      "first_strong": null
+    },
     {
       "date": "2026-12-31",
       "first": {

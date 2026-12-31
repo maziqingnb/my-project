@@ -43,5 +43,20 @@
     "total_line": 3.5,
     "over": 0.869565,
     "under": 0.833333
+  },
+  {
+    "fixture_key": "scotland|heartofmidlothian|kilmarnock|2027-01-02",
+    "competition": "scotland",
+    "home": "Heart of Midlothian",
+    "away": "Kilmarnock",
+    "kickoff": "2027-01-02T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T16:00:10.108843+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 0.8,
+    "handicap_away": 0.869565,
+    "total_line": 3.5,
+    "over": 0.869565,
+    "under": 0.833333
   }
 ]

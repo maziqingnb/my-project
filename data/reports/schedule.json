@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:58:36.957654+00:00",
+  "generated_at": "2026-12-31T16:00:30.229579+00:00",
   "matches": [
     {
       "fixture_key": "nba|charlottehornets|sanantoniospurs|2026-12-31",
@@ -1510,6 +1510,36 @@
       "home": "Golden State Warriors",
       "away": "New York Knicks",
       "kickoff": "2027-01-07T03:00:00"
+    },
+    {
+      "fixture_key": "seriea|sassuolo|udinese|2027-01-07",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Sassuolo",
+      "away": "Udinese",
+      "kickoff": "2027-01-07T17:30:00"
+    },
+    {
+      "fixture_key": "seriea|napoli|cagliari|2027-01-07",
+      "competition": "seriea",
+      "competition_name": "意大利甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Napoli",
+      "away": "Cagliari",
+      "kickoff": "2027-01-07T19:45:00"
+    },
+    {
+      "fixture_key": "epl|manchesterunited|newcastleunited|2027-01-07",
+      "competition": "epl",
+      "competition_name": "英格兰超级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "Manchester United",
+      "away": "Newcastle United",
+      "kickoff": "2027-01-07T20:00:00"
     }
   ]
 }
