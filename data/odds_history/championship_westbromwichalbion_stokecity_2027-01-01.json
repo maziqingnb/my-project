@@ -253,5 +253,20 @@
     "total_line": 2.5,
     "over": 1.05,
     "under": 0.740741
+  },
+  {
+    "fixture_key": "championship|westbromwichalbion|stokecity|2027-01-01",
+    "competition": "championship",
+    "home": "West Bromwich Albion",
+    "away": "Stoke City",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T17:07:59.969112+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.15,
+    "handicap_away": 0.625,
+    "total_line": 2.5,
+    "over": 1.05,
+    "under": 0.740741
   }
 ]

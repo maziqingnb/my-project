@@ -253,5 +253,20 @@
     "total_line": 2.5,
     "over": 0.869565,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "championship|burnley|sheffieldunited|2027-01-01",
+    "competition": "championship",
+    "home": "Burnley",
+    "away": "Sheffield United",
+    "kickoff": "2027-01-01T17:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2026-12-31T17:07:59.969112+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.625,
+    "handicap_away": 1.15,
+    "total_line": 2.5,
+    "over": 0.869565,
+    "under": 0.909091
   }
 ]
