@@ -688,5 +688,20 @@
     "total_line": 2.5,
     "over": 0.689655,
     "under": 1.0
+  },
+  {
+    "fixture_key": "ligue2|stadedereims|stadelaval|2027-01-04",
+    "competition": "ligue2",
+    "home": "Stade de Reims",
+    "away": "Stade Laval",
+    "kickoff": "2027-01-04T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T11:35:53.787684+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.689655,
+    "handicap_away": 0.952381,
+    "total_line": 2.5,
+    "over": 0.689655,
+    "under": 1.0
   }
 ]
