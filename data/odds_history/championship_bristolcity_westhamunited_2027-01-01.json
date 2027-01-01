@@ -388,5 +388,20 @@
     "total_line": 2.5,
     "over": 0.833333,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "championship|bristolcity|westhamunited|2027-01-01",
+    "competition": "championship",
+    "home": "Bristol City",
+    "away": "West Ham United",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T08:20:28.212890+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 1.2,
+    "handicap_away": 0.606061,
+    "total_line": 2.5,
+    "over": 0.833333,
+    "under": 0.909091
   }
 ]

@@ -1,10 +1,109 @@
 {
-  "generated_at": "2027-01-01T03:36:07.449673+00:00",
-  "matches": [],
+  "generated_at": "2027-01-01T08:25:33.013363+00:00",
+  "matches": [
+    {
+      "fixture_key": "championship|millwall|wolverhamptonwanderers|2027-01-01",
+      "competition_name": "英格兰冠军联赛",
+      "market": "handicap",
+      "home": "Millwall",
+      "away": "Wolverhampton Wanderers",
+      "kickoff": "2027-01-01T12:30:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（受让 0.5）",
+        "side": "home",
+        "line": 0.5,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队降水 0.769231->0.714286",
+          "主队近5场 2胜3平0负，场均进1.8/失1.2",
+          "客队近5场 1胜3平1负，场均进1.0/失1.2"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "主队（受让 0.5）",
+        "side": "home",
+        "line": 0.5,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。米尔沃尔近五场不败，但主队受让半球已降至0.714286，且交锋仅一场，现有样本不足以确认低水仍有价值。",
+          "[deepseek] 主队近期状态更稳且5场不败，主场受让0.5但主队水位下降明显，有受让保护价值，看好Millwall盘口不败。",
+          "[kimi] 盘口维持主让半球但主队水位持续下调，结合米尔沃尔近5场不败且场均1.8分、狼队仅1.2分，主队受让/让球方向均获支持，看好主队赢盘。",
+          "双模型共识（2/2 个模型同向）"
+        ],
+        "models": [
+          "deepseek",
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "espn:100",
+        "first_at": "2026-12-30T06:27:34.852435+00:00",
+        "last_at": "2027-01-01T08:20:28.212890+00:00",
+        "first": [
+          0.5,
+          0.769231,
+          0.909091
+        ],
+        "last": [
+          0.5,
+          0.714286,
+          1.0
+        ]
+      },
+      "quotes": {
+        "handicap": {
+          "bookmaker": "espn:100",
+          "first_at": "2026-12-30T06:27:34.852435+00:00",
+          "last_at": "2027-01-01T08:20:28.212890+00:00",
+          "first": [
+            0.5,
+            0.769231,
+            0.909091
+          ],
+          "last": [
+            0.5,
+            0.714286,
+            1.0
+          ]
+        },
+        "totals": {
+          "bookmaker": "espn:100",
+          "first_at": "2026-12-30T06:27:34.852435+00:00",
+          "last_at": "2027-01-01T08:20:28.212890+00:00",
+          "first": [
+            2.5,
+            0.8,
+            0.952381
+          ],
+          "last": [
+            2.5,
+            0.833333,
+            0.952381
+          ]
+        }
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2027-01-01T09:50:28.212890+00:00",
+      "extra_status": "pass"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 1,
+    "picks": 0,
+    "abstentions": 1,
+    "reviewed": 1,
+    "errors": {},
+    "batches": 1,
+    "retries": 0,
+    "attempts": 1
   }
 }
