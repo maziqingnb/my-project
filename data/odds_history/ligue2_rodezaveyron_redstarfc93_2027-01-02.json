@@ -1258,5 +1258,20 @@
     "total_line": 2.5,
     "over": 0.625,
     "under": 1.2
+  },
+  {
+    "fixture_key": "ligue2|rodezaveyron|redstarfc93|2027-01-02",
+    "competition": "ligue2",
+    "home": "Rodez Aveyron",
+    "away": "Red Star FC 93",
+    "kickoff": "2027-01-02T18:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T23:57:49.319016+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.487805,
+    "handicap_away": 1.45,
+    "total_line": 2.5,
+    "over": 0.625,
+    "under": 1.2
   }
 ]
