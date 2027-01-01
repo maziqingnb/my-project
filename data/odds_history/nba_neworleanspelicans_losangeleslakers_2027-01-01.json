@@ -403,5 +403,35 @@
     "total_line": 237.5,
     "over": 1.95,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|losangeleslakers|2027-01-01",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2027-01-01T01:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T02:28:55.190350+00:00",
+    "handicap_line": 14.5,
+    "handicap_home": 1.92,
+    "handicap_away": 1.81,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|neworleanspelicans|losangeleslakers|2027-01-01",
+    "competition": "nba",
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2027-01-01T01:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T02:28:55.190350+00:00",
+    "handicap_line": 13.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.93,
+    "total_line": 237.5,
+    "over": 1.95,
+    "under": 1.93
   }
 ]

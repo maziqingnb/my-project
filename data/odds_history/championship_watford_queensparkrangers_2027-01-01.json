@@ -358,5 +358,20 @@
     "total_line": 2.5,
     "over": 0.8,
     "under": 1.0
+  },
+  {
+    "fixture_key": "championship|watford|queensparkrangers|2027-01-01",
+    "competition": "championship",
+    "home": "Watford",
+    "away": "Queens Park Rangers",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T02:28:17.913667+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.555556,
+    "handicap_away": 1.3,
+    "total_line": 2.5,
+    "over": 0.8,
+    "under": 1.0
   }
 ]

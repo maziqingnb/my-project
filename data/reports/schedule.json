@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:26:40.986400+00:00",
+  "generated_at": "2027-01-01T02:28:30.322667+00:00",
   "matches": [
     {
       "fixture_key": "championship|millwall|wolverhamptonwanderers|2027-01-01",
@@ -1510,6 +1510,36 @@
       "home": "Toronto Raptors",
       "away": "Minnesota Timberwolves",
       "kickoff": "2027-01-08T00:30:00"
+    },
+    {
+      "fixture_key": "nba|milwaukeebucks|losangelesclippers|2027-01-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Milwaukee Bucks",
+      "away": "Los Angeles Clippers",
+      "kickoff": "2027-01-08T01:00:00"
+    },
+    {
+      "fixture_key": "nba|dallasmavericks|portlandtrailblazers|2027-01-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Dallas Mavericks",
+      "away": "Portland Trail Blazers",
+      "kickoff": "2027-01-08T01:00:00"
+    },
+    {
+      "fixture_key": "nba|houstonrockets|memphisgrizzlies|2027-01-08",
+      "competition": "nba",
+      "competition_name": "NBA 美国职业篮球联赛",
+      "competition_class": "league",
+      "sport": "basketball",
+      "home": "Houston Rockets",
+      "away": "Memphis Grizzlies",
+      "kickoff": "2027-01-08T01:30:00"
     }
   ]
 }

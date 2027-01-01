@@ -418,5 +418,35 @@
     "total_line": 219.0,
     "over": 1.97,
     "under": 1.92
+  },
+  {
+    "fixture_key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
+    "competition": "nba",
+    "home": "Oklahoma City Thunder",
+    "away": "Miami Heat",
+    "kickoff": "2027-01-01T01:12:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T02:28:55.190350+00:00",
+    "handicap_line": -4.5,
+    "handicap_home": 1.84,
+    "handicap_away": 1.89,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
+    "competition": "nba",
+    "home": "Oklahoma City Thunder",
+    "away": "Miami Heat",
+    "kickoff": "2027-01-01T01:12:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T02:28:55.190350+00:00",
+    "handicap_line": -3.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.95,
+    "total_line": 219.0,
+    "over": 1.97,
+    "under": 1.92
   }
 ]
