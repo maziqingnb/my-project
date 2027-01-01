@@ -1,15 +1,5 @@
 [
   {
-    "key": "nba|sacramentokings|brooklynnets|2026-12-31",
-    "competition": "nba",
-    "home": "Sacramento Kings",
-    "away": "Brooklyn Nets",
-    "kickoff": "2026-12-31T23:00:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "nba|oklahomacitythunder|miamiheat|2027-01-01",
     "competition": "nba",
     "home": "Oklahoma City Thunder",
@@ -475,6 +465,66 @@
     "home": "Golden State Warriors",
     "away": "New York Knicks",
     "kickoff": "2027-01-07T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|charlottehornets|denvernuggets|2027-01-08",
+    "competition": "nba",
+    "home": "Charlotte Hornets",
+    "away": "Denver Nuggets",
+    "kickoff": "2027-01-08T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|atlantahawks|indianapacers|2027-01-08",
+    "competition": "nba",
+    "home": "Atlanta Hawks",
+    "away": "Indiana Pacers",
+    "kickoff": "2027-01-08T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|orlandomagic|clevelandcavaliers|2027-01-08",
+    "competition": "nba",
+    "home": "Orlando Magic",
+    "away": "Cleveland Cavaliers",
+    "kickoff": "2027-01-08T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|washingtonwizards|oklahomacitythunder|2027-01-08",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "Oklahoma City Thunder",
+    "kickoff": "2027-01-08T00:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|brooklynnets|miamiheat|2027-01-08",
+    "competition": "nba",
+    "home": "Brooklyn Nets",
+    "away": "Miami Heat",
+    "kickoff": "2027-01-08T00:30:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|torontoraptors|minnesotatimberwolves|2027-01-08",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Minnesota Timberwolves",
+    "kickoff": "2027-01-08T00:30:00",
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null

@@ -283,5 +283,35 @@
     "total_line": 224.5,
     "over": 1.89,
     "under": 1.97
+  },
+  {
+    "fixture_key": "nba|sacramentokings|brooklynnets|2026-12-31",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-31T23:11:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T00:37:59.095476+00:00",
+    "handicap_line": 16.5,
+    "handicap_home": 1.8,
+    "handicap_away": 1.93,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|sacramentokings|brooklynnets|2026-12-31",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Brooklyn Nets",
+    "kickoff": "2026-12-31T23:11:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T00:37:59.095476+00:00",
+    "handicap_line": 12.0,
+    "handicap_home": 1.88,
+    "handicap_away": 1.9,
+    "total_line": 222.0,
+    "over": 1.9,
+    "under": 1.88
   }
 ]
