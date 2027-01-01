@@ -528,5 +528,35 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "nba|losangeleslakers|bostonceltics|2027-01-08",
+    "competition": "nba",
+    "home": "Los Angeles Lakers",
+    "away": "Boston Celtics",
+    "kickoff": "2027-01-08T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|goldenstatewarriors|detroitpistons|2027-01-08",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Detroit Pistons",
+    "kickoff": "2027-01-08T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  },
+  {
+    "key": "nba|sacramentokings|chicagobulls|2027-01-08",
+    "competition": "nba",
+    "home": "Sacramento Kings",
+    "away": "Chicago Bulls",
+    "kickoff": "2027-01-08T03:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]

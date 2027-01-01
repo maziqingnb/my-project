@@ -373,5 +373,20 @@
     "total_line": 2.5,
     "over": 1.0,
     "under": 0.8
+  },
+  {
+    "fixture_key": "championship|birminghamcity|portsmouth|2027-01-01",
+    "competition": "championship",
+    "home": "Birmingham City",
+    "away": "Portsmouth",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T03:35:14.272330+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.714286,
+    "handicap_away": 1.0,
+    "total_line": 2.5,
+    "over": 1.0,
+    "under": 0.8
   }
 ]
