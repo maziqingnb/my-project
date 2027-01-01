@@ -1,95 +1,6 @@
 {
-  "generated_at": "2027-01-01T17:28:15.778211+00:00",
+  "generated_at": "2027-01-01T18:28:24.677037+00:00",
   "matches": [
-    {
-      "fixture_key": "championship|burnley|sheffieldunited|2027-01-01",
-      "competition_name": "英格兰冠军联赛",
-      "market": "handicap",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "kickoff": "2027-01-01T17:30:00+00:00",
-      "rule": {
-        "market": "handicap",
-        "pick": "客队（让 0.5）",
-        "side": "away",
-        "line": 0.5,
-        "confidence": "watch",
-        "reasons": [
-          "亚盘 盘口不变",
-          "水位平稳",
-          "主队近5场 1胜2平2负，场均进1.2/失1.8",
-          "客队近5场 2胜2平1负，场均进1.6/失1.2"
-        ],
-        "models": []
-      },
-      "ai": {
-        "market": "handicap",
-        "pick": "客队（让 0.5）",
-        "side": "away",
-        "line": 0.5,
-        "confidence": "pass",
-        "reasons": [
-          "New API 选择观望。盘口未变且近况与单场交锋样本有限，缺少足够明确的定价偏差。",
-          "[kimi] 伯恩利受让半球且主场胜率仅8%，谢菲联近期状态与客场表现更稳，受让方客队不败方向更有价值。",
-          "单模型判断（未获第二模型同向确认，降级为可关注）"
-        ],
-        "models": [
-          "kimi"
-        ]
-      },
-      "quote": {
-        "bookmaker": "espn:100",
-        "first_at": "2026-12-30T06:27:34.852435+00:00",
-        "last_at": "2027-01-01T17:26:20.451834+00:00",
-        "first": [
-          0.5,
-          0.625,
-          1.15
-        ],
-        "last": [
-          0.5,
-          0.606061,
-          1.15
-        ]
-      },
-      "quotes": {
-        "handicap": {
-          "bookmaker": "espn:100",
-          "first_at": "2026-12-30T06:27:34.852435+00:00",
-          "last_at": "2027-01-01T17:26:20.451834+00:00",
-          "first": [
-            0.5,
-            0.625,
-            1.15
-          ],
-          "last": [
-            0.5,
-            0.606061,
-            1.15
-          ]
-        },
-        "totals": {
-          "bookmaker": "espn:100",
-          "first_at": "2026-12-30T06:27:34.852435+00:00",
-          "last_at": "2027-01-01T17:26:20.451834+00:00",
-          "first": [
-            2.5,
-            0.833333,
-            0.952381
-          ],
-          "last": [
-            2.5,
-            0.909091,
-            0.833333
-          ]
-        }
-      },
-      "status": "pass",
-      "pick": null,
-      "reason": "第三路模型明确选择观望。",
-      "expires_at": "2027-01-01T17:30:00+00:00",
-      "extra_status": "pass"
-    },
     {
       "fixture_key": "epl|leedsunited|everton|2027-01-01",
       "competition_name": "英格兰超级联赛",
@@ -163,20 +74,13 @@
       "pick": null,
       "reason": "第三路复核未完成，仅展示原规则与已有模型的分析。",
       "expires_at": "2027-01-01T13:06:32.932364+00:00",
-      "extra_status": "outside_batch"
+      "extra_status": "missing"
     }
   ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "ok",
-    "requested": 1,
-    "picks": 0,
-    "abstentions": 1,
-    "reviewed": 1,
-    "errors": {},
-    "batches": 1,
-    "retries": 0,
-    "attempts": 1
+    "status": "no_matches",
+    "requested": 0
   }
 }
