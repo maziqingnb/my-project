@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:37:21.960149+00:00",
+  "generated_at": "2027-01-01T17:28:11.557950+00:00",
   "scope": "23 个联赛 + 5 个杯赛",
   "note": "杯赛与联赛数据分开计算；仅开赛前 6h 内出推荐；命中率只统计强推",
   "total": 2,
@@ -390,9 +390,6 @@
         {
           "ts": "2026-12-30T06:27:34.852435+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.588235,
           "total_line": 2.5,
           "over": 0.689655,
           "under": 1.15
@@ -400,9 +397,6 @@
         {
           "ts": "2026-12-30T07:29:09.485358+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.588235,
           "total_line": 2.5,
           "over": 0.689655,
           "under": 1.15
@@ -410,9 +404,6 @@
         {
           "ts": "2026-12-30T11:33:28.869294+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.588235,
           "total_line": 2.5,
           "over": 0.689655,
           "under": 1.15
@@ -420,9 +411,6 @@
         {
           "ts": "2026-12-30T11:35:09.114363+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.588235,
           "total_line": 2.5,
           "over": 0.689655,
           "under": 1.15
@@ -430,9 +418,6 @@
         {
           "ts": "2026-12-30T15:00:12.907261+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -440,9 +425,6 @@
         {
           "ts": "2026-12-30T19:01:33.876680+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.740741,
           "under": 1.05
@@ -450,9 +432,6 @@
         {
           "ts": "2026-12-30T19:03:26.303027+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.740741,
           "under": 1.05
@@ -460,9 +439,6 @@
         {
           "ts": "2026-12-30T21:14:25.519210+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -470,9 +446,6 @@
         {
           "ts": "2026-12-31T00:34:56.477178+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -480,9 +453,6 @@
         {
           "ts": "2026-12-31T00:36:46.944606+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -490,9 +460,6 @@
         {
           "ts": "2026-12-31T01:52:26.105591+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -500,9 +467,6 @@
         {
           "ts": "2026-12-31T07:41:20.734329+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -510,9 +474,6 @@
         {
           "ts": "2026-12-31T07:43:00.557539+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -520,9 +481,6 @@
         {
           "ts": "2026-12-31T09:01:50.045554+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -530,9 +488,6 @@
         {
           "ts": "2026-12-31T10:56:10.218907+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.25,
-          "handicap_away": 0.571429,
           "total_line": 2.5,
           "over": 0.769231,
           "under": 1.05
@@ -540,9 +495,6 @@
         {
           "ts": "2026-12-31T15:58:32.545396+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -550,9 +502,6 @@
         {
           "ts": "2026-12-31T16:00:10.108843+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -560,9 +509,6 @@
         {
           "ts": "2026-12-31T17:07:59.969112+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -570,9 +516,6 @@
         {
           "ts": "2026-12-31T18:46:12.487596+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -580,9 +523,6 @@
         {
           "ts": "2026-12-31T21:46:56.698894+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -590,9 +530,6 @@
         {
           "ts": "2026-12-31T21:48:45.097308+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -600,9 +537,6 @@
         {
           "ts": "2026-12-31T22:52:35.672963+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.8,
           "under": 1.0
@@ -610,9 +544,6 @@
         {
           "ts": "2027-01-01T00:36:53.303937+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -620,9 +551,6 @@
         {
           "ts": "2027-01-01T02:26:35.381576+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -630,9 +558,6 @@
         {
           "ts": "2027-01-01T02:28:17.913667+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -640,9 +565,6 @@
         {
           "ts": "2027-01-01T03:35:14.272330+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -650,9 +572,6 @@
         {
           "ts": "2027-01-01T08:20:28.212890+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -660,9 +579,6 @@
         {
           "ts": "2027-01-01T10:02:26.280832+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.2,
-          "handicap_away": 0.606061,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -670,9 +586,6 @@
         {
           "ts": "2027-01-01T10:04:00.669856+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.15,
-          "handicap_away": 0.625,
           "total_line": 2.5,
           "over": 0.833333,
           "under": 0.909091
@@ -680,9 +593,6 @@
         {
           "ts": "2027-01-01T11:35:53.787684+00:00",
           "bookmaker": "espn:100",
-          "handicap_line": 0.5,
-          "handicap_home": 1.15,
-          "handicap_away": 0.625,
           "total_line": 2.5,
           "over": 0.869565,
           "under": 0.909091
@@ -742,300 +652,210 @@
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 0.909091,
-          "handicap_away": 0.769231,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.769231
         },
         {
           "ts": "2026-12-30T07:29:09.485358+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 0.909091,
-          "handicap_away": 0.769231,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.769231
         },
         {
           "ts": "2026-12-30T11:33:28.869294+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 0.909091,
-          "handicap_away": 0.769231,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.769231
         },
         {
           "ts": "2026-12-30T11:35:09.114363+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 0.909091,
-          "handicap_away": 0.769231,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.769231
         },
         {
           "ts": "2026-12-30T15:00:12.907261+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-30T19:01:33.876680+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.1,
-          "handicap_away": 0.645161,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.645161
         },
         {
           "ts": "2026-12-30T19:03:26.303027+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.1,
-          "handicap_away": 0.645161,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.645161
         },
         {
           "ts": "2026-12-30T21:14:25.519210+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T00:34:56.477178+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T00:36:46.944606+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T01:52:26.105591+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T07:41:20.734329+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T07:43:00.557539+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T09:01:50.045554+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T10:56:10.218907+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.1,
-          "handicap_away": 0.645161,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.645161
         },
         {
           "ts": "2026-12-31T15:58:32.545396+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.05,
-          "under": 0.740741
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T16:00:10.108843+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.05,
-          "under": 0.740741
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T17:07:59.969112+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.05,
-          "under": 0.740741
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T18:46:12.487596+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.05,
-          "under": 0.740741
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T21:46:56.698894+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T21:48:45.097308+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2026-12-31T22:52:35.672963+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T00:36:53.303937+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T02:26:35.381576+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T02:28:17.913667+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T03:35:14.272330+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T08:20:28.212890+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T10:02:26.280832+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.625,
-          "total_line": 2.5,
-          "over": 1.1,
-          "under": 0.714286
+          "handicap_away": 0.625
         },
         {
           "ts": "2027-01-01T10:04:00.669856+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.15,
-          "handicap_away": 0.645161,
-          "total_line": 2.5,
-          "over": 1.15,
-          "under": 0.689655
+          "handicap_away": 0.645161
         },
         {
           "ts": "2027-01-01T11:35:53.787684+00:00",
           "bookmaker": "espn:100",
           "handicap_line": -0.5,
           "handicap_home": 1.1,
-          "handicap_away": 0.666667,
-          "total_line": 2.5,
-          "over": 1.15,
-          "under": 0.689655
+          "handicap_away": 0.666667
         }
       ],
       "reliability": 1.0,

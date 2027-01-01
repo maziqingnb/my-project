@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:38:04.140645+00:00",
+  "generated_at": "2027-01-01T17:28:30.973351+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -75,143 +75,913 @@
       }
     },
     {
-      "fixture_key": "championship|birminghamcity|portsmouth|2027-01-01",
-      "competition": "championship",
-      "home": "Birmingham City",
-      "away": "Portsmouth",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
+      "fixture_key": "epl|brighton|manchesterunited|2027-01-02",
+      "competition": "epl",
+      "home": "Brighton",
+      "away": "Manchester United",
+      "kickoff": "2027-01-02T12:30:00",
+      "quote_ts": "2027-01-01T17:27:44.090485+00:00",
       "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 0.645161,
-        "handicap_away": 1.1,
-        "total_line": 2.5,
-        "over": 0.952381,
-        "under": 0.833333
+        "handicap_line": -0.75,
+        "handicap_home": 0.99,
+        "handicap_away": 0.89,
+        "total_line": 3.0,
+        "over": 0.87,
+        "under": 1.01
       },
       "forecast": {
-        "home": 0.5618871737882118,
-        "draw": 0.2326194167024013,
-        "away": 0.20549340950938672,
-        "expected_home_goals": 1.7615141859447838,
-        "expected_away_goals": 0.9643624332934436
+        "home": 0.8460755830127381,
+        "draw": 0.11482136321166041,
+        "away": 0.03910305377560142,
+        "expected_home_goals": 3.0259561936692583,
+        "expected_away_goals": 0.5988159408778814
+      },
+      "handicap": {
+        "line": -0.75,
+        "home": {
+          "win": 0.7596009417013632,
+          "push": 0.08647464131137496,
+          "lose": 0.15392441698726184,
+          "price": 0.99,
+          "expected_return": 0.5980805152970876
+        },
+        "away": {
+          "win": 0.15392441698726184,
+          "push": 0.08647464131137496,
+          "lose": 0.7596009417013632,
+          "price": 0.89,
+          "expected_return": -0.6226082105827001
+        }
+      },
+      "totals": {
+        "line": 3.0,
+        "over": {
+          "win": 0.4899967971387962,
+          "push": 0.21159525658928025,
+          "lose": 0.2984079462719235,
+          "price": 0.87,
+          "expected_return": 0.12788926723882915
+        },
+        "under": {
+          "win": 0.2984079462719235,
+          "push": 0.21159525658928025,
+          "lose": 0.4899967971387962,
+          "price": 1.01,
+          "expected_return": -0.18860477140415344
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
+      }
+    },
+    {
+      "fixture_key": "epl|arsenal|ipswichtown|2027-01-02",
+      "competition": "epl",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00",
+      "quote_ts": "2027-01-01T17:27:45.979562+00:00",
+      "quote": {
+        "handicap_line": -2.25,
+        "handicap_home": 0.93,
+        "handicap_away": 0.95,
+        "total_line": 3.25,
+        "over": 0.88,
+        "under": 1.0
+      },
+      "forecast": {
+        "home": 0.8378055962489772,
+        "draw": 0.12217116396752442,
+        "away": 0.04002323978349833,
+        "expected_home_goals": 2.8939272424972495,
+        "expected_away_goals": 0.5661339272769179
+      },
+      "handicap": {
+        "line": -2.25,
+        "home": {
+          "win": 0.43600677632439033,
+          "push": 0.10996155305570911,
+          "lose": 0.4540316706199006,
+          "price": 0.93,
+          "expected_return": -0.04854536863821757
+        },
+        "away": {
+          "win": 0.4540316706199006,
+          "push": 0.10996155305570911,
+          "lose": 0.43600677632439033,
+          "price": 0.95,
+          "expected_return": -0.00467668923548481
+        }
+      },
+      "totals": {
+        "line": 3.25,
+        "over": {
+          "win": 0.4546972271961385,
+          "push": 0.10849426147047819,
+          "lose": 0.4368085113333832,
+          "price": 0.88,
+          "expected_return": -0.036674951400781364
+        },
+        "under": {
+          "win": 0.4368085113333832,
+          "push": 0.10849426147047819,
+          "lose": 0.4546972271961385,
+          "price": 1.0,
+          "expected_return": -0.017888715862755256
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
+      }
+    },
+    {
+      "fixture_key": "epl|brentford|crystalpalace|2027-01-02",
+      "competition": "epl",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00",
+      "quote_ts": "2027-01-01T17:27:47.130269+00:00",
+      "quote": {
+        "handicap_line": -1.0,
+        "handicap_home": 0.9,
+        "handicap_away": 0.98,
+        "total_line": 3.0,
+        "over": 0.96,
+        "under": 0.92
+      },
+      "forecast": {
+        "home": 0.8124546200432893,
+        "draw": 0.1254021723704498,
+        "away": 0.06214320758626109,
+        "expected_home_goals": 3.1614530903798284,
+        "expected_away_goals": 0.8677371239048329
+      },
+      "handicap": {
+        "line": -1.0,
+        "home": {
+          "win": 0.6410967492654738,
+          "push": 0.1713578707778155,
+          "lose": 0.1875453799567109,
+          "price": 0.9,
+          "expected_return": 0.3894416943822155
+        },
+        "away": {
+          "win": 0.1875453799567109,
+          "push": 0.1713578707778155,
+          "lose": 0.6410967492654738,
+          "price": 0.98,
+          "expected_return": -0.4573022769078971
+        }
+      },
+      "totals": {
+        "line": 3.0,
+        "over": {
+          "win": 0.5721622626641378,
+          "push": 0.19395333095182096,
+          "lose": 0.23388440638404134,
+          "price": 0.96,
+          "expected_return": 0.31539136577353094
+        },
+        "under": {
+          "win": 0.23388440638404134,
+          "push": 0.19395333095182096,
+          "lose": 0.5721622626641378,
+          "price": 0.92,
+          "expected_return": -0.3569886087908198
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
+      }
+    },
+    {
+      "fixture_key": "epl|liverpool|coventrycity|2027-01-02",
+      "competition": "epl",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00",
+      "quote_ts": "2027-01-01T17:27:47.130353+00:00",
+      "quote": {
+        "handicap_line": -2.0,
+        "handicap_home": 1.04,
+        "handicap_away": 0.84,
+        "total_line": 3.5,
+        "over": 0.91,
+        "under": 0.97
+      },
+      "forecast": {
+        "home": 0.808334892560456,
+        "draw": 0.13449802081512752,
+        "away": 0.05716708662441639,
+        "expected_home_goals": 2.9101910511428333,
+        "expected_away_goals": 0.7276081468554293
+      },
+      "handicap": {
+        "line": -2.0,
+        "home": {
+          "win": 0.4098882317180649,
+          "push": 0.21409147645353077,
+          "lose": 0.37602029182840424,
+          "price": 1.04,
+          "expected_return": 0.050263469158383256
+        },
+        "away": {
+          "win": 0.37602029182840424,
+          "push": 0.21409147645353077,
+          "lose": 0.4098882317180649,
+          "price": 0.84,
+          "expected_return": -0.09403118658220533
+        }
+      },
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "win": 0.49276210118050684,
+          "push": 0.0,
+          "lose": 0.5072378988194931,
+          "price": 0.91,
+          "expected_return": -0.05882438674523188
+        },
+        "under": {
+          "win": 0.5072378988194931,
+          "push": 0.0,
+          "lose": 0.49276210118050684,
+          "price": 0.97,
+          "expected_return": -0.0007413393255985556
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
+      }
+    },
+    {
+      "fixture_key": "epl|nottinghamforest|fulham|2027-01-02",
+      "competition": "epl",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "kickoff": "2027-01-02T15:00:00",
+      "quote_ts": "2027-01-01T17:27:47.130386+00:00",
+      "quote": {
+        "handicap_line": -0.5,
+        "handicap_home": 0.88,
+        "handicap_away": 1.0,
+        "total_line": 2.5,
+        "over": 1.04,
+        "under": 0.84
+      },
+      "forecast": {
+        "home": 0.4784659376557574,
+        "draw": 0.3176643835016759,
+        "away": 0.20386967884256663,
+        "expected_home_goals": 1.328990836104792,
+        "expected_away_goals": 0.7849434624906793
       },
       "handicap": {
         "line": -0.5,
         "home": {
-          "win": 0.5618871737882118,
+          "win": 0.4784659376557574,
           "push": 0.0,
-          "lose": 0.43811282621178804,
-          "price": 0.645161,
-          "expected_return": -0.0756051352834115
+          "lose": 0.5215340623442426,
+          "price": 0.88,
+          "expected_return": -0.10048403720717608
         },
         "away": {
-          "win": 0.43811282621178804,
+          "win": 0.5215340623442426,
           "push": 0.0,
-          "lose": 0.5618871737882118,
-          "price": 1.1,
-          "expected_return": -0.07996306495524497
+          "lose": 0.4784659376557574,
+          "price": 1.0,
+          "expected_return": 0.0430681246884852
         }
       },
       "totals": {
         "line": 2.5,
         "over": {
-          "win": 0.5126927635352799,
+          "win": 0.3541298224946297,
           "push": 0.0,
-          "lose": 0.48730723646472,
-          "price": 0.952381,
-          "expected_return": 0.0009716103637734119
+          "lose": 0.6458701775053703,
+          "price": 1.04,
+          "expected_return": -0.27757516211095545
         },
         "under": {
-          "win": 0.48730723646472,
+          "win": 0.6458701775053703,
           "push": 0.0,
-          "lose": 0.5126927635352799,
-          "price": 0.833333,
-          "expected_return": -0.10660356225042539
+          "lose": 0.3541298224946297,
+          "price": 0.84,
+          "expected_return": 0.18840112660988134
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
+      }
+    },
+    {
+      "fixture_key": "epl|sunderland|hullcity|2027-01-02",
+      "competition": "epl",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "kickoff": "2027-01-02T15:00:00",
+      "quote_ts": "2027-01-01T17:27:48.821159+00:00",
+      "quote": {
+        "handicap_line": -0.5,
+        "handicap_home": 1.0,
+        "handicap_away": 0.88,
+        "total_line": 2.25,
+        "over": 1.07,
+        "under": 0.81
+      },
+      "forecast": {
+        "home": 0.24028745202243812,
+        "draw": 0.3327052692097871,
+        "away": 0.42700727876777494,
+        "expected_home_goals": 0.8426322771075454,
+        "expected_away_goals": 1.2048843891316743
+      },
+      "handicap": {
+        "line": -0.5,
+        "home": {
+          "win": 0.24028745202243812,
+          "push": 0.0,
+          "lose": 0.759712547977562,
+          "price": 1.0,
+          "expected_return": -0.5194250959551239
+        },
+        "away": {
+          "win": 0.759712547977562,
+          "push": 0.0,
+          "lose": 0.24028745202243812,
+          "price": 0.88,
+          "expected_return": 0.4282595901978165
+        }
+      },
+      "totals": {
+        "line": 2.25,
+        "over": {
+          "win": 0.3361825512612267,
+          "push": 0.144101971604949,
+          "lose": 0.5197154771338244,
+          "price": 1.07,
+          "expected_return": -0.16000014728431178
+        },
+        "under": {
+          "win": 0.5197154771338244,
+          "push": 0.144101971604949,
+          "lose": 0.3361825512612267,
+          "price": 0.81,
+          "expected_return": 0.0847869852171711
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 144,
+        "all_matches": 180,
+        "validation_matches": 36,
+        "validation_brier": 0.1929,
+        "baseline_brier": 0.2217,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
+      }
+    },
+    {
+      "fixture_key": "laliga|rayovallecano|atleticomadrid|2027-01-02",
+      "competition": "laliga",
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "kickoff": "2027-01-02T13:00:00",
+      "quote_ts": "2027-01-01T17:27:38.869691+00:00",
+      "quote": {
+        "handicap_line": 0.75,
+        "handicap_home": 0.99,
+        "handicap_away": 0.89,
+        "total_line": 2.75,
+        "over": 0.96,
+        "under": 0.92
+      },
+      "forecast": {
+        "home": 0.1009416694306821,
+        "draw": 0.17210465909012013,
+        "away": 0.7269536714791976,
+        "expected_home_goals": 0.9833217878678264,
+        "expected_away_goals": 2.710507178705811
+      },
+      "handicap": {
+        "line": 0.75,
+        "home": {
+          "win": 0.27304632852080235,
+          "push": 0.09837704373955378,
+          "lose": 0.6285766277396438,
+          "price": 0.99,
+          "expected_return": -0.35826076250404953
+        },
+        "away": {
+          "win": 0.6285766277396438,
+          "push": 0.09837704373955378,
+          "lose": 0.27304632852080235,
+          "price": 0.89,
+          "expected_return": 0.28638687016748066
+        }
+      },
+      "totals": {
+        "line": 2.75,
+        "over": {
+          "win": 0.6090287909881914,
+          "push": 0.10448440883367352,
+          "lose": 0.2864868001781351,
+          "price": 0.96,
+          "expected_return": 0.2981808391705286
+        },
+        "under": {
+          "win": 0.2864868001781351,
+          "push": 0.10448440883367352,
+          "lose": 0.6090287909881914,
+          "price": 0.92,
+          "expected_return": -0.3454609348243071
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 137,
+        "all_matches": 172,
+        "validation_matches": 35,
+        "validation_brier": 0.1644,
+        "baseline_brier": 0.2195,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-21"
+      }
+    },
+    {
+      "fixture_key": "laliga|levante|valencia|2027-01-02",
+      "competition": "laliga",
+      "home": "Levante",
+      "away": "Valencia",
+      "kickoff": "2027-01-02T15:15:00",
+      "quote_ts": "2027-01-01T17:27:39.824648+00:00",
+      "quote": {
+        "handicap_line": 0.0,
+        "handicap_home": 0.91,
+        "handicap_away": 0.97,
+        "total_line": 2.25,
+        "over": 0.83,
+        "under": 1.05
+      },
+      "forecast": {
+        "home": 0.3727684760272175,
+        "draw": 0.32113589693962585,
+        "away": 0.3060956270331568,
+        "expected_home_goals": 1.2440958249083638,
+        "expected_away_goals": 1.1077309385797018
+      },
+      "handicap": {
+        "line": 0.0,
+        "home": {
+          "win": 0.3727684760272175,
+          "push": 0.32113589693962585,
+          "lose": 0.3060956270331568,
+          "price": 0.91,
+          "expected_return": 0.033123686151611154
+        },
+        "away": {
+          "win": 0.3060956270331568,
+          "push": 0.32113589693962585,
+          "lose": 0.3727684760272175,
+          "price": 0.97,
+          "expected_return": -0.07585571780505546
+        }
+      },
+      "totals": {
+        "line": 2.25,
+        "over": {
+          "win": 0.4176561914828005,
+          "push": 0.14213304340713745,
+          "lose": 0.44021076511006213,
+          "price": 0.83,
+          "expected_return": -0.09355612617933773
+        },
+        "under": {
+          "win": 0.44021076511006213,
+          "push": 0.14213304340713745,
+          "lose": 0.4176561914828005,
+          "price": 1.05,
+          "expected_return": 0.044565111882764796
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 137,
+        "all_matches": 172,
+        "validation_matches": 35,
+        "validation_brier": 0.1644,
+        "baseline_brier": 0.2195,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-21"
+      }
+    },
+    {
+      "fixture_key": "seriea|cagliari|genoa|2027-01-02",
+      "competition": "seriea",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "kickoff": "2027-01-02T11:30:00",
+      "quote_ts": "2027-01-01T17:27:41.475883+00:00",
+      "quote": {
+        "handicap_line": 0.0,
+        "handicap_home": 0.87,
+        "handicap_away": 1.01,
+        "total_line": 2.0,
+        "over": 0.82,
+        "under": 1.06
+      },
+      "forecast": {
+        "home": 0.3384118848399615,
+        "draw": 0.34438942775310405,
+        "away": 0.3171986874069346,
+        "expected_home_goals": 0.7414103629379462,
+        "expected_away_goals": 0.7057151786796778
+      },
+      "handicap": {
+        "line": 0.0,
+        "home": {
+          "win": 0.3384118848399615,
+          "push": 0.34438942775310405,
+          "lose": 0.3171986874069346,
+          "price": 0.87,
+          "expected_return": -0.022780347596168093
+        },
+        "away": {
+          "win": 0.3171986874069346,
+          "push": 0.34438942775310405,
+          "lose": 0.3384118848399615,
+          "price": 1.01,
+          "expected_return": -0.018041210558957577
+        }
+      },
+      "totals": {
+        "line": 2.0,
+        "over": {
+          "win": 0.17800234749329127,
+          "push": 0.23081731383676846,
+          "lose": 0.5911803386699405,
+          "price": 0.82,
+          "expected_return": -0.44521841372544163
+        },
+        "under": {
+          "win": 0.5911803386699405,
+          "push": 0.23081731383676846,
+          "lose": 0.17800234749329127,
+          "price": 1.06,
+          "expected_return": 0.44864881149684566
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
         "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
+        "train_matches": 128,
+        "all_matches": 160,
+        "validation_matches": 32,
+        "validation_brier": 0.2291,
+        "baseline_brier": 0.2249,
         "window_days": 365,
         "cutoff": "2026-01-01",
-        "through": "2026-12-29"
+        "through": "2026-12-20"
       }
     },
     {
-      "fixture_key": "championship|bristolcity|westhamunited|2027-01-01",
-      "competition": "championship",
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
+      "fixture_key": "seriea|fiorentina|lazio|2027-01-02",
+      "competition": "seriea",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "kickoff": "2027-01-02T14:00:00",
+      "quote_ts": "2027-01-01T17:27:42.136560+00:00",
       "quote": {
         "handicap_line": 0.5,
-        "handicap_home": 1.15,
-        "handicap_away": 0.625,
-        "total_line": 2.5,
-        "over": 0.869565,
-        "under": 0.909091
+        "handicap_home": 0.84,
+        "handicap_away": 1.04,
+        "total_line": 3.0,
+        "over": 0.98,
+        "under": 0.9
       },
       "forecast": {
-        "home": 0.112572951866182,
-        "draw": 0.17194056917464537,
-        "away": 0.7154864789591726,
-        "expected_home_goals": 0.7989180174411961,
-        "expected_away_goals": 2.320067250183309
+        "home": 0.08043129286712838,
+        "draw": 0.10147716687153532,
+        "away": 0.8180915402613362,
+        "expected_home_goals": 0.9472424860073427,
+        "expected_away_goals": 3.2251536251108015
       },
       "handicap": {
         "line": 0.5,
         "home": {
-          "win": 0.2845135210408273,
+          "win": 0.1819084597386637,
           "push": 0.0,
-          "lose": 0.7154864789591726,
-          "price": 1.15,
-          "expected_return": -0.38829592976222127
+          "lose": 0.8180915402613362,
+          "price": 0.84,
+          "expected_return": -0.6652884340808587
         },
         "away": {
-          "win": 0.7154864789591726,
+          "win": 0.8180915402613362,
           "push": 0.0,
-          "lose": 0.2845135210408273,
-          "price": 0.625,
-          "expected_return": 0.1626655283086556
+          "lose": 0.1819084597386637,
+          "price": 1.04,
+          "expected_return": 0.6689067421331261
         }
       },
       "totals": {
-        "line": 2.5,
+        "line": 3.0,
         "over": {
-          "win": 0.6029301641107883,
-          "push": 0.0,
-          "lose": 0.39706983588921174,
-          "price": 0.869565,
-          "expected_return": 0.1272171322657859
+          "win": 0.5994096491573565,
+          "push": 0.18664528320884233,
+          "lose": 0.21394506763380117,
+          "price": 0.98,
+          "expected_return": 0.3734763885404082
         },
         "under": {
-          "win": 0.39706983588921174,
-          "push": 0.0,
-          "lose": 0.6029301641107883,
-          "price": 0.909091,
-          "expected_return": -0.24195754993242885
+          "win": 0.21394506763380117,
+          "push": 0.18664528320884233,
+          "lose": 0.5994096491573565,
+          "price": 0.9,
+          "expected_return": -0.40685908828693546
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
         "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
+        "train_matches": 128,
+        "all_matches": 160,
+        "validation_matches": 32,
+        "validation_brier": 0.2291,
+        "baseline_brier": 0.2249,
         "window_days": 365,
         "cutoff": "2026-01-01",
-        "through": "2026-12-29"
+        "through": "2026-12-20"
+      }
+    },
+    {
+      "fixture_key": "seriea|torino|venezia|2027-01-02",
+      "competition": "seriea",
+      "home": "Torino",
+      "away": "Venezia",
+      "kickoff": "2027-01-02T14:00:00",
+      "quote_ts": "2027-01-01T17:27:42.794031+00:00",
+      "quote": {
+        "handicap_line": -0.25,
+        "handicap_home": 0.94,
+        "handicap_away": 0.94,
+        "total_line": 2.5,
+        "over": 1.06,
+        "under": 0.82
+      },
+      "forecast": {
+        "home": 0.6299332162401653,
+        "draw": 0.21795310364140208,
+        "away": 0.15211368011843268,
+        "expected_home_goals": 1.6075444234696574,
+        "expected_away_goals": 0.6102726349077016
+      },
+      "handicap": {
+        "line": -0.25,
+        "home": {
+          "win": 0.6299332162401653,
+          "push": 0.10897655182070104,
+          "lose": 0.26109023193913367,
+          "price": 0.94,
+          "expected_return": 0.3310469913266217
+        },
+        "away": {
+          "win": 0.26109023193913367,
+          "push": 0.10897655182070104,
+          "lose": 0.6299332162401653,
+          "price": 0.94,
+          "expected_return": -0.3845083982173797
+        }
+      },
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "win": 0.3820597222424495,
+          "push": 0.0,
+          "lose": 0.6179402777575506,
+          "price": 1.06,
+          "expected_return": -0.2129569721805541
+        },
+        "under": {
+          "win": 0.6179402777575506,
+          "push": 0.0,
+          "lose": 0.3820597222424495,
+          "price": 0.82,
+          "expected_return": 0.12465130551874198
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 128,
+        "all_matches": 160,
+        "validation_matches": 32,
+        "validation_brier": 0.2291,
+        "baseline_brier": 0.2249,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-20"
+      }
+    },
+    {
+      "fixture_key": "seriea|roma|frosinone|2027-01-02",
+      "competition": "seriea",
+      "home": "Roma",
+      "away": "Frosinone",
+      "kickoff": "2027-01-02T17:00:00",
+      "quote_ts": "2027-01-01T17:27:43.555510+00:00",
+      "quote": {
+        "handicap_line": -1.25,
+        "handicap_home": 0.86,
+        "handicap_away": 1.02,
+        "total_line": 4.25,
+        "over": 0.95,
+        "under": 0.93
+      },
+      "forecast": {
+        "home": 0.77958408685697,
+        "draw": 0.10609987145669056,
+        "away": 0.11431604168633941,
+        "expected_home_goals": 3.8695511591265843,
+        "expected_away_goals": 1.6048013712268192
+      },
+      "handicap": {
+        "line": -1.25,
+        "home": {
+          "win": 0.6200729258020546,
+          "push": 0.07975558052745761,
+          "lose": 0.30017149367048757,
+          "price": 0.86,
+          "expected_return": 0.23309122251927938
+        },
+        "away": {
+          "win": 0.30017149367048757,
+          "push": 0.07975558052745761,
+          "lose": 0.6200729258020546,
+          "price": 1.02,
+          "expected_return": -0.31389800225815734
+        }
+      },
+      "totals": {
+        "line": 4.25,
+        "over": {
+          "win": 0.6382215808602466,
+          "push": 0.07850712167254897,
+          "lose": 0.28327129746720436,
+          "price": 0.95,
+          "expected_return": 0.32303920435002986
+        },
+        "under": {
+          "win": 0.28327129746720436,
+          "push": 0.07850712167254897,
+          "lose": 0.6382215808602466,
+          "price": 0.93,
+          "expected_return": -0.3747792742157465
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 128,
+        "all_matches": 160,
+        "validation_matches": 32,
+        "validation_brier": 0.2291,
+        "baseline_brier": 0.2249,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-20"
+      }
+    },
+    {
+      "fixture_key": "ligue1|brest|marseille|2027-01-02",
+      "competition": "ligue1",
+      "home": "Brest",
+      "away": "Marseille",
+      "kickoff": "2027-01-02T16:00:00",
+      "quote_ts": "2027-01-01T17:27:35.459418+00:00",
+      "quote": {
+        "handicap_line": 0.0,
+        "handicap_home": 1.02,
+        "handicap_away": 0.86,
+        "total_line": 2.75,
+        "over": 0.88,
+        "under": 0.99
+      },
+      "forecast": {
+        "home": 0.3983701020392083,
+        "draw": 0.22295716800919063,
+        "away": 0.37867272995160095,
+        "expected_home_goals": 1.5451035760824297,
+        "expected_away_goals": 1.5000151213187596
+      },
+      "handicap": {
+        "line": 0.0,
+        "home": {
+          "win": 0.3983701020392083,
+          "push": 0.22295716800919063,
+          "lose": 0.37867272995160095,
+          "price": 1.02,
+          "expected_return": 0.027664774128391523
+        },
+        "away": {
+          "win": 0.37867272995160095,
+          "push": 0.22295716800919063,
+          "lose": 0.3983701020392083,
+          "price": 0.86,
+          "expected_return": -0.07271155428083148
+        }
+      },
+      "totals": {
+        "line": 2.75,
+        "over": {
+          "win": 0.4748586464598037,
+          "push": 0.11198329830978278,
+          "lose": 0.41315805523041343,
+          "price": 0.88,
+          "expected_return": 0.004717553654213835
+        },
+        "under": {
+          "win": 0.41315805523041343,
+          "push": 0.11198329830978278,
+          "lose": 0.4748586464598037,
+          "price": 0.99,
+          "expected_return": -0.06583217178169437
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": false,
+        "train_matches": 100,
+        "all_matches": 126,
+        "validation_matches": 26,
+        "validation_brier": 0.227,
+        "baseline_brier": 0.2062,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-13"
       }
     },
     {
@@ -220,14 +990,14 @@
       "home": "Burnley",
       "away": "Sheffield United",
       "kickoff": "2027-01-01T17:30:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
+      "quote_ts": "2027-01-01T17:26:20.451834+00:00",
       "quote": {
         "handicap_line": 0.5,
-        "handicap_home": 0.625,
+        "handicap_home": 0.606061,
         "handicap_away": 1.15,
         "total_line": 2.5,
-        "over": 0.869565,
-        "under": 0.909091
+        "over": 0.909091,
+        "under": 0.833333
       },
       "forecast": {
         "home": 0.2668605215570195,
@@ -242,8 +1012,8 @@
           "win": 0.4989529583902765,
           "push": 0.0,
           "lose": 0.5010470416097235,
-          "price": 0.625,
-          "expected_return": -0.18920144261580069
+          "price": 0.606061,
+          "expected_return": -0.1986511126947541
         },
         "away": {
           "win": 0.5010470416097235,
@@ -259,15 +1029,15 @@
           "win": 0.5781360932748314,
           "push": 0.0,
           "lose": 0.4218639067251686,
-          "price": 0.869565,
-          "expected_return": 0.08086300522336021
+          "price": 0.909091,
+          "expected_return": 0.1037144124461411
         },
         "under": {
           "win": 0.4218639067251686,
           "push": 0.0,
           "lose": 0.5781360932748314,
-          "price": 0.909091,
-          "expected_return": -0.19462341244614118
+          "price": 0.833333,
+          "expected_return": -0.2265829782918265
         }
       },
       "audit": {
@@ -285,633 +1055,143 @@
       }
     },
     {
-      "fixture_key": "championship|derbycounty|blackburnrovers|2027-01-01",
-      "competition": "championship",
-      "home": "Derby County",
-      "away": "Blackburn Rovers",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
+      "fixture_key": "laliga2|eibar|realsociedadii|2027-01-02",
+      "competition": "laliga2",
+      "home": "Eibar",
+      "away": "Real Sociedad II",
+      "kickoff": "2027-01-02T13:00:00",
+      "quote_ts": "2027-01-01T17:26:20.451834+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 1.25,
-        "handicap_away": 0.555556,
-        "total_line": 2.5,
-        "over": 1.0,
-        "under": 0.8
-      },
-      "forecast": {
-        "home": 0.31266921342768633,
-        "draw": 0.26539149751914887,
-        "away": 0.42193928905316486,
-        "expected_home_goals": 1.1427821411170693,
-        "expected_away_goals": 1.3732018246333035
-      },
-      "handicap": {
-        "line": -0.5,
-        "home": {
-          "win": 0.31266921342768633,
-          "push": 0.0,
-          "lose": 0.6873307865723141,
-          "price": 1.25,
-          "expected_return": -0.29649426978770616
-        },
-        "away": {
-          "win": 0.6873307865723141,
-          "push": 0.0,
-          "lose": 0.31266921342768633,
-          "price": 0.555556,
-          "expected_return": 0.0691815290372822
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.46028040250290014,
-          "push": 0.0,
-          "lose": 0.5397195974971,
-          "price": 1.0,
-          "expected_return": -0.07943919499419982
-        },
-        "under": {
-          "win": 0.5397195974971,
-          "push": 0.0,
-          "lose": 0.46028040250290014,
-          "price": 0.8,
-          "expected_return": -0.028504724505220125
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|middlesbrough|prestonnorthend|2027-01-01",
-      "competition": "championship",
-      "home": "Middlesbrough",
-      "away": "Preston North End",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": -1.5,
-        "handicap_home": 0.909091,
-        "handicap_away": 0.8,
-        "total_line": 2.5,
-        "over": 0.555556,
-        "under": 1.4
-      },
-      "forecast": {
-        "home": 0.6651931685838178,
-        "draw": 0.191948211953738,
-        "away": 0.14285861946244405,
-        "expected_home_goals": 2.1538844558862187,
-        "expected_away_goals": 0.8836055030850207
-      },
-      "handicap": {
-        "line": -1.5,
-        "home": {
-          "win": 0.4264581490825973,
-          "push": 0.0,
-          "lose": 0.5735418509174027,
-          "price": 0.909091,
-          "expected_return": -0.18585258570975527
-        },
-        "away": {
-          "win": 0.5735418509174027,
-          "push": 0.0,
-          "lose": 0.4264581490825973,
-          "price": 0.8,
-          "expected_return": 0.03237533165132489
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.5851553451727388,
-          "push": 0.0,
-          "lose": 0.41484465482726113,
-          "price": 0.555556,
-          "expected_return": -0.08975809188447503
-        },
-        "under": {
-          "win": 0.41484465482726113,
-          "push": 0.0,
-          "lose": 0.5851553451727388,
-          "price": 1.4,
-          "expected_return": -0.004372828414573315
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|millwall|wolverhamptonwanderers|2027-01-01",
-      "competition": "championship",
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "kickoff": "2027-01-01T12:30:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": 0.5,
         "handicap_home": 0.625,
-        "handicap_away": 1.15,
-        "total_line": 2.5,
-        "over": 0.909091,
-        "under": 0.869565
-      },
-      "forecast": {
-        "home": 0.2917890032347203,
-        "draw": 0.24514067978443013,
-        "away": 0.46307031698084955,
-        "expected_home_goals": 1.220895402158133,
-        "expected_away_goals": 1.6021573261703506
-      },
-      "handicap": {
-        "line": 0.5,
-        "home": {
-          "win": 0.5369296830191504,
-          "push": 0.0,
-          "lose": 0.46307031698084955,
-          "price": 0.625,
-          "expected_return": -0.12748926509388053
-        },
-        "away": {
-          "win": 0.46307031698084955,
-          "push": 0.0,
-          "lose": 0.5369296830191504,
-          "price": 1.15,
-          "expected_return": -0.004398818491173517
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.5360232734382244,
-          "push": 0.0,
-          "lose": 0.46397672656177563,
-          "price": 0.909091,
-          "expected_return": 0.023317207111453242
-        },
-        "under": {
-          "win": 0.46397672656177563,
-          "push": 0.0,
-          "lose": 0.5360232734382244,
-          "price": 0.869565,
-          "expected_return": -0.13256535120553398
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|norwichcity|lincolncity|2027-01-01",
-      "competition": "championship",
-      "home": "Norwich City",
-      "away": "Lincoln City",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 0.645161,
         "handicap_away": 1.1,
         "total_line": 2.5,
-        "over": 0.769231,
+        "over": 0.689655,
         "under": 1.05
       },
       "forecast": {
-        "home": 0.7111557044848017,
-        "draw": 0.17237717812380146,
-        "away": 0.11646711739139685,
-        "expected_home_goals": 2.3334612376947743,
-        "expected_away_goals": 0.8276692365399733
+        "home": 0.7383250365058056,
+        "draw": 0.16545772785274873,
+        "away": 0.09621723564144562,
+        "expected_home_goals": 2.3894356308150706,
+        "expected_away_goals": 0.7428959225819788
       },
       "handicap": {
         "line": -0.5,
         "home": {
-          "win": 0.7111557044848017,
+          "win": 0.7383250365058056,
           "push": 0.0,
-          "lose": 0.2888442955151983,
-          "price": 0.645161,
-          "expected_return": 0.16996562994592085
+          "lose": 0.2616749634941944,
+          "price": 0.625,
+          "expected_return": 0.19977818432193412
         },
         "away": {
-          "win": 0.2888442955151983,
+          "win": 0.2616749634941944,
           "push": 0.0,
-          "lose": 0.7111557044848017,
+          "lose": 0.7383250365058056,
           "price": 1.1,
-          "expected_return": -0.3934269794180835
+          "expected_return": -0.45048257666219177
         }
       },
       "totals": {
         "line": 2.5,
         "over": {
-          "win": 0.6119226008664007,
+          "win": 0.6057919529530317,
           "push": 0.0,
-          "lose": 0.3880773991335994,
-          "price": 0.769231,
-          "expected_return": 0.0826324350534629
-        },
-        "under": {
-          "win": 0.3880773991335994,
-          "push": 0.0,
-          "lose": 0.6119226008664007,
-          "price": 1.05,
-          "expected_return": -0.20444133177612134
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|southampton|cardiffcity|2027-01-01",
-      "competition": "championship",
-      "home": "Southampton",
-      "away": "Cardiff City",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 0.869565,
-        "handicap_away": 0.833333,
-        "total_line": 3.5,
-        "over": 0.769231,
-        "under": 1.0
-      },
-      "forecast": {
-        "home": 0.5625581567565539,
-        "draw": 0.1898107845689657,
-        "away": 0.24763105867448026,
-        "expected_home_goals": 2.4437962303859386,
-        "expected_away_goals": 1.604362783920023
-      },
-      "handicap": {
-        "line": -0.5,
-        "home": {
-          "win": 0.5625581567565539,
-          "push": 0.0,
-          "lose": 0.4374418432434459,
-          "price": 0.869565,
-          "expected_return": 0.051739040336566844
-        },
-        "away": {
-          "win": 0.4374418432434459,
-          "push": 0.0,
-          "lose": 0.5625581567565539,
-          "price": 0.833333,
-          "expected_return": -0.19802343320096333
-        }
-      },
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "win": 0.5758771293342247,
-          "push": 0.0,
-          "lose": 0.4241228706657752,
-          "price": 0.769231,
-          "expected_return": 0.018859669409119817
-        },
-        "under": {
-          "win": 0.4241228706657752,
-          "push": 0.0,
-          "lose": 0.5758771293342247,
-          "price": 1.0,
-          "expected_return": -0.15175425866844955
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|swanseacity|charltonathletic|2027-01-01",
-      "competition": "championship",
-      "home": "Swansea City",
-      "away": "Charlton Athletic",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 0.540541,
-        "handicap_away": 1.35,
-        "total_line": 2.5,
-        "over": 0.714286,
-        "under": 1.1
-      },
-      "forecast": {
-        "home": 0.5643580450050812,
-        "draw": 0.2408879643892176,
-        "away": 0.1947539906057011,
-        "expected_home_goals": 1.6718641338247227,
-        "expected_away_goals": 0.8689998715405404
-      },
-      "handicap": {
-        "line": -0.5,
-        "home": {
-          "win": 0.5643580450050812,
-          "push": 0.0,
-          "lose": 0.4356419549949187,
-          "price": 0.540541,
-          "expected_return": -0.13058329298982707
-        },
-        "away": {
-          "win": 0.4356419549949187,
-          "push": 0.0,
-          "lose": 0.5643580450050812,
-          "price": 1.35,
-          "expected_return": 0.02375859423805904
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.46662538689155414,
-          "push": 0.0,
-          "lose": 0.5333746131084457,
-          "price": 0.714286,
-          "expected_return": -0.20007063200722508
-        },
-        "under": {
-          "win": 0.5333746131084457,
-          "push": 0.0,
-          "lose": 0.46662538689155414,
-          "price": 1.1,
-          "expected_return": 0.12008668752773616
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|watford|queensparkrangers|2027-01-01",
-      "competition": "championship",
-      "home": "Watford",
-      "away": "Queens Park Rangers",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": 0.5,
-        "handicap_home": 0.588235,
-        "handicap_away": 1.2,
-        "total_line": 2.5,
-        "over": 0.740741,
-        "under": 1.05
-      },
-      "forecast": {
-        "home": 0.26057267898400976,
-        "draw": 0.2539909012800904,
-        "away": 0.48543641973589974,
-        "expected_home_goals": 1.052679217334424,
-        "expected_away_goals": 1.5365062705976107
-      },
-      "handicap": {
-        "line": 0.5,
-        "home": {
-          "win": 0.5145635802641001,
-          "push": 0.0,
-          "lose": 0.48543641973589974,
-          "price": 0.588235,
-          "expected_return": -0.18275211209924686
-        },
-        "away": {
-          "win": 0.48543641973589974,
-          "push": 0.0,
-          "lose": 0.5145635802641001,
-          "price": 1.2,
-          "expected_return": 0.06796012341897961
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.47885207665820056,
-          "push": 0.0,
-          "lose": 0.5211479233417993,
-          "price": 0.740741,
-          "expected_return": -0.16644255722592716
-        },
-        "under": {
-          "win": 0.5211479233417993,
-          "push": 0.0,
-          "lose": 0.47885207665820056,
-          "price": 1.05,
-          "expected_return": 0.06835324285068872
-        }
-      },
-      "audit": {
-        "method": "Penaltyblog Dixon-Coles",
-        "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
-        "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-29"
-      }
-    },
-    {
-      "fixture_key": "championship|westbromwichalbion|stokecity|2027-01-01",
-      "competition": "championship",
-      "home": "West Bromwich Albion",
-      "away": "Stoke City",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
-      "quote": {
-        "handicap_line": -0.5,
-        "handicap_home": 1.1,
-        "handicap_away": 0.666667,
-        "total_line": 2.5,
-        "over": 1.15,
-        "under": 0.689655
-      },
-      "forecast": {
-        "home": 0.40338106183720346,
-        "draw": 0.28579092266107387,
-        "away": 0.3108280155017227,
-        "expected_home_goals": 1.2076529471365438,
-        "expected_away_goals": 1.0224470526542144
-      },
-      "handicap": {
-        "line": -0.5,
-        "home": {
-          "win": 0.40338106183720346,
-          "push": 0.0,
-          "lose": 0.5966189381627964,
-          "price": 1.1,
-          "expected_return": -0.15289977014187262
-        },
-        "away": {
-          "win": 0.5966189381627964,
-          "push": 0.0,
-          "lose": 0.40338106183720346,
-          "price": 0.666667,
-          "expected_return": -0.005634904189026457
-        }
-      },
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "win": 0.385345837043501,
-          "push": 0.0,
-          "lose": 0.6146541629564991,
-          "price": 1.15,
-          "expected_return": -0.171506450356473
-        },
-        "under": {
-          "win": 0.6146541629564991,
-          "push": 0.0,
-          "lose": 0.385345837043501,
+          "lose": 0.39420804704696816,
           "price": 0.689655,
-          "expected_return": 0.038553479710263405
+          "expected_return": 0.0235794022668549
+        },
+        "under": {
+          "win": 0.39420804704696816,
+          "push": 0.0,
+          "lose": 0.6057919529530317,
+          "price": 1.05,
+          "expected_return": -0.19187350355371507
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
+        "validated": true,
+        "train_matches": 167,
+        "all_matches": 209,
+        "validation_matches": 42,
+        "validation_brier": 0.2103,
+        "baseline_brier": 0.221,
         "window_days": 365,
         "cutoff": "2026-01-01",
-        "through": "2026-12-29"
+        "through": "2026-12-21"
       }
     },
     {
-      "fixture_key": "championship|wrexham|boltonwanderers|2027-01-01",
-      "competition": "championship",
-      "home": "Wrexham",
-      "away": "Bolton Wanderers",
-      "kickoff": "2027-01-01T15:00:00",
-      "quote_ts": "2027-01-01T11:35:53.787684+00:00",
+      "fixture_key": "laliga2|girona|cdsabadell|2027-01-02",
+      "competition": "laliga2",
+      "home": "Girona",
+      "away": "CD Sabadell",
+      "kickoff": "2027-01-02T15:15:00",
+      "quote_ts": "2027-01-01T17:26:20.451834+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.952381,
-        "handicap_away": 0.769231,
+        "handicap_home": 0.833333,
+        "handicap_away": 0.833333,
         "total_line": 2.5,
-        "over": 1.0,
-        "under": 0.8
+        "over": 1.1,
+        "under": 0.645161
       },
       "forecast": {
-        "home": 0.4996430288669962,
-        "draw": 0.24494437043403347,
-        "away": 0.25541260069897037,
-        "expected_home_goals": 1.6306379770936357,
-        "expected_away_goals": 1.0923268177254783
+        "home": 0.5404025457847385,
+        "draw": 0.2971350493867183,
+        "away": 0.16246240482854332,
+        "expected_home_goals": 1.2871093437350778,
+        "expected_away_goals": 0.568598049896332
       },
       "handicap": {
         "line": -0.5,
         "home": {
-          "win": 0.4996430288669962,
+          "win": 0.5404025457847385,
           "push": 0.0,
-          "lose": 0.5003569711330037,
-          "price": 0.952381,
-          "expected_return": -0.024506443657625
+          "lose": 0.4595974542152616,
+          "price": 0.833333,
+          "expected_return": -0.009262179528828185
         },
         "away": {
-          "win": 0.5003569711330037,
+          "win": 0.4595974542152616,
           "push": 0.0,
-          "lose": 0.4996430288669962,
-          "price": 0.769231,
-          "expected_return": -0.11475293560538463
+          "lose": 0.5404025457847385,
+          "price": 0.833333,
+          "expected_return": -0.15740482047117188
         }
       },
       "totals": {
         "line": 2.5,
         "over": {
-          "win": 0.5119841294118297,
+          "win": 0.28433801661034397,
           "push": 0.0,
-          "lose": 0.4880158705881704,
-          "price": 1.0,
-          "expected_return": 0.023968258823659272
+          "lose": 0.715661983389656,
+          "price": 1.1,
+          "expected_return": -0.40289016511827763
         },
         "under": {
-          "win": 0.4880158705881704,
+          "win": 0.715661983389656,
           "push": 0.0,
-          "lose": 0.5119841294118297,
-          "price": 0.8,
-          "expected_return": -0.12157143294129336
+          "lose": 0.28433801661034397,
+          "price": 0.645161,
+          "expected_return": 0.1773791842553099
         }
       },
       "audit": {
         "method": "Penaltyblog Dixon-Coles",
         "version": "1.14.0",
-        "validated": false,
-        "train_matches": 230,
-        "all_matches": 288,
-        "validation_matches": 58,
-        "validation_brier": 0.2463,
-        "baseline_brier": 0.223,
+        "validated": true,
+        "train_matches": 167,
+        "all_matches": 209,
+        "validation_matches": 42,
+        "validation_brier": 0.2103,
+        "baseline_brier": 0.221,
         "window_days": 365,
         "cutoff": "2026-01-01",
-        "through": "2026-12-29"
+        "through": "2026-12-21"
       }
     }
   ]

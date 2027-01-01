@@ -98,5 +98,15 @@
     "status": "upcoming",
     "home_goals": null,
     "away_goals": null
+  },
+  {
+    "key": "laliga|elche|getafe|2027-01-08",
+    "competition": "laliga",
+    "home": "Elche",
+    "away": "Getafe",
+    "kickoff": "2027-01-08T20:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
   }
 ]
