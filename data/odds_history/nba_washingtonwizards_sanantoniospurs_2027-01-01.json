@@ -178,5 +178,35 @@
     "total_line": 217.0,
     "over": 2.0,
     "under": 1.89
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|sanantoniospurs|2027-01-01",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "San Antonio Spurs",
+    "kickoff": "2027-01-01T22:12:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T23:43:54.818852+00:00",
+    "handicap_line": 22.5,
+    "handicap_home": 1.83,
+    "handicap_away": 1.9,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|washingtonwizards|sanantoniospurs|2027-01-01",
+    "competition": "nba",
+    "home": "Washington Wizards",
+    "away": "San Antonio Spurs",
+    "kickoff": "2027-01-01T22:12:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T23:43:54.818852+00:00",
+    "handicap_line": 21.5,
+    "handicap_home": 1.91,
+    "handicap_away": 1.94,
+    "total_line": 219.5,
+    "over": 1.88,
+    "under": 1.96
   }
 ]

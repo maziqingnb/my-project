@@ -1,16 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:17:58.259701+00:00",
+  "generated_at": "2027-01-01T23:43:05.628939+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|washingtonwizards|sanantoniospurs|2027-01-01",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Washington Wizards",
-      "away": "San Antonio Spurs",
-      "kickoff": "2027-01-01T22:00:00"
-    },
     {
       "fixture_key": "nba|detroitpistons|orlandomagic|2027-01-02",
       "competition": "nba",
