@@ -208,5 +208,20 @@
     "total_line": 2.5,
     "over": 0.8,
     "under": 0.909091
+  },
+  {
+    "fixture_key": "scotland|motherwell|stjohnstone|2027-01-02",
+    "competition": "scotland",
+    "home": "Motherwell",
+    "away": "St Johnstone",
+    "kickoff": "2027-01-02T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T10:02:26.280832+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.869565,
+    "handicap_away": 0.769231,
+    "total_line": 2.5,
+    "over": 0.8,
+    "under": 0.909091
   }
 ]
