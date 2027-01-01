@@ -898,5 +898,20 @@
     "total_line": 2.5,
     "over": 0.909091,
     "under": 0.8
+  },
+  {
+    "fixture_key": "laliga2|realoviedo|castelln|2027-01-03",
+    "competition": "laliga2",
+    "home": "Real Oviedo",
+    "away": "Castellón",
+    "kickoff": "2027-01-03T17:30:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T10:04:00.669856+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.769231,
+    "handicap_away": 0.869565,
+    "total_line": 2.5,
+    "over": 0.909091,
+    "under": 0.8
   }
 ]

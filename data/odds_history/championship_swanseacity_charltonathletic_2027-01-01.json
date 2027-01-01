@@ -418,5 +418,20 @@
     "total_line": 2.5,
     "over": 0.666667,
     "under": 1.2
+  },
+  {
+    "fixture_key": "championship|swanseacity|charltonathletic|2027-01-01",
+    "competition": "championship",
+    "home": "Swansea City",
+    "away": "Charlton Athletic",
+    "kickoff": "2027-01-01T15:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-01T10:04:00.669856+00:00",
+    "handicap_line": -1.5,
+    "handicap_home": 1.4,
+    "handicap_away": 0.512821,
+    "total_line": 2.5,
+    "over": 0.666667,
+    "under": 1.2
   }
 ]
