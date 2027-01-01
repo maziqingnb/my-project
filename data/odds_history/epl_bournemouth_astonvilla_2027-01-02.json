@@ -28,5 +28,35 @@
     "total_line": 3.0,
     "over": 1.01,
     "under": 0.85
+  },
+  {
+    "fixture_key": "epl|bournemouth|astonvilla|2027-01-02",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "kickoff": "2027-01-02T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2027-01-01T17:30:00+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.96,
+    "handicap_away": 0.92,
+    "total_line": 3.0,
+    "over": 1.01,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "epl|bournemouth|astonvilla|2027-01-02",
+    "competition": "epl",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "kickoff": "2027-01-02T17:30:00",
+    "bookmaker": "crown",
+    "ts": "2027-01-01T18:25:09.619478+00:00",
+    "handicap_line": -0.25,
+    "handicap_home": 0.94,
+    "handicap_away": 0.94,
+    "total_line": 3.0,
+    "over": 0.93,
+    "under": 0.95
   }
 ]

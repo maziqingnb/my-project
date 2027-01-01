@@ -1,16 +1,6 @@
 {
-  "generated_at": "2027-01-01T17:26:38.501072+00:00",
+  "generated_at": "2027-01-01T18:25:11.602185+00:00",
   "matches": [
-    {
-      "fixture_key": "championship|burnley|sheffieldunited|2027-01-01",
-      "competition": "championship",
-      "competition_name": "英格兰冠军联赛",
-      "competition_class": "league",
-      "sport": "football",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "kickoff": "2027-01-01T17:30:00"
-    },
     {
       "fixture_key": "nba|washingtonwizards|sanantoniospurs|2027-01-01",
       "competition": "nba",
