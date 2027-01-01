@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:18:59.069487+00:00",
+  "generated_at": "2027-01-01T21:53:03.290690+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -1472,6 +1472,76 @@
         "window_days": 365,
         "cutoff": "2026-01-01",
         "through": "2026-12-13"
+      }
+    },
+    {
+      "fixture_key": "primeira|葡萄牙体育|圣克拉拉|2027-01-02",
+      "competition": "primeira",
+      "home": "葡萄牙体育",
+      "away": "圣克拉拉",
+      "kickoff": "2027-01-02T20:30:00",
+      "quote_ts": "2027-01-01T20:30:00+00:00",
+      "quote": {
+        "handicap_line": -1.5,
+        "handicap_home": 1.05,
+        "handicap_away": 0.83,
+        "total_line": 2.75,
+        "over": 0.84,
+        "under": 1.02
+      },
+      "forecast": {
+        "home": 0.34930778141230173,
+        "draw": 0.30045434663322396,
+        "away": 0.35023787195447426,
+        "expected_home_goals": 1.2206422619934185,
+        "expected_away_goals": 1.2225743564127156
+      },
+      "handicap": {
+        "line": -1.5,
+        "home": {
+          "win": 0.15517084843838144,
+          "push": 0.0,
+          "lose": 0.8448291515616184,
+          "price": 1.05,
+          "expected_return": -0.6818997607013179
+        },
+        "away": {
+          "win": 0.8448291515616184,
+          "push": 0.0,
+          "lose": 0.15517084843838144,
+          "price": 0.83,
+          "expected_return": 0.5460373473577618
+        }
+      },
+      "totals": {
+        "line": 2.75,
+        "over": {
+          "win": 0.33594902750619793,
+          "push": 0.10559155514570065,
+          "lose": 0.5584594173481012,
+          "price": 0.84,
+          "expected_return": -0.276262234242895
+        },
+        "under": {
+          "win": 0.5584594173481012,
+          "push": 0.10559155514570065,
+          "lose": 0.33594902750619793,
+          "price": 1.02,
+          "expected_return": 0.2336795781888653
+        }
+      },
+      "audit": {
+        "method": "Penaltyblog Dixon-Coles",
+        "version": "1.14.0",
+        "validated": true,
+        "train_matches": 140,
+        "all_matches": 175,
+        "validation_matches": 34,
+        "validation_brier": 0.1595,
+        "baseline_brier": 0.2354,
+        "window_days": 365,
+        "cutoff": "2026-01-01",
+        "through": "2026-12-30"
       }
     },
     {

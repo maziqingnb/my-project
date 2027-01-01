@@ -24,6 +24,17 @@
   {
     "competition": "championship",
     "cls": "league",
+    "home": "Burnley",
+    "away": "Sheffield United",
+    "home_goals": 4,
+    "away_goals": 2,
+    "date": "2027-01-01",
+    "handicap_line": 0.5,
+    "total_line": 2.5
+  },
+  {
+    "competition": "championship",
+    "cls": "league",
     "home": "Derby County",
     "away": "Blackburn Rovers",
     "home_goals": 1,
