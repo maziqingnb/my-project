@@ -1,0 +1,32 @@
+[
+  {
+    "fixture_key": "nba|utahjazz|bostonceltics|2027-01-02",
+    "competition": "nba",
+    "home": "Utah Jazz",
+    "away": "Boston Celtics",
+    "kickoff": "2027-01-02T02:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T02:26:38.100844+00:00",
+    "handicap_line": 6.5,
+    "handicap_home": 2.02,
+    "handicap_away": 1.79,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|utahjazz|bostonceltics|2027-01-02",
+    "competition": "nba",
+    "home": "Utah Jazz",
+    "away": "Boston Celtics",
+    "kickoff": "2027-01-02T02:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T02:26:38.100844+00:00",
+    "handicap_line": 7.5,
+    "handicap_home": 2.0,
+    "handicap_away": 1.89,
+    "total_line": 224.0,
+    "over": 1.92,
+    "under": 1.95
+  }
+]
