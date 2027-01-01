@@ -1,7 +1,62 @@
 {
-  "generated_at": "2027-01-01T18:28:24.705895+00:00",
-  "total_missed": 75,
+  "generated_at": "2027-01-01T19:01:45.975345+00:00",
+  "total_missed": 76,
   "days": [
+    {
+      "date": "2027-01-01",
+      "missed": 1,
+      "items": [
+        {
+          "competition": "championship",
+          "home": "West Bromwich Albion",
+          "away": "Stoke City",
+          "kickoff": "2027-01-01T15:00:00",
+          "market": "handicap",
+          "sport": "football",
+          "pick": "客队（受让 0.5）",
+          "side": "away",
+          "line": -0.5,
+          "score": 63.5,
+          "confidence": "strong",
+          "outcome": "loss",
+          "outcome_cn": "没中",
+          "home_goals": 1,
+          "away_goals": 0,
+          "book": "盘口信息缺失",
+          "diagnosis": [
+            "盘口信息缺失",
+            "最终 1-0，推荐侧相对盘口 -0.50 球（未打穿）"
+          ],
+          "note": "客队（受让 0.5） · 最终 1-0（客队净胜 -1），未打穿",
+          "signals": {
+            "source": "llm",
+            "models": {
+              "deepseek": {
+                "market": "handicap",
+                "side": "away",
+                "line": -0.5,
+                "score": 61,
+                "confidence": "watch",
+                "reason": "西布朗近况防守差且盘口从主队升水到高水，斯托克城状态稍稳，主让0.5盘口难支撑，客队盘口有一定价值。"
+              },
+              "kimi": {
+                "market": "handicap",
+                "side": "away",
+                "line": -0.5,
+                "score": 66,
+                "confidence": "watch",
+                "reason": "主队近5场仅进3球状态低迷，盘口主队升水至1.1、客队降水至0.667，明显倾向客队受让0.5，唯一交锋客队取胜且赢盘，但客队客场胜率一般，信心中等。"
+              }
+            }
+          },
+          "reasons": [
+            "[deepseek] 西布朗近况防守差且盘口从主队升水到高水，斯托克城状态稍稳，主让0.5盘口难支撑，客队盘口有一定价值。",
+            "[kimi] 主队近5场仅进3球状态低迷，盘口主队升水至1.1、客队降水至0.667，明显倾向客队受让0.5，唯一交锋客队取胜且赢盘，但客队客场胜率一般，信心中等。",
+            "双模型共识（2/2 个模型同向）"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "missed": 2,
