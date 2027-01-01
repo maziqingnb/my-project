@@ -148,5 +148,35 @@
     "total_line": 218.0,
     "over": 1.88,
     "under": 1.99
+  },
+  {
+    "fixture_key": "nba|torontoraptors|losangelesclippers|2027-01-02",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2027-01-02T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T20:18:18.763055+00:00",
+    "handicap_line": -10.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.86,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|torontoraptors|losangelesclippers|2027-01-02",
+    "competition": "nba",
+    "home": "Toronto Raptors",
+    "away": "Los Angeles Clippers",
+    "kickoff": "2027-01-02T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T20:18:18.763055+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.94,
+    "handicap_away": 1.94,
+    "total_line": 218.0,
+    "over": 1.88,
+    "under": 1.99
   }
 ]

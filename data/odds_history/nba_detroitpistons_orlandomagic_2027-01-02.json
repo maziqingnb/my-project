@@ -163,5 +163,35 @@
     "total_line": 210.5,
     "over": 1.88,
     "under": 1.99
+  },
+  {
+    "fixture_key": "nba|detroitpistons|orlandomagic|2027-01-02",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Orlando Magic",
+    "kickoff": "2027-01-02T00:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T20:18:18.763055+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.89,
+    "handicap_away": 1.92,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|detroitpistons|orlandomagic|2027-01-02",
+    "competition": "nba",
+    "home": "Detroit Pistons",
+    "away": "Orlando Magic",
+    "kickoff": "2027-01-02T00:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T20:18:18.763055+00:00",
+    "handicap_line": -6.5,
+    "handicap_home": 1.95,
+    "handicap_away": 1.95,
+    "total_line": 212.0,
+    "over": 1.93,
+    "under": 1.96
   }
 ]

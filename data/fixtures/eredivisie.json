@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "key": "eredivisie|fctwente|fortunasittard|2027-01-08",
+    "competition": "eredivisie",
+    "home": "FC Twente",
+    "away": "Fortuna Sittard",
+    "kickoff": "2027-01-08T19:00:00",
+    "status": "upcoming",
+    "home_goals": null,
+    "away_goals": null
+  }
+]

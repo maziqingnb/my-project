@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:27:08.505348+00:00",
+  "generated_at": "2027-01-01T20:17:58.259701+00:00",
   "matches": [
     {
       "fixture_key": "nba|washingtonwizards|sanantoniospurs|2027-01-01",
@@ -1442,6 +1442,16 @@
       "kickoff": "2027-01-08T03:00:00"
     },
     {
+      "fixture_key": "eredivisie|fctwente|fortunasittard|2027-01-08",
+      "competition": "eredivisie",
+      "competition_name": "荷兰甲级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "FC Twente",
+      "away": "Fortuna Sittard",
+      "kickoff": "2027-01-08T19:00:00"
+    },
+    {
       "fixture_key": "bundesliga|borussiadortmund|mainz|2027-01-08",
       "competition": "bundesliga",
       "competition_name": "德国甲级联赛",
@@ -1449,6 +1459,16 @@
       "sport": "football",
       "home": "Borussia Dortmund",
       "away": "Mainz",
+      "kickoff": "2027-01-08T19:30:00"
+    },
+    {
+      "fixture_key": "laliga2|cdsabadell|realvalladolid|2027-01-08",
+      "competition": "laliga2",
+      "competition_name": "西班牙乙级联赛",
+      "competition_class": "league",
+      "sport": "football",
+      "home": "CD Sabadell",
+      "away": "Real Valladolid",
       "kickoff": "2027-01-08T19:30:00"
     },
     {

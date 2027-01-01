@@ -163,5 +163,35 @@
     "total_line": 229.0,
     "over": 1.88,
     "under": 2.0
+  },
+  {
+    "fixture_key": "nba|milwaukeebucks|philadelphia76ers|2027-01-02",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2027-01-02T01:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-01T20:18:18.763055+00:00",
+    "handicap_line": 12.5,
+    "handicap_home": 1.93,
+    "handicap_away": 1.88,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|milwaukeebucks|philadelphia76ers|2027-01-02",
+    "competition": "nba",
+    "home": "Milwaukee Bucks",
+    "away": "Philadelphia 76ers",
+    "kickoff": "2027-01-02T01:10:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-01T20:18:18.763055+00:00",
+    "handicap_line": 12.0,
+    "handicap_home": 1.93,
+    "handicap_away": 1.96,
+    "total_line": 230.0,
+    "over": 1.97,
+    "under": 1.9
   }
 ]
