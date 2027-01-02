@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:58:32.514237+00:00",
+  "generated_at": "2027-01-02T00:38:35.639910+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -20,44 +20,44 @@
         "under": 1.05
       },
       "forecast": {
-        "home": 0.8460755830127381,
-        "draw": 0.11482136321166041,
-        "away": 0.03910305377560142,
-        "expected_home_goals": 3.0259561936692583,
-        "expected_away_goals": 0.5988159408778814
+        "home": 0.8476538655254808,
+        "draw": 0.1138452474072651,
+        "away": 0.03850088706725403,
+        "expected_home_goals": 3.0349976740527653,
+        "expected_away_goals": 0.5954441788614666
       },
       "handicap": {
         "line": -0.75,
         "home": {
-          "win": 0.7596009417013632,
-          "push": 0.08647464131137496,
-          "lose": 0.15392441698726184,
+          "win": 0.7615608422653588,
+          "push": 0.08609302326012204,
+          "lose": 0.15234613447451917,
           "price": 1.0,
-          "expected_return": 0.6056765247141014
+          "expected_return": 0.6092147077908396
         },
         "away": {
-          "win": 0.15392441698726184,
-          "push": 0.08647464131137496,
-          "lose": 0.7596009417013632,
+          "win": 0.15234613447451917,
+          "push": 0.08609302326012204,
+          "lose": 0.7615608422653588,
           "price": 0.88,
-          "expected_return": -0.6241474547525727
+          "expected_return": -0.6274962439277819
         }
       },
       "totals": {
         "line": 3.0,
         "over": {
-          "win": 0.4899967971387962,
-          "push": 0.21159525658928025,
-          "lose": 0.2984079462719235,
+          "win": 0.4911947931922154,
+          "push": 0.21138826054825316,
+          "lose": 0.2974169462595315,
           "price": 0.83,
-          "expected_return": 0.1082893953532773
+          "expected_return": 0.11027473209000721
         },
         "under": {
-          "win": 0.2984079462719235,
-          "push": 0.21159525658928025,
-          "lose": 0.4899967971387962,
+          "win": 0.2974169462595315,
+          "push": 0.21138826054825316,
+          "lose": 0.4911947931922154,
           "price": 1.05,
-          "expected_return": -0.17666845355327648
+          "expected_return": -0.17890699961970724
         }
       },
       "audit": {
@@ -65,13 +65,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -90,44 +90,44 @@
         "under": 1.0
       },
       "forecast": {
-        "home": 0.8378055962489772,
-        "draw": 0.12217116396752442,
-        "away": 0.04002323978349833,
-        "expected_home_goals": 2.8939272424972495,
-        "expected_away_goals": 0.5661339272769179
+        "home": 0.8373724881363556,
+        "draw": 0.12255197594129497,
+        "away": 0.040075535922349526,
+        "expected_home_goals": 2.887210679014601,
+        "expected_away_goals": 0.5644832328554557
       },
       "handicap": {
         "line": -2.25,
         "home": {
-          "win": 0.43600677632439033,
-          "push": 0.10996155305570911,
-          "lose": 0.4540316706199006,
+          "win": 0.4348401216646732,
+          "push": 0.11009173907922346,
+          "lose": 0.45506813925610345,
           "price": 1.0,
-          "expected_return": -0.01802489429551024
+          "expected_return": -0.02022801759143028
         },
         "away": {
-          "win": 0.4540316706199006,
-          "push": 0.10996155305570911,
-          "lose": 0.43600677632439033,
+          "win": 0.45506813925610345,
+          "push": 0.11009173907922346,
+          "lose": 0.4348401216646732,
           "price": 0.88,
-          "expected_return": -0.036458906178877815
+          "expected_return": -0.034380159119302145
         }
       },
       "totals": {
         "line": 3.25,
         "over": {
-          "win": 0.4546972271961385,
-          "push": 0.10849426147047819,
-          "lose": 0.4368085113333832,
+          "win": 0.45288122519387536,
+          "push": 0.1086139588715378,
+          "lose": 0.4385048159345869,
           "price": 0.88,
-          "expected_return": -0.036674951400781364
+          "expected_return": -0.0399693377639766
         },
         "under": {
-          "win": 0.4368085113333832,
-          "push": 0.10849426147047819,
-          "lose": 0.4546972271961385,
+          "win": 0.4385048159345869,
+          "push": 0.1086139588715378,
+          "lose": 0.45288122519387536,
           "price": 1.0,
-          "expected_return": -0.017888715862755256
+          "expected_return": -0.014376409259288458
         }
       },
       "audit": {
@@ -135,13 +135,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -160,44 +160,44 @@
         "under": 0.92
       },
       "forecast": {
-        "home": 0.8124546200432893,
-        "draw": 0.1254021723704498,
-        "away": 0.06214320758626109,
-        "expected_home_goals": 3.1614530903798284,
-        "expected_away_goals": 0.8677371239048329
+        "home": 0.8114503033767286,
+        "draw": 0.12612551742837508,
+        "away": 0.06242417919489606,
+        "expected_home_goals": 3.149063724641211,
+        "expected_away_goals": 0.8652798807777908
       },
       "handicap": {
         "line": -1.0,
         "home": {
-          "win": 0.6410967492654738,
-          "push": 0.1713578707778155,
-          "lose": 0.1875453799567109,
+          "win": 0.6393902394451627,
+          "push": 0.172060063931566,
+          "lose": 0.18854969662327112,
           "price": 0.91,
-          "expected_return": 0.3958526618748703
+          "expected_return": 0.39329542127182693
         },
         "away": {
-          "win": 0.1875453799567109,
-          "push": 0.1713578707778155,
-          "lose": 0.6410967492654738,
+          "win": 0.18854969662327112,
+          "push": 0.172060063931566,
+          "lose": 0.6393902394451627,
           "price": 0.97,
-          "expected_return": -0.4591777307074642
+          "expected_return": -0.4564970337205897
         }
       },
       "totals": {
         "line": 3.0,
         "over": {
-          "win": 0.5721622626641378,
-          "push": 0.19395333095182096,
-          "lose": 0.23388440638404134,
+          "win": 0.5692790249083844,
+          "push": 0.1946854909618167,
+          "lose": 0.23603548412979872,
           "price": 0.96,
-          "expected_return": 0.31539136577353094
+          "expected_return": 0.3104723797822504
         },
         "under": {
-          "win": 0.23388440638404134,
-          "push": 0.19395333095182096,
-          "lose": 0.5721622626641378,
+          "win": 0.23603548412979872,
+          "push": 0.1946854909618167,
+          "lose": 0.5692790249083844,
           "price": 0.92,
-          "expected_return": -0.3569886087908198
+          "expected_return": -0.35212637950896963
         }
       },
       "audit": {
@@ -205,13 +205,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -230,44 +230,44 @@
         "under": 0.97
       },
       "forecast": {
-        "home": 0.808334892560456,
-        "draw": 0.13449802081512752,
-        "away": 0.05716708662441639,
-        "expected_home_goals": 2.9101910511428333,
-        "expected_away_goals": 0.7276081468554293
+        "home": 0.8075234373605129,
+        "draw": 0.13510781590517948,
+        "away": 0.05736874673430753,
+        "expected_home_goals": 2.900918332888222,
+        "expected_away_goals": 0.7258690962773414
       },
       "handicap": {
         "line": -2.0,
         "home": {
-          "win": 0.4098882317180649,
-          "push": 0.21409147645353077,
-          "lose": 0.37602029182840424,
+          "win": 0.408213742403479,
+          "push": 0.21435697576350432,
+          "lose": 0.3774292818330165,
           "price": 0.99,
-          "expected_return": 0.029769057572479996
+          "expected_return": 0.02670232314642773
         },
         "away": {
-          "win": 0.37602029182840424,
-          "push": 0.21409147645353077,
-          "lose": 0.4098882317180649,
+          "win": 0.3774292818330165,
+          "push": 0.21435697576350432,
+          "lose": 0.408213742403479,
           "price": 0.89,
-          "expected_return": -0.07523017199078508
+          "expected_return": -0.07230168157209432
         }
       },
       "totals": {
         "line": 3.5,
         "over": {
-          "win": 0.49276210118050684,
+          "win": 0.4904359610078457,
           "push": 0.0,
-          "lose": 0.5072378988194931,
+          "lose": 0.5095640389921542,
           "price": 0.91,
-          "expected_return": -0.05882438674523188
+          "expected_return": -0.0632673144750146
         },
         "under": {
-          "win": 0.5072378988194931,
+          "win": 0.5095640389921542,
           "push": 0.0,
-          "lose": 0.49276210118050684,
+          "lose": 0.4904359610078457,
           "price": 0.97,
-          "expected_return": -0.0007413393255985556
+          "expected_return": 0.0038411568145438335
         }
       },
       "audit": {
@@ -275,13 +275,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -300,44 +300,44 @@
         "under": 0.84
       },
       "forecast": {
-        "home": 0.4784659376557574,
-        "draw": 0.3176643835016759,
-        "away": 0.20386967884256663,
-        "expected_home_goals": 1.328990836104792,
-        "expected_away_goals": 0.7849434624906793
+        "home": 0.4771892817478196,
+        "draw": 0.31910110965292615,
+        "away": 0.20370960859925413,
+        "expected_home_goals": 1.3191052408125348,
+        "expected_away_goals": 0.7790419738515402
       },
       "handicap": {
         "line": -0.5,
         "home": {
-          "win": 0.4784659376557574,
+          "win": 0.4771892817478196,
           "push": 0.0,
-          "lose": 0.5215340623442426,
+          "lose": 0.5228107182521803,
           "price": 0.88,
-          "expected_return": -0.10048403720717608
+          "expected_return": -0.10288415031409903
         },
         "away": {
-          "win": 0.5215340623442426,
+          "win": 0.5228107182521803,
           "push": 0.0,
-          "lose": 0.4784659376557574,
+          "lose": 0.4771892817478196,
           "price": 1.0,
-          "expected_return": 0.0430681246884852
+          "expected_return": 0.04562143650436068
         }
       },
       "totals": {
         "line": 2.5,
         "over": {
-          "win": 0.3541298224946297,
+          "win": 0.3498683324731482,
           "push": 0.0,
-          "lose": 0.6458701775053703,
+          "lose": 0.6501316675268517,
           "price": 1.04,
-          "expected_return": -0.27757516211095545
+          "expected_return": -0.2862686017547776
         },
         "under": {
-          "win": 0.6458701775053703,
+          "win": 0.6501316675268517,
           "push": 0.0,
-          "lose": 0.3541298224946297,
+          "lose": 0.3498683324731482,
           "price": 0.84,
-          "expected_return": 0.18840112660988134
+          "expected_return": 0.19624226824940716
         }
       },
       "audit": {
@@ -345,13 +345,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -370,44 +370,44 @@
         "under": 1.05
       },
       "forecast": {
-        "home": 0.24028745202243812,
-        "draw": 0.3327052692097871,
-        "away": 0.42700727876777494,
-        "expected_home_goals": 0.8426322771075454,
-        "expected_away_goals": 1.2048843891316743
+        "home": 0.23972014601046968,
+        "draw": 0.33373814524802564,
+        "away": 0.42654170874150454,
+        "expected_home_goals": 0.8369893668178578,
+        "expected_away_goals": 1.198559903687931
       },
       "handicap": {
         "line": -0.5,
         "home": {
-          "win": 0.24028745202243812,
+          "win": 0.23972014601046968,
           "push": 0.0,
-          "lose": 0.759712547977562,
+          "lose": 0.7602798539895302,
           "price": 1.01,
-          "expected_return": -0.5170222214348995
+          "expected_return": -0.5181625065189559
         },
         "away": {
-          "win": 0.759712547977562,
+          "win": 0.7602798539895302,
           "push": 0.0,
-          "lose": 0.24028745202243812,
+          "lose": 0.23972014601046968,
           "price": 0.87,
-          "expected_return": 0.42066246471804086
+          "expected_return": 0.4217233269604217
         }
       },
       "totals": {
         "line": 2.0,
         "over": {
-          "win": 0.3361825512612267,
-          "push": 0.288203943209898,
-          "lose": 0.37561350552887535,
+          "win": 0.3329447165354932,
+          "push": 0.28825752622983464,
+          "lose": 0.3787977572346722,
           "price": 0.83,
-          "expected_return": -0.0965819879820572
+          "expected_return": -0.10245364251021288
         },
         "under": {
-          "win": 0.37561350552887535,
-          "push": 0.288203943209898,
-          "lose": 0.3361825512612267,
+          "win": 0.3787977572346722,
+          "push": 0.28825752622983464,
+          "lose": 0.3329447165354932,
           "price": 1.05,
-          "expected_return": 0.058211629544092425
+          "expected_return": 0.06479292856091262
         }
       },
       "audit": {
@@ -415,13 +415,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -440,44 +440,44 @@
         "under": 0.92
       },
       "forecast": {
-        "home": 0.38366906149624846,
-        "draw": 0.26295811675599473,
-        "away": 0.35337282174775675,
-        "expected_home_goals": 1.6287799412931634,
-        "expected_away_goals": 1.5579887789319438
+        "home": 0.38305535380157685,
+        "draw": 0.26430989030756247,
+        "away": 0.35263475589086074,
+        "expected_home_goals": 1.6156895095058672,
+        "expected_away_goals": 1.5448720256275577
       },
       "handicap": {
         "line": -0.25,
         "home": {
-          "win": 0.38366906149624846,
-          "push": 0.13147905837799737,
-          "lose": 0.4848518801257541,
+          "win": 0.38305535380157685,
+          "push": 0.13215494515378123,
+          "lose": 0.4847897010446419,
           "price": 0.94,
-          "expected_return": -0.12420296231928057
+          "expected_return": -0.12471766847115973
         },
         "away": {
-          "win": 0.4848518801257541,
-          "push": 0.13147905837799737,
-          "lose": 0.38366906149624846,
+          "win": 0.4847897010446419,
+          "push": 0.13215494515378123,
+          "lose": 0.38305535380157685,
           "price": 0.94,
-          "expected_return": 0.07209170582196034
+          "expected_return": 0.07264696518038655
         }
       },
       "totals": {
         "line": 3.0,
         "over": {
-          "win": 0.39453342779404604,
-          "push": 0.2227944825741327,
-          "lose": 0.3826720896318213,
+          "win": 0.3886903371448558,
+          "push": 0.2231141794850538,
+          "lose": 0.38819548337009036,
           "price": 0.96,
-          "expected_return": -0.003919998949537096
+          "expected_return": -0.015052759711028818
         },
         "under": {
-          "win": 0.3826720896318213,
-          "push": 0.2227944825741327,
-          "lose": 0.39453342779404604,
+          "win": 0.38819548337009036,
+          "push": 0.2231141794850538,
+          "lose": 0.3886903371448558,
           "price": 0.92,
-          "expected_return": -0.042475105332770435
+          "expected_return": -0.031550492444372635
         }
       },
       "audit": {
@@ -485,13 +485,13 @@
         "version": "1.14.0",
         "validated": true,
         "train_matches": 144,
-        "all_matches": 180,
-        "validation_matches": 36,
-        "validation_brier": 0.1929,
-        "baseline_brier": 0.2217,
+        "all_matches": 181,
+        "validation_matches": 37,
+        "validation_brier": 0.1905,
+        "baseline_brier": 0.2205,
         "window_days": 365,
-        "cutoff": "2026-01-01",
-        "through": "2026-12-30"
+        "cutoff": "2026-01-02",
+        "through": "2027-01-01"
       }
     },
     {
@@ -560,7 +560,7 @@
         "validation_brier": 0.1644,
         "baseline_brier": 0.2195,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -630,7 +630,7 @@
         "validation_brier": 0.1644,
         "baseline_brier": 0.2195,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -700,7 +700,7 @@
         "validation_brier": 0.1644,
         "baseline_brier": 0.2195,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -770,7 +770,7 @@
         "validation_brier": 0.1644,
         "baseline_brier": 0.2195,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -840,7 +840,7 @@
         "validation_brier": 0.2291,
         "baseline_brier": 0.2249,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-20"
       }
     },
@@ -910,7 +910,7 @@
         "validation_brier": 0.2291,
         "baseline_brier": 0.2249,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-20"
       }
     },
@@ -980,7 +980,7 @@
         "validation_brier": 0.2291,
         "baseline_brier": 0.2249,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-20"
       }
     },
@@ -1050,7 +1050,7 @@
         "validation_brier": 0.2291,
         "baseline_brier": 0.2249,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-20"
       }
     },
@@ -1120,7 +1120,7 @@
         "validation_brier": 0.2291,
         "baseline_brier": 0.2249,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-20"
       }
     },
@@ -1190,7 +1190,7 @@
         "validation_brier": 0.227,
         "baseline_brier": 0.2062,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-13"
       }
     },
@@ -1260,7 +1260,7 @@
         "validation_brier": 0.227,
         "baseline_brier": 0.2062,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-13"
       }
     },
@@ -1330,7 +1330,7 @@
         "validation_brier": 0.227,
         "baseline_brier": 0.2062,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-13"
       }
     },
@@ -1400,7 +1400,7 @@
         "validation_brier": 0.227,
         "baseline_brier": 0.2062,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-13"
       }
     },
@@ -1470,7 +1470,7 @@
         "validation_brier": 0.227,
         "baseline_brier": 0.2062,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-13"
       }
     },
@@ -1540,7 +1540,7 @@
         "validation_brier": 0.1595,
         "baseline_brier": 0.2354,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-30"
       }
     },
@@ -1610,7 +1610,7 @@
         "validation_brier": 0.209,
         "baseline_brier": 0.2218,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-14"
       }
     },
@@ -1680,7 +1680,7 @@
         "validation_brier": 0.209,
         "baseline_brier": 0.2218,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-14"
       }
     },
@@ -1750,7 +1750,7 @@
         "validation_brier": 0.209,
         "baseline_brier": 0.2218,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-14"
       }
     },
@@ -1820,7 +1820,7 @@
         "validation_brier": 0.209,
         "baseline_brier": 0.2218,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-14"
       }
     },
@@ -1890,7 +1890,7 @@
         "validation_brier": 0.209,
         "baseline_brier": 0.2218,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-14"
       }
     },
@@ -1960,7 +1960,7 @@
         "validation_brier": 0.209,
         "baseline_brier": 0.2218,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-14"
       }
     },
@@ -2030,7 +2030,7 @@
         "validation_brier": 0.2103,
         "baseline_brier": 0.221,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -2100,7 +2100,7 @@
         "validation_brier": 0.2103,
         "baseline_brier": 0.221,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -2170,7 +2170,7 @@
         "validation_brier": 0.2103,
         "baseline_brier": 0.221,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     },
@@ -2240,7 +2240,7 @@
         "validation_brier": 0.2103,
         "baseline_brier": 0.221,
         "window_days": 365,
-        "cutoff": "2026-01-01",
+        "cutoff": "2026-01-02",
         "through": "2026-12-21"
       }
     }
