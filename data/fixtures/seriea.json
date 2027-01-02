@@ -1,15 +1,5 @@
 [
   {
-    "key": "seriea|cagliari|genoa|2027-01-02",
-    "competition": "seriea",
-    "home": "Cagliari",
-    "away": "Genoa",
-    "kickoff": "2027-01-02T11:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "seriea|fiorentina|lazio|2027-01-02",
     "competition": "seriea",
     "home": "Fiorentina",

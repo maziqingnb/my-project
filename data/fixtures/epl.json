@@ -1,15 +1,5 @@
 [
   {
-    "key": "epl|brighton|manchesterunited|2027-01-02",
-    "competition": "epl",
-    "home": "Brighton",
-    "away": "Manchester United",
-    "kickoff": "2027-01-02T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "epl|arsenal|ipswichtown|2027-01-02",
     "competition": "epl",
     "home": "Arsenal",
