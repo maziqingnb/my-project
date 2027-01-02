@@ -868,5 +868,20 @@
     "total_line": 2.5,
     "over": 0.869565,
     "under": 0.833333
+  },
+  {
+    "fixture_key": "ligue2|metz|asnancylorraine|2027-01-04",
+    "competition": "ligue2",
+    "home": "Metz",
+    "away": "AS Nancy Lorraine",
+    "kickoff": "2027-01-04T19:45:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-02T12:32:39.161806+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.606061,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.869565,
+    "under": 0.833333
   }
 ]

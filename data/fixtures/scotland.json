@@ -1,15 +1,5 @@
 [
   {
-    "key": "scotland|dundee|dundeeunited|2027-01-02",
-    "competition": "scotland",
-    "home": "Dundee",
-    "away": "Dundee United",
-    "kickoff": "2027-01-02T12:30:00",
-    "status": "upcoming",
-    "home_goals": null,
-    "away_goals": null
-  },
-  {
     "key": "scotland|falkirk|hibernian|2027-01-02",
     "competition": "scotland",
     "home": "Falkirk",

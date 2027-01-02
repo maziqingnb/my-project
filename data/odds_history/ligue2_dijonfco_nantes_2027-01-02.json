@@ -1348,5 +1348,20 @@
     "total_line": 2.5,
     "over": 0.909091,
     "under": 0.833333
+  },
+  {
+    "fixture_key": "ligue2|dijonfco|nantes|2027-01-02",
+    "competition": "ligue2",
+    "home": "Dijon FCO",
+    "away": "Nantes",
+    "kickoff": "2027-01-02T18:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-02T12:32:39.161806+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 1.45,
+    "handicap_away": 0.5,
+    "total_line": 2.5,
+    "over": 0.909091,
+    "under": 0.8
   }
 ]

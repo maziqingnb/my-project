@@ -216,6 +216,21 @@
     "away": "AC Milan",
     "kickoff": "2027-01-02T19:45:00",
     "bookmaker": "crown",
+    "ts": "2027-01-01T19:45:00+00:00",
+    "handicap_line": 0.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.88,
+    "total_line": 2.75,
+    "over": 1.01,
+    "under": 0.85
+  },
+  {
+    "fixture_key": "seriea|monza|acmilan|2027-01-02",
+    "competition": "seriea",
+    "home": "Monza",
+    "away": "AC Milan",
+    "kickoff": "2027-01-02T19:45:00",
+    "bookmaker": "crown",
     "ts": "2027-01-01T20:18:27.401805+00:00",
     "handicap_line": 0.5,
     "handicap_home": 1.03,
@@ -328,5 +343,20 @@
     "total_line": 2.5,
     "over": 0.89,
     "under": 0.99
+  },
+  {
+    "fixture_key": "seriea|monza|acmilan|2027-01-02",
+    "competition": "seriea",
+    "home": "Monza",
+    "away": "AC Milan",
+    "kickoff": "2027-01-02T19:45:00",
+    "bookmaker": "crown",
+    "ts": "2027-01-02T12:32:49.297661+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.95,
+    "handicap_away": 0.94,
+    "total_line": 2.5,
+    "over": 0.91,
+    "under": 0.97
   }
 ]

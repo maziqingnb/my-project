@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:28:31.612Z",
+  "generated_at": "2027-01-02T12:33:24.114Z",
   "days": [
     {
       "date": "2027-01-02",
@@ -26,7 +26,29 @@
         "fresh": true,
         "published_at": "2027-01-01T17:28:31.612Z"
       },
-      "first_strong": null
+      "first_strong": {
+        "fixture_key": "seriea|roma|frosinone|2027-01-02",
+        "home": "Roma",
+        "away": "Frosinone",
+        "kickoff": "2027-01-02T17:00:00",
+        "competition": "seriea",
+        "competition_name": "意大利甲级联赛",
+        "market": "totals",
+        "side": "over",
+        "pick": "大球（4）",
+        "score": 78.8,
+        "confidence": "strong",
+        "water": [
+          0.84,
+          1.04
+        ],
+        "quote_at": "2027-01-02T12:32:48.769Z",
+        "strong": true,
+        "review": "暂无综合复核",
+        "official": true,
+        "fresh": true,
+        "published_at": "2027-01-02T12:33:24.114Z"
+      }
     },
     {
       "date": "2027-01-01",

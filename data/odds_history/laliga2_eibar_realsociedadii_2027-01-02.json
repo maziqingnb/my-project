@@ -1393,5 +1393,20 @@
     "total_line": 2.5,
     "over": 0.714286,
     "under": 1.05
+  },
+  {
+    "fixture_key": "laliga2|eibar|realsociedadii|2027-01-02",
+    "competition": "laliga2",
+    "home": "Eibar",
+    "away": "Real Sociedad II",
+    "kickoff": "2027-01-02T13:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-02T12:32:39.161806+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.645161,
+    "handicap_away": 1.1,
+    "total_line": 2.5,
+    "over": 0.740741,
+    "under": 1.05
   }
 ]

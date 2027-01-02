@@ -43,5 +43,20 @@
     "total_line": null,
     "over": null,
     "under": null
+  },
+  {
+    "fixture_key": "nba|portlandtrailblazers|bostonceltics|2027-01-03",
+    "competition": "nba",
+    "home": "Portland Trail Blazers",
+    "away": "Boston Celtics",
+    "kickoff": "2027-01-03T03:10:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-02T12:32:42.418741+00:00",
+    "handicap_line": 1.5,
+    "handicap_home": 1.96,
+    "handicap_away": 1.85,
+    "total_line": null,
+    "over": null,
+    "under": null
   }
 ]
