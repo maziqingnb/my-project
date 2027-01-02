@@ -111,6 +111,21 @@
     "away": "Manchester United",
     "kickoff": "2027-01-02T12:30:00",
     "bookmaker": "crown",
+    "ts": "2027-01-01T12:30:00+00:00",
+    "handicap_line": -1.0,
+    "handicap_home": 1.08,
+    "handicap_away": 0.8,
+    "total_line": 3.0,
+    "over": 0.87,
+    "under": 0.99
+  },
+  {
+    "fixture_key": "epl|brighton|manchesterunited|2027-01-02",
+    "competition": "epl",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "kickoff": "2027-01-02T12:30:00",
+    "bookmaker": "crown",
     "ts": "2027-01-01T17:27:44.090485+00:00",
     "handicap_line": -0.75,
     "handicap_home": 0.99,
@@ -208,5 +223,20 @@
     "total_line": 3.0,
     "over": 0.83,
     "under": 1.05
+  },
+  {
+    "fixture_key": "epl|brighton|manchesterunited|2027-01-02",
+    "competition": "epl",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "kickoff": "2027-01-02T12:30:00",
+    "bookmaker": "crown",
+    "ts": "2027-01-02T05:17:07.178807+00:00",
+    "handicap_line": -0.75,
+    "handicap_home": 1.0,
+    "handicap_away": 0.89,
+    "total_line": 3.0,
+    "over": 0.82,
+    "under": 1.06
   }
 ]

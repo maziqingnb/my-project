@@ -793,5 +793,20 @@
     "total_line": 2.5,
     "over": 0.833333,
     "under": 0.869565
+  },
+  {
+    "fixture_key": "laliga2|eldense|ceuta|2027-01-04",
+    "competition": "laliga2",
+    "home": "Eldense",
+    "away": "Ceuta",
+    "kickoff": "2027-01-04T20:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-02T05:17:03.249139+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.645161,
+    "handicap_away": 1.05,
+    "total_line": 2.5,
+    "over": 0.833333,
+    "under": 0.869565
   }
 ]
