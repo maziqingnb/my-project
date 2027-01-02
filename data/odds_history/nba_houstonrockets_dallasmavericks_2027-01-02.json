@@ -388,5 +388,35 @@
     "total_line": 219.0,
     "over": 1.88,
     "under": 2.02
+  },
+  {
+    "fixture_key": "nba|houstonrockets|dallasmavericks|2027-01-02",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Dallas Mavericks",
+    "kickoff": "2027-01-02T01:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-02T00:44:31.981780+00:00",
+    "handicap_line": -13.5,
+    "handicap_home": 1.85,
+    "handicap_away": 1.96,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|houstonrockets|dallasmavericks|2027-01-02",
+    "competition": "nba",
+    "home": "Houston Rockets",
+    "away": "Dallas Mavericks",
+    "kickoff": "2027-01-02T01:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-02T00:44:31.981780+00:00",
+    "handicap_line": -13.5,
+    "handicap_home": 1.89,
+    "handicap_away": 2.02,
+    "total_line": 219.0,
+    "over": 1.93,
+    "under": 1.96
   }
 ]

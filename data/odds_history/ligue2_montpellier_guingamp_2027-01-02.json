@@ -1273,5 +1273,20 @@
     "total_line": 2.5,
     "over": 0.769231,
     "under": 0.952381
+  },
+  {
+    "fixture_key": "ligue2|montpellier|guingamp|2027-01-02",
+    "competition": "ligue2",
+    "home": "Montpellier",
+    "away": "Guingamp",
+    "kickoff": "2027-01-02T18:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-02T00:39:49.100856+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.952381,
+    "handicap_away": 0.769231,
+    "total_line": 2.5,
+    "over": 0.8,
+    "under": 0.952381
   }
 ]

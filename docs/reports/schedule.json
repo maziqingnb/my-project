@@ -1,26 +1,6 @@
 {
-  "generated_at": "2027-01-01T23:58:03.225237+00:00",
+  "generated_at": "2027-01-02T00:44:02.672313+00:00",
   "matches": [
-    {
-      "fixture_key": "nba|detroitpistons|orlandomagic|2027-01-02",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Detroit Pistons",
-      "away": "Orlando Magic",
-      "kickoff": "2027-01-02T00:30:00"
-    },
-    {
-      "fixture_key": "nba|torontoraptors|losangelesclippers|2027-01-02",
-      "competition": "nba",
-      "competition_name": "NBA 美国职业篮球联赛",
-      "competition_class": "league",
-      "sport": "basketball",
-      "home": "Toronto Raptors",
-      "away": "Los Angeles Clippers",
-      "kickoff": "2027-01-02T00:30:00"
-    },
     {
       "fixture_key": "nba|milwaukeebucks|philadelphia76ers|2027-01-02",
       "competition": "nba",
