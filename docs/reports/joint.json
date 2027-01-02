@@ -1,10 +1,107 @@
 {
-  "generated_at": "2027-01-02T00:44:52.246865+00:00",
-  "matches": [],
+  "generated_at": "2027-01-02T06:16:33.218467+00:00",
+  "matches": [
+    {
+      "fixture_key": "seriea|cagliari|genoa|2027-01-02",
+      "competition_name": "意大利甲级联赛",
+      "market": "handicap",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "kickoff": "2027-01-02T11:30:00+00:00",
+      "rule": {
+        "market": "handicap",
+        "pick": "主队（平手盘）",
+        "side": "home",
+        "line": 0.0,
+        "confidence": "watch",
+        "reasons": [
+          "亚盘 盘口不变",
+          "主队降水 0.94->0.85",
+          "主队近5场 0胜1平4负，场均进0.2/失1.4",
+          "客队近5场 1胜1平3负，场均进0.8/失2.2"
+        ],
+        "models": []
+      },
+      "ai": {
+        "market": "handicap",
+        "pick": "客队（平手盘）",
+        "side": "away",
+        "line": 0.0,
+        "confidence": "pass",
+        "reasons": [
+          "New API 选择观望。平手盘主队降水与客队近况占优的信号相左，大小球降至2.0后小球水位反升，且双方近五场场均总进球差异较大、缺乏交锋样本，暂未见明确价值。",
+          "[kimi] 平手盘主队降水有诱上之嫌，卡利亚里近5场0胜仅入1球，而热那亚客场胜率达71%，受让方走客队更稳。",
+          "单模型判断（未获第二模型同向确认，降级为可关注）"
+        ],
+        "models": [
+          "kimi"
+        ]
+      },
+      "quote": {
+        "bookmaker": "crown",
+        "first_at": "2027-01-01T11:30:00+00:00",
+        "last_at": "2027-01-02T06:16:10.364754+00:00",
+        "first": [
+          0.0,
+          0.94,
+          0.94
+        ],
+        "last": [
+          0.0,
+          0.85,
+          1.04
+        ]
+      },
+      "quotes": {
+        "handicap": {
+          "bookmaker": "crown",
+          "first_at": "2027-01-01T11:30:00+00:00",
+          "last_at": "2027-01-02T06:16:10.364754+00:00",
+          "first": [
+            0.0,
+            0.94,
+            0.94
+          ],
+          "last": [
+            0.0,
+            0.85,
+            1.04
+          ]
+        },
+        "totals": {
+          "bookmaker": "crown",
+          "first_at": "2027-01-01T11:30:00+00:00",
+          "last_at": "2027-01-02T06:16:10.364754+00:00",
+          "first": [
+            2.25,
+            1.09,
+            0.77
+          ],
+          "last": [
+            2.0,
+            0.88,
+            1.0
+          ]
+        }
+      },
+      "status": "pass",
+      "pick": null,
+      "reason": "第三路模型明确选择观望。",
+      "expires_at": "2027-01-02T07:46:10.364754+00:00",
+      "extra_status": "pass"
+    }
+  ],
   "reviewer": {
     "provider": "New API",
     "model": "gpt-6.2-sol",
-    "status": "no_matches",
-    "requested": 0
+    "status": "ok",
+    "requested": 1,
+    "picks": 0,
+    "abstentions": 1,
+    "reviewed": 1,
+    "errors": {},
+    "batches": 1,
+    "retries": 0,
+    "attempts": 1
   }
 }

@@ -28,5 +28,35 @@
     "total_line": 226.0,
     "over": 1.93,
     "under": 1.93
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|brooklynnets|2027-01-03",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Brooklyn Nets",
+    "kickoff": "2027-01-03T01:40:00Z",
+    "bookmaker": "unibet",
+    "ts": "2027-01-02T06:15:58.529715+00:00",
+    "handicap_line": -9.5,
+    "handicap_home": 1.98,
+    "handicap_away": 1.83,
+    "total_line": null,
+    "over": null,
+    "under": null
+  },
+  {
+    "fixture_key": "nba|goldenstatewarriors|brooklynnets|2027-01-03",
+    "competition": "nba",
+    "home": "Golden State Warriors",
+    "away": "Brooklyn Nets",
+    "kickoff": "2027-01-03T01:40:00Z",
+    "bookmaker": "pinnacle",
+    "ts": "2027-01-02T06:15:58.529715+00:00",
+    "handicap_line": -8.5,
+    "handicap_home": 1.97,
+    "handicap_away": 1.92,
+    "total_line": 226.0,
+    "over": 1.93,
+    "under": 1.93
   }
 ]

@@ -73,5 +73,20 @@
     "total_line": 3.5,
     "over": 0.833333,
     "under": 0.833333
+  },
+  {
+    "fixture_key": "eredivisie|fctwente|fortunasittard|2027-01-08",
+    "competition": "eredivisie",
+    "home": "FC Twente",
+    "away": "Fortuna Sittard",
+    "kickoff": "2027-01-08T19:00:00",
+    "bookmaker": "espn:100",
+    "ts": "2027-01-02T06:15:12.274748+00:00",
+    "handicap_line": -2.5,
+    "handicap_home": 1.2,
+    "handicap_away": 0.540541,
+    "total_line": 3.5,
+    "over": 0.833333,
+    "under": 0.833333
   }
 ]

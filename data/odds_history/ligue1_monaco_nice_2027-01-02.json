@@ -171,6 +171,21 @@
     "away": "Nice",
     "kickoff": "2027-01-02T20:00:00",
     "bookmaker": "crown",
+    "ts": "2027-01-01T20:00:00+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.99,
+    "handicap_away": 0.89,
+    "total_line": 2.75,
+    "over": 0.94,
+    "under": 0.92
+  },
+  {
+    "fixture_key": "ligue1|monaco|nice|2027-01-02",
+    "competition": "ligue1",
+    "home": "Monaco",
+    "away": "Nice",
+    "kickoff": "2027-01-02T20:00:00",
+    "bookmaker": "crown",
     "ts": "2027-01-01T20:18:20.425066+00:00",
     "handicap_line": -0.5,
     "handicap_home": 0.94,
@@ -238,5 +253,20 @@
     "total_line": 2.75,
     "over": 0.84,
     "under": 1.04
+  },
+  {
+    "fixture_key": "ligue1|monaco|nice|2027-01-02",
+    "competition": "ligue1",
+    "home": "Monaco",
+    "away": "Nice",
+    "kickoff": "2027-01-02T20:00:00",
+    "bookmaker": "crown",
+    "ts": "2027-01-02T06:16:08.270852+00:00",
+    "handicap_line": -0.5,
+    "handicap_home": 0.94,
+    "handicap_away": 0.95,
+    "total_line": 2.75,
+    "over": 1.01,
+    "under": 0.87
   }
 ]
