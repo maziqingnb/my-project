@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:10:35.512179+00:00",
+  "generated_at": "2027-01-02T07:14:15.769019+00:00",
   "model": "Penaltyblog Dixon-Coles",
   "version": "1.14.0",
   "window_hours": 24,
@@ -10,14 +10,14 @@
       "home": "Brighton",
       "away": "Manchester United",
       "kickoff": "2027-01-02T12:30:00",
-      "quote_ts": "2027-01-02T06:16:03.401098+00:00",
+      "quote_ts": "2027-01-02T07:13:08.190913+00:00",
       "quote": {
         "handicap_line": -0.75,
-        "handicap_home": 0.96,
-        "handicap_away": 0.93,
+        "handicap_home": 1.02,
+        "handicap_away": 0.87,
         "total_line": 3.25,
-        "over": 1.05,
-        "under": 0.83
+        "over": 1.0,
+        "under": 0.88
       },
       "forecast": {
         "home": 0.8476538655254808,
@@ -32,15 +32,15 @@
           "win": 0.7615608422653588,
           "push": 0.08609302326012204,
           "lose": 0.15234613447451917,
-          "price": 0.96,
-          "expected_return": 0.5787522741002252
+          "price": 1.02,
+          "expected_return": 0.6244459246361468
         },
         "away": {
           "win": 0.15234613447451917,
           "push": 0.08609302326012204,
           "lose": 0.7615608422653588,
-          "price": 0.93,
-          "expected_return": -0.619878937204056
+          "price": 0.87,
+          "expected_return": -0.6290197052725272
         }
       },
       "totals": {
@@ -49,15 +49,15 @@
           "win": 0.4911947931922154,
           "push": 0.10569413027412658,
           "lose": 0.40311107653365813,
-          "price": 1.05,
-          "expected_return": 0.11264345631816802
+          "price": 1.0,
+          "expected_return": 0.08808371665855724
         },
         "under": {
           "win": 0.40311107653365813,
           "push": 0.10569413027412658,
           "lose": 0.4911947931922154,
-          "price": 0.83,
-          "expected_return": -0.15661259966927915
+          "price": 0.88,
+          "expected_return": -0.13645704584259621
         }
       },
       "audit": {
@@ -80,14 +80,14 @@
       "home": "Arsenal",
       "away": "Ipswich Town",
       "kickoff": "2027-01-02T15:00:00",
-      "quote_ts": "2027-01-02T06:16:03.401176+00:00",
+      "quote_ts": "2027-01-02T07:13:08.968928+00:00",
       "quote": {
-        "handicap_line": -2.25,
-        "handicap_home": 1.02,
-        "handicap_away": 0.87,
+        "handicap_line": -2.0,
+        "handicap_home": 0.83,
+        "handicap_away": 1.06,
         "total_line": 3.25,
-        "over": 0.94,
-        "under": 0.94
+        "over": 0.96,
+        "under": 0.92
       },
       "forecast": {
         "home": 0.8373724881363556,
@@ -97,20 +97,20 @@
         "expected_away_goals": 0.5644832328554557
       },
       "handicap": {
-        "line": -2.25,
+        "line": -2.0,
         "home": {
           "win": 0.4348401216646732,
-          "push": 0.11009173907922346,
-          "lose": 0.45506813925610345,
-          "price": 1.02,
-          "expected_return": -0.01153121515813682
+          "push": 0.2201834781584469,
+          "lose": 0.3449764001768799,
+          "price": 0.83,
+          "expected_return": 0.01594090080479882
         },
         "away": {
-          "win": 0.45506813925610345,
-          "push": 0.11009173907922346,
+          "win": 0.3449764001768799,
+          "push": 0.2201834781584469,
           "lose": 0.4348401216646732,
-          "price": 0.87,
-          "expected_return": -0.038930840511863185
+          "price": 1.06,
+          "expected_return": -0.06916513747718045
         }
       },
       "totals": {
@@ -119,15 +119,15 @@
           "win": 0.45288122519387536,
           "push": 0.1086139588715378,
           "lose": 0.4385048159345869,
-          "price": 0.94,
-          "expected_return": -0.012796464252344097
+          "price": 0.96,
+          "expected_return": -0.0037388397484665603
         },
         "under": {
           "win": 0.4385048159345869,
           "push": 0.1086139588715378,
           "lose": 0.45288122519387536,
-          "price": 0.94,
-          "expected_return": -0.04068669821536369
+          "price": 0.92,
+          "expected_return": -0.04945679453405538
         }
       },
       "audit": {
@@ -150,11 +150,11 @@
       "home": "Brentford",
       "away": "Crystal Palace",
       "kickoff": "2027-01-02T15:00:00",
-      "quote_ts": "2027-01-02T06:16:04.560549+00:00",
+      "quote_ts": "2027-01-02T07:13:09.248793+00:00",
       "quote": {
         "handicap_line": -1.0,
-        "handicap_home": 0.88,
-        "handicap_away": 1.01,
+        "handicap_home": 0.94,
+        "handicap_away": 0.95,
         "total_line": 2.75,
         "over": 0.84,
         "under": 1.04
@@ -172,15 +172,15 @@
           "win": 0.6393902394451627,
           "push": 0.172060063931566,
           "lose": 0.18854969662327112,
-          "price": 0.88,
-          "expected_return": 0.37411371408847205
+          "price": 0.94,
+          "expected_return": 0.4124771284551818
         },
         "away": {
           "win": 0.18854969662327112,
           "push": 0.172060063931566,
           "lose": 0.6393902394451627,
-          "price": 1.01,
-          "expected_return": -0.4489550458556589
+          "price": 0.95,
+          "expected_return": -0.4602680276530552
         }
       },
       "totals": {
@@ -220,14 +220,14 @@
       "home": "Liverpool",
       "away": "Coventry City",
       "kickoff": "2027-01-02T15:00:00",
-      "quote_ts": "2027-01-02T06:16:06.163734+00:00",
+      "quote_ts": "2027-01-02T07:13:09.725296+00:00",
       "quote": {
         "handicap_line": -2.0,
-        "handicap_home": 1.02,
-        "handicap_away": 0.87,
+        "handicap_home": 1.03,
+        "handicap_away": 0.86,
         "total_line": 3.5,
-        "over": 0.93,
-        "under": 0.95
+        "over": 0.95,
+        "under": 0.93
       },
       "forecast": {
         "home": 0.8075234373605129,
@@ -242,15 +242,15 @@
           "win": 0.408213742403479,
           "push": 0.21435697576350432,
           "lose": 0.3774292818330165,
-          "price": 1.02,
-          "expected_return": 0.03894873541853211
+          "price": 1.03,
+          "expected_return": 0.0430308728425669
         },
         "away": {
           "win": 0.3774292818330165,
           "push": 0.21435697576350432,
           "lose": 0.408213742403479,
-          "price": 0.87,
-          "expected_return": -0.07985026720875466
+          "price": 0.86,
+          "expected_return": -0.08362456002708485
         }
       },
       "totals": {
@@ -259,15 +259,15 @@
           "win": 0.4904359610078457,
           "push": 0.0,
           "lose": 0.5095640389921542,
-          "price": 0.93,
-          "expected_return": -0.05345859525485769
+          "price": 0.95,
+          "expected_return": -0.043649876034700774
         },
         "under": {
           "win": 0.5095640389921542,
           "push": 0.0,
           "lose": 0.4904359610078457,
-          "price": 0.95,
-          "expected_return": -0.00635012396529927
+          "price": 0.93,
+          "expected_return": -0.016541404745142263
         }
       },
       "audit": {
@@ -290,11 +290,11 @@
       "home": "Nottingham Forest",
       "away": "Fulham",
       "kickoff": "2027-01-02T15:00:00",
-      "quote_ts": "2027-01-02T06:16:06.163799+00:00",
+      "quote_ts": "2027-01-02T07:13:11.544525+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.89,
-        "handicap_away": 1.0,
+        "handicap_home": 0.87,
+        "handicap_away": 1.02,
         "total_line": 2.25,
         "over": 0.85,
         "under": 1.03
@@ -312,15 +312,15 @@
           "win": 0.4771892817478196,
           "push": 0.0,
           "lose": 0.5228107182521803,
-          "price": 0.89,
-          "expected_return": -0.09811225749662084
+          "price": 0.87,
+          "expected_return": -0.10765604313157723
         },
         "away": {
           "win": 0.5228107182521803,
           "push": 0.0,
           "lose": 0.4771892817478196,
-          "price": 1.0,
-          "expected_return": 0.04562143650436068
+          "price": 1.02,
+          "expected_return": 0.056077650869404305
         }
       },
       "totals": {
@@ -360,14 +360,14 @@
       "home": "Sunderland",
       "away": "Hull City",
       "kickoff": "2027-01-02T15:00:00",
-      "quote_ts": "2027-01-02T06:16:06.163818+00:00",
+      "quote_ts": "2027-01-02T07:13:11.544587+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 1.0,
-        "handicap_away": 0.89,
+        "handicap_home": 0.98,
+        "handicap_away": 0.91,
         "total_line": 2.0,
-        "over": 1.01,
-        "under": 0.87
+        "over": 0.96,
+        "under": 0.92
       },
       "forecast": {
         "home": 0.23972014601046968,
@@ -382,15 +382,15 @@
           "win": 0.23972014601046968,
           "push": 0.0,
           "lose": 0.7602798539895302,
-          "price": 1.0,
-          "expected_return": -0.5205597079790606
+          "price": 0.98,
+          "expected_return": -0.52535411089927
         },
         "away": {
           "win": 0.7602798539895302,
           "push": 0.0,
           "lose": 0.23972014601046968,
-          "price": 0.89,
-          "expected_return": 0.43692892404021233
+          "price": 0.91,
+          "expected_return": 0.45213452112000285
         }
       },
       "totals": {
@@ -399,15 +399,15 @@
           "win": 0.3329447165354932,
           "push": 0.28825752622983464,
           "lose": 0.3787977572346722,
-          "price": 1.01,
-          "expected_return": -0.04252359353382407
+          "price": 0.96,
+          "expected_return": -0.05917082936059875
         },
         "under": {
           "win": 0.3787977572346722,
           "push": 0.28825752622983464,
           "lose": 0.3329447165354932,
-          "price": 0.87,
-          "expected_return": -0.0033906677413284014
+          "price": 0.92,
+          "expected_return": 0.015549220120405272
         }
       },
       "audit": {
@@ -430,14 +430,14 @@
       "home": "Bournemouth",
       "away": "Aston Villa",
       "kickoff": "2027-01-02T17:30:00",
-      "quote_ts": "2027-01-02T06:16:13.036335+00:00",
+      "quote_ts": "2027-01-02T07:13:13.243695+00:00",
       "quote": {
         "handicap_line": -0.25,
-        "handicap_home": 0.97,
-        "handicap_away": 0.92,
+        "handicap_home": 0.98,
+        "handicap_away": 0.91,
         "total_line": 3.0,
-        "over": 0.92,
-        "under": 0.96
+        "over": 0.89,
+        "under": 0.99
       },
       "forecast": {
         "home": 0.38305535380157685,
@@ -452,15 +452,15 @@
           "win": 0.38305535380157685,
           "push": 0.13215494515378123,
           "lose": 0.4847897010446419,
-          "price": 0.97,
-          "expected_return": -0.1132260078571124
+          "price": 0.98,
+          "expected_return": -0.10939545431909664
         },
         "away": {
           "win": 0.4847897010446419,
           "push": 0.13215494515378123,
           "lose": 0.38305535380157685,
-          "price": 0.92,
-          "expected_return": 0.06295117115949372
+          "price": 0.91,
+          "expected_return": 0.05810327414904731
         }
       },
       "totals": {
@@ -469,15 +469,15 @@
           "win": 0.3886903371448558,
           "push": 0.2231141794850538,
           "lose": 0.38819548337009036,
-          "price": 0.92,
-          "expected_return": -0.030600373196823016
+          "price": 0.89,
+          "expected_return": -0.04226108331116868
         },
         "under": {
           "win": 0.38819548337009036,
           "push": 0.2231141794850538,
           "lose": 0.3886903371448558,
-          "price": 0.96,
-          "expected_return": -0.016022673109569063
+          "price": 0.99,
+          "expected_return": -0.004376808608466343
         }
       },
       "audit": {
@@ -500,11 +500,11 @@
       "home": "Rayo Vallecano",
       "away": "Atletico Madrid",
       "kickoff": "2027-01-02T13:00:00",
-      "quote_ts": "2027-01-02T06:16:00.455228+00:00",
+      "quote_ts": "2027-01-02T07:13:11.147730+00:00",
       "quote": {
         "handicap_line": 0.75,
-        "handicap_home": 1.02,
-        "handicap_away": 0.87,
+        "handicap_home": 1.03,
+        "handicap_away": 0.86,
         "total_line": 2.75,
         "over": 0.98,
         "under": 0.9
@@ -522,15 +522,15 @@
           "win": 0.27304632852080235,
           "push": 0.09837704373955378,
           "lose": 0.6285766277396438,
-          "price": 1.02,
-          "expected_return": -0.35006937264842547
+          "price": 1.03,
+          "expected_return": -0.34733890936321743
         },
         "away": {
           "win": 0.6285766277396438,
           "push": 0.09837704373955378,
           "lose": 0.27304632852080235,
-          "price": 0.87,
-          "expected_return": 0.27381533761268784
+          "price": 0.86,
+          "expected_return": 0.2675295713352913
         }
       },
       "totals": {
@@ -570,11 +570,11 @@
       "home": "Levante",
       "away": "Valencia",
       "kickoff": "2027-01-02T15:15:00",
-      "quote_ts": "2027-01-02T06:16:01.506739+00:00",
+      "quote_ts": "2027-01-02T07:13:11.577994+00:00",
       "quote": {
         "handicap_line": 0.0,
-        "handicap_home": 0.99,
-        "handicap_away": 0.9,
+        "handicap_home": 1.0,
+        "handicap_away": 0.89,
         "total_line": 2.25,
         "over": 0.88,
         "under": 1.0
@@ -592,15 +592,15 @@
           "win": 0.3727684760272175,
           "push": 0.32113589693962585,
           "lose": 0.3060956270331568,
-          "price": 0.99,
-          "expected_return": 0.06294516423378854
+          "price": 1.0,
+          "expected_return": 0.06667284899406073
         },
         "away": {
           "win": 0.3060956270331568,
           "push": 0.32113589693962585,
           "lose": 0.3727684760272175,
-          "price": 0.9,
-          "expected_return": -0.09728241169737639
+          "price": 0.89,
+          "expected_return": -0.10034336796770799
         }
       },
       "totals": {
@@ -640,7 +640,7 @@
       "home": "Real Sociedad",
       "away": "Osasuna",
       "kickoff": "2027-01-02T17:30:00",
-      "quote_ts": "2027-01-02T06:16:04.055965+00:00",
+      "quote_ts": "2027-01-02T07:13:12.291114+00:00",
       "quote": {
         "handicap_line": -0.75,
         "handicap_home": 0.82,
@@ -710,14 +710,14 @@
       "home": "Espanyol",
       "away": "Barcelona",
       "kickoff": "2027-01-02T20:00:00",
-      "quote_ts": "2027-01-02T06:16:04.056036+00:00",
+      "quote_ts": "2027-01-02T07:13:13.019565+00:00",
       "quote": {
         "handicap_line": 2.0,
         "handicap_home": 1.02,
         "handicap_away": 0.87,
         "total_line": 3.75,
-        "over": 0.87,
-        "under": 1.01
+        "over": 0.86,
+        "under": 1.02
       },
       "forecast": {
         "home": 0.07861802638290277,
@@ -749,15 +749,15 @@
           "win": 0.34187177288534115,
           "push": 0.09234173249847662,
           "lose": 0.5657864946161822,
-          "price": 0.87,
-          "expected_return": -0.26835805220593545
+          "price": 0.86,
+          "expected_return": -0.2717767699347889
         },
         "under": {
           "win": 0.5657864946161822,
           "push": 0.09234173249847662,
           "lose": 0.34187177288534115,
-          "price": 1.01,
-          "expected_return": 0.22957258667700292
+          "price": 1.02,
+          "expected_return": 0.23523045162316475
         }
       },
       "audit": {
@@ -780,11 +780,11 @@
       "home": "Cagliari",
       "away": "Genoa",
       "kickoff": "2027-01-02T11:30:00",
-      "quote_ts": "2027-01-02T06:16:10.364754+00:00",
+      "quote_ts": "2027-01-02T07:13:04.684516+00:00",
       "quote": {
         "handicap_line": 0.0,
-        "handicap_home": 0.85,
-        "handicap_away": 1.04,
+        "handicap_home": 0.86,
+        "handicap_away": 1.03,
         "total_line": 2.0,
         "over": 0.88,
         "under": 1.0
@@ -802,15 +802,15 @@
           "win": 0.3384118848399615,
           "push": 0.34438942775310405,
           "lose": 0.3171986874069346,
-          "price": 0.85,
-          "expected_return": -0.029548585292967333
+          "price": 0.86,
+          "expected_return": -0.026164466444567713
         },
         "away": {
           "win": 0.3171986874069346,
           "push": 0.34438942775310405,
           "lose": 0.3384118848399615,
-          "price": 1.04,
-          "expected_return": -0.008525249936749524
+          "price": 1.03,
+          "expected_return": -0.011697236810818856
         }
       },
       "totals": {
@@ -850,14 +850,14 @@
       "home": "Fiorentina",
       "away": "Lazio",
       "kickoff": "2027-01-02T14:00:00",
-      "quote_ts": "2027-01-02T06:16:10.527014+00:00",
+      "quote_ts": "2027-01-02T07:13:05.197120+00:00",
       "quote": {
         "handicap_line": 0.5,
-        "handicap_home": 0.89,
-        "handicap_away": 1.0,
-        "total_line": 3.0,
-        "over": 0.84,
-        "under": 1.04
+        "handicap_home": 0.9,
+        "handicap_away": 0.99,
+        "total_line": 3.25,
+        "over": 1.06,
+        "under": 0.82
       },
       "forecast": {
         "home": 0.08043129286712838,
@@ -872,32 +872,32 @@
           "win": 0.1819084597386637,
           "push": 0.0,
           "lose": 0.8180915402613362,
-          "price": 0.89,
-          "expected_return": -0.6561930110939256
+          "price": 0.9,
+          "expected_return": -0.6543739264965389
         },
         "away": {
           "win": 0.8180915402613362,
           "push": 0.0,
           "lose": 0.1819084597386637,
-          "price": 1.0,
-          "expected_return": 0.6361830805226725
+          "price": 0.99,
+          "expected_return": 0.6280021651200591
         }
       },
       "totals": {
-        "line": 3.0,
+        "line": 3.25,
         "over": {
           "win": 0.5994096491573565,
-          "push": 0.18664528320884233,
-          "lose": 0.21394506763380117,
-          "price": 0.84,
-          "expected_return": 0.2895590376583783
+          "push": 0.09332264160442116,
+          "lose": 0.30726770923822233,
+          "price": 1.06,
+          "expected_return": 0.32810651886857556
         },
         "under": {
-          "win": 0.21394506763380117,
-          "push": 0.18664528320884233,
+          "win": 0.30726770923822233,
+          "push": 0.09332264160442116,
           "lose": 0.5994096491573565,
-          "price": 1.04,
-          "expected_return": -0.3769067788182033
+          "price": 0.82,
+          "expected_return": -0.3474501275820142
         }
       },
       "audit": {
@@ -920,14 +920,14 @@
       "home": "Torino",
       "away": "Venezia",
       "kickoff": "2027-01-02T14:00:00",
-      "quote_ts": "2027-01-02T06:16:10.765706+00:00",
+      "quote_ts": "2027-01-02T07:13:06.875434+00:00",
       "quote": {
         "handicap_line": -0.25,
-        "handicap_home": 0.98,
-        "handicap_away": 0.91,
-        "total_line": 2.25,
-        "over": 0.85,
-        "under": 1.03
+        "handicap_home": 0.95,
+        "handicap_away": 0.94,
+        "total_line": 2.5,
+        "over": 1.03,
+        "under": 0.85
       },
       "forecast": {
         "home": 0.6299332162401653,
@@ -942,32 +942,32 @@
           "win": 0.6299332162401653,
           "push": 0.10897655182070104,
           "lose": 0.26109023193913367,
-          "price": 0.98,
-          "expected_return": 0.35624431997622835
+          "price": 0.95,
+          "expected_return": 0.3373463234890233
         },
         "away": {
           "win": 0.26109023193913367,
           "push": 0.10897655182070104,
           "lose": 0.6299332162401653,
-          "price": 0.91,
-          "expected_return": -0.39234110517555365
+          "price": 0.94,
+          "expected_return": -0.3845083982173797
         }
       },
       "totals": {
-        "line": 2.25,
+        "line": 2.5,
         "over": {
           "win": 0.3820597222424495,
-          "push": 0.12712047810469435,
-          "lose": 0.4908197996528562,
-          "price": 0.85,
-          "expected_return": -0.16606903574677417
+          "push": 0.0,
+          "lose": 0.6179402777575506,
+          "price": 1.03,
+          "expected_return": -0.22441876384782755
         },
         "under": {
-          "win": 0.4908197996528562,
-          "push": 0.12712047810469435,
+          "win": 0.6179402777575506,
+          "push": 0.0,
           "lose": 0.3820597222424495,
-          "price": 1.03,
-          "expected_return": 0.12348467139999247
+          "price": 0.85,
+          "expected_return": 0.14318951385146844
         }
       },
       "audit": {
@@ -990,14 +990,14 @@
       "home": "Roma",
       "away": "Frosinone",
       "kickoff": "2027-01-02T17:00:00",
-      "quote_ts": "2027-01-02T06:16:12.003027+00:00",
+      "quote_ts": "2027-01-02T07:13:10.059599+00:00",
       "quote": {
         "handicap_line": -1.5,
-        "handicap_home": 0.93,
-        "handicap_away": 0.96,
+        "handicap_home": 0.92,
+        "handicap_away": 0.97,
         "total_line": 4.25,
-        "over": 0.87,
-        "under": 1.01
+        "over": 0.85,
+        "under": 1.03
       },
       "forecast": {
         "home": 0.77958408685697,
@@ -1012,15 +1012,15 @@
           "win": 0.6200729258020546,
           "push": 0.0,
           "lose": 0.3799270741979452,
-          "price": 0.93,
-          "expected_return": 0.19674074679796566
+          "price": 0.92,
+          "expected_return": 0.19054001753994515
         },
         "away": {
           "win": 0.3799270741979452,
           "push": 0.0,
           "lose": 0.6200729258020546,
-          "price": 0.96,
-          "expected_return": -0.2553429345720273
+          "price": 0.97,
+          "expected_return": -0.25154366383004784
         }
       },
       "totals": {
@@ -1029,15 +1029,15 @@
           "win": 0.6382215808602466,
           "push": 0.07850712167254897,
           "lose": 0.28327129746720436,
-          "price": 0.87,
-          "expected_return": 0.2719814778812102
+          "price": 0.85,
+          "expected_return": 0.2592170462640052
         },
         "under": {
           "win": 0.28327129746720436,
           "push": 0.07850712167254897,
           "lose": 0.6382215808602466,
-          "price": 1.01,
-          "expected_return": -0.3521175704183702
+          "price": 1.03,
+          "expected_return": -0.3464521444690261
         }
       },
       "audit": {
@@ -1060,7 +1060,7 @@
       "home": "Monza",
       "away": "AC Milan",
       "kickoff": "2027-01-02T19:45:00",
-      "quote_ts": "2027-01-02T06:16:13.080866+00:00",
+      "quote_ts": "2027-01-02T07:13:10.059658+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.97,
@@ -1130,7 +1130,7 @@
       "home": "Brest",
       "away": "Marseille",
       "kickoff": "2027-01-02T16:00:00",
-      "quote_ts": "2027-01-02T06:16:07.254079+00:00",
+      "quote_ts": "2027-01-02T07:13:02.523049+00:00",
       "quote": {
         "handicap_line": 0.25,
         "handicap_home": 0.82,
@@ -1200,11 +1200,11 @@
       "home": "Lorient",
       "away": "Auxerre",
       "kickoff": "2027-01-02T20:00:00",
-      "quote_ts": "2027-01-02T06:16:08.194390+00:00",
+      "quote_ts": "2027-01-02T07:13:06.346732+00:00",
       "quote": {
         "handicap_line": -0.75,
-        "handicap_home": 0.95,
-        "handicap_away": 0.94,
+        "handicap_home": 0.9,
+        "handicap_away": 0.99,
         "total_line": 2.25,
         "over": 0.83,
         "under": 1.05
@@ -1222,15 +1222,15 @@
           "win": 0.47220697766668496,
           "push": 0.1488223395844134,
           "lose": 0.3789706827489017,
-          "price": 0.95,
-          "expected_return": 0.069625946034449
+          "price": 0.9,
+          "expected_return": 0.04601559715111475
         },
         "away": {
           "win": 0.3789706827489017,
           "push": 0.1488223395844134,
           "lose": 0.47220697766668496,
-          "price": 0.94,
-          "expected_return": -0.11597453588271733
+          "price": 0.99,
+          "expected_return": -0.09702600174527226
         }
       },
       "totals": {
@@ -1270,11 +1270,11 @@
       "home": "Monaco",
       "away": "Nice",
       "kickoff": "2027-01-02T20:00:00",
-      "quote_ts": "2027-01-02T06:16:08.270852+00:00",
+      "quote_ts": "2027-01-02T07:13:06.346792+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.94,
-        "handicap_away": 0.95,
+        "handicap_home": 0.99,
+        "handicap_away": 0.9,
         "total_line": 2.75,
         "over": 1.01,
         "under": 0.87
@@ -1292,15 +1292,15 @@
           "win": 0.44954749077288797,
           "push": 0.0,
           "lose": 0.5504525092271123,
-          "price": 0.94,
-          "expected_return": -0.12787786790059763
+          "price": 0.99,
+          "expected_return": -0.10540049336195323
         },
         "away": {
           "win": 0.5504525092271123,
           "push": 0.0,
           "lose": 0.44954749077288797,
-          "price": 0.95,
-          "expected_return": 0.0733823929928687
+          "price": 0.9,
+          "expected_return": 0.04585976753151311
         }
       },
       "totals": {
@@ -1340,7 +1340,7 @@
       "home": "Toulouse",
       "away": "Angers",
       "kickoff": "2027-01-02T20:00:00",
-      "quote_ts": "2027-01-02T06:16:08.928338+00:00",
+      "quote_ts": "2027-01-02T07:13:06.346816+00:00",
       "quote": {
         "handicap_line": -1.25,
         "handicap_home": 1.07,
@@ -1410,14 +1410,14 @@
       "home": "Troyes",
       "away": "Rennes",
       "kickoff": "2027-01-02T20:00:00",
-      "quote_ts": "2027-01-02T06:16:10.256034+00:00",
+      "quote_ts": "2027-01-02T07:13:06.346838+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.91,
         "handicap_away": 0.98,
         "total_line": 3.0,
-        "over": 0.91,
-        "under": 0.97
+        "over": 0.87,
+        "under": 1.01
       },
       "forecast": {
         "home": 0.2518573269180994,
@@ -1449,15 +1449,15 @@
           "win": 0.6240146516566368,
           "push": 0.1794465350751598,
           "lose": 0.19653881326820316,
-          "price": 0.91,
-          "expected_return": 0.3713145197393363
+          "price": 0.87,
+          "expected_return": 0.34635393367307094
         },
         "under": {
           "win": 0.19653881326820316,
           "push": 0.1794465350751598,
           "lose": 0.6240146516566368,
-          "price": 0.97,
-          "expected_return": -0.4333720027864798
+          "price": 1.01,
+          "expected_return": -0.4255104502557516
         }
       },
       "audit": {
@@ -1480,14 +1480,14 @@
       "home": "葡萄牙体育",
       "away": "圣克拉拉",
       "kickoff": "2027-01-02T20:30:00",
-      "quote_ts": "2027-01-02T06:16:12.585255+00:00",
+      "quote_ts": "2027-01-02T07:13:13.100808+00:00",
       "quote": {
         "handicap_line": -1.5,
-        "handicap_home": 1.03,
-        "handicap_away": 0.86,
-        "total_line": 3.0,
-        "over": 0.92,
-        "under": 0.94
+        "handicap_home": 1.07,
+        "handicap_away": 0.82,
+        "total_line": 2.75,
+        "over": 0.83,
+        "under": 1.03
       },
       "forecast": {
         "home": 0.34930778141230173,
@@ -1502,32 +1502,32 @@
           "win": 0.15517084843838144,
           "push": 0.0,
           "lose": 0.8448291515616184,
-          "price": 1.03,
-          "expected_return": -0.6850031776700856
+          "price": 1.07,
+          "expected_return": -0.6787963437325503
         },
         "away": {
           "win": 0.8448291515616184,
           "push": 0.0,
           "lose": 0.15517084843838144,
-          "price": 0.86,
-          "expected_return": 0.5713822219046104
+          "price": 0.82,
+          "expected_return": 0.5375890558421456
         }
       },
       "totals": {
-        "line": 3.0,
+        "line": 2.75,
         "over": {
-          "win": 0.2303574723604973,
-          "push": 0.2111831102914013,
+          "win": 0.33594902750619793,
+          "push": 0.10559155514570065,
           "lose": 0.5584594173481012,
-          "price": 0.92,
-          "expected_return": -0.3465305427764437
+          "price": 0.83,
+          "expected_return": -0.27962172451795697
         },
         "under": {
           "win": 0.5584594173481012,
-          "push": 0.2111831102914013,
-          "lose": 0.2303574723604973,
-          "price": 0.94,
-          "expected_return": 0.2945943799467178
+          "push": 0.10559155514570065,
+          "lose": 0.33594902750619793,
+          "price": 1.03,
+          "expected_return": 0.23926417236234632
         }
       },
       "audit": {
@@ -1550,7 +1550,7 @@
       "home": "Clermont Foot",
       "away": "Pau",
       "kickoff": "2027-01-02T18:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.512821,
@@ -1620,7 +1620,7 @@
       "home": "Dijon FCO",
       "away": "Nantes",
       "kickoff": "2027-01-02T18:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.512821,
@@ -1690,7 +1690,7 @@
       "home": "Dunkerque",
       "away": "Boulogne",
       "kickoff": "2027-01-02T18:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.35,
@@ -1760,7 +1760,7 @@
       "home": "Grenoble",
       "away": "Sochaux",
       "kickoff": "2027-01-02T18:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.35,
@@ -1830,14 +1830,14 @@
       "home": "Montpellier",
       "away": "Guingamp",
       "kickoff": "2027-01-02T18:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.952381,
-        "handicap_away": 0.769231,
+        "handicap_away": 0.740741,
         "total_line": 2.5,
         "over": 0.8,
-        "under": 0.952381
+        "under": 0.909091
       },
       "forecast": {
         "home": 0.5701308359338345,
@@ -1859,8 +1859,8 @@
           "win": 0.4298691640661655,
           "push": 0.0,
           "lose": 0.5701308359338345,
-          "price": 0.769231,
-          "expected_return": -0.23946214899005397
+          "price": 0.740741,
+          "expected_return": -0.251709121474299
         }
       },
       "totals": {
@@ -1876,8 +1876,8 @@
           "win": 0.66232124914838,
           "push": 0.0,
           "lose": 0.33767875085162,
-          "price": 0.952381,
-          "expected_return": 0.29310342273356327
+          "price": 0.909091,
+          "expected_return": 0.2644315358579299
         }
       },
       "audit": {
@@ -1900,7 +1900,7 @@
       "home": "Rodez Aveyron",
       "away": "Red Star FC 93",
       "kickoff": "2027-01-02T18:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": 0.5,
         "handicap_home": 0.487805,
@@ -1970,11 +1970,11 @@
       "home": "Eibar",
       "away": "Real Sociedad II",
       "kickoff": "2027-01-02T13:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
-        "handicap_home": 0.625,
-        "handicap_away": 1.15,
+        "handicap_home": 0.606061,
+        "handicap_away": 1.2,
         "total_line": 2.5,
         "over": 0.714286,
         "under": 1.05
@@ -1992,15 +1992,15 @@
           "win": 0.7383250365058056,
           "push": 0.0,
           "lose": 0.2616749634941944,
-          "price": 0.625,
-          "expected_return": 0.19977818432193412
+          "price": 0.606061,
+          "expected_return": 0.18579504645555062
         },
         "away": {
           "win": 0.2616749634941944,
           "push": 0.0,
           "lose": 0.7383250365058056,
-          "price": 1.15,
-          "expected_return": -0.43739882848748207
+          "price": 1.2,
+          "expected_return": -0.4243150803127724
         }
       },
       "totals": {
@@ -2040,7 +2040,7 @@
       "home": "Girona",
       "away": "CD Sabadell",
       "kickoff": "2027-01-02T15:15:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.833333,
@@ -2110,14 +2110,14 @@
       "home": "Granada",
       "away": "Almería",
       "kickoff": "2027-01-02T20:00:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 1.45,
         "handicap_away": 0.487805,
         "total_line": 2.5,
         "over": 1.0,
-        "under": 0.769231
+        "under": 0.740741
       },
       "forecast": {
         "home": 0.41651185707123006,
@@ -2156,8 +2156,8 @@
           "win": 0.580474336079366,
           "push": 0.0,
           "lose": 0.41952566392063395,
-          "price": 0.769231,
-          "expected_return": 0.02699319009603285
+          "price": 0.740741,
+          "expected_return": 0.010455476261131746
         }
       },
       "audit": {
@@ -2180,7 +2180,7 @@
       "home": "Real Valladolid",
       "away": "Burgos",
       "kickoff": "2027-01-02T17:30:00",
-      "quote_ts": "2027-01-02T06:15:12.274748+00:00",
+      "quote_ts": "2027-01-02T07:11:49.725773+00:00",
       "quote": {
         "handicap_line": -0.5,
         "handicap_home": 0.8,

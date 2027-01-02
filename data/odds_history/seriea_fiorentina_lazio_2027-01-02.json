@@ -141,6 +141,21 @@
     "away": "Lazio",
     "kickoff": "2027-01-02T14:00:00",
     "bookmaker": "crown",
+    "ts": "2027-01-01T14:00:00+00:00",
+    "handicap_line": 0.0,
+    "handicap_home": 1.03,
+    "handicap_away": 0.85,
+    "total_line": 2.75,
+    "over": 0.97,
+    "under": 0.89
+  },
+  {
+    "fixture_key": "seriea|fiorentina|lazio|2027-01-02",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Lazio",
+    "kickoff": "2027-01-02T14:00:00",
+    "bookmaker": "crown",
     "ts": "2027-01-01T17:27:42.136560+00:00",
     "handicap_line": 0.5,
     "handicap_home": 0.84,
@@ -268,5 +283,20 @@
     "total_line": 3.0,
     "over": 0.84,
     "under": 1.04
+  },
+  {
+    "fixture_key": "seriea|fiorentina|lazio|2027-01-02",
+    "competition": "seriea",
+    "home": "Fiorentina",
+    "away": "Lazio",
+    "kickoff": "2027-01-02T14:00:00",
+    "bookmaker": "crown",
+    "ts": "2027-01-02T07:13:05.197120+00:00",
+    "handicap_line": 0.5,
+    "handicap_home": 0.9,
+    "handicap_away": 0.99,
+    "total_line": 3.25,
+    "over": 1.06,
+    "under": 0.82
   }
 ]
